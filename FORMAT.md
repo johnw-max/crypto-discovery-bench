@@ -1,46 +1,58 @@
-# Data and scoring
+# Evidence and review contract
 
-## Reading a case
+## What to deliver
 
-Each UTF-8 file in `cases/` contains a case ID, title, context, system register, two evidence arrays and questions. Systems have a local ID, a name and one or more functions. Each evidence row has an ID, a round, a source and a fact. Rounds order observations. A later observation supersedes an earlier one only within the scope it actually covers. Names and IDs have no meaning outside a case.
+`show CASE --level discovery` emits one UTF-8 JSON object. `packet --level discovery` emits an array of them. `--level combined` adds business exhibits and selects the second group of questions. The two groups are disjoint. Do not send a complete checkout or any answer key to a respondent.
 
-| View | Evidence available | Questions included |
-|---|---|---|
-| discovery | Context, systems and discovery records | First layer only |
-| combined | The same material plus business records | Second layer only |
-| all | Each question retains its own evidence restrictions | Both layers for templates and scoring |
+| Field | Meaning |
+| --- | --- |
+| `id`, `title`, `context` | Local case identifier, institution type and opening context |
+| `systems` | Ordered local IDs and functional names |
+| `discovery` | Exhibits with `id`, `round`, `source`, `fact`, `scope` and `records` |
+| `business` | Exhibits with `id`, `round`, `source` and `fact`. Present only in the combined view |
+| `questions` | Each has `id`, `stage`, `level` and an open prompt. Choices and grading instructions are absent |
 
-A raw case file contains both layers. For a controlled evaluation, give the reader only the output of `python -B bench.py show case02 --level discovery`. Collect a response before showing the combined view. Never give a reader the answer directory for an unseen attempt. No access control is provided by the tool.
+IDs have meaning only within one case. Number rows within each exhibit from 1. Read the exhibit text with the rows. A round is a delivery group. The time of one sample does not date every business record in that group. These are end-of-case decisions. Follow any explicit cutoffs in the case. Use the event time and stated scope for as-of reasoning.
 
-A prompt may ask about a specific round or a counterfactual. Apply stated assumptions only to that question. A missing observation cannot establish removal. A configuration entry, an observed use and an approved change are distinct claims. Use the facts and rules in the case. If those facts cannot decide between alternatives, select `unknown` with the records that expose the gap.
+## Discovery vocabulary
 
-## Five stages
+* `d01` is the original register. `d00` is a submitted correction after the first observations. Replace only listed fields, keeping their entire new list. An empty list in the correction clears the field. Earlier observations remain historical. A declaration can be inaccurate.
+* A system may list `nodes`, `listeners`, `sources`, `equipment` and declared attributes. `owner_group` and `supply_group` support equality only. A name record connects an `alias` to a `node`. Empty or null attributes provide no affirmative claim.
+* For a file observation, `scope.nodes` and `scope.areas` bound the inspection. `collector` is a local name token. For a session, `scope.contacts` gives the selected contacts. `sample_time` is the synthetic observation time. Lack of subsequent coverage is different from a successful recheck with a negative finding.
+* `certificate` rows identify a public object by `material` and, where supplied, public-key equivalence by `key_ref`. Tokens stand for comparisons, never actual keys or hashes. Keep separate locations and purposes. A subject or serial label alone cannot prove identity or control.
+* A `session` describes the reported protocol, exchange and outcome for that sample. A supported option is distinct from a negotiated one. No general availability may be inferred. Equipment rows give slot declarations and callers.
+* `listener_policy`, `setting` and `forward` describe non-executable configuration. The item and line link related statements. A referenced item may be missing from the observed area. Never resolve a relative reference by row order. A local destination is relative to the source node. A configured direction alone cannot establish operational use.
+* A row may have multiple plausible associations, an unresolved identity or an unsuccessful contact. Spell out which is observed, contradicted, missing or outside the available scope.
 
-The two levels use different mixes of stages. Do not treat the difference between their overall scores as an effect of more evidence. For a closer comparison, match identical prompts within a case. Some pairs change the permitted conclusion, some stay unresolved and others remain supported. Missing information is more frequent in discovery. The paired wording can provide a clue if both views are given at once.
+## Recording a decision
 
-| Field | Decision |
-|---|---|
-| inventory | Identify what was observed, replaced or left unexamined |
-| dependency | Identify the consuming function, source and scope of a relationship |
-| asset_risk | Distinguish the role or coverage of an individual asset |
-| system_risk | Trace the business consequence for a service or function |
-| planning | Choose an allowed next step, gate or fallback |
+Each question is worth one supported decision. Preserve the respondent's answer and actual input before consulting `answers/CASE.json`. A reviewer matches the whole claim, including timing, direction, authority and uncertainty, to one of the question's local `codes`. An equivalent explanation is allowed. A response containing a material contradiction or an unsupported extension cannot earn the reference code. Use `other` for unmatched or conflicting conclusions. Leave an unanswered row blank. A supported finding of insufficient evidence is a decision, distinct from a missing response.
 
-## CSV and results
+Review the supporting rows. Map only evidence actually cited or unambiguously identified to its exhibit IDs. The key lists sufficient reference sets. Normalize duplicate descriptions and irrelevant context away, without adding missing evidence. If a different combination genuinely proves the same result, keep it in a separate adjudication log for a second reviewer. The strict scorer will not silently accept it. Keep the original strict result and report any manual adjudication separately.
 
-The exact header is `case,question,answer,evidence`. Match option strings exactly. Evidence is a whitespace-separated list of distinct local IDs. A blank choice needs a blank evidence field. Omitted rows and blank choices stay in the selected denominator. Duplicate rows, repeated evidence, malformed records, invalid choices and out-of-scope references stop grading. Files are read as UTF-8 with an optional byte order mark.
+The worksheet is UTF-8 CSV. Its exact header is `case,question,answer,evidence`. A row is identified by case and question. The answer is the local review code, the evidence field is a space-separated set of IDs, and their order is irrelevant. Do not include file paths or raw output in these columns. See [the worked worksheet](examples/coding.csv).
 
-The score output is JSON, with overall counts, breakdowns by stage, level and case, and individual decisions. Each question has exactly one result.
+| Outcome | Rule |
+| --- | --- |
+| `supported` | Code matches and cited set equals one allowed group |
+| `wrong_decision` | Recognized code differs |
+| `evidence_mismatch` | Code matches but no allowed group equals the submitted set |
+| `missing` | No answer or omitted row |
 
-| Result | Meaning |
-|---|---|
-| supported | Choice matches and the citation set equals one accepted set |
-| evidence_mismatch | Choice matches but the references are incomplete, different or excessive |
-| wrong_choice | Choice differs |
-| missing | No decision |
+The denominator is every question in the selected scope. Unknown IDs, duplicate rows or citations, bad codes, unavailable evidence and malformed CSV fail validation. Use the same `--case` and `--level` with `template` and `score`. The default is all 192. Counts by case, level and stage accompany the result. Divide supported by total within that scope. A supported code alone is insufficient.
 
-Divide supported by total for strict agreement. For choice agreement, add supported and evidence_mismatch before dividing. Compare results on the same selection. Cases contain different numbers of questions. For an equal-case average, average the case fractions separately. A valid score exits with status 0 regardless of accuracy. A format error exits nonzero.
+For a product comparison keep a separate intake record with fields for presented, accepted, preserved, answered and verified. Record input faults, unsupported channels, dropped accepted records, unresolved facts and contradicted facts separately. Never subtract those failures from the end-to-end total. Predeclare any narrower diagnostic subset.
 
-Each public answer file maps question IDs to an answer, a list of alternative evidence sets and an explanation. IDs inside a set are jointly required. Explanations are for review, not text matching. A plausible unlisted citation set may need human review. Record such disputes separately and keep the original score.
+## Saving output
 
-`validate` checks local structural consistency, question coverage, evidence visibility and published file digests. The manifest excludes its own digest. The checks do not authenticate a download or prove a business assertion. No command performs network discovery, cryptographic operations on live material or automatic deployment.
+The tools only read local files and write to standard output. For older PowerShell versions that transcode redirection, use the following commands from the repository root with a new destination. The shell writes the files. Set a different destination if a file already exists.
+
+```powershell
+New-Item -ItemType Directory -Path ../my-run -ErrorAction Stop
+$OutputEncoding = [Console]::OutputEncoding = [System.Text.UTF8Encoding]::new($false)
+python -B bench.py packet --level discovery | Set-Content -Encoding utf8 -LiteralPath ../my-run/discovery.json
+python -B bench.py packet --level combined | Set-Content -Encoding utf8 -LiteralPath ../my-run/combined.json
+python -B bench.py template | Set-Content -Encoding utf8 -LiteralPath ../my-run/review.csv
+```
+
+Use a local working directory. The validation command checks the packaged file inventory and evidence references. The manifest covers files other than itself. Verify its digest against the release you intended to use before relying on it.

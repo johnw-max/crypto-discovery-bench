@@ -1,15 +1,23 @@
-# Origins and use
+# Data card for edition 2
 
-The data, explanatory text, example and Python files were created for this project with AI assistance. The environments, observations, policy constraints and events were written as fiction. They describe simulated observations and do not contain production exports or collected key material.
+This edition expresses 32 fictional institutions as a portable set of observations, business records and decision questions. The contributors created the underlying scenarios for synthetic evaluation and prepared this edition with AI assistance. An offline review compared each institution, its evidence and its six decision boundaries against the fictional design.
 
-| Files | Origin | License |
-|---|---|---|
-| cases/case01.json through case04.json | Original scenarios about exhibition cues, print editions, room scheduling and image archives | CC BY 4.0 |
-| cases/case05.json through case08.json | Original scenarios about captions, weaving, lending and desk handovers | CC BY 4.0 |
-| answers/*.json | Decisions, explanations and evidence sets composed for the matching fictional cases | CC BY 4.0 |
-| examples/attempt.csv | Partial response composed for the first case | CC BY 4.0 |
-| README.md, FORMAT.md, ORIGIN.md, manifest.json | Original project documentation and package inventory | CC BY 4.0 |
-| bench.py, test_bench.py, .gitattributes | Original offline reader, format and scoring logic, contract tests and line-ending policy | MIT |
-| LICENSE-CODE, LICENSE-DATA.md | Standard MIT terms and data license notice | The respective license text or notice |
+The [source inventory](sources.csv) identifies every main case. The [manifest](manifest.json) assigns an origin, license and SHA-256 digest to each distributed file except the manifest itself.
 
-Credit the data and documentation as **Crypto Discovery Benchmark contributors, edition 1**, include the license reference and note changes. See [data terms](LICENSE-DATA.md) and [code terms](LICENSE-CODE). The manifest gives the origin and digest for each packaged file other than itself.
+| Group | What is included | Scope of reuse |
+| --- | --- | --- |
+| `cases` | Independently written summaries, symbolic identities, simulated observations and open questions | The scenario, relationships, revisions and limits of the evidence are retained. |
+| `answers` | Public coding guides, accepted exhibit sets and explanations written for these questions | Intended for review after the original response is fixed. |
+| `catalog.csv`, `sources.csv` and `examples` | Original catalog, source declarations and an illustrative worksheet | No execution history or measured result. |
+| `bench.py` and `test_bench.py` | Local Python reader, scoring logic and contract checks | The reader builds on the introductory edition. No extension or service is needed. |
+| `starter` | The independent first edition, including its own manifest and license files | Eight different exercises. Run from inside that subdirectory. |
+
+## Transformations and limits
+
+* Public cases carry abstract node, alias, scope and material identities. Equality survives within an institution. Direct addressing, original file contents, cryptographic objects and executable configuration are excluded.
+* Configuration is expressed as typed observations. Delayed events, conflicting claims and corrections are retained as synthetic statements. There is no byte-level parser test or independent signature computation in this edition.
+* The material cannot reproduce collection, hardware behavior, access enforcement, routing, an approval action or a live migration. The exercise begins after discovery and ends at an evidence-based decision.
+* The sectors provide different operational contexts. Equal question counts do not imply equal difficulty, population prevalence or comparable economic loss.
+* Public answer keys make memorization possible. Use a separate unseen set to estimate generalization.
+
+The data and documentation are licensed under [CC BY 4.0](LICENSE-DATA.md). The code uses the [MIT License](LICENSE-CODE).

@@ -1,0 +1,7 @@
+case,question,answer,evidence
+finance01,q1,v1,d01 d05 d06 d07 d08 d00
+finance01,q2,other,d01 d03 d04
+finance01,q3,v2,
+finance01,q4,v2,b07
+finance01,q5,,
+finance01,q6,v3,b08 b09 b10 b11 b04 b05 b06 d01 d05

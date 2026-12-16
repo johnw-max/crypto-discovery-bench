@@ -1,0 +1,915 @@
+{
+  "id": "civic03",
+  "title": "公共图书馆联合调拨中心",
+  "context": "成员馆申请将同一册书改拨到另一馆。签发、占位、运输和争议留档分别记账。",
+  "systems": [
+    {
+      "id": "s01",
+      "name": "公共书目检索"
+    },
+    {
+      "id": "s02",
+      "name": "馆际单据接入"
+    },
+    {
+      "id": "s03",
+      "name": "调拨凭条签发"
+    },
+    {
+      "id": "s04",
+      "name": "预约占位"
+    },
+    {
+      "id": "s05",
+      "name": "到馆分拣"
+    },
+    {
+      "id": "s06",
+      "name": "争议留档"
+    },
+    {
+      "id": "s07",
+      "name": "目录实训"
+    }
+  ],
+  "discovery": [
+    {
+      "id": "d01",
+      "round": 1,
+      "source": "系统登记",
+      "fact": "登记时的系统位置和属性。空值表示未提供。",
+      "scope": {},
+      "records": [
+        {
+          "system": "s01",
+          "nodes": [
+            "n751"
+          ],
+          "listeners": [
+            {
+              "alias": "a448",
+              "port": 443
+            }
+          ],
+          "sources": [
+            "repo630"
+          ],
+          "equipment": [],
+          "essential": null,
+          "external": null,
+          "owner_group": "team588",
+          "supply_group": null
+        },
+        {
+          "system": "s02",
+          "nodes": [
+            "n938"
+          ],
+          "listeners": [
+            {
+              "alias": "a129",
+              "port": 8443
+            }
+          ],
+          "sources": [
+            "repo910"
+          ],
+          "equipment": [],
+          "essential": null,
+          "external": null,
+          "owner_group": "team446",
+          "supply_group": null
+        },
+        {
+          "system": "s03",
+          "nodes": [
+            "n925"
+          ],
+          "listeners": [],
+          "sources": [
+            "repo793"
+          ],
+          "equipment": [],
+          "essential": null,
+          "external": null,
+          "owner_group": "team405",
+          "supply_group": null
+        },
+        {
+          "system": "s04",
+          "nodes": [
+            "n590"
+          ],
+          "listeners": [],
+          "sources": [
+            "repo859"
+          ],
+          "equipment": [],
+          "essential": null,
+          "external": null,
+          "owner_group": "team870",
+          "supply_group": null
+        },
+        {
+          "system": "s05",
+          "nodes": [
+            "n938",
+            "n744"
+          ],
+          "listeners": [],
+          "sources": [
+            "repo956"
+          ],
+          "equipment": [],
+          "essential": null,
+          "external": null,
+          "owner_group": "team166",
+          "supply_group": null
+        },
+        {
+          "system": "s06",
+          "nodes": [
+            "n833"
+          ],
+          "listeners": [],
+          "sources": [
+            "repo388"
+          ],
+          "equipment": [],
+          "essential": null,
+          "external": null,
+          "owner_group": "team314",
+          "supply_group": null
+        },
+        {
+          "system": "s07",
+          "nodes": [
+            "n662"
+          ],
+          "listeners": [],
+          "sources": [
+            "repo797"
+          ],
+          "equipment": [],
+          "essential": null,
+          "external": null,
+          "owner_group": "team879",
+          "supply_group": null
+        }
+      ]
+    },
+    {
+      "id": "d02",
+      "round": 1,
+      "source": "名称清单",
+      "fact": "名称与节点的对应关系。",
+      "scope": {},
+      "records": [
+        {
+          "alias": "a448",
+          "node": "n751"
+        },
+        {
+          "alias": "a129",
+          "node": "n938"
+        },
+        {
+          "alias": "a752",
+          "node": "n925"
+        },
+        {
+          "alias": "a483",
+          "node": "n210"
+        },
+        {
+          "alias": "a955",
+          "node": "n938"
+        },
+        {
+          "alias": "a398",
+          "node": "n744"
+        },
+        {
+          "alias": "a547",
+          "node": "n833"
+        },
+        {
+          "alias": "a363",
+          "node": "n662"
+        }
+      ]
+    },
+    {
+      "id": "d03",
+      "round": 1,
+      "source": "静态观察",
+      "fact": "给定节点与范围内的文件和配置摘要。",
+      "scope": {
+        "nodes": [
+          "n938"
+        ],
+        "collector": "a129",
+        "areas": [
+          "area296",
+          "area601"
+        ],
+        "sample_time": "2026-12-11T01:00:00Z"
+      },
+      "records": [
+        {
+          "type": "certificate",
+          "algorithm": "EC",
+          "key_length": 256,
+          "item": "f727",
+          "material": "c395",
+          "key_ref": "k967",
+          "subject": "a129",
+          "issuer": "a129",
+          "is_ca": false,
+          "self_signed": true,
+          "curve": "P-256",
+          "not_before": "2026-01-01",
+          "not_after": "2028-01-01",
+          "signature_algorithm": "ecdsa-with-SHA256",
+          "key_usage": [
+            "digitalSignature"
+          ],
+          "extended_key_usage": [
+            "serverAuth"
+          ],
+          "usage": "signature"
+        },
+        {
+          "type": "listener_policy",
+          "item": "f163",
+          "readable": true,
+          "listeners": [
+            {
+              "port": 8443,
+              "local_only": false,
+              "tls": true
+            }
+          ],
+          "aliases": [
+            "a129"
+          ],
+          "presented": [
+            "f727"
+          ],
+          "routes": [
+            {
+              "route": "route453",
+              "transport": "https",
+              "destination": {
+                "alias": "a483",
+                "port": 7443,
+                "local_only": false
+              }
+            }
+          ],
+          "upstream_versions": [],
+          "upstream_name": []
+        },
+        {
+          "type": "forward",
+          "line": 7,
+          "item": "f163",
+          "target": {
+            "alias": "a483",
+            "local_only": false
+          },
+          "port": 7443,
+          "transport": "https",
+          "variable": false
+        }
+      ]
+    },
+    {
+      "id": "d04",
+      "round": 1,
+      "source": "静态观察",
+      "fact": "给定节点与范围内的文件和配置摘要。",
+      "scope": {
+        "nodes": [
+          "n925"
+        ],
+        "collector": "a752",
+        "areas": [
+          "area686"
+        ],
+        "sample_time": "2026-12-11T01:00:00Z"
+      },
+      "records": [
+        {
+          "type": "certificate",
+          "algorithm": "RSA",
+          "key_length": 3072,
+          "item": "f305",
+          "material": "c912",
+          "key_ref": "k787",
+          "subject": "LD-A",
+          "issuer": "LD-A",
+          "is_ca": false,
+          "self_signed": true,
+          "curve": null,
+          "not_before": "2026-01-01",
+          "not_after": "2028-01-01",
+          "signature_algorithm": "sha256WithRSAEncryption",
+          "key_usage": [
+            "digitalSignature"
+          ],
+          "extended_key_usage": null,
+          "usage": "signature"
+        }
+      ]
+    },
+    {
+      "id": "d05",
+      "round": 1,
+      "source": "静态观察",
+      "fact": "给定节点与范围内的文件和配置摘要。",
+      "scope": {
+        "nodes": [
+          "n210"
+        ],
+        "collector": "a483",
+        "areas": [
+          "area361"
+        ],
+        "sample_time": "2026-12-11T01:00:00Z"
+      },
+      "records": [
+        {
+          "type": "certificate",
+          "algorithm": "RSA",
+          "key_length": 3072,
+          "item": "f937",
+          "material": "c912",
+          "key_ref": "k787",
+          "subject": "LD-A",
+          "issuer": "LD-A",
+          "is_ca": false,
+          "self_signed": true,
+          "curve": null,
+          "not_before": "2026-01-01",
+          "not_after": "2028-01-01",
+          "signature_algorithm": "sha256WithRSAEncryption",
+          "key_usage": [
+            "digitalSignature"
+          ],
+          "extended_key_usage": null,
+          "usage": "signature"
+        }
+      ]
+    },
+    {
+      "id": "d06",
+      "round": 1,
+      "source": "静态观察",
+      "fact": "给定节点与范围内的文件和配置摘要。",
+      "scope": {
+        "nodes": [
+          "n833"
+        ],
+        "collector": "a547",
+        "areas": [
+          "area234"
+        ],
+        "sample_time": "2026-12-11T01:00:00Z"
+      },
+      "records": [
+        {
+          "type": "certificate",
+          "algorithm": "RSA",
+          "key_length": 3072,
+          "item": "f591",
+          "material": "c912",
+          "key_ref": "k787",
+          "subject": "LD-A",
+          "issuer": "LD-A",
+          "is_ca": false,
+          "self_signed": true,
+          "curve": null,
+          "not_before": "2026-01-01",
+          "not_after": "2028-01-01",
+          "signature_algorithm": "sha256WithRSAEncryption",
+          "key_usage": [
+            "digitalSignature"
+          ],
+          "extended_key_usage": null,
+          "usage": "signature"
+        }
+      ]
+    },
+    {
+      "id": "d07",
+      "round": 1,
+      "source": "静态观察",
+      "fact": "给定节点与范围内的文件和配置摘要。",
+      "scope": {
+        "nodes": [
+          "n662"
+        ],
+        "collector": "a363",
+        "areas": [
+          "area719"
+        ],
+        "sample_time": "2026-12-11T01:00:00Z"
+      },
+      "records": [
+        {
+          "type": "certificate",
+          "algorithm": "EC",
+          "key_length": 256,
+          "item": "f314",
+          "material": "c502",
+          "key_ref": "k278",
+          "subject": "issuer548",
+          "issuer": "issuer548",
+          "is_ca": false,
+          "self_signed": true,
+          "curve": "P-256",
+          "not_before": "2026-01-01",
+          "not_after": "2028-01-01",
+          "signature_algorithm": "ecdsa-with-SHA256",
+          "key_usage": [
+            "digitalSignature"
+          ],
+          "extended_key_usage": null,
+          "usage": "signature"
+        }
+      ]
+    },
+    {
+      "id": "d08",
+      "round": 1,
+      "source": "会话观察",
+      "fact": "按连接位置与请求名称记录的单次会话样本。",
+      "scope": {
+        "contacts": [
+          {
+            "node": "n938",
+            "port": 8443,
+            "requested_as": "a129"
+          },
+          {
+            "node": "n210",
+            "port": 7443,
+            "requested_as": "a483"
+          }
+        ],
+        "sample_time": "2026-12-11T01:00:00Z"
+      },
+      "records": [
+        {
+          "type": "session",
+          "node": "n938",
+          "port": 8443,
+          "algorithm": "X25519",
+          "protocol": "TLS",
+          "protocol_version": "1.3",
+          "requested_as": "a129",
+          "status": "classical_only",
+          "key_exchange": "X25519",
+          "supported_versions": [
+            "1.3"
+          ]
+        },
+        {
+          "type": "certificate",
+          "node": "n938",
+          "port": 8443,
+          "algorithm": "EC",
+          "key_length": 256,
+          "requested_as": "a129",
+          "material": "c395",
+          "key_ref": "k967",
+          "subject": "a129",
+          "issuer": "a129",
+          "is_ca": false,
+          "self_signed": true,
+          "curve": "P-256",
+          "not_before": "2026-01-01",
+          "not_after": "2028-01-01",
+          "signature_algorithm": "ecdsa-with-SHA256",
+          "key_usage": [
+            "digitalSignature"
+          ],
+          "extended_key_usage": [
+            "serverAuth"
+          ],
+          "usage": "signature",
+          "position_in_chain": 1,
+          "names": [
+            "a129"
+          ]
+        },
+        {
+          "type": "session",
+          "node": "n210",
+          "port": 7443,
+          "algorithm": "secp256r1",
+          "protocol": "TLS",
+          "protocol_version": "1.3",
+          "requested_as": "a483",
+          "status": "classical_only",
+          "key_exchange": "secp256r1",
+          "supported_versions": [
+            "1.3"
+          ]
+        },
+        {
+          "type": "certificate",
+          "node": "n210",
+          "port": 7443,
+          "algorithm": "EC",
+          "key_length": 256,
+          "requested_as": "a483",
+          "material": "c566",
+          "key_ref": "k826",
+          "subject": "a483",
+          "issuer": "a483",
+          "is_ca": false,
+          "self_signed": true,
+          "curve": "P-256",
+          "not_before": "2026-01-01",
+          "not_after": "2028-01-01",
+          "signature_algorithm": "ecdsa-with-SHA256",
+          "key_usage": [
+            "digitalSignature"
+          ],
+          "extended_key_usage": [
+            "serverAuth"
+          ],
+          "usage": "signature",
+          "position_in_chain": 1,
+          "names": [
+            "a483"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d00",
+      "round": 1,
+      "source": "登记修订",
+      "fact": "第一轮观察后由登记方更正。所列字段整体替换，其余字段沿用。",
+      "scope": {},
+      "records": [
+        {
+          "system": "s04",
+          "nodes": [
+            "n210"
+          ],
+          "listeners": [
+            {
+              "alias": "a483",
+              "port": 7443
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d09",
+      "round": 2,
+      "source": "静态观察",
+      "fact": "给定节点与范围内的文件和配置摘要。",
+      "scope": {
+        "nodes": [
+          "n925"
+        ],
+        "collector": "a752",
+        "areas": [
+          "area686"
+        ],
+        "sample_time": "2026-12-13T04:20:00Z"
+      },
+      "records": [
+        {
+          "type": "certificate",
+          "algorithm": "EC",
+          "key_length": 256,
+          "item": "f364",
+          "material": "c539",
+          "key_ref": "k269",
+          "subject": "LD-B",
+          "issuer": "LD-B",
+          "is_ca": false,
+          "self_signed": true,
+          "curve": "P-256",
+          "not_before": "2026-01-01",
+          "not_after": "2028-01-01",
+          "signature_algorithm": "ecdsa-with-SHA256",
+          "key_usage": [
+            "digitalSignature"
+          ],
+          "extended_key_usage": null,
+          "usage": "signature"
+        }
+      ]
+    },
+    {
+      "id": "d10",
+      "round": 2,
+      "source": "静态观察",
+      "fact": "给定节点与范围内的文件和配置摘要。",
+      "scope": {
+        "nodes": [
+          "n210"
+        ],
+        "collector": "a483",
+        "areas": [
+          "area361"
+        ],
+        "sample_time": "2026-12-13T04:20:00Z"
+      },
+      "records": [
+        {
+          "type": "certificate",
+          "algorithm": "RSA",
+          "key_length": 3072,
+          "item": "f937",
+          "material": "c912",
+          "key_ref": "k787",
+          "subject": "LD-A",
+          "issuer": "LD-A",
+          "is_ca": false,
+          "self_signed": true,
+          "curve": null,
+          "not_before": "2026-01-01",
+          "not_after": "2028-01-01",
+          "signature_algorithm": "sha256WithRSAEncryption",
+          "key_usage": [
+            "digitalSignature"
+          ],
+          "extended_key_usage": null,
+          "usage": "signature"
+        },
+        {
+          "type": "certificate",
+          "algorithm": "EC",
+          "key_length": 256,
+          "item": "f836",
+          "material": "c539",
+          "key_ref": "k269",
+          "subject": "LD-B",
+          "issuer": "LD-B",
+          "is_ca": false,
+          "self_signed": true,
+          "curve": "P-256",
+          "not_before": "2026-01-01",
+          "not_after": "2028-01-01",
+          "signature_algorithm": "ecdsa-with-SHA256",
+          "key_usage": [
+            "digitalSignature"
+          ],
+          "extended_key_usage": null,
+          "usage": "signature"
+        }
+      ]
+    },
+    {
+      "id": "d11",
+      "round": 2,
+      "source": "静态观察",
+      "fact": "给定节点与范围内的文件和配置摘要。",
+      "scope": {
+        "nodes": [
+          "n744"
+        ],
+        "collector": "a398",
+        "areas": [
+          "area944"
+        ],
+        "sample_time": "2026-12-13T04:20:00Z"
+      },
+      "records": [
+        {
+          "type": "certificate",
+          "algorithm": "EC",
+          "key_length": 256,
+          "item": "f866",
+          "material": "c539",
+          "key_ref": "k269",
+          "subject": "LD-B",
+          "issuer": "LD-B",
+          "is_ca": false,
+          "self_signed": true,
+          "curve": "P-256",
+          "not_before": "2026-01-01",
+          "not_after": "2028-01-01",
+          "signature_algorithm": "ecdsa-with-SHA256",
+          "key_usage": [
+            "digitalSignature"
+          ],
+          "extended_key_usage": null,
+          "usage": "signature"
+        }
+      ]
+    },
+    {
+      "id": "d12",
+      "round": 2,
+      "source": "会话观察",
+      "fact": "按连接位置与请求名称记录的单次会话样本。",
+      "scope": {
+        "contacts": [
+          {
+            "node": "n751",
+            "port": 443,
+            "requested_as": "a448"
+          },
+          {
+            "node": "n210",
+            "port": 7443,
+            "requested_as": "a483"
+          }
+        ],
+        "sample_time": "2026-12-13T04:20:00Z"
+      },
+      "records": [
+        {
+          "type": "session",
+          "node": "n751",
+          "port": 443,
+          "algorithm": "X25519",
+          "protocol": "TLS",
+          "protocol_version": "1.3",
+          "requested_as": "a448",
+          "status": "classical_only",
+          "key_exchange": "X25519",
+          "supported_versions": [
+            "1.3"
+          ]
+        },
+        {
+          "type": "certificate",
+          "node": "n751",
+          "port": 443,
+          "algorithm": "RSA",
+          "key_length": 3072,
+          "requested_as": "a448",
+          "material": "c516",
+          "key_ref": "k869",
+          "subject": "a448",
+          "issuer": "a448",
+          "is_ca": false,
+          "self_signed": true,
+          "curve": null,
+          "not_before": "2026-01-01",
+          "not_after": "2028-01-01",
+          "signature_algorithm": "sha256WithRSAEncryption",
+          "key_usage": [
+            "digitalSignature"
+          ],
+          "extended_key_usage": [
+            "serverAuth"
+          ],
+          "usage": "signature",
+          "position_in_chain": 1,
+          "names": [
+            "a448"
+          ]
+        },
+        {
+          "type": "session",
+          "node": "n210",
+          "port": 7443,
+          "algorithm": "secp256r1",
+          "protocol": "TLS",
+          "protocol_version": "1.3",
+          "requested_as": "a483",
+          "status": "classical_only",
+          "key_exchange": "secp256r1",
+          "supported_versions": [
+            "1.3"
+          ]
+        },
+        {
+          "type": "certificate",
+          "node": "n210",
+          "port": 7443,
+          "algorithm": "EC",
+          "key_length": 256,
+          "requested_as": "a483",
+          "material": "c566",
+          "key_ref": "k826",
+          "subject": "a483",
+          "issuer": "a483",
+          "is_ca": false,
+          "self_signed": true,
+          "curve": "P-256",
+          "not_before": "2026-01-01",
+          "not_after": "2028-01-01",
+          "signature_algorithm": "ecdsa-with-SHA256",
+          "key_usage": [
+            "digitalSignature"
+          ],
+          "extended_key_usage": [
+            "serverAuth"
+          ],
+          "usage": "signature",
+          "position_in_chain": 1,
+          "names": [
+            "a483"
+          ]
+        }
+      ]
+    }
+  ],
+  "business": [
+    {
+      "id": "b01",
+      "round": 1,
+      "source": "协作台更正",
+      "fact": "登记员把 s04 的专线填作馆内，协作台确认已签约成员馆能直连。s02 只接受开通线路的馆。只有 s01 面向公众，短时缓存不含预约人，故障两小时仍可查纸本。"
+    },
+    {
+      "id": "b02",
+      "round": 1,
+      "source": "隐私及互认约定",
+      "fact": "s03 的实名和书目组合须保密七年，一同外泄属最高等级且无法补救。成员馆应能互验调拨原票到2032年末。实训馆只用教学票。"
+    },
+    {
+      "id": "b03",
+      "round": 1,
+      "source": "服务承诺",
+      "fact": "停签影响所有成员馆。改用纸票并由送出、接收两馆电话核号，全区40分钟可办，最长可等两小时。签票本身不放书。占位错误可由成员馆在当班复核冲回。"
+    },
+    {
+      "id": "b04",
+      "round": 1,
+      "source": "占位规则",
+      "fact": "按册号最多一笔占位。先核签名、指定馆和有效期，到期瞬间不受理。无旧位从序号1起，有旧位须同票号、序号加一且取得原位正式撤销回执。未附存储层唯一约束证明。"
+    },
+    {
+      "id": "b05",
+      "round": 1,
+      "source": "票面摘录",
+      "fact": "时间均为2026年12月 UTC。T7 册、J17 票，第1号指定甲馆，到12日13:00失效。第2号指定乙馆，到13日13:00失效。"
+    },
+    {
+      "id": "b06",
+      "round": 1,
+      "source": "正式预约簿",
+      "fact": "11日00:41 甲馆 J17 第1号为 T7 占位，00:45提出撤销。"
+    },
+    {
+      "id": "b07",
+      "round": 2,
+      "source": "两域流水",
+      "fact": "11日01:01乙馆第2号因缺撤销回执被拒。03:10 实训馆记录甲馆同册同票第1号已撤销，回条 TR1。"
+    },
+    {
+      "id": "b08",
+      "round": 2,
+      "source": "正式续记",
+      "fact": "12日05:00甲馆第1号收到正式撤销回条 V1。05:02乙馆第2号占位，05:05 装入91号袋在途。13日04:10甲馆第1号重到被忽略，未见目的馆签收。"
+    },
+    {
+      "id": "b09",
+      "round": 2,
+      "source": "换签批准",
+      "fact": "本次只准乙馆换签。若同册重复占位，停止新签、冻结预约队列，按册逐笔核对后还原原签发器。两个版本都要保留验证能力。"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "stage": "inventory",
+      "level": "discovery",
+      "prompt": "核对更正后的预约位置、签发和分拣材料，争议库与教学材料如何登记？"
+    },
+    {
+      "id": "q2",
+      "stage": "dependency",
+      "level": "discovery",
+      "prompt": "哪些发起方有指向预约服务的证据，次轮能否确认持续调用？"
+    },
+    {
+      "id": "q3",
+      "stage": "asset_risk",
+      "level": "combined",
+      "prompt": "对照两版调拨材料和预约接入身份，如何判断旧票是否仍可用？"
+    },
+    {
+      "id": "q4",
+      "stage": "system_risk",
+      "level": "combined",
+      "prompt": "如何判断专线范围、隐私和停签后果？"
+    },
+    {
+      "id": "q5",
+      "stage": "engineering",
+      "level": "combined",
+      "prompt": "判定 J17 何时具备换序前提，是否已证明全库不会重复占位？"
+    },
+    {
+      "id": "q6",
+      "stage": "roadmap",
+      "level": "combined",
+      "prompt": "应在哪里换签，如何处理重复占位和在途记录？"
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "edition": "1",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sha256": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9",
+      "origin": "Original line ending policy",
+      "license": "MIT"
+    },
+    {
+      "path": "FORMAT.md",
+      "sha256": "516839012b6e8aeadfc97284ec9eec74f5aac3a4c7f363f48401f50764b4c1d6",
+      "origin": "Original project documentation",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "LICENSE-CODE",
+      "sha256": "46aa534c45226ab136b4cdd9585f466a10f4240266046c2a7317fe440bbcfa9f",
+      "origin": "Standard code license notice",
+      "license": "MIT"
+    },
+    {
+      "path": "LICENSE-DATA.md",
+      "sha256": "fe0bf45383c5e4767ea7a6b446616b40e275a614ef453325abfa0d03fff41bbb",
+      "origin": "Original data license notice",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "ORIGIN.md",
+      "sha256": "8a4242e362a4b38618fc7fc2e7e235f72a33ef074527742caef0d2c7fadd563d",
+      "origin": "Original project documentation",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "README.md",
+      "sha256": "96fba66c4a7312e5d2de3a71d2d9938faee6e5dece3220aa27bc74856a80843c",
+      "origin": "Original project documentation",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "answers/case01.json",
+      "sha256": "93d7d5002f7a1de3f6b6f7904bc4e92bb7a109bce9c7f1440b238c1b07bc0f4f",
+      "origin": "Original review of public case01",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "answers/case02.json",
+      "sha256": "fa213c2130c115c99db573350361fb1662ee8127d58f6de06483b6c36f0110b5",
+      "origin": "Original review of public case02",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "answers/case03.json",
+      "sha256": "06c039ede78f5cba0e68854c061c570fa9f68a5443c01a3ed6835fe45b323eed",
+      "origin": "Original review of public case03",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "answers/case04.json",
+      "sha256": "bf619bdf3dff74bfea3e34a4bccb0f52cd0d71a1ae825d67dbb7f363c866e60f",
+      "origin": "Original review of public case04",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "answers/case05.json",
+      "sha256": "14676fb2fcb52ffe74d2637c3982d7bd48c0e8a642cc14a0e1be8987c1dd6088",
+      "origin": "Original review of public case05",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "answers/case06.json",
+      "sha256": "7cb4ee9a0096142049e7093fa54b7f268e1f2a6894a9ade85c3488603c6e215a",
+      "origin": "Original review of public case06",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "answers/case07.json",
+      "sha256": "0c58ec5503249eeb63ba224109a87dc7bffdf60c393d1a313cd508087e229ddf",
+      "origin": "Original review of public case07",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "answers/case08.json",
+      "sha256": "c74071773571fc5a44056904001dd370eee90ff6d4e488554895dd946fa0bd1d",
+      "origin": "Original review of public case08",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "bench.py",
+      "sha256": "6cc593eb7d5919d2ffa7d424079ace312a256c90b3d65f99161815e1a9d978a8",
+      "origin": "Original offline reader and grader",
+      "license": "MIT"
+    },
+    {
+      "path": "cases/case01.json",
+      "sha256": "3f48b8cf192801d9734183b5aec69259bc216280be513612aa7bf9a24193738a",
+      "origin": "Original fictional environment case01",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "cases/case02.json",
+      "sha256": "4c6a22e052f63a50773aeeed38e9aa44c72e68a39b193a2db240ea492822acaa",
+      "origin": "Original fictional environment case02",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "cases/case03.json",
+      "sha256": "8bad232ea755e020c61332fede5ea212f282ee5742257008d4fbb2ad54cb23d6",
+      "origin": "Original fictional environment case03",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "cases/case04.json",
+      "sha256": "cac8d23837a8dd9d5e61a35f5a45e99ab9c2b8e322556140785a21440172ed71",
+      "origin": "Original fictional environment case04",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "cases/case05.json",
+      "sha256": "2406436db8dd9feb12e670be492630e949eea8597f1ed7226aebb9d772552a94",
+      "origin": "Original fictional environment case05",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "cases/case06.json",
+      "sha256": "5fe1d9f430b9c5082d5049720265c2c2cdd06799baecec1d726de36f7837fce8",
+      "origin": "Original fictional environment case06",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "cases/case07.json",
+      "sha256": "47d3f2a6e2883d6b0c0df21706261d57896d874057183e53386d804cf30c9ad1",
+      "origin": "Original fictional environment case07",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "cases/case08.json",
+      "sha256": "6d5fc55a53a214036937a0aa052e08189cd068b0e693352f2c4cc8d76f7a4e01",
+      "origin": "Original fictional environment case08",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "examples/attempt.csv",
+      "sha256": "4c85815c201a69c295be71040f90faa2f0b784da52f4d684b8a8cae7899bb0b0",
+      "origin": "Partial practice response for case01",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "test_bench.py",
+      "sha256": "a73596bea51cdbb08bd11eb73226cacc05a0327abf78137b58914e08718b1e10",
+      "origin": "Original offline unit tests",
+      "license": "MIT"
+    }
+  ]
+}

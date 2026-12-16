@@ -1,0 +1,633 @@
+{
+  "id": "finance04",
+  "title": "保险承保与理赔机构",
+  "context": "同一平台服务三类签章，客户自助与合作渠道分别交接。评估业务分工和批准范围。",
+  "systems": [
+    {
+      "id": "s01",
+      "name": "保单签发"
+    },
+    {
+      "id": "s02",
+      "name": "理赔审定"
+    },
+    {
+      "id": "s03",
+      "name": "赔付指令"
+    },
+    {
+      "id": "s04",
+      "name": "数字档案"
+    },
+    {
+      "id": "s05",
+      "name": "集中签章"
+    },
+    {
+      "id": "s06",
+      "name": "客户自助"
+    },
+    {
+      "id": "s07",
+      "name": "经纪交件"
+    },
+    {
+      "id": "s08",
+      "name": "灾备恢复"
+    },
+    {
+      "id": "s09",
+      "name": "测试沙箱"
+    }
+  ],
+  "discovery": [
+    {
+      "id": "d01",
+      "round": 1,
+      "source": "系统登记",
+      "fact": "登记时的系统位置和属性。空值表示未提供。",
+      "scope": {},
+      "records": [
+        {
+          "system": "s01",
+          "nodes": [
+            "n281"
+          ],
+          "listeners": [],
+          "sources": [],
+          "equipment": [],
+          "essential": null,
+          "external": false,
+          "owner_group": "team913",
+          "supply_group": null
+        },
+        {
+          "system": "s02",
+          "nodes": [
+            "n156"
+          ],
+          "listeners": [],
+          "sources": [],
+          "equipment": [],
+          "essential": null,
+          "external": false,
+          "owner_group": "team633",
+          "supply_group": null
+        },
+        {
+          "system": "s03",
+          "nodes": [
+            "n379"
+          ],
+          "listeners": [],
+          "sources": [],
+          "equipment": [],
+          "essential": null,
+          "external": false,
+          "owner_group": "team182",
+          "supply_group": null
+        },
+        {
+          "system": "s04",
+          "nodes": [
+            "n381"
+          ],
+          "listeners": [],
+          "sources": [],
+          "equipment": [],
+          "essential": null,
+          "external": false,
+          "owner_group": "team331",
+          "supply_group": null
+        },
+        {
+          "system": "s05",
+          "nodes": [
+            "n239"
+          ],
+          "listeners": [],
+          "sources": [],
+          "equipment": [
+            "unit223"
+          ],
+          "essential": null,
+          "external": false,
+          "owner_group": "team466",
+          "supply_group": null
+        },
+        {
+          "system": "s06",
+          "nodes": [
+            "n509"
+          ],
+          "listeners": [
+            {
+              "alias": "a721",
+              "port": 443
+            }
+          ],
+          "sources": [],
+          "equipment": [],
+          "essential": null,
+          "external": true,
+          "owner_group": "team430",
+          "supply_group": null
+        },
+        {
+          "system": "s07",
+          "nodes": [
+            "n839"
+          ],
+          "listeners": [],
+          "sources": [],
+          "equipment": [],
+          "essential": null,
+          "external": false,
+          "owner_group": "team966",
+          "supply_group": null
+        },
+        {
+          "system": "s08",
+          "nodes": [
+            "n535"
+          ],
+          "listeners": [],
+          "sources": [],
+          "equipment": [],
+          "essential": null,
+          "external": false,
+          "owner_group": "team909",
+          "supply_group": null
+        },
+        {
+          "system": "s09",
+          "nodes": [
+            "n750"
+          ],
+          "listeners": [],
+          "sources": [],
+          "equipment": [],
+          "essential": null,
+          "external": false,
+          "owner_group": "team732",
+          "supply_group": null
+        }
+      ]
+    },
+    {
+      "id": "d02",
+      "round": 1,
+      "source": "名称清单",
+      "fact": "名称与节点的对应关系。",
+      "scope": {},
+      "records": [
+        {
+          "alias": "a802",
+          "node": "n281"
+        },
+        {
+          "alias": "a498",
+          "node": "n156"
+        },
+        {
+          "alias": "a604",
+          "node": "n379"
+        },
+        {
+          "alias": "a594",
+          "node": "n381"
+        },
+        {
+          "alias": "a857",
+          "node": "n239"
+        },
+        {
+          "alias": "a721",
+          "node": "n509"
+        },
+        {
+          "alias": "a280",
+          "node": "n839"
+        },
+        {
+          "alias": "a828",
+          "node": "n535"
+        },
+        {
+          "alias": "a877",
+          "node": "n750"
+        }
+      ]
+    },
+    {
+      "id": "d03",
+      "round": 1,
+      "source": "设备台账",
+      "fact": "设备、槽位与登记的调用方。",
+      "scope": {},
+      "records": [
+        {
+          "equipment": "unit223",
+          "slot": "policy-sign-v2",
+          "algorithm": "RSA",
+          "bits": 2048,
+          "purpose": "Signature",
+          "callers": [
+            {
+              "alias": "a802"
+            }
+          ],
+          "key_ref": null
+        },
+        {
+          "equipment": "unit223",
+          "slot": "claims-proof-v1",
+          "algorithm": "RSA",
+          "bits": 2048,
+          "purpose": "Signature",
+          "callers": [
+            {
+              "alias": "a498"
+            }
+          ],
+          "key_ref": null
+        },
+        {
+          "equipment": "unit223",
+          "slot": "pay-sign-v2",
+          "algorithm": "EC",
+          "bits": 256,
+          "purpose": "Signature",
+          "callers": [
+            {
+              "alias": "a604"
+            }
+          ],
+          "key_ref": null
+        }
+      ]
+    },
+    {
+      "id": "d04",
+      "round": 1,
+      "source": "静态观察",
+      "fact": "给定节点与范围内的文件和配置摘要。",
+      "scope": {
+        "nodes": [
+          "n509"
+        ],
+        "collector": "a721",
+        "areas": [
+          "area979"
+        ],
+        "sample_time": "2026-12-16T00:01:00Z"
+      },
+      "records": [
+        {
+          "type": "listener_policy",
+          "item": "f180",
+          "readable": true,
+          "listeners": [
+            {
+              "port": 443,
+              "local_only": false,
+              "tls": true
+            }
+          ],
+          "aliases": [
+            "a721"
+          ],
+          "presented": [
+            "f781"
+          ],
+          "routes": [],
+          "upstream_versions": [],
+          "upstream_name": []
+        },
+        {
+          "type": "certificate",
+          "algorithm": "RSA",
+          "key_length": 2048,
+          "item": "f781",
+          "material": "c921",
+          "key_ref": "k185",
+          "subject": "a721",
+          "issuer": "issuer923",
+          "is_ca": false,
+          "self_signed": false,
+          "not_before": "2026-12-01",
+          "not_after": "2029-12-01",
+          "signature_algorithm": "ecdsa-with-SHA256",
+          "key_usage": [
+            "digitalSignature"
+          ],
+          "extended_key_usage": [
+            "serverAuth"
+          ],
+          "usage": "signature",
+          "names": [
+            "a721"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d05",
+      "round": 1,
+      "source": "会话观察",
+      "fact": "按连接位置与请求名称记录的单次会话样本。",
+      "scope": {
+        "contacts": [
+          {
+            "node": "n509",
+            "port": 443,
+            "requested_as": "a721"
+          }
+        ],
+        "sample_time": "2026-12-16T00:01:00Z"
+      },
+      "records": [
+        {
+          "type": "session",
+          "node": "n509",
+          "port": 443,
+          "algorithm": "X25519",
+          "protocol": "TLS",
+          "protocol_version": "1.3",
+          "requested_as": "a721",
+          "status": "classical_only",
+          "key_exchange": "X25519",
+          "supported_versions": [
+            "1.3"
+          ]
+        },
+        {
+          "type": "certificate",
+          "node": "n509",
+          "port": 443,
+          "algorithm": "RSA",
+          "key_length": 2048,
+          "requested_as": "a721",
+          "material": "c921",
+          "key_ref": "k185",
+          "subject": "a721",
+          "issuer": "issuer923",
+          "is_ca": false,
+          "self_signed": false,
+          "not_before": "2026-12-01",
+          "not_after": "2029-12-01",
+          "signature_algorithm": "ecdsa-with-SHA256",
+          "key_usage": [
+            "digitalSignature"
+          ],
+          "extended_key_usage": [
+            "serverAuth"
+          ],
+          "usage": "signature",
+          "position_in_chain": 1,
+          "names": [
+            "a721"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d00",
+      "round": 1,
+      "source": "登记修订",
+      "fact": "第一轮观察后由登记方更正。所列字段整体替换，其余字段沿用。",
+      "scope": {},
+      "records": [
+        {
+          "system": "s07",
+          "listeners": [
+            {
+              "alias": "a280",
+              "port": 8443
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d06",
+      "round": 2,
+      "source": "静态观察",
+      "fact": "给定节点与范围内的文件和配置摘要。",
+      "scope": {
+        "nodes": [
+          "n839"
+        ],
+        "collector": "a280",
+        "areas": [
+          "area979"
+        ],
+        "sample_time": "2026-12-16T00:04:00Z"
+      },
+      "records": [
+        {
+          "type": "listener_policy",
+          "item": "f180",
+          "readable": true,
+          "listeners": [
+            {
+              "port": 8443,
+              "local_only": false,
+              "tls": true
+            }
+          ],
+          "aliases": [
+            "a280"
+          ],
+          "presented": [
+            "f251"
+          ],
+          "routes": [],
+          "upstream_versions": [],
+          "upstream_name": []
+        },
+        {
+          "type": "certificate",
+          "algorithm": "EC",
+          "key_length": 256,
+          "item": "f251",
+          "material": "c552",
+          "key_ref": "k641",
+          "subject": "a280",
+          "issuer": "issuer923",
+          "is_ca": false,
+          "self_signed": false,
+          "curve": "P-256",
+          "not_before": "2026-12-01",
+          "not_after": "2029-12-01",
+          "signature_algorithm": "ecdsa-with-SHA256",
+          "key_usage": [
+            "digitalSignature"
+          ],
+          "extended_key_usage": [
+            "serverAuth"
+          ],
+          "usage": "signature",
+          "names": [
+            "a280"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d07",
+      "round": 2,
+      "source": "会话观察",
+      "fact": "按连接位置与请求名称记录的单次会话样本。",
+      "scope": {
+        "contacts": [
+          {
+            "node": "n839",
+            "port": 8443,
+            "requested_as": "a280"
+          }
+        ],
+        "sample_time": "2026-12-16T00:04:00Z"
+      },
+      "records": [
+        {
+          "type": "session",
+          "node": "n839",
+          "port": 8443,
+          "algorithm": "X25519",
+          "protocol": "TLS",
+          "protocol_version": "1.3",
+          "requested_as": "a280",
+          "status": "classical_only",
+          "key_exchange": "X25519",
+          "supported_versions": [
+            "1.3"
+          ]
+        },
+        {
+          "type": "certificate",
+          "node": "n839",
+          "port": 8443,
+          "algorithm": "EC",
+          "key_length": 256,
+          "requested_as": "a280",
+          "material": "c552",
+          "key_ref": "k641",
+          "subject": "a280",
+          "issuer": "issuer923",
+          "is_ca": false,
+          "self_signed": false,
+          "curve": "P-256",
+          "not_before": "2026-12-01",
+          "not_after": "2029-12-01",
+          "signature_algorithm": "ecdsa-with-SHA256",
+          "key_usage": [
+            "digitalSignature"
+          ],
+          "extended_key_usage": [
+            "serverAuth"
+          ],
+          "usage": "signature",
+          "position_in_chain": 1,
+          "names": [
+            "a280"
+          ]
+        }
+      ]
+    }
+  ],
+  "business": [
+    {
+      "id": "b01",
+      "round": 1,
+      "source": "12月15日变更记录",
+      "fact": "18:48保单与平台两岗批准23:00至次日零点仅由s01按第二代身份签新保单。19:40外部签发准备尚为草案。20:00财务与清算方限定第二代赔款签章在测试环境联调，正式授权待签。"
+    },
+    {
+      "id": "b02",
+      "round": 1,
+      "source": "业务签章流水",
+      "fact": "正式环境23:20保单418用第二代保单身份，23:30理赔112用第一代理赔证明身份，23:35赔款097用第二代支付身份，三笔均为签名请求。"
+    },
+    {
+      "id": "b03",
+      "round": 1,
+      "source": "平台审计",
+      "fact": "同一平台记录正式签名完成。23:35调用者s03，支付二代，097，ECDSA-P256。23:20调用者s01，保单二代，418，RSA-PSS-SHA256。23:30调用者s02，理赔一代，112，RSA-PSS-SHA256。"
+    },
+    {
+      "id": "b04",
+      "round": 1,
+      "source": "档案作业",
+      "fact": "23:45档案岗核验一代保单旧件，23:50核验一代支付旧件。同时测试台以一代保单身份签测试记录000。档案岗要求旧保单与付款回执继续可验。"
+    },
+    {
+      "id": "b05",
+      "round": 1,
+      "source": "保单与理赔",
+      "fact": "新发保单的原签名验证须维持至2046年，旧件未定统一期限。保单签章异常转人工能在当班处理。理赔证明全面停发将耽误申报，22:00评审仍未定级。"
+    },
+    {
+      "id": "b06",
+      "round": 1,
+      "source": "财务",
+      "fact": "错误的指令可逐笔撤回重制，付款前还有足够时间向银行逐项对账。内部签章无法直接调拨资金。"
+    },
+    {
+      "id": "b07",
+      "round": 1,
+      "source": "客户运营",
+      "fact": "客户下载保单的传输副本保密十年，受益人连同健康信息披露按最高级处理。页面无权修改保单。停半天的申请量可由柜面和热线接手，转人工复核不误期。"
+    },
+    {
+      "id": "b08",
+      "round": 2,
+      "source": "渠道核对",
+      "fact": "经纪入口原按机房路由报内部。12月16日00:02渠道岗登记8443，仅列名合作经纪能外部直连。临时交件保密三年。整班中断会错失集中承保，柜面无法接替。"
+    },
+    {
+      "id": "b09",
+      "round": 2,
+      "source": "交接班",
+      "fact": "00:01客户门户、00:04经纪端各记录一次会话。网关组负责前者，后者验收名册由渠道确认。00:10旧封装恢复任务031成功，交接只列一笔。"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "stage": "inventory",
+      "level": "discovery",
+      "prompt": "两个入口的证据按轮次怎样登记？设备台账能把三项用途定位到哪些系统？"
+    },
+    {
+      "id": "q2",
+      "stage": "dependency",
+      "level": "combined",
+      "prompt": "哪些操作能和平台完成记录逐笔对应？"
+    },
+    {
+      "id": "q3",
+      "stage": "asset_risk",
+      "level": "discovery",
+      "prompt": "仅就设备登记，怎样界定影响范围？"
+    },
+    {
+      "id": "q4",
+      "stage": "system_risk",
+      "level": "combined",
+      "prompt": "错误赔付指令能否补救，银行执行与理赔停发的影响能否一并确定？"
+    },
+    {
+      "id": "q5",
+      "stage": "engineering",
+      "level": "combined",
+      "prompt": "两类入口宜怎样验证兼容与连续性？"
+    },
+    {
+      "id": "q6",
+      "stage": "roadmap",
+      "level": "combined",
+      "prompt": "哪些工作可并在已批准的新签窗口？"
+    }
+  ]
+}

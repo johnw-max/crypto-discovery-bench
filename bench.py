@@ -1,4 +1,4 @@
-"""Offline reader, format checker and evidence-set scorer. Python 3.10+."""
+"""Read-only case exporter and scorer for reviewer-coded decisions. Python 3.10+."""
 import argparse
 import csv
 import hashlib
@@ -9,7 +9,7 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-STAGES = ("inventory", "dependency", "asset_risk", "system_risk", "planning")
+STAGES = ("inventory", "dependency", "asset_risk", "system_risk", "engineering", "roadmap")
 LEVELS = ("discovery", "combined")
 HEADER = ["case", "question", "answer", "evidence"]
 ID = re.compile(r"[a-z][a-z0-9_]*")
@@ -65,27 +65,31 @@ def validate_case(doc):
     fields(doc, "id title context systems discovery business questions")
     check(identifier(doc["id"]) and words(doc["title"]) and words(doc["context"]),
           "invalid case metadata")
-    records(doc["systems"], "id name functions", 3)
-    for system in doc["systems"]:
-        check(words(system["name"]) and unique(system["functions"], 1, words),
-              "invalid system or function")
-    check(any(len(s["functions"]) > 1 for s in doc["systems"]), "missing multiple functions")
+
+    systems = records(doc["systems"], "id name", 3)
+    check(all(words(row["name"]) for row in doc["systems"]), "invalid system")
     evidence = set()
     for layer in ("discovery", "business"):
-        record_ids = records(doc[layer], "id round source fact")
-        check(evidence.isdisjoint(record_ids), "duplicate evidence id across layers")
-        evidence.update(record_ids)
-        for rec in doc[layer]:
-            check(type(rec["round"]) is int and 1 <= rec["round"] <= 3
-                  and words(rec["source"]) and words(rec["fact"]), "invalid evidence")
+        names = "id round source fact"
+        if layer == "discovery":
+            names += " scope records"
+        ids = records(doc[layer], names)
+        check(evidence.isdisjoint(ids), "overlapping evidence")
+        evidence.update(ids)
+        for row in doc[layer]:
+            check(type(row["round"]) is int and row["round"] in (1, 2, 3)
+                  and words(row["source"]) and words(row["fact"]), "invalid exhibit")
+            if layer == "discovery":
+                check(isinstance(row["scope"], dict) and isinstance(row["records"], list)
+                      and all(isinstance(x, dict) for x in row["records"]), "invalid observations")
+                for x in row["records"]:
+                    if "system" in x:
+                        check(x["system"] in systems, "invalid system reference")
     questions = doc["questions"]
-    records(questions, "id stage level prompt options")
+    records(questions, "id stage level prompt")
+    check(tuple(q["stage"] for q in questions) == STAGES, "wrong stage order")
     for q in questions:
-        check(q["stage"] in STAGES and q["level"] in LEVELS and words(q["prompt"]),
-              "invalid question")
-        check(unique(q["options"], 3, identifier) and len(q["options"]) <= 5
-              and "unknown" in q["options"], "invalid options")
-    check({q["stage"] for q in questions} == set(STAGES), "missing stage")
+        check(q["level"] in LEVELS and words(q["prompt"]), "invalid question")
     check({q["level"] for q in questions} == set(LEVELS), "missing level")
 
 
@@ -99,8 +103,11 @@ def validate_key(doc, key):
           "question and answer ids differ")
     for q in doc["questions"]:
         a = key[q["id"]]
-        fields(a, "answer evidence explanation")
-        check(a["answer"] in q["options"] and words(a["explanation"]), "invalid answer")
+        fields(a, "answer codes evidence explanation")
+        check(isinstance(a["codes"], dict) and "other" in a["codes"]
+              and all(identifier(k) and words(v) for k, v in a["codes"].items()),
+              "invalid coding guide")
+        check(a["answer"] in a["codes"] and a["answer"] != "other" and words(a["explanation"]), "invalid answer")
         allowed = visible(doc, q["level"])
         sets = a["evidence"]
         check(isinstance(sets, list) and sets, "empty evidence alternatives")
@@ -148,7 +155,7 @@ def view(doc, level):
     return keep
 
 
-def responses(stream, docs, questions):
+def responses(stream, docs, questions, keys):
     rows = csv.reader(stream, strict=True)
     check(next(rows, None) == HEADER, "expected CSV header " + ",".join(HEADER))
     submitted = {}
@@ -164,7 +171,7 @@ def responses(stream, docs, questions):
         check(len(set(refs)) == len(refs), message + "has duplicate evidence")
         check(set(refs) <= visible(docs[case], q["level"]),
               message + "uses unavailable evidence")
-        check(answer in q["options"] or (answer == "" and not refs),
+        check(answer in keys[case][question]["codes"] or (answer == "" and not refs),
               message + "has an invalid answer or references without a choice")
         submitted[pair] = (answer, set(refs))
     return submitted
@@ -182,7 +189,7 @@ def evaluate(questions, keys, submitted):
         if not answer:
             code = "missing"
         elif answer != target["answer"]:
-            code = "wrong_choice"
+            code = "wrong_decision"
         elif not any(refs == set(group) for group in target["evidence"]):
             code = "evidence_mismatch"
         else:
@@ -195,7 +202,7 @@ def evaluate(questions, keys, submitted):
 
     def report(box):
         return {k: box[k] for k in
-                ("total", "supported", "evidence_mismatch", "wrong_choice", "missing")}
+                ("total", "supported", "evidence_mismatch", "wrong_decision", "missing")}
 
     def summary(block):
         return {k: report(box) for k, box in block.items() if box["total"]}
@@ -226,6 +233,8 @@ def verify_files():
         actual = {p.relative_to(ROOT).as_posix() for p in (ROOT / directory).iterdir()}
         check(actual == {x for x in known if x.startswith(directory + "/")},
               "unexpected or missing file in " + directory)
+    for name in known:
+        check(not (ROOT / name).is_symlink(), "unexpected symbolic link")
     return len(files)
 
 
@@ -246,16 +255,23 @@ def main():
         p.add_argument("--level", choices=LEVELS + ("all",), default="all")
         if cmd == "score":
             p.add_argument("csv", help="local response CSV")
+    parser_output = cmds.add_parser("packet", help="export one evidence view without answers")
+    parser_output.add_argument("--level", choices=LEVELS, required=True)
+    parser_output.add_argument("--case")
     args = parser.parse_args()
     if args.cmd == "validate":
         files = verify_files()
         docs = case_docs()
         keys_for(docs)
+        check(len(docs) == 32, "expected 32 institutions")
         check(set(docs) == {p.stem for p in (ROOT / "answers").glob("*.json")},
               "unexpected answer file")
         emit(dict(verified_files=files, cases=len(docs), questions=len(select(docs, "all"))))
         return
     docs = case_docs(args.case)
+    if args.cmd == "packet":
+        emit([view(doc, args.level) for doc in docs.values()])
+        return
     if args.cmd == "show":
         emit(view(docs[args.case], args.level))
         return
@@ -270,12 +286,14 @@ def main():
     check(not args.csv.replace(chr(92), "/").startswith("//"),
           "a local path is required")
     check(path.is_file(), "a regular local CSV is required")
+    keys = keys_for(docs)
     with path.open(encoding="utf-8-sig", newline="") as stream:
-        answers = responses(stream, docs, questions)
-    emit(evaluate(questions, keys_for(docs), answers))
+        answers = responses(stream, docs, questions, keys)
+    emit(evaluate(questions, keys, answers))
 
 
 if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8", newline="")
     try:
         main()
     except (OSError, ValueError, csv.Error) as error:

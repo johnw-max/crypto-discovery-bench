@@ -1,0 +1,717 @@
+{
+  "id": "retail02",
+  "title": "离线活动券连锁门店",
+  "context": "两家门店和一个培训点共用一批活动券。店内断网验券，复网后中心才接收明细。",
+  "systems": [
+    {
+      "id": "s01",
+      "name": "制券台"
+    },
+    {
+      "id": "s02",
+      "name": "门店柜台"
+    },
+    {
+      "id": "s03",
+      "name": "中心合并"
+    },
+    {
+      "id": "s04",
+      "name": "客服查询"
+    },
+    {
+      "id": "s05",
+      "name": "培训台"
+    }
+  ],
+  "discovery": [
+    {
+      "id": "d01",
+      "round": 1,
+      "source": "系统登记",
+      "fact": "登记时的系统位置和属性。空值表示未提供。",
+      "scope": {},
+      "records": [
+        {
+          "system": "s01",
+          "nodes": [
+            "n963"
+          ],
+          "listeners": [],
+          "sources": [],
+          "equipment": [],
+          "essential": null,
+          "external": null,
+          "owner_group": "team145",
+          "supply_group": null
+        },
+        {
+          "system": "s02",
+          "nodes": [
+            "n793",
+            "n355"
+          ],
+          "listeners": [],
+          "sources": [
+            "repo884"
+          ],
+          "equipment": [],
+          "essential": null,
+          "external": null,
+          "owner_group": "team791",
+          "supply_group": null
+        },
+        {
+          "system": "s03",
+          "nodes": [
+            "n205"
+          ],
+          "listeners": [
+            {
+              "alias": "a192",
+              "port": 7443
+            }
+          ],
+          "sources": [],
+          "equipment": [],
+          "essential": null,
+          "external": null,
+          "owner_group": "team874",
+          "supply_group": null
+        },
+        {
+          "system": "s04",
+          "nodes": [
+            "n171"
+          ],
+          "listeners": [
+            {
+              "alias": "a409",
+              "port": 443
+            }
+          ],
+          "sources": [],
+          "equipment": [],
+          "essential": null,
+          "external": null,
+          "owner_group": "team968",
+          "supply_group": null
+        },
+        {
+          "system": "s05",
+          "nodes": [
+            "n258"
+          ],
+          "listeners": [],
+          "sources": [],
+          "equipment": [],
+          "essential": null,
+          "external": null,
+          "owner_group": "team882",
+          "supply_group": null
+        }
+      ]
+    },
+    {
+      "id": "d02",
+      "round": 1,
+      "source": "名称清单",
+      "fact": "名称与节点的对应关系。",
+      "scope": {},
+      "records": [
+        {
+          "alias": "a438",
+          "node": "n963"
+        },
+        {
+          "alias": "a222",
+          "node": "n793"
+        },
+        {
+          "alias": "a769",
+          "node": "n420"
+        },
+        {
+          "alias": "a192",
+          "node": "n205"
+        },
+        {
+          "alias": "a409",
+          "node": "n171"
+        },
+        {
+          "alias": "a355",
+          "node": "n258"
+        }
+      ]
+    },
+    {
+      "id": "d03",
+      "round": 1,
+      "source": "静态观察",
+      "fact": "给定节点与范围内的文件和配置摘要。",
+      "scope": {
+        "nodes": [
+          "n793"
+        ],
+        "collector": "a222",
+        "areas": [
+          "area223"
+        ],
+        "sample_time": "2026-12-14T04:00:00Z"
+      },
+      "records": [
+        {
+          "type": "certificate",
+          "algorithm": "RSA",
+          "key_length": 2048,
+          "item": "f578",
+          "material": "c889",
+          "key_ref": "k183",
+          "subject": "Barley",
+          "issuer": "Barley",
+          "is_ca": false,
+          "self_signed": true,
+          "curve": null,
+          "not_before": "2026-01-01",
+          "not_after": "2028-12-31",
+          "signature_algorithm": "sha256WithRSAEncryption",
+          "key_usage": [
+            "digitalSignature"
+          ],
+          "extended_key_usage": [],
+          "usage": "signature"
+        }
+      ]
+    },
+    {
+      "id": "d04",
+      "round": 1,
+      "source": "静态观察",
+      "fact": "给定节点与范围内的文件和配置摘要。",
+      "scope": {
+        "nodes": [
+          "n420"
+        ],
+        "collector": "a769",
+        "areas": [
+          "area630"
+        ],
+        "sample_time": "2026-12-14T04:00:00Z"
+      },
+      "records": [
+        {
+          "type": "certificate",
+          "algorithm": "RSA",
+          "key_length": 2048,
+          "item": "f728",
+          "material": "c889",
+          "key_ref": "k183",
+          "subject": "Barley",
+          "issuer": "Barley",
+          "is_ca": false,
+          "self_signed": true,
+          "curve": null,
+          "not_before": "2026-01-01",
+          "not_after": "2028-12-31",
+          "signature_algorithm": "sha256WithRSAEncryption",
+          "key_usage": [
+            "digitalSignature"
+          ],
+          "extended_key_usage": [],
+          "usage": "signature"
+        }
+      ]
+    },
+    {
+      "id": "d05",
+      "round": 1,
+      "source": "静态观察",
+      "fact": "给定节点与范围内的文件和配置摘要。",
+      "scope": {
+        "nodes": [
+          "n963"
+        ],
+        "collector": "a438",
+        "areas": [
+          "area352"
+        ],
+        "sample_time": "2026-12-14T04:00:00Z"
+      },
+      "records": [
+        {
+          "type": "certificate",
+          "algorithm": "RSA",
+          "key_length": 2048,
+          "item": "f755",
+          "material": "c889",
+          "key_ref": "k183",
+          "subject": "Barley",
+          "issuer": "Barley",
+          "is_ca": false,
+          "self_signed": true,
+          "curve": null,
+          "not_before": "2026-01-01",
+          "not_after": "2028-12-31",
+          "signature_algorithm": "sha256WithRSAEncryption",
+          "key_usage": [
+            "digitalSignature"
+          ],
+          "extended_key_usage": [],
+          "usage": "signature"
+        }
+      ]
+    },
+    {
+      "id": "d06",
+      "round": 1,
+      "source": "会话观察",
+      "fact": "按连接位置与请求名称记录的单次会话样本。",
+      "scope": {
+        "contacts": [
+          {
+            "node": "n205",
+            "port": 7443,
+            "requested_as": "a192"
+          },
+          {
+            "node": "n171",
+            "port": 443,
+            "requested_as": "a409"
+          }
+        ],
+        "sample_time": "2026-12-14T04:00:00Z"
+      },
+      "records": [
+        {
+          "type": "session",
+          "node": "n205",
+          "port": 7443,
+          "algorithm": "X25519",
+          "protocol": "TLS",
+          "protocol_version": "1.3",
+          "requested_as": "a192",
+          "status": "classical_only",
+          "key_exchange": "X25519",
+          "supported_versions": [
+            "1.3"
+          ]
+        },
+        {
+          "type": "certificate",
+          "node": "n205",
+          "port": 7443,
+          "algorithm": "EC",
+          "key_length": 256,
+          "requested_as": "a192",
+          "material": "c551",
+          "key_ref": "k877",
+          "subject": "a192",
+          "issuer": "a192",
+          "is_ca": false,
+          "self_signed": true,
+          "curve": "P-256",
+          "not_before": "2026-01-01",
+          "not_after": "2028-12-31",
+          "signature_algorithm": "ecdsa-with-SHA256",
+          "key_usage": [
+            "digitalSignature"
+          ],
+          "extended_key_usage": [
+            "serverAuth"
+          ],
+          "usage": "signature",
+          "position_in_chain": 1,
+          "names": [
+            "a192"
+          ]
+        },
+        {
+          "type": "session",
+          "node": "n171",
+          "port": 443,
+          "algorithm": "X25519",
+          "protocol": "TLS",
+          "protocol_version": "1.3",
+          "requested_as": "a409",
+          "status": "classical_only",
+          "key_exchange": "X25519",
+          "supported_versions": [
+            "1.3"
+          ]
+        },
+        {
+          "type": "certificate",
+          "node": "n171",
+          "port": 443,
+          "algorithm": "RSA",
+          "key_length": 2048,
+          "requested_as": "a409",
+          "material": "c915",
+          "key_ref": "k812",
+          "subject": "a409",
+          "issuer": "a409",
+          "is_ca": false,
+          "self_signed": true,
+          "curve": null,
+          "not_before": "2026-01-01",
+          "not_after": "2028-12-31",
+          "signature_algorithm": "sha256WithRSAEncryption",
+          "key_usage": [
+            "digitalSignature"
+          ],
+          "extended_key_usage": [
+            "serverAuth"
+          ],
+          "usage": "signature",
+          "position_in_chain": 1,
+          "names": [
+            "a409"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d00",
+      "round": 1,
+      "source": "登记修订",
+      "fact": "第一轮观察后由登记方更正。所列字段整体替换，其余字段沿用。",
+      "scope": {},
+      "records": [
+        {
+          "system": "s02",
+          "nodes": [
+            "n793",
+            "n420"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d07",
+      "round": 2,
+      "source": "静态观察",
+      "fact": "给定节点与范围内的文件和配置摘要。",
+      "scope": {
+        "nodes": [
+          "n258"
+        ],
+        "collector": "a355",
+        "areas": [
+          "area156"
+        ],
+        "sample_time": "2026-12-16T04:00:00Z"
+      },
+      "records": [
+        {
+          "type": "certificate",
+          "algorithm": "EC",
+          "key_length": 256,
+          "item": "f658",
+          "material": "c842",
+          "key_ref": "k574",
+          "subject": "Millet",
+          "issuer": "Millet",
+          "is_ca": false,
+          "self_signed": true,
+          "curve": "P-256",
+          "not_before": "2026-01-01",
+          "not_after": "2028-12-31",
+          "signature_algorithm": "ecdsa-with-SHA256",
+          "key_usage": [
+            "digitalSignature"
+          ],
+          "extended_key_usage": [],
+          "usage": "signature"
+        }
+      ]
+    },
+    {
+      "id": "d08",
+      "round": 2,
+      "source": "静态观察",
+      "fact": "给定节点与范围内的文件和配置摘要。",
+      "scope": {
+        "nodes": [
+          "n793"
+        ],
+        "collector": "a222",
+        "areas": [
+          "area223"
+        ],
+        "sample_time": "2026-12-16T04:00:00Z"
+      },
+      "records": [
+        {
+          "type": "certificate",
+          "algorithm": "RSA",
+          "key_length": 2048,
+          "item": "f578",
+          "material": "c889",
+          "key_ref": "k183",
+          "subject": "Barley",
+          "issuer": "Barley",
+          "is_ca": false,
+          "self_signed": true,
+          "curve": null,
+          "not_before": "2026-01-01",
+          "not_after": "2028-12-31",
+          "signature_algorithm": "sha256WithRSAEncryption",
+          "key_usage": [
+            "digitalSignature"
+          ],
+          "extended_key_usage": [],
+          "usage": "signature"
+        },
+        {
+          "type": "certificate",
+          "algorithm": "EC",
+          "key_length": 256,
+          "item": "f885",
+          "material": "c842",
+          "key_ref": "k574",
+          "subject": "Millet",
+          "issuer": "Millet",
+          "is_ca": false,
+          "self_signed": true,
+          "curve": "P-256",
+          "not_before": "2026-01-01",
+          "not_after": "2028-12-31",
+          "signature_algorithm": "ecdsa-with-SHA256",
+          "key_usage": [
+            "digitalSignature"
+          ],
+          "extended_key_usage": [],
+          "usage": "signature"
+        }
+      ]
+    },
+    {
+      "id": "d09",
+      "round": 2,
+      "source": "静态观察",
+      "fact": "给定节点与范围内的文件和配置摘要。",
+      "scope": {
+        "nodes": [
+          "n963"
+        ],
+        "collector": "a438",
+        "areas": [
+          "area352"
+        ],
+        "sample_time": "2026-12-16T04:00:00Z"
+      },
+      "records": [
+        {
+          "type": "certificate",
+          "algorithm": "EC",
+          "key_length": 256,
+          "item": "f889",
+          "material": "c842",
+          "key_ref": "k574",
+          "subject": "Millet",
+          "issuer": "Millet",
+          "is_ca": false,
+          "self_signed": true,
+          "curve": "P-256",
+          "not_before": "2026-01-01",
+          "not_after": "2028-12-31",
+          "signature_algorithm": "ecdsa-with-SHA256",
+          "key_usage": [
+            "digitalSignature"
+          ],
+          "extended_key_usage": [],
+          "usage": "signature"
+        },
+        {
+          "type": "certificate",
+          "algorithm": "RSA",
+          "key_length": 2048,
+          "item": "f755",
+          "material": "c889",
+          "key_ref": "k183",
+          "subject": "Barley",
+          "issuer": "Barley",
+          "is_ca": false,
+          "self_signed": true,
+          "curve": null,
+          "not_before": "2026-01-01",
+          "not_after": "2028-12-31",
+          "signature_algorithm": "sha256WithRSAEncryption",
+          "key_usage": [
+            "digitalSignature"
+          ],
+          "extended_key_usage": [],
+          "usage": "signature"
+        }
+      ]
+    },
+    {
+      "id": "d10",
+      "round": 2,
+      "source": "会话观察",
+      "fact": "按连接位置与请求名称记录的单次会话样本。",
+      "scope": {
+        "contacts": [
+          {
+            "node": "n205",
+            "port": 7443,
+            "requested_as": "a192"
+          }
+        ],
+        "sample_time": "2026-12-16T04:00:00Z"
+      },
+      "records": [
+        {
+          "type": "session",
+          "node": "n205",
+          "port": 7443,
+          "algorithm": "X25519",
+          "protocol": "TLS",
+          "protocol_version": "1.3",
+          "requested_as": "a192",
+          "status": "classical_only",
+          "key_exchange": "X25519",
+          "supported_versions": [
+            "1.3"
+          ]
+        },
+        {
+          "type": "certificate",
+          "node": "n205",
+          "port": 7443,
+          "algorithm": "EC",
+          "key_length": 256,
+          "requested_as": "a192",
+          "material": "c551",
+          "key_ref": "k877",
+          "subject": "a192",
+          "issuer": "a192",
+          "is_ca": false,
+          "self_signed": true,
+          "curve": "P-256",
+          "not_before": "2026-01-01",
+          "not_after": "2028-12-31",
+          "signature_algorithm": "ecdsa-with-SHA256",
+          "key_usage": [
+            "digitalSignature"
+          ],
+          "extended_key_usage": [
+            "serverAuth"
+          ],
+          "usage": "signature",
+          "position_in_chain": 1,
+          "names": [
+            "a192"
+          ]
+        }
+      ]
+    }
+  ],
+  "business": [
+    {
+      "id": "b01",
+      "round": 1,
+      "source": "门店手册",
+      "fact": "单券200分，本机验券、登记券号。顾客只出示纸码，柜台无网络监听，管理网仅供维护，培训台不出货。"
+    },
+    {
+      "id": "b02",
+      "round": 1,
+      "source": "中心规程",
+      "fact": "门店间无实时去重，复网按券号留第一单，其余计入差额复核。中心仅收店网数据，客服查询面向公网。"
+    },
+    {
+      "id": "b03",
+      "round": 1,
+      "source": "门店影响调查",
+      "fact": "柜台核销保护失效评为中等，仍可用现金；累计损失没有估算。"
+    },
+    {
+      "id": "b04",
+      "round": 1,
+      "source": "中心影响调查",
+      "fact": "合并非关键，可转纸票，差额双签入账。纸账演练两小时恢复，经营能等一天。"
+    },
+    {
+      "id": "b05",
+      "round": 1,
+      "source": "保存单",
+      "fact": "对账明细只有券号，保密半年。活动后原签须可验到2028年末。"
+    },
+    {
+      "id": "b06",
+      "round": 1,
+      "source": "柜台日记",
+      "fact": "山店对应 d03，码头店对应 d04。14日03时起，S18在山店 H1 放行，H2 被本机拦下，两分钟后码头店 P1 也放行。"
+    },
+    {
+      "id": "b07",
+      "round": 2,
+      "source": "汇总清单",
+      "fact": "07时收 H1 为首单，07时02分 P1 只入复核。"
+    },
+    {
+      "id": "b08",
+      "round": 1,
+      "source": "变更许可 W6",
+      "fact": "计划安排如下。15日培训台先试 S22，16日仅准山店加载新版本，旧券照验。"
+    },
+    {
+      "id": "b09",
+      "round": 2,
+      "source": "试件与交易摘录",
+      "fact": "培训台15日 X1 为演示，16日山店 H3 离线接受 S22。"
+    },
+    {
+      "id": "b10",
+      "round": 2,
+      "source": "变更验收 W6",
+      "fact": "山店两种样券均通过，本地重复被拦。异常则撤下新副本并暂停 S22，保留 S18。"
+    },
+    {
+      "id": "b11",
+      "round": 2,
+      "source": "工单追踪",
+      "fact": "码头工单未回，客服证书不在变更内。"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "stage": "inventory",
+      "level": "discovery",
+      "prompt": "如何修订柜台位置与首轮券材清单？"
+    },
+    {
+      "id": "q2",
+      "stage": "dependency",
+      "level": "combined",
+      "prompt": "共享验券材料与 S18 明细能证明哪些业务关联？"
+    },
+    {
+      "id": "q3",
+      "stage": "asset_risk",
+      "level": "discovery",
+      "prompt": "两轮柜台材料与培训材料能否合并推断？"
+    },
+    {
+      "id": "q4",
+      "stage": "system_risk",
+      "level": "combined",
+      "prompt": "纸账演练说明门店与中心分别可承受什么影响？"
+    },
+    {
+      "id": "q5",
+      "stage": "engineering",
+      "level": "combined",
+      "prompt": "新增券材后怎样验证兼容和回退？"
+    },
+    {
+      "id": "q6",
+      "stage": "roadmap",
+      "level": "combined",
+      "prompt": "如何把码头更新与复验期限放进计划？"
+    }
+  ]
+}

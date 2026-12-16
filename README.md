@@ -1,53 +1,63 @@
 # Crypto Discovery Benchmark
 
-Can your tool tell which service actually relies on a signing profile, what breaks if it changes, and when a migration needs to stop? Test it on eight fictional environments with 72 evidence-backed questions. The input starts at simulated discovery results. No scanner or live target is involved.
+Can a tool distinguish a shared certificate from a shared signing authority? Can it explain which service depends on another, what could fail, and which change can proceed?
 
-## Start in a minute
+**32 fictional institutions · 8 sectors · 254 systems · 192 open questions.** Start with simulated discovery results. Add business records for a second set of decisions. The cases and review guides are in Chinese. The command line and data contract use English.
 
-From this directory, use Python 3.10 or newer. No installation or network access is needed.
+This is a portable, offline evaluation of evidence use. It includes no scanner, service, model client, user interface test or live target.
+
+## Try one case
+
+Run from this folder with Python 3.10 or later. No installation or network connection is needed.
 
 ```console
 python -B bench.py validate
-python -B bench.py show case01
-python -B bench.py score examples/attempt.csv --case case01 --level discovery
+python -B bench.py show finance01 --level discovery
+python -B bench.py show finance01 --level combined
+python -B bench.py score examples/coding.csv --case finance01
 ```
 
-The example earns **2 supported answers out of 4**. One choice lacks its evidence and one question is blank. Look at the individual results after the counts.
+The first view asks how to separate services that share a network location. The second adds a closing batch, a clearing response and distinct acceptance requirements. The example is an **illustrative reviewer worksheet** with three supported decisions, one incorrect decision, one mismatched evidence set and one missing response. It contains no product results.
 
-### Try a case
+## Evaluate a tool
 
-An exhibition desk signs a cue list. A preview bay accepts the update, but the gallery rejects it. The gallery later plays one cue. Can the audience tour resume? The discovery records show what was loaded. The second view adds the tour schedule and release conditions.
+1. Choose an institution in [the catalog](catalog.csv). Run `show` for one view, or export the two `packet` views below. Supply only the selected JSON to the tool. Keep the review guide away from it.
+2. Ask for an answer to each question, including exhibit IDs, relevant rows, assumptions and remaining unknowns. Save the original output separately. Finish the discovery task before giving the same system business evidence.
+3. After answers are fixed, use the matching [review guide](answers) to encode each decision and its support in a [CSV worksheet](FORMAT.md). Score it with `bench.py`. Comparable reports keep omissions in the totals and state what actually reached the tool.
+
+Create a fresh sibling directory for each run. The shell saves the files there, outside the checkout. Use a shell with UTF-8 redirection. For Windows PowerShell use the [UTF-8 example](FORMAT.md#saving-output).
 
 ```console
-python -B bench.py template --case case01 --level discovery
-python -B bench.py show case01 --level combined
-python -B bench.py template --case case01 --level combined
+mkdir ../my-run
+python -B bench.py packet --level discovery > ../my-run/discovery.json
+python -B bench.py packet --level combined > ../my-run/combined.json
+python -B bench.py template > ../my-run/review.csv
 ```
 
-Copy the first template into a local UTF-8 CSV, fill it in and score it before opening the second view. Use the same case and level flags for the template and scorer. For a full run, omit both flags from the template and scorer. The commands print to standard output and leave your files alone.
+After filling in the worksheet, run `python -B bench.py score ../my-run/review.csv`. Run `python -B -m unittest -v` for the offline checks.
 
-| Practice cases | What changes the decision |
-|---|---|
-| [Exhibition cues](cases/case01.json) · [Seed catalogue](cases/case02.json) | Partial rehearsal, offline editions |
-| [Rehearsal rooms](cases/case03.json) · [Sky archive](cases/case04.json) | Scheduling and rebuild boundaries |
-| [Indoor captions](cases/case05.json) · [Weave patterns](cases/case06.json) | Selector timing, signed file coverage |
-| [Tool library](cases/case07.json) · [Imagery desk](cases/case08.json) | Receipt roles, authority after a handover |
+| Evidence available | Decisions | What to look for |
+| --- | ---: | --- |
+| Discovery | 54 | Attribution, scope changes, directed configuration and material identity |
+| Discovery plus business records | 138 | Execution evidence, competing claims, impact, compatibility and approval gates |
 
-## Submit a decision with its evidence
+Each case has one question on inventory, dependency, asset risk, system risk, engineering and migration planning. The two views partition these six questions. All 32 cases contribute to the main benchmark. The [eight introductory exercises](starter/README.md) have their own format and tally and do not contribute to it.
 
-```csv
-case,question,answer,evidence
-case01,h2,hall_consumes_desk,a6 k3
-```
+## Where the cases differ
 
-Use one row per question. Choose a listed option and separate evidence IDs with spaces. The option `unknown` is a decision that also needs evidence. A blank answer counts as missing. References must come from the selected case and the level of the question.
+| Sector | Example decision |
+| --- | --- |
+| Financial services | Separate a signed instruction from execution by the receiving institution. |
+| Enterprise software | Identify which recovery path may read an earlier document revision. |
+| Telecommunications | Distinguish trial traffic from accepted network usage. |
+| Manufacturing and energy | Reconcile late readings with a billing period that has already closed. |
+| Healthcare | Decide whether a replayed appointment was actually handed over. |
+| Public services | Bound a signature claim to the fields and record checked. |
+| Retail platforms | Match a verified report to both a claim and a physical item. |
+| Transport and logistics | Reconcile a late passenger record with the effective ticket edition. |
 
-The scorer awards one point for a correct choice and an exact match to any published evidence set, ignoring order. It reports missing evidence, wrong choices and unanswered questions separately. An extra citation can turn an otherwise correct response into an evidence mismatch. A valid submission can score zero. A malformed submission exits with an error. See the [format and scoring guide](FORMAT.md), [sample response](examples/attempt.csv) and [public answer keys](answers/).
+## Limits
 
-## What this measures
+Public review keys make this a reproducible practice benchmark. Its score measures reviewer-coded decisions with matching evidence. It does not grade prose automatically, establish scanner coverage, verify live cryptography, prove a deployment safe or demonstrate that a proposed plan was adopted. Report unsupported inputs and information lost in translation separately.
 
-Each environment includes inventory, dependency direction or scope, asset risk, system impact and migration planning. Compare the two levels separately. Discovery questions allow only the first layer. Combined questions also use operator records and business constraints. Use separate sessions if a reader may remember later evidence.
-
-These are public practice data. Raw case files contain both layers and the answer keys are available in the same repository. Use `show` to present a single level to a reader without repository access. The score measures agreement with the published decisions and citation sets. It cannot establish generalization, detect every sound alternative argument, verify live cryptography or certify a migration.
-
-Run `python -B -m unittest -v` for offline contract tests. [Provenance and licensing](ORIGIN.md) · [Checksums](manifest.json)
+[Format and scoring](FORMAT.md) · [中文使用说明](GUIDE.zh.md) · [Sources and scope](ORIGIN.md) · [Data and documentation](LICENSE-DATA.md) · [Code](LICENSE-CODE)

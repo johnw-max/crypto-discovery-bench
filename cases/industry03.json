@@ -1,0 +1,651 @@
+{
+  "id": "industry03",
+  "title": "双线化验与交付登记工厂",
+  "context": "12 月 16 日 11:00 UTC 复核连续线 A 与客户见证线 B 的报告换版、交货登记及历史抽检。生产控制另管。",
+  "systems": [
+    {
+      "id": "s01",
+      "name": "连续线化验"
+    },
+    {
+      "id": "s02",
+      "name": "见证线化验"
+    },
+    {
+      "id": "s03",
+      "name": "报告签发"
+    },
+    {
+      "id": "s04",
+      "name": "批次交货登记"
+    },
+    {
+      "id": "s05",
+      "name": "历史报告核验"
+    },
+    {
+      "id": "s06",
+      "name": "冷库抽样恢复"
+    },
+    {
+      "id": "s07",
+      "name": "报告模板演练"
+    },
+    {
+      "id": "s08",
+      "name": "独立时间登记"
+    }
+  ],
+  "discovery": [
+    {
+      "id": "d01",
+      "round": 1,
+      "source": "系统登记",
+      "fact": "登记时的系统位置和属性。空值表示未提供。",
+      "scope": {},
+      "records": [
+        {
+          "system": "s01",
+          "nodes": [
+            "n586"
+          ],
+          "listeners": [],
+          "sources": [],
+          "equipment": [],
+          "essential": null,
+          "external": null,
+          "owner_group": "team581",
+          "supply_group": null
+        },
+        {
+          "system": "s02",
+          "nodes": [
+            "n495"
+          ],
+          "listeners": [],
+          "sources": [],
+          "equipment": [],
+          "essential": null,
+          "external": null,
+          "owner_group": "team391",
+          "supply_group": null
+        },
+        {
+          "system": "s03",
+          "nodes": [
+            "n858"
+          ],
+          "listeners": [],
+          "sources": [],
+          "equipment": [],
+          "essential": null,
+          "external": null,
+          "owner_group": "team164",
+          "supply_group": null
+        },
+        {
+          "system": "s04",
+          "nodes": [
+            "n412"
+          ],
+          "listeners": [],
+          "sources": [],
+          "equipment": [],
+          "essential": null,
+          "external": null,
+          "owner_group": "team752",
+          "supply_group": null
+        },
+        {
+          "system": "s05",
+          "nodes": [
+            "n744"
+          ],
+          "listeners": [],
+          "sources": [],
+          "equipment": [],
+          "essential": null,
+          "external": null,
+          "owner_group": "team830",
+          "supply_group": null
+        },
+        {
+          "system": "s06",
+          "nodes": [],
+          "listeners": [],
+          "sources": [],
+          "equipment": [],
+          "essential": null,
+          "external": null,
+          "owner_group": "team100",
+          "supply_group": null
+        },
+        {
+          "system": "s07",
+          "nodes": [
+            "n779"
+          ],
+          "listeners": [],
+          "sources": [],
+          "equipment": [],
+          "essential": null,
+          "external": null,
+          "owner_group": "team207",
+          "supply_group": null
+        },
+        {
+          "system": "s08",
+          "nodes": [
+            "n713"
+          ],
+          "listeners": [],
+          "sources": [],
+          "equipment": [],
+          "essential": null,
+          "external": null,
+          "owner_group": "team760",
+          "supply_group": null
+        }
+      ]
+    },
+    {
+      "id": "d02",
+      "round": 1,
+      "source": "名称清单",
+      "fact": "名称与节点的对应关系。",
+      "scope": {},
+      "records": [
+        {
+          "alias": "a887",
+          "node": "n586"
+        },
+        {
+          "alias": "a493",
+          "node": "n495"
+        },
+        {
+          "alias": "a472",
+          "node": "n858"
+        },
+        {
+          "alias": "a514",
+          "node": "n412"
+        },
+        {
+          "alias": "a468",
+          "node": "n744"
+        },
+        {
+          "alias": "a633",
+          "node": "n773"
+        },
+        {
+          "alias": "a577",
+          "node": "n779"
+        },
+        {
+          "alias": "a494",
+          "node": "n713"
+        }
+      ]
+    },
+    {
+      "id": "d03",
+      "round": 1,
+      "source": "静态观察",
+      "fact": "给定节点与范围内的文件和配置摘要。",
+      "scope": {
+        "nodes": [
+          "n858"
+        ],
+        "collector": "a472",
+        "areas": [
+          "area520"
+        ],
+        "sample_time": "2026-12-16T06:10:00Z"
+      },
+      "records": [
+        {
+          "type": "certificate",
+          "algorithm": "ML-DSA-65",
+          "item": "f868",
+          "material": "c761",
+          "key_ref": "k118",
+          "subject": "K-A2",
+          "issuer": "issuer928",
+          "is_ca": false,
+          "self_signed": false,
+          "not_before": "2026-12-01",
+          "not_after": "2027-12-01",
+          "signature_algorithm": "ecdsa-with-SHA256",
+          "key_usage": [
+            "digitalSignature"
+          ],
+          "extended_key_usage": [],
+          "usage": "signature"
+        },
+        {
+          "type": "certificate",
+          "algorithm": "EC",
+          "key_length": 256,
+          "item": "f775",
+          "material": "c446",
+          "key_ref": "k675",
+          "subject": "K-B1",
+          "issuer": "issuer928",
+          "is_ca": false,
+          "self_signed": false,
+          "curve": "P-256",
+          "not_before": "2026-12-01",
+          "not_after": "2027-12-01",
+          "signature_algorithm": "ecdsa-with-SHA256",
+          "key_usage": [
+            "digitalSignature"
+          ],
+          "extended_key_usage": [],
+          "usage": "signature"
+        }
+      ]
+    },
+    {
+      "id": "d04",
+      "round": 1,
+      "source": "静态观察",
+      "fact": "给定节点与范围内的文件和配置摘要。",
+      "scope": {
+        "nodes": [
+          "n713"
+        ],
+        "collector": "a494",
+        "areas": [
+          "area520"
+        ],
+        "sample_time": "2026-12-16T06:10:00Z"
+      },
+      "records": [
+        {
+          "type": "certificate",
+          "algorithm": "EC",
+          "key_length": 256,
+          "item": "f657",
+          "material": "c145",
+          "key_ref": "k835",
+          "subject": "TS-08",
+          "issuer": "issuer928",
+          "is_ca": false,
+          "self_signed": false,
+          "curve": "P-256",
+          "not_before": "2026-12-01",
+          "not_after": "2027-12-01",
+          "signature_algorithm": "ecdsa-with-SHA256",
+          "key_usage": [
+            "digitalSignature"
+          ],
+          "extended_key_usage": [],
+          "usage": "signature"
+        }
+      ]
+    },
+    {
+      "id": "d05",
+      "round": 1,
+      "source": "静态观察",
+      "fact": "给定节点与范围内的文件和配置摘要。",
+      "scope": {
+        "nodes": [
+          "n412"
+        ],
+        "collector": "a514",
+        "areas": [
+          "area520"
+        ],
+        "sample_time": "2026-12-16T06:10:00Z"
+      },
+      "records": [
+        {
+          "type": "certificate",
+          "algorithm": "ML-DSA-65",
+          "item": "f868",
+          "material": "c761",
+          "key_ref": "k118",
+          "subject": "K-A2",
+          "issuer": "issuer928",
+          "is_ca": false,
+          "self_signed": false,
+          "not_before": "2026-12-01",
+          "not_after": "2027-12-01",
+          "signature_algorithm": "ecdsa-with-SHA256",
+          "key_usage": [
+            "digitalSignature"
+          ],
+          "extended_key_usage": [],
+          "usage": "signature"
+        },
+        {
+          "type": "certificate",
+          "algorithm": "EC",
+          "key_length": 256,
+          "item": "f775",
+          "material": "c446",
+          "key_ref": "k675",
+          "subject": "K-B1",
+          "issuer": "issuer928",
+          "is_ca": false,
+          "self_signed": false,
+          "curve": "P-256",
+          "not_before": "2026-12-01",
+          "not_after": "2027-12-01",
+          "signature_algorithm": "ecdsa-with-SHA256",
+          "key_usage": [
+            "digitalSignature"
+          ],
+          "extended_key_usage": [],
+          "usage": "signature"
+        },
+        {
+          "type": "certificate",
+          "algorithm": "EC",
+          "key_length": 256,
+          "item": "f657",
+          "material": "c145",
+          "key_ref": "k835",
+          "subject": "TS-08",
+          "issuer": "issuer928",
+          "is_ca": false,
+          "self_signed": false,
+          "curve": "P-256",
+          "not_before": "2026-12-01",
+          "not_after": "2027-12-01",
+          "signature_algorithm": "ecdsa-with-SHA256",
+          "key_usage": [
+            "digitalSignature"
+          ],
+          "extended_key_usage": [],
+          "usage": "signature"
+        }
+      ]
+    },
+    {
+      "id": "d06",
+      "round": 1,
+      "source": "静态观察",
+      "fact": "给定节点与范围内的文件和配置摘要。",
+      "scope": {
+        "nodes": [
+          "n779"
+        ],
+        "collector": "a577",
+        "areas": [
+          "area520"
+        ],
+        "sample_time": "2026-12-16T06:10:00Z"
+      },
+      "records": [
+        {
+          "type": "certificate",
+          "algorithm": "ML-DSA-65",
+          "item": "f441",
+          "material": "c662",
+          "key_ref": "k601",
+          "subject": "K-B2",
+          "issuer": "issuer928",
+          "is_ca": false,
+          "self_signed": false,
+          "not_before": "2026-12-01",
+          "not_after": "2027-12-01",
+          "signature_algorithm": "ecdsa-with-SHA256",
+          "key_usage": [
+            "digitalSignature"
+          ],
+          "extended_key_usage": [],
+          "usage": "signature"
+        }
+      ]
+    },
+    {
+      "id": "d00",
+      "round": 1,
+      "source": "登记修订",
+      "fact": "第一轮观察后由登记方更正。所列字段整体替换，其余字段沿用。",
+      "scope": {},
+      "records": [
+        {
+          "system": "s06",
+          "nodes": [
+            "n773"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d07",
+      "round": 2,
+      "source": "静态观察",
+      "fact": "给定节点与范围内的文件和配置摘要。",
+      "scope": {
+        "nodes": [
+          "n773"
+        ],
+        "collector": "a633",
+        "areas": [
+          "area520"
+        ],
+        "sample_time": "2026-12-16T06:35:00Z"
+      },
+      "records": [
+        {
+          "type": "certificate",
+          "algorithm": "RSA",
+          "key_length": 2048,
+          "item": "f117",
+          "material": "c538",
+          "key_ref": "k570",
+          "subject": "K-A1",
+          "issuer": "issuer928",
+          "is_ca": false,
+          "self_signed": false,
+          "not_before": "2026-12-01",
+          "not_after": "2027-12-01",
+          "signature_algorithm": "ecdsa-with-SHA256",
+          "key_usage": [
+            "digitalSignature"
+          ],
+          "extended_key_usage": [],
+          "usage": "signature"
+        },
+        {
+          "type": "certificate",
+          "algorithm": "EC",
+          "key_length": 256,
+          "item": "f657",
+          "material": "c145",
+          "key_ref": "k835",
+          "subject": "TS-08",
+          "issuer": "issuer928",
+          "is_ca": false,
+          "self_signed": false,
+          "curve": "P-256",
+          "not_before": "2026-12-01",
+          "not_after": "2027-12-01",
+          "signature_algorithm": "ecdsa-with-SHA256",
+          "key_usage": [
+            "digitalSignature"
+          ],
+          "extended_key_usage": [],
+          "usage": "signature"
+        }
+      ]
+    },
+    {
+      "id": "d08",
+      "round": 2,
+      "source": "静态观察",
+      "fact": "给定节点与范围内的文件和配置摘要。",
+      "scope": {
+        "nodes": [
+          "n744"
+        ],
+        "collector": "a468",
+        "areas": [
+          "area520"
+        ],
+        "sample_time": "2026-12-16T06:35:00Z"
+      },
+      "records": [
+        {
+          "type": "certificate",
+          "algorithm": "RSA",
+          "key_length": 2048,
+          "item": "f117",
+          "material": "c538",
+          "key_ref": "k570",
+          "subject": "K-A1",
+          "issuer": "issuer928",
+          "is_ca": false,
+          "self_signed": false,
+          "not_before": "2026-12-01",
+          "not_after": "2027-12-01",
+          "signature_algorithm": "ecdsa-with-SHA256",
+          "key_usage": [
+            "digitalSignature"
+          ],
+          "extended_key_usage": [],
+          "usage": "signature"
+        },
+        {
+          "type": "certificate",
+          "algorithm": "EC",
+          "key_length": 256,
+          "item": "f657",
+          "material": "c145",
+          "key_ref": "k835",
+          "subject": "TS-08",
+          "issuer": "issuer928",
+          "is_ca": false,
+          "self_signed": false,
+          "curve": "P-256",
+          "not_before": "2026-12-01",
+          "not_after": "2027-12-01",
+          "signature_algorithm": "ecdsa-with-SHA256",
+          "key_usage": [
+            "digitalSignature"
+          ],
+          "extended_key_usage": [],
+          "usage": "signature"
+        }
+      ]
+    }
+  ],
+  "business": [
+    {
+      "id": "b01",
+      "round": 1,
+      "source": "质量流程",
+      "fact": "A 由连续线化验室交样，B 按客户见证流程交样。s03 按 s01、s02 的样本摘要签署。s04 匹配同生产批号、同摘要的独立时间回执及原签，B 另需客户实验室签收。s05 接收放行原件和时间凭据，s06 只抽样读，s07 用模拟接收方。"
+    },
+    {
+      "id": "b02",
+      "round": 1,
+      "source": "材料登记",
+      "fact": "A 旧件 A1 用 RSA-PSS-SHA256，新件 A2 试用 ML-DSA-65。B 生产 B1 用 ECDSA-P256，实验 B2 用 ML-DSA-65。时间室 TS-08 用 ECDSA-P256。客户备用信任设置未报。"
+    },
+    {
+      "id": "b03",
+      "round": 1,
+      "source": "许可单",
+      "fact": "A61 获质量与化验双签，限 01:00 至 01:40 使用 A2，须先对齐化验及时间证明。A62 仅预审。B9 仅准 00:30 至 01:00 实验。客户切换与旧验证器退用均未批准。"
+    },
+    {
+      "id": "b04",
+      "round": 1,
+      "source": "签署流水",
+      "fact": "化验表按签署开始记时。00:42 实验 B9 摘要 T9 用 B2。01:02 A61 摘要 D61 用 A2，01:08 A62 摘要 D62 用 A2。02:10 B72 摘要 D72 用 B1。表内 A61、B72 的时间状态后补为已登记，未列修改时点。"
+    },
+    {
+      "id": "b05",
+      "round": 1,
+      "source": "独立时间簿",
+      "fact": "TS-08 在 01:04 为生产 A61 的 D61 入簿。01:11 生产 A62 的 D62 仍待服务。01:12 实验 A62 的 D62 修订稿已入簿。02:12 为生产 B72 的 D72 入簿。"
+    },
+    {
+      "id": "b06",
+      "round": 1,
+      "source": "交付台账",
+      "fact": "00:48 仅在测试账标记 B9 完成。01:15 A61 放行。01:18 A62 等时间证明。02:20 B72 仍走原流程，缺客户回单。04:00 未收到 A62 例外批准。"
+    },
+    {
+      "id": "b07",
+      "round": 1,
+      "source": "签发值守",
+      "fact": "签发与时间登记限内部网络。任一缺一整班都会影响交货。样品岗最初按样品编号保存年限把报告保密期填为三年。"
+    },
+    {
+      "id": "b08",
+      "round": 2,
+      "source": "合同复核",
+      "fact": "撤回三年，客户要求两线报告从签发起保密八年。新报告原签须可验至 2038 年，旧档另定。配方含量一旦泄露即为重大事件。"
+    },
+    {
+      "id": "b09",
+      "round": 2,
+      "source": "值班替代",
+      "fact": "正式报告签发限三小时。身份失信后只准下一班的备用签发人接手，至少六小时。质量岗和时间室仍独立拦错，单批登记可纠正。冷库取样可改约，读头故障可在复核期内调备件。"
+    },
+    {
+      "id": "b10",
+      "round": 2,
+      "source": "冷库记录",
+      "fact": "03:20 复核历史 D191 的 A1 原签有效。03:24 演练 2019-A 用 215 秒，原文相符，时间有效。05:30 演练 2021-B 的 D212 用 163 秒，原文相符，读头无法解析时间证明。均不含客户验收。"
+    },
+    {
+      "id": "b11",
+      "round": 2,
+      "source": "材料对照",
+      "fact": "06:10 签发岗看 A2、B1，时间岗看 TS-08，交货岗核这三项，实验岗另看 B2。06:25 登记冷库机位，06:35 冷库与历史库各抽 A1、TS-08 的公有比对件。"
+    },
+    {
+      "id": "b12",
+      "round": 3,
+      "source": "质量通知",
+      "fact": "缺时间证据先隔离原报告、保存原签，请时间室按原摘要核对后另办放行。模板复原要已签工单，禁改签原件。各格式恢复须在 240 秒内同时核过原文与时间。B 换版要客户在生产验证并联签。"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "stage": "inventory",
+      "level": "discovery",
+      "prompt": "按轮次和机位统计公有文件与独立指纹，标记补登记的影响。"
+    },
+    {
+      "id": "q2",
+      "stage": "dependency",
+      "level": "combined",
+      "prompt": "逐笔重建签署、独立入簿和放行的依赖，给出证据允许的最细时间结论。"
+    },
+    {
+      "id": "q3",
+      "stage": "asset_risk",
+      "level": "combined",
+      "prompt": "能否从材料位置确定 B 线的生产身份及私钥掌控范围？"
+    },
+    {
+      "id": "q4",
+      "stage": "system_risk",
+      "level": "combined",
+      "prompt": "比较报告泄密、停签及单笔错签的业务后果。"
+    },
+    {
+      "id": "q5",
+      "stage": "engineering",
+      "level": "combined",
+      "prompt": "冷库是否合格，如何安排补验？"
+    },
+    {
+      "id": "q6",
+      "stage": "roadmap",
+      "level": "combined",
+      "prompt": "据现有记录能否确定 B 线正式切换和停旧日期？"
+    }
+  ]
+}

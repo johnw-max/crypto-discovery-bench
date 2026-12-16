@@ -1,0 +1,537 @@
+{
+  "id": "finance03",
+  "title": "双腿证券交割机构",
+  "context": "一个营业日同时有正式试点、普通交易和验收报表。核对凭据与放行控制，并界定切换范围。",
+  "systems": [
+    {
+      "id": "s01",
+      "name": "委托校验"
+    },
+    {
+      "id": "s02",
+      "name": "双腿放行"
+    },
+    {
+      "id": "s03",
+      "name": "证券试点确认"
+    },
+    {
+      "id": "s04",
+      "name": "资金回单接入"
+    },
+    {
+      "id": "s05",
+      "name": "旧结算报表查询"
+    },
+    {
+      "id": "s06",
+      "name": "日终账恢复"
+    },
+    {
+      "id": "s07",
+      "name": "回单隔离与重发"
+    },
+    {
+      "id": "s08",
+      "name": "试点最终出凭"
+    },
+    {
+      "id": "s09",
+      "name": "验收报表封装"
+    },
+    {
+      "id": "s10",
+      "name": "预演名册载入"
+    },
+    {
+      "id": "s11",
+      "name": "成员查询认证"
+    },
+    {
+      "id": "s12",
+      "name": "日终核账认证"
+    }
+  ],
+  "discovery": [
+    {
+      "id": "d01",
+      "round": 1,
+      "source": "系统登记",
+      "fact": "登记时的系统位置和属性。空值表示未提供。",
+      "scope": {},
+      "records": [
+        {
+          "system": "s01",
+          "nodes": [
+            "n931"
+          ],
+          "listeners": [],
+          "sources": [],
+          "equipment": [],
+          "essential": true,
+          "external": null,
+          "owner_group": "team205",
+          "supply_group": null
+        },
+        {
+          "system": "s02",
+          "nodes": [
+            "n772"
+          ],
+          "listeners": [],
+          "sources": [],
+          "equipment": [],
+          "essential": true,
+          "external": null,
+          "owner_group": "team959",
+          "supply_group": null
+        },
+        {
+          "system": "s03",
+          "nodes": [
+            "n611"
+          ],
+          "listeners": [],
+          "sources": [],
+          "equipment": [],
+          "essential": true,
+          "external": null,
+          "owner_group": "team425",
+          "supply_group": null
+        },
+        {
+          "system": "s04",
+          "nodes": [
+            "n573"
+          ],
+          "listeners": [
+            {
+              "alias": "a886",
+              "port": 443
+            }
+          ],
+          "sources": [],
+          "equipment": [],
+          "essential": true,
+          "external": null,
+          "owner_group": "team595",
+          "supply_group": null
+        },
+        {
+          "system": "s05",
+          "nodes": [
+            "n382"
+          ],
+          "listeners": [],
+          "sources": [],
+          "equipment": [],
+          "essential": false,
+          "external": null,
+          "owner_group": "team825",
+          "supply_group": null
+        },
+        {
+          "system": "s06",
+          "nodes": [
+            "n304"
+          ],
+          "listeners": [],
+          "sources": [],
+          "equipment": [],
+          "essential": true,
+          "external": null,
+          "owner_group": "team632",
+          "supply_group": null
+        },
+        {
+          "system": "s07",
+          "nodes": [
+            "n983"
+          ],
+          "listeners": [],
+          "sources": [],
+          "equipment": [],
+          "essential": true,
+          "external": null,
+          "owner_group": "team456",
+          "supply_group": null
+        },
+        {
+          "system": "s08",
+          "nodes": [
+            "n418"
+          ],
+          "listeners": [],
+          "sources": [],
+          "equipment": [],
+          "essential": true,
+          "external": null,
+          "owner_group": "team352",
+          "supply_group": null
+        },
+        {
+          "system": "s09",
+          "nodes": [
+            "n925"
+          ],
+          "listeners": [],
+          "sources": [],
+          "equipment": [],
+          "essential": false,
+          "external": null,
+          "owner_group": "team331",
+          "supply_group": null
+        },
+        {
+          "system": "s10",
+          "nodes": [
+            "n914"
+          ],
+          "listeners": [],
+          "sources": [],
+          "equipment": [],
+          "essential": false,
+          "external": null,
+          "owner_group": "team436",
+          "supply_group": null
+        },
+        {
+          "system": "s11",
+          "nodes": [
+            "n898"
+          ],
+          "listeners": [],
+          "sources": [],
+          "equipment": [],
+          "essential": false,
+          "external": null,
+          "owner_group": "team315",
+          "supply_group": null
+        },
+        {
+          "system": "s12",
+          "nodes": [
+            "n365"
+          ],
+          "listeners": [],
+          "sources": [],
+          "equipment": [],
+          "essential": true,
+          "external": null,
+          "owner_group": "team248",
+          "supply_group": null
+        }
+      ]
+    },
+    {
+      "id": "d02",
+      "round": 1,
+      "source": "名称清单",
+      "fact": "名称与节点的对应关系。",
+      "scope": {},
+      "records": [
+        {
+          "alias": "a519",
+          "node": "n931"
+        },
+        {
+          "alias": "a371",
+          "node": "n772"
+        },
+        {
+          "alias": "a363",
+          "node": "n611"
+        },
+        {
+          "alias": "a886",
+          "node": "n573"
+        },
+        {
+          "alias": "a760",
+          "node": "n382"
+        },
+        {
+          "alias": "a511",
+          "node": "n304"
+        },
+        {
+          "alias": "a826",
+          "node": "n983"
+        },
+        {
+          "alias": "a688",
+          "node": "n418"
+        },
+        {
+          "alias": "a939",
+          "node": "n925"
+        },
+        {
+          "alias": "a409",
+          "node": "n914"
+        },
+        {
+          "alias": "a443",
+          "node": "n898"
+        },
+        {
+          "alias": "a567",
+          "node": "n365"
+        }
+      ]
+    },
+    {
+      "id": "d03",
+      "round": 1,
+      "source": "会话观察",
+      "fact": "按连接位置与请求名称记录的单次会话样本。",
+      "scope": {
+        "contacts": [
+          {
+            "node": "n573",
+            "port": 443,
+            "requested_as": "a886"
+          }
+        ],
+        "sample_time": "2026-12-07T14:23:20Z"
+      },
+      "records": [
+        {
+          "type": "session",
+          "node": "n573",
+          "port": 443,
+          "algorithm": "X25519",
+          "protocol": "TLS",
+          "protocol_version": "1.3",
+          "requested_as": "a886",
+          "status": "classical_only",
+          "key_exchange": "X25519",
+          "supported_versions": [
+            "1.3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d04",
+      "round": 1,
+      "source": "静态观察",
+      "fact": "给定节点与范围内的文件和配置摘要。",
+      "scope": {
+        "nodes": [
+          "n898"
+        ],
+        "collector": "a443",
+        "areas": [
+          "area388"
+        ],
+        "sample_time": "2026-12-07T14:25:00Z"
+      },
+      "records": [
+        {
+          "type": "certificate",
+          "algorithm": "RSA",
+          "key_length": 3072,
+          "item": "f712",
+          "material": "c545",
+          "key_ref": "k832",
+          "subject": "a873",
+          "issuer": "a873",
+          "is_ca": true,
+          "self_signed": true,
+          "not_before": "2026-12-01",
+          "not_after": "2027-03-01",
+          "signature_algorithm": "sha256WithRSAEncryption",
+          "key_usage": [],
+          "extended_key_usage": []
+        }
+      ]
+    },
+    {
+      "id": "d00",
+      "round": 1,
+      "source": "登记修订",
+      "fact": "第一轮观察后由登记方更正。所列字段整体替换，其余字段沿用。",
+      "scope": {},
+      "records": [
+        {
+          "system": "s11",
+          "listeners": [
+            {
+              "alias": "a443",
+              "port": 443
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d05",
+      "round": 2,
+      "source": "静态观察",
+      "fact": "给定节点与范围内的文件和配置摘要。",
+      "scope": {
+        "nodes": [
+          "n418"
+        ],
+        "collector": "a688",
+        "areas": [
+          "area388"
+        ],
+        "sample_time": "2026-12-07T15:32:00Z"
+      },
+      "records": [
+        {
+          "type": "certificate",
+          "algorithm": "ML-DSA-65",
+          "item": "f549",
+          "material": "c107",
+          "key_ref": "k520",
+          "subject": "a710",
+          "issuer": "a710",
+          "is_ca": true,
+          "self_signed": true,
+          "not_before": "2026-12-01",
+          "not_after": "2027-03-01",
+          "signature_algorithm": "ML-DSA-65",
+          "key_usage": [],
+          "extended_key_usage": []
+        }
+      ]
+    },
+    {
+      "id": "d06",
+      "round": 2,
+      "source": "静态观察",
+      "fact": "给定节点与范围内的文件和配置摘要。",
+      "scope": {
+        "nodes": [
+          "n611"
+        ],
+        "collector": "a363",
+        "areas": [
+          "area388"
+        ],
+        "sample_time": "2026-12-07T15:34:00Z"
+      },
+      "records": [
+        {
+          "type": "certificate",
+          "algorithm": "ML-DSA-65",
+          "item": "f551",
+          "material": "c439",
+          "key_ref": "k876",
+          "subject": "a837",
+          "issuer": "a837",
+          "is_ca": true,
+          "self_signed": true,
+          "not_before": "2026-12-01",
+          "not_after": "2027-03-01",
+          "signature_algorithm": "ML-DSA-65",
+          "key_usage": [],
+          "extended_key_usage": []
+        }
+      ]
+    }
+  ],
+  "business": [
+    {
+      "id": "b01",
+      "round": 1,
+      "source": "交割规则",
+      "fact": "12月7日统一按世界时处理。s02按委托号核对环境、营业日、份数、金额、币种及账户。只取认证通过的指定托管方可交付记录与资金方最终入账记录，各须唯一且赶在15:00前。下列登记均带认证标志，由两家指定方分别提供。"
+    },
+    {
+      "id": "b02",
+      "round": 1,
+      "source": "委托簿",
+      "fact": "以份数、XTS最小货币单位数、合成分户代号登记。401甲试点1200/78500000/101，402甲验收25/105000/试01，403乙普通600/42001800/102，404甲普通110/9375000/103，405乙普通80/675000/104，406乙普通970/30451500/105，407甲普通20/445100/106，408乙普通347/76001300/107。除验收外均为正式环境。"
+    },
+    {
+      "id": "b03",
+      "round": 1,
+      "source": "托管交付簿",
+      "fact": "401至408均与委托簿同环境、同日、同字段，依次在14:20:05、14:28:04、14:35:00、14:39:00、14:41:19、14:56:00、14:46:00、14:48:15登记可交付。"
+    },
+    {
+      "id": "b04",
+      "round": 1,
+      "source": "资金簿",
+      "fact": "未注明差异的字段与委托一致。401于14:23:31、402于14:31:40、408于14:49:05最终入账。404于14:48:06仅登记受理。405的12月4日终账回单76分别在14:43:03及14:43:29登记。406于15:02:11终账，407于14:47:01终账，后者金额445400，账户为备用户。资金簿交付至此。"
+    },
+    {
+      "id": "b05",
+      "round": 1,
+      "source": "交割流水",
+      "fact": "14:24:30记录试点最终凭据401，14:32:09为验收报表402，14:49:11为常规凭据408。"
+    },
+    {
+      "id": "b06",
+      "round": 1,
+      "source": "试点许可",
+      "fact": "14:00至14:30只放行甲方试点，单笔不超过100万XTS，本卷约定每单位折100个最小单位。保留证券出库、资金终账和s08出凭的审计号。窗口结束回常规通道，资金方的协商变更另报。"
+    },
+    {
+      "id": "b07",
+      "round": 1,
+      "source": "资金与交割岗",
+      "fact": "s04初报内网，接口岗核准登记的外部代理可直达。账户与交割额一起外泄按最高级处理，传输保密七年。单腿误验仍能及时比照托管与双账拦截，s02整班停摆则当日无法交割。"
+    },
+    {
+      "id": "b08",
+      "round": 1,
+      "source": "成员服务",
+      "fact": "s11允许登记会员直连。查询内容属普通受限资料，须保密两年，无法发出交易指令。可在约定时限内转席位查询。"
+    },
+    {
+      "id": "b09",
+      "round": 2,
+      "source": "留存审议",
+      "fact": "试点签出的最终凭据要可验到2034年。2019年档案55保留原件、摘录和证明，允许另附独立证明。退役冷介质3的读取依赖前须隔离迁入并验证。"
+    },
+    {
+      "id": "b10",
+      "round": 2,
+      "source": "交接员",
+      "fact": "14:25交门户公开材料，14:27补成员入口。15:32与15:34分别收到试点出凭台、证券台文件。当班未交门户会话。"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "stage": "inventory",
+      "level": "discovery",
+      "prompt": "哪些是新增的文件级证据？"
+    },
+    {
+      "id": "q2",
+      "stage": "dependency",
+      "level": "combined",
+      "prompt": "仅按双腿记录的账面匹配规则，哪些正式委托满足当日送审前提？"
+    },
+    {
+      "id": "q3",
+      "stage": "asset_risk",
+      "level": "discovery",
+      "prompt": "现金一侧实际呈现了哪种签名证书？"
+    },
+    {
+      "id": "q4",
+      "stage": "system_risk",
+      "level": "combined",
+      "prompt": "对资金和门户的影响如何区分？"
+    },
+    {
+      "id": "q5",
+      "stage": "engineering",
+      "level": "combined",
+      "prompt": "如何验收试点出凭与证券签章？"
+    },
+    {
+      "id": "q6",
+      "stage": "roadmap",
+      "level": "combined",
+      "prompt": "何时可以把试点许可延伸至常规和资金侧？"
+    }
+  ]
+}

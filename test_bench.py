@@ -1,4 +1,4 @@
-"""Read-only contract tests. Run with python -B -m unittest -v."""
+"""Contract tests for the public reader. No writes, network or subprocesses."""
 import copy
 import io
 import unittest
@@ -6,95 +6,88 @@ import unittest
 import bench
 
 
-class BenchTests(unittest.TestCase):
+class TestBenchmark(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.docs = bench.case_docs()
         cls.keys = bench.keys_for(cls.docs)
-        cls.questions = bench.select(cls.docs, "all")
+        cls.tasks = bench.select(cls.docs, "all")
 
     def parse(self, *rows):
         source = "\n".join([",".join(bench.HEADER), *rows])
-        return bench.responses(io.StringIO(source), self.docs, self.questions)
+        return bench.responses(io.StringIO(source), self.docs, self.tasks, self.keys)
 
-    def grade(self, answers):
-        return bench.evaluate(self.questions, self.keys, answers)["counts"]
+    def test_release(self):
+        self.assertGreater(bench.verify_files(), 64)
+        self.assertEqual(len(self.docs), 32)
+        self.assertEqual(len(self.tasks), 192)
+        self.assertEqual(sum(len(d["systems"]) for d in self.docs.values()), 254)
 
-    def test_packaged_files(self):
-        self.assertGreater(bench.verify_files(), 0)
-
-    def test_reference_round_trip(self):
-        rows = []
-        for (case, qid) in self.questions:
-            entry = self.keys[case][qid]
-            evidence = " ".join(reversed(entry["evidence"][0]))
-            rows.append(",".join([case, qid, entry["answer"], evidence]))
-        self.assertEqual(self.grade(self.parse(*rows))["supported"], len(rows))
-
-    def test_all_alternatives(self):
-        for pair, q in self.questions.items():
-            case, qid = pair
-            entry = self.keys[case][qid]
-            for group in entry["evidence"]:
-                score = self.grade({pair: (entry["answer"], set(group))})
-                self.assertEqual(score["supported"], 1)
-                self.assertEqual(score["missing"], len(self.questions) - 1)
-            other = next(x for x in q["options"] if x != entry["answer"])
-            score = self.grade({pair: (other, set(entry["evidence"][0]))})
-            self.assertEqual(score["wrong_choice"], 1)
-
-    def test_missing_is_counted(self):
-        self.assertEqual(self.grade({})["missing"], len(self.questions))
-        self.assertEqual(self.grade(self.parse("case01,h2,,"))["missing"],
-                         len(self.questions))
-
-    def test_wrong_evidence(self):
-        for refs in ("", "a6", "a6 k3 s2"):
-            example = self.parse("case01,h2,hall_consumes_desk," + refs)
-            self.assertEqual(self.grade(example)["evidence_mismatch"], 1)
-
-    def test_unknown_requires_support(self):
-        self.assertEqual(self.grade(self.parse("case01,p6,unknown,"))["supported"], 0)
-        self.assertEqual(self.grade(self.parse("case01,p6,unknown,g8"))["supported"], 1)
-
-    def test_invalid_rows(self):
-        for row in ("case01,h2,unknown,j9", "case01,h2,invalid,", "case01,h2,,k3",
-                    "case01,h2,unknown,a6 a6", "case01,h2", "case01,none,,", "none,h2,,"):
-            with self.subTest(row=row), self.assertRaises(ValueError):
-                self.parse(row)
-        with self.assertRaises(ValueError):
-            self.parse("case01,h2,,", "case01,h2,unknown,")
-
-    def test_discovery_isolation(self):
+    def test_partitions(self):
+        views = [set(bench.select(self.docs, v)) for v in bench.LEVELS]
+        self.assertEqual(list(map(len, views)), [54, 138])
+        self.assertFalse(views[0] & views[1])
+        self.assertEqual(views[0] | views[1], set(self.tasks))
         for doc in self.docs.values():
-            result = bench.view(doc, "discovery")
-            self.assertNotIn("business", result)
-            self.assertNotIn("key", result)
-            self.assertTrue(all(q["level"] == "discovery" for q in result["questions"]))
-        keys = copy.deepcopy(self.keys["case01"])
-        keys["h2"]["evidence"] = [["j9"]]
-        with self.assertRaises(ValueError):
-            bench.validate_key(self.docs["case01"], keys)
+            for level in bench.LEVELS:
+                obj = bench.view(doc, level)
+                self.assertEqual("business" in obj, level == "combined")
+                for question in obj["questions"]:
+                    self.assertEqual(set(question), {"id", "level", "stage", "prompt"})
+                    self.assertEqual(question["level"], level)
 
-    def test_duplicate_key(self):
-        with self.assertRaises(ValueError):
-            bench.unique_map([("x", 1), ("x", 2)])
+    def test_reference_sets_and_errors(self):
+        for pair, task in self.tasks.items():
+            case, qid = pair
+            target = self.keys[case][qid]
 
-    def test_missing_key(self):
-        bad = dict(self.keys["case01"])
-        bad.pop("h2")
-        with self.assertRaises(ValueError):
-            bench.validate_key(self.docs["case01"], bad)
+            def grade(answer, refs):
+                line = ",".join([case, qid, answer, " ".join(refs)])
+                report = bench.evaluate({pair: task}, self.keys, self.parse(line))
+                return report["results"][0]["result"]
 
-    def test_duplicate_or_hidden_fact(self):
-        doc = copy.deepcopy(self.docs["case01"])
-        doc["discovery"].append(doc["business"][0])
+            with self.subTest(case=case, question=qid):
+                for group in target["evidence"]:
+                    self.assertEqual(grade(target["answer"], reversed(group)), "supported")
+                    for code in target["codes"]:
+                        if code != target["answer"]:
+                            self.assertEqual(grade(code, group), "wrong_decision")
+                    self.assertEqual(grade(target["answer"], []), "evidence_mismatch")
+                self.assertEqual(grade("", []), "missing")
+
+    def test_fixed_denominator(self):
+        blank = bench.evaluate(self.tasks, self.keys, {})
+        self.assertEqual(blank["counts"]["missing"], 192)
+        for stage in blank["stages"].values():
+            self.assertEqual(stage["total"], 32)
+
+    def test_bad_rows(self):
+        row = "finance01,q1,other,d01"
+        for lines in [(row, row), ("unknown,q1,other,d01",), ("finance01,q1,other,b01",),
+                      ("finance01,q1,other,d01 d01",), ("finance01,q1,,d01",),
+                      ("finance01,q1,invalid,d01",), ("finance01,q1,other,d99",),
+                      ("finance01,q1",), ("finance01,q7,other,d01",)]:
+            with self.assertRaises(ValueError):
+                self.parse(*lines)
+
+    def test_bad_key_and_question(self):
+        doc = self.docs["finance01"]
+        key = copy.deepcopy(self.keys["finance01"])
+        key["q1"]["evidence"] = [["b01"]]
         with self.assertRaises(ValueError):
-            bench.validate_case(doc)
-        doc = copy.deepcopy(self.docs["case01"])
-        doc["questions"][0]["answer"] = "unknown"
+            bench.validate_key(doc, key)
+        wrong = copy.deepcopy(doc)
+        wrong["questions"][0]["answer"] = "other"
         with self.assertRaises(ValueError):
-            bench.validate_case(doc)
+            bench.validate_case(wrong)
+
+    def test_example(self):
+        scope = bench.select({"finance01": self.docs["finance01"]}, "all")
+        with (bench.ROOT / "examples/coding.csv").open(encoding="utf-8", newline="") as f:
+            submitted = bench.responses(f, self.docs, scope, self.keys)
+        got = bench.evaluate(scope, self.keys, submitted)["counts"]
+        self.assertEqual(got, dict(total=6, supported=3, wrong_decision=1,
+                                   evidence_mismatch=1, missing=1))
 
 
 if __name__ == "__main__":
