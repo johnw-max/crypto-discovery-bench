@@ -1,0 +1,226 @@
+{
+  "id": "case05",
+  "title": "Captions during an indoor tournament",
+  "context": "An arena runs a numeric scoreboard and a separate caption ribbon. The operations team records a warm-up, an interval and a restart. Treat each round as a distinct observation window.",
+  "systems": [
+    {
+      "id": "desk",
+      "name": "Scoring desk",
+      "functions": [
+        "Record points",
+        "Publish event cues"
+      ]
+    },
+    {
+      "id": "ribbon",
+      "name": "Caption mixer",
+      "functions": [
+        "Render live captions",
+        "Play rehearsal cues"
+      ]
+    },
+    {
+      "id": "board",
+      "name": "Numeric board",
+      "functions": [
+        "Display totals"
+      ]
+    },
+    {
+      "id": "booth",
+      "name": "Practice booth",
+      "functions": [
+        "Supply training clips"
+      ]
+    }
+  ],
+  "discovery": [
+    {
+      "id": "k8",
+      "round": 1,
+      "source": "Equipment register",
+      "fact": "The caption mixer lists verification profiles Elm and Pine. Both are catalogued under the practice booth."
+    },
+    {
+      "id": "k3",
+      "round": 1,
+      "source": "Mixer trace",
+      "fact": "Input C checked a signed cue from the scoring desk using Elm. Input D checked a booth clip using Pine. Neither input recorded its screen destination."
+    },
+    {
+      "id": "k5",
+      "round": 2,
+      "source": "Interval collection report",
+      "fact": "The mixer could not be reached for a profile read. The interval report covers the board only."
+    },
+    {
+      "id": "k9",
+      "round": 2,
+      "source": "Board trace",
+      "fact": "The board took totals directly from a dedicated desk counter. Disconnecting both mixer inputs left the totals updating."
+    },
+    {
+      "id": "k1",
+      "round": 3,
+      "source": "Restart trace",
+      "fact": "After reconnection, the mixer accepted desk cue 47 on C with Elm and booth clip 12 on D with Pine. The trace names no screens and records no output delay."
+    },
+    {
+      "id": "k7",
+      "round": 3,
+      "source": "Mixer inventory",
+      "fact": "A complete read of the reconnected mixer lists Elm and Pine. The two profiles use separate selectors. The saved setting for C is Elm."
+    }
+  ],
+  "business": [
+    {
+      "id": "m4",
+      "round": 1,
+      "source": "Show instructions",
+      "fact": "A scored event must appear as text on the public ribbon within two beats. Numeric totals do not satisfy the text requirement."
+    },
+    {
+      "id": "m7",
+      "round": 2,
+      "source": "Change permit",
+      "fact": "A selector may switch to its alternate profile only during the interval, after a shadow cue reaches the ribbon within two beats. Revert to the saved selector on the first missed beat limit. The permit ends on restart."
+    },
+    {
+      "id": "m2",
+      "round": 2,
+      "source": "Interval log",
+      "fact": "A shadow cue appeared on the public ribbon after three beats. The operator saved the selector state and made no change."
+    },
+    {
+      "id": "m9",
+      "round": 3,
+      "source": "Stage routing sheet",
+      "fact": "At restart C alone feeds the public ribbon. D terminates at the rehearsal monitor. There is no manual caption source during play."
+    },
+    {
+      "id": "m6",
+      "round": 3,
+      "source": "Match log",
+      "fact": "The desk issued cue 47 for the first point after restart. The log records the score but has no display timestamps."
+    }
+  ],
+  "questions": [
+    {
+      "id": "v6",
+      "stage": "planning",
+      "level": "combined",
+      "prompt": "Assume a later interval has the same permit, the same saved settings and a passing shadow test. After switching C, the first public cue takes three beats. What must the operator do?",
+      "options": [
+        "unknown",
+        "restore_pine",
+        "restore_elm",
+        "wait_for_second_miss"
+      ]
+    },
+    {
+      "id": "v9",
+      "stage": "system_risk",
+      "level": "combined",
+      "prompt": "Was the cue accepted on C for the first point after restart shown on the public ribbon within two beats?",
+      "options": [
+        "unknown",
+        "missed",
+        "met"
+      ]
+    },
+    {
+      "id": "v1",
+      "stage": "dependency",
+      "level": "discovery",
+      "prompt": "At restart, which verification profile feeds the public ribbon through the mixer?",
+      "options": [
+        "both",
+        "unknown",
+        "elm",
+        "pine"
+      ]
+    },
+    {
+      "id": "k6",
+      "stage": "inventory",
+      "level": "combined",
+      "prompt": "What does the interval collection establish about removal of Elm from the mixer during that interval?",
+      "options": [
+        "retained",
+        "removed",
+        "unknown"
+      ]
+    },
+    {
+      "id": "v5",
+      "stage": "system_risk",
+      "level": "combined",
+      "prompt": "If both mixer inputs are disconnected under the observed board wiring and restart routing, which required output loses its source?",
+      "options": [
+        "both",
+        "unknown",
+        "totals_only",
+        "captions_only"
+      ]
+    },
+    {
+      "id": "v2",
+      "stage": "asset_risk",
+      "level": "combined",
+      "prompt": "Which installed profile would put a mandatory public text function at risk if disabled alone at restart?",
+      "options": [
+        "pine",
+        "unknown",
+        "elm",
+        "both"
+      ]
+    },
+    {
+      "id": "v7",
+      "stage": "dependency",
+      "level": "combined",
+      "prompt": "At restart, which verification profile feeds the public ribbon through the mixer?",
+      "options": [
+        "pine",
+        "elm",
+        "both",
+        "unknown"
+      ]
+    },
+    {
+      "id": "v4",
+      "stage": "planning",
+      "level": "combined",
+      "prompt": "What does the existing permit allow after the interval test and at restart?",
+      "options": [
+        "switch_on_acceptance",
+        "keep_selector_seek_new_window",
+        "unknown",
+        "switch_at_restart"
+      ]
+    },
+    {
+      "id": "v3",
+      "stage": "inventory",
+      "level": "discovery",
+      "prompt": "What does the interval collection establish about removal of Elm from the mixer during that interval?",
+      "options": [
+        "unknown",
+        "retained",
+        "removed"
+      ]
+    },
+    {
+      "id": "v8",
+      "stage": "inventory",
+      "level": "discovery",
+      "prompt": "Which listed profiles are installed on the mixer at the restart read?",
+      "options": [
+        "pine_only",
+        "elm_only",
+        "both",
+        "unknown"
+      ]
+    }
+  ]
+}

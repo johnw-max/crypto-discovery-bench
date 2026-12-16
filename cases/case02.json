@@ -1,0 +1,202 @@
+{
+  "id": "case02",
+  "title": "Seed exchange print run",
+  "context": "A community seed exchange carries a catalogue to an offline print room. It prints booklets and loose correction slips for pickup at a seasonal fair.",
+  "systems": [
+    {
+      "id": "edit",
+      "name": "Catalogue desk",
+      "functions": [
+        "Maintain entries",
+        "Export page sets"
+      ]
+    },
+    {
+      "id": "seal",
+      "name": "Edition station",
+      "functions": [
+        "Produce signed digest lists"
+      ]
+    },
+    {
+      "id": "press",
+      "name": "Print room",
+      "functions": [
+        "Verify incoming pages",
+        "Print booklets and slips"
+      ]
+    },
+    {
+      "id": "table",
+      "name": "Pickup table",
+      "functions": [
+        "Issue approved bundles"
+      ]
+    }
+  ],
+  "discovery": [
+    {
+      "id": "w4",
+      "round": 1,
+      "source": "Transfer register",
+      "fact": "The edition station receives page sets from the catalogue desk. Each signed digest list names the files included in its check."
+    },
+    {
+      "id": "m2",
+      "round": 1,
+      "source": "Room register",
+      "fact": "The press has two local verification profiles, pine and ash. No connection to the edition station is required during printing."
+    },
+    {
+      "id": "h7",
+      "round": 2,
+      "source": "Carrier inventory",
+      "fact": "Carrier 8 holds pages A and B, loose slip C and signed list L. The edition station issued L for A and B only. No separate signature accompanies C."
+    },
+    {
+      "id": "f6",
+      "round": 2,
+      "source": "Print verifier",
+      "fact": "The press verified the signature on L with pine and matched every listed digest. The verifier result contains no job selection."
+    },
+    {
+      "id": "v3",
+      "round": 2,
+      "source": "Spool record",
+      "fact": "The press printed A and B as a booklet and C as a slip in two completed runs from carrier 8. Pickup destinations were left blank."
+    },
+    {
+      "id": "a5",
+      "round": 3,
+      "source": "Profile reconciliation",
+      "fact": "Both local slots on the press were readable. Ash was erased at the start of the round, and a complete slot listing now shows pine alone."
+    },
+    {
+      "id": "q8",
+      "round": 3,
+      "source": "Transfer log",
+      "fact": "A fresh carrier contains revised slip D and signed list N naming D alone. Verification of N on the press has not started."
+    }
+  ],
+  "business": [
+    {
+      "id": "t9",
+      "round": 2,
+      "source": "Issue ledger",
+      "fact": "The pickup table handed out both completed runs from carrier 8 together as a single edition."
+    },
+    {
+      "id": "s4",
+      "round": 2,
+      "source": "Fair rule",
+      "fact": "Every sheet handed out must match a digest in a list whose signature the press has verified. A sheet with no such match must be withheld. Other matched sheets can be issued separately."
+    },
+    {
+      "id": "p5",
+      "round": 2,
+      "source": "Slip record",
+      "fact": "Slip C changes the pickup date for a single seed variety. The carrier 8 verifier run was its only review."
+    },
+    {
+      "id": "j2",
+      "round": 3,
+      "source": "Correction permit",
+      "fact": "For the next pickup, withdraw C. Booklets may be issued alone. Replacement D may accompany them only after the press validates its list and digest. If either check fails, issue booklets alone."
+    }
+  ],
+  "questions": [
+    {
+      "id": "b7",
+      "stage": "inventory",
+      "level": "discovery",
+      "prompt": "Which local profile changed from present to demonstrably absent by round 3?",
+      "options": [
+        "unknown",
+        "ash",
+        "both",
+        "pine"
+      ]
+    },
+    {
+      "id": "k2",
+      "stage": "asset_risk",
+      "level": "combined",
+      "prompt": "For the two runs from carrier 8, did the successful check of L cover every sheet actually handed out at the pickup table in round 2?",
+      "options": [
+        "no",
+        "unknown",
+        "yes"
+      ]
+    },
+    {
+      "id": "u8",
+      "stage": "planning",
+      "level": "combined",
+      "prompt": "What is allowed for the next pickup at the current status of N?",
+      "options": [
+        "issue_booklets_without_slips",
+        "reissue_c",
+        "issue_d_with_booklets",
+        "unknown"
+      ]
+    },
+    {
+      "id": "f9",
+      "stage": "planning",
+      "level": "combined",
+      "prompt": "When is the press booked to validate replacement D against its signed list?",
+      "options": [
+        "at_pickup",
+        "before_pickup",
+        "unknown"
+      ]
+    },
+    {
+      "id": "c4",
+      "stage": "system_risk",
+      "level": "combined",
+      "prompt": "Which part of the issued edition breached the fair rule?",
+      "options": [
+        "unknown",
+        "booklet_only",
+        "whole_edition",
+        "slip_only"
+      ]
+    },
+    {
+      "id": "d9",
+      "stage": "dependency",
+      "level": "discovery",
+      "prompt": "Which transfer of verification material is evidenced for the print job on carrier 8?",
+      "options": [
+        "unknown",
+        "press_to_edition",
+        "catalogue_to_press_direct",
+        "edition_to_press"
+      ]
+    },
+    {
+      "id": "x6",
+      "stage": "asset_risk",
+      "level": "discovery",
+      "prompt": "For the two runs from carrier 8, did the successful check of L cover every sheet actually handed out at the pickup table in round 2?",
+      "options": [
+        "no",
+        "yes",
+        "unknown"
+      ]
+    },
+    {
+      "id": "l5",
+      "stage": "planning",
+      "level": "combined",
+      "prompt": "If the signature on N passes but the digest of its sole entry fails, what does the correction permit allow?",
+      "options": [
+        "issue_booklets_alone",
+        "keep_c",
+        "issue_d",
+        "unknown"
+      ]
+    }
+  ]
+}

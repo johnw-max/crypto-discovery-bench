@@ -1,0 +1,214 @@
+{
+  "id": "case04",
+  "title": "Night sky archive rebuild",
+  "context": "A sky survey archive derives a searchable index and a thumbnail wall from nightly image batches. The staff prepare a catalogue refresh while preserving the ability to retrieve earlier images.",
+  "systems": [
+    {
+      "id": "store",
+      "name": "Image store",
+      "functions": [
+        "Keep original frames",
+        "Export batch manifests"
+      ]
+    },
+    {
+      "id": "index",
+      "name": "Search index",
+      "functions": [
+        "Resolve frame locations",
+        "Check batch manifests"
+      ]
+    },
+    {
+      "id": "wall",
+      "name": "Thumbnail wall",
+      "functions": [
+        "Render previews"
+      ]
+    },
+    {
+      "id": "vault",
+      "name": "History store",
+      "functions": [
+        "Keep index generations"
+      ]
+    }
+  ],
+  "discovery": [
+    {
+      "id": "d3",
+      "round": 1,
+      "source": "Job register",
+      "fact": "The image store sends manifest digests to the index. The wall receives rendered tiles directly from the image store and has no index connection."
+    },
+    {
+      "id": "h6",
+      "round": 1,
+      "source": "Format catalogue",
+      "fact": "The old manifest format pairs a frame label with an image digest. The new format adds a location digest for each frame."
+    },
+    {
+      "id": "s8",
+      "round": 2,
+      "source": "Comparison run",
+      "fact": "For batch 57, the index reports equal image digests for all frames across generations moss and sand. Moss uses the old format. Sand uses the new one."
+    },
+    {
+      "id": "k4",
+      "round": 2,
+      "source": "Location check",
+      "fact": "In sand for batch 57, the location digest for frame 12 differs from the value computed on the image store export. Every other location matches. The check cannot compare locations in moss."
+    },
+    {
+      "id": "b7",
+      "round": 2,
+      "source": "Preview counter",
+      "fact": "The wall rendered all tiles in batch 57. The counter does not log the source of search results."
+    },
+    {
+      "id": "w2",
+      "round": 3,
+      "source": "Index rebuild",
+      "fact": "The new sand build matches all batch 57 location digests against the export. This pass skipped image digests. Its build identifier differs from the round 2 build."
+    },
+    {
+      "id": "f5",
+      "round": 3,
+      "source": "History inventory",
+      "fact": "Moss remains readable in the history store. The index configuration refers to an external selector. The technical collector recorded no selector value in any round."
+    }
+  ],
+  "business": [
+    {
+      "id": "u9",
+      "round": 2,
+      "source": "Routing book",
+      "fact": "The selector kept moss on public search throughout rounds 1 and 2. The sand comparison ran on a staff-only copy."
+    },
+    {
+      "id": "e4",
+      "round": 2,
+      "source": "Archive policy",
+      "fact": "A location mismatch blocks a candidate index from public search. An image digest match alone cannot clear this block. The policy does not govern tile display."
+    },
+    {
+      "id": "q7",
+      "round": 3,
+      "source": "Promotion order",
+      "fact": "Promote only a build with image and location checks both passed on that same build. If the new build fails either check, restore the last public generation from history. Moss was the last public generation before the rebuild."
+    },
+    {
+      "id": "a3",
+      "round": 3,
+      "source": "Desk record",
+      "fact": "One visitor reported difficulty finding a frame. The note omits the batch number, search channel and time of the attempt."
+    }
+  ],
+  "questions": [
+    {
+      "id": "x6",
+      "stage": "planning",
+      "level": "combined",
+      "prompt": "If the rebuilt image check fails, which rollback target is both authorised and recorded as readable?",
+      "options": [
+        "unknown",
+        "moss_from_history",
+        "thumbnail_wall",
+        "previous_sand_build"
+      ]
+    },
+    {
+      "id": "g4",
+      "stage": "asset_risk",
+      "level": "combined",
+      "prompt": "Which blocker applies to the round 2 comparison candidate, and did the image digests match?",
+      "options": [
+        "unknown",
+        "eligible",
+        "image_change",
+        "location_mismatch_images_equal"
+      ]
+    },
+    {
+      "id": "t8",
+      "stage": "planning",
+      "level": "combined",
+      "prompt": "What is needed to promote the rebuilt sand generation on the available records?",
+      "options": [
+        "unknown",
+        "check_images_on_rebuilt_generation",
+        "repeat_location_only",
+        "reuse_prior_image_check"
+      ]
+    },
+    {
+      "id": "s5",
+      "stage": "dependency",
+      "level": "combined",
+      "prompt": "Which path supplies tiles to the wall?",
+      "options": [
+        "directly_from_store",
+        "via_index",
+        "via_history",
+        "unknown"
+      ]
+    },
+    {
+      "id": "c5",
+      "stage": "system_risk",
+      "level": "combined",
+      "prompt": "Was the generation with the round 2 location mismatch serving public searches during that round?",
+      "options": [
+        "no",
+        "unknown",
+        "yes"
+      ]
+    },
+    {
+      "id": "v7",
+      "stage": "inventory",
+      "level": "discovery",
+      "prompt": "Which generation in the comparison carries a digest for each frame location?",
+      "options": [
+        "unknown",
+        "both",
+        "sand",
+        "moss"
+      ]
+    },
+    {
+      "id": "p3",
+      "stage": "system_risk",
+      "level": "discovery",
+      "prompt": "Was the generation with the round 2 location mismatch serving public searches during that round?",
+      "options": [
+        "no",
+        "unknown",
+        "yes"
+      ]
+    },
+    {
+      "id": "j2",
+      "stage": "dependency",
+      "level": "discovery",
+      "prompt": "Which path supplies tiles to the wall?",
+      "options": [
+        "unknown",
+        "directly_from_store",
+        "via_index",
+        "via_history"
+      ]
+    },
+    {
+      "id": "r9",
+      "stage": "system_risk",
+      "level": "combined",
+      "prompt": "Does the visitor report concern the batch with the round 2 location mismatch?",
+      "options": [
+        "yes",
+        "different_batch",
+        "unknown"
+      ]
+    }
+  ]
+}

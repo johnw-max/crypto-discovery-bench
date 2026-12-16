@@ -1,0 +1,224 @@
+{
+  "id": "case08",
+  "title": "Shift changes at a remote imagery mapping desk",
+  "context": "A mapping cooperative pairs a drafter with a proofreader for each imagery tile. A roster service distributes shifts and a release desk checks completed work. Tile numbers persist across roster revisions.",
+  "systems": [
+    {
+      "id": "roster",
+      "name": "Roster service",
+      "functions": [
+        "Publish shifts",
+        "Track substitutions"
+      ]
+    },
+    {
+      "id": "worklist",
+      "name": "Proofreading queue",
+      "functions": [
+        "Assign tiles",
+        "Record map checks"
+      ]
+    },
+    {
+      "id": "gate",
+      "name": "Release desk",
+      "functions": [
+        "Compare work records",
+        "Publish checked maps"
+      ]
+    },
+    {
+      "id": "archive",
+      "name": "Image store",
+      "functions": [
+        "Retain source tiles"
+      ]
+    }
+  ],
+  "discovery": [
+    {
+      "id": "c7",
+      "round": 1,
+      "source": "Service inventory",
+      "fact": "The queue and the release desk each have a roster verifier. The image store holds a separate digest list for source tiles."
+    },
+    {
+      "id": "c2",
+      "round": 1,
+      "source": "Queue audit",
+      "fact": "The queue accepted signed roster revision 40. Shift L for tile 26 carried pairing code Sun."
+    },
+    {
+      "id": "c8",
+      "round": 2,
+      "source": "Roster distribution log",
+      "fact": "Revision 41 replaced Sun with Rain on shift L for tile 26. The queue acknowledged 41 and selected it for L. The release desk returned a delivery timeout."
+    },
+    {
+      "id": "c4",
+      "round": 2,
+      "source": "Release desk read",
+      "fact": "The desk verified the signature on cached revision 40 and matched a work record marked Sun for tile 26. The record carries no completion time."
+    },
+    {
+      "id": "c9",
+      "round": 2,
+      "source": "Image store read",
+      "fact": "Tile 26 matched its original digest. No roster fields appear in the image digest list."
+    },
+    {
+      "id": "c3",
+      "round": 3,
+      "source": "Release desk read",
+      "fact": "The desk now verifies revision 41. Two work records for tile 26 are present, one marked Sun and one marked Rain. The Rain record cites revision 41. There is no publication record in this read."
+    }
+  ],
+  "business": [
+    {
+      "id": "s6",
+      "round": 1,
+      "source": "Review rules",
+      "fact": "A substitution takes effect for unfinished checks when the coordinator signs the shift change. A check completed before that signature retains its earlier pairing. Source imagery is retained unchanged during reassignment."
+    },
+    {
+      "id": "s1",
+      "round": 2,
+      "source": "Shift ledger",
+      "fact": "The coordinator signed revision 41 while tile 26 was still unchecked. The worklist then moved that tile to the new pair."
+    },
+    {
+      "id": "s8",
+      "round": 2,
+      "source": "Release rules",
+      "fact": "The desk compares each proof submitted for release with the applicable roster. A matching pairing code and completed proof are both required. A discrepancy in that submission holds the tile even if the source digest matches. Archived work records are excluded. Other tiles may proceed independently."
+    },
+    {
+      "id": "s3",
+      "round": 3,
+      "source": "Proof register",
+      "fact": "The pair assigned under 41 completed a fresh proof for tile 26. The register links the completed proof to the Rain record. The desk received Rain for publication and retained Sun as history only."
+    },
+    {
+      "id": "s9",
+      "round": 3,
+      "source": "Publication permit",
+      "fact": "A supervisor authorized publication of tile 26 once the release rules are met. If the desk falls back to a different pairing before publication, withdraw the authorization and hold that tile for reconciliation."
+    }
+  ],
+  "questions": [
+    {
+      "id": "w7",
+      "stage": "system_risk",
+      "level": "combined",
+      "prompt": "Given the second-window desk evidence, what is the required release scope under the current assignment?",
+      "options": [
+        "hold_tile_only",
+        "release_tile",
+        "hold_all_tiles",
+        "unknown"
+      ]
+    },
+    {
+      "id": "w9",
+      "stage": "planning",
+      "level": "combined",
+      "prompt": "With revision 41 effective, which action at the third checkpoint is permitted for tile 26?",
+      "options": [
+        "unknown",
+        "publish_using_rain",
+        "repeat_image_capture",
+        "publish_using_sun"
+      ]
+    },
+    {
+      "id": "w5",
+      "stage": "inventory",
+      "level": "discovery",
+      "prompt": "Which roster revision did the desk actually verify in the second window?",
+      "options": [
+        "revision_40",
+        "revision_41",
+        "unknown"
+      ]
+    },
+    {
+      "id": "w3",
+      "stage": "planning",
+      "level": "combined",
+      "prompt": "If the desk returns to the second-window cached pairing before publication while 41 remains effective, what does the permit require?",
+      "options": [
+        "unknown",
+        "withdraw_and_hold",
+        "keep_authorization",
+        "replace_imagery"
+      ]
+    },
+    {
+      "id": "w2",
+      "stage": "dependency",
+      "level": "combined",
+      "prompt": "Which record can join the third-window desk view to the completed proof under revision 41?",
+      "options": [
+        "sun",
+        "both",
+        "rain",
+        "unknown"
+      ]
+    },
+    {
+      "id": "w6",
+      "stage": "system_risk",
+      "level": "combined",
+      "prompt": "At the third checkpoint, has tile 26 actually been published?",
+      "options": [
+        "unknown",
+        "withheld",
+        "published"
+      ]
+    },
+    {
+      "id": "w8",
+      "stage": "asset_risk",
+      "level": "discovery",
+      "prompt": "Did the Sun check for tile 26 qualify for an exception allowing work completed before the signed substitution to retain its old pairing?",
+      "options": [
+        "unknown",
+        "disqualified",
+        "qualified"
+      ]
+    },
+    {
+      "id": "w4",
+      "stage": "asset_risk",
+      "level": "combined",
+      "prompt": "Did the Sun check for tile 26 qualify for an exception allowing work completed before the signed substitution to retain its old pairing?",
+      "options": [
+        "unknown",
+        "qualified",
+        "disqualified"
+      ]
+    },
+    {
+      "id": "m1",
+      "stage": "inventory",
+      "level": "combined",
+      "prompt": "Which roster revision did the desk actually verify in the second window?",
+      "options": [
+        "revision_41",
+        "unknown",
+        "revision_40"
+      ]
+    },
+    {
+      "id": "w1",
+      "stage": "dependency",
+      "level": "discovery",
+      "prompt": "Did the queue select the same revision for L that the desk verified in the second window?",
+      "options": [
+        "unknown",
+        "different",
+        "same"
+      ]
+    }
+  ]
+}

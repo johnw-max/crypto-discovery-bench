@@ -1,0 +1,80 @@
+{
+  "e2": {
+    "answer": "foyer",
+    "evidence": [
+      [
+        "y3"
+      ]
+    ],
+    "explanation": "The only assignment at this level is the provisional register entry. Physical ownership remains unverified."
+  },
+  "f9": {
+    "answer": "calendar_relay_slot",
+    "evidence": [
+      [
+        "p8"
+      ]
+    ],
+    "explanation": "The relay forwards calendar bulletins to slot 6."
+  },
+  "b5": {
+    "answer": "stand",
+    "evidence": [
+      [
+        "p8",
+        "r6",
+        "n2"
+      ]
+    ],
+    "explanation": "Slot 6 has tag viola. The current inspection associates that tag with the stand and overrides the copied label."
+  },
+  "g8": {
+    "answer": "wrong_room",
+    "evidence": [
+      [
+        "r6",
+        "j4",
+        "c7",
+        "n2"
+      ]
+    ],
+    "explanation": "Viola retained 18, showing blue after green took effect."
+  },
+  "s4": {
+    "answer": "neither",
+    "evidence": [
+      [
+        "r6",
+        "j4",
+        "c7",
+        "n2",
+        "a8"
+      ]
+    ],
+    "explanation": "The stand had the obsolete room and the current foyer could not confirm a swap."
+  },
+  "z6": {
+    "answer": "obtain_second_approval",
+    "evidence": [
+      [
+        "t5",
+        "r6",
+        "n2",
+        "h9",
+        "w3"
+      ]
+    ],
+    "explanation": "Receipt of the latest edition and a matching comparison leave the second approval outstanding."
+  },
+  "m7": {
+    "answer": "unknown",
+    "evidence": [
+      [
+        "j4",
+        "t5",
+        "a8"
+      ]
+    ],
+    "explanation": "Session history records delivery. The shift rule describes permission, and neither source logs actual confirmations."
+  }
+}

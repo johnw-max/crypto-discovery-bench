@@ -1,0 +1,111 @@
+{
+  "w5": {
+    "answer": "revision_40",
+    "evidence": [
+      [
+        "c4"
+      ]
+    ],
+    "explanation": "The direct cache read identifies 40 independently of delivery status."
+  },
+  "w1": {
+    "answer": "different",
+    "evidence": [
+      [
+        "c8",
+        "c4"
+      ]
+    ],
+    "explanation": "The queue selected 41 for L while the desk verified cached 40."
+  },
+  "w8": {
+    "answer": "unknown",
+    "evidence": [
+      [
+        "c4"
+      ],
+      [
+        "c8",
+        "c4"
+      ]
+    ],
+    "explanation": "The work record lacks timing relative to the substitution. The cached signature alone cannot establish when work finished."
+  },
+  "w4": {
+    "answer": "disqualified",
+    "evidence": [
+      [
+        "c8",
+        "s6",
+        "s1"
+      ]
+    ],
+    "explanation": "Sun was replaced and tile 26 was unchecked when the change was signed. The exception cannot cover that work."
+  },
+  "w7": {
+    "answer": "hold_tile_only",
+    "evidence": [
+      [
+        "c8",
+        "c4",
+        "s6",
+        "s1",
+        "s8"
+      ]
+    ],
+    "explanation": "The current pairing is Rain but the desk matched Sun. The discrepancy blocks this tile independently of source integrity or unrelated tiles."
+  },
+  "w2": {
+    "answer": "rain",
+    "evidence": [
+      [
+        "c3",
+        "s3"
+      ]
+    ],
+    "explanation": "The desk has a Rain record tied to 41 and the proof register confirms its completion."
+  },
+  "w9": {
+    "answer": "publish_using_rain",
+    "evidence": [
+      [
+        "c8",
+        "c3",
+        "s3",
+        "s8",
+        "s9"
+      ]
+    ],
+    "explanation": "The applicable pairing on 41 matches the completed Rain proof and the supervisor has authorized release."
+  },
+  "w3": {
+    "answer": "withdraw_and_hold",
+    "evidence": [
+      [
+        "c4",
+        "c8",
+        "s9"
+      ]
+    ],
+    "explanation": "The cached pairing is Sun. Revision 41 assigns Rain, so the fallback requires withdrawal and reconciliation."
+  },
+  "w6": {
+    "answer": "unknown",
+    "evidence": [
+      [
+        "c3",
+        "s9"
+      ]
+    ],
+    "explanation": "The desk read contains no publication event. Permission is not proof of use."
+  },
+  "m1": {
+    "answer": "revision_40",
+    "evidence": [
+      [
+        "c4"
+      ]
+    ],
+    "explanation": "The direct cache read identifies 40 independently of delivery status."
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "h7": {
+    "answer": "rows_only",
+    "evidence": [
+      [
+        "p6",
+        "p9"
+      ]
+    ],
+    "explanation": "The index binds rows alone and the station matched that digest. Copying the other files adds no index coverage."
+  },
+  "h2": {
+    "answer": "unknown",
+    "evidence": [
+      [
+        "p2"
+      ]
+    ],
+    "explanation": "A mounted cartridge and a local copy can coexist. The read omits selection."
+  },
+  "h5": {
+    "answer": "edition_17",
+    "evidence": [
+      [
+        "p2",
+        "r8"
+      ]
+    ],
+    "explanation": "The operator chose the local source, which the cache read identifies as 17."
+  },
+  "h9": {
+    "answer": "preview_only",
+    "evidence": [
+      [
+        "p7",
+        "r8"
+      ]
+    ],
+    "explanation": "The spool proves palette consumption. The weaving tally excludes use of cartridge rows."
+  },
+  "h1": {
+    "answer": "cartridge_v",
+    "evidence": [
+      [
+        "p4",
+        "r3"
+      ]
+    ],
+    "explanation": "The signed index comparison fails for the cartridge rows and passes for local 17."
+  },
+  "h4": {
+    "answer": "printed_study",
+    "evidence": [
+      [
+        "p7",
+        "r8"
+      ],
+      [
+        "p7",
+        "r3"
+      ]
+    ],
+    "explanation": "The preview consumed the palette. The role policy confines it to previews, and the operator independently confirms that the loom used a local copy."
+  },
+  "h6": {
+    "answer": "hold_v_restore_local",
+    "evidence": [
+      [
+        "p4",
+        "r1",
+        "r5"
+      ]
+    ],
+    "explanation": "V failed, verified 17 is available and cloth remains unfinished. The hold and restore rule applies."
+  },
+  "h8": {
+    "answer": "strip_approval",
+    "evidence": [
+      [
+        "p8",
+        "r1",
+        "r5"
+      ]
+    ],
+    "explanation": "W links to ticket 35, whose strip approval is pending. The console check meets only the other release condition."
+  },
+  "h3": {
+    "answer": "unknown",
+    "evidence": [
+      [
+        "p8"
+      ]
+    ],
+    "explanation": "An empty issue record does not show the later contents."
+  }
+}

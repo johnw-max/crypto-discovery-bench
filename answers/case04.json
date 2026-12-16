@@ -1,0 +1,91 @@
+{
+  "j2": {
+    "answer": "directly_from_store",
+    "evidence": [
+      [
+        "d3"
+      ]
+    ],
+    "explanation": "The job register describes an independent tile feed."
+  },
+  "v7": {
+    "answer": "sand",
+    "evidence": [
+      [
+        "h6",
+        "s8"
+      ]
+    ],
+    "explanation": "Only sand uses the format with location digests."
+  },
+  "p3": {
+    "answer": "unknown",
+    "evidence": [
+      [
+        "k4",
+        "f5"
+      ]
+    ],
+    "explanation": "The check identifies sand. The selector determining public use was never captured."
+  },
+  "c5": {
+    "answer": "no",
+    "evidence": [
+      [
+        "k4",
+        "u9"
+      ]
+    ],
+    "explanation": "Sand was restricted to staff comparisons while moss served the public."
+  },
+  "g4": {
+    "answer": "location_mismatch_images_equal",
+    "evidence": [
+      [
+        "s8",
+        "k4",
+        "e4"
+      ]
+    ],
+    "explanation": "The candidate has a differing location digest for frame 12. Equal image digests satisfy a separate check."
+  },
+  "t8": {
+    "answer": "check_images_on_rebuilt_generation",
+    "evidence": [
+      [
+        "w2",
+        "q7"
+      ]
+    ],
+    "explanation": "The rebuild passed location checks but its own image check is absent."
+  },
+  "x6": {
+    "answer": "moss_from_history",
+    "evidence": [
+      [
+        "f5",
+        "q7"
+      ]
+    ],
+    "explanation": "The order specifies the last public generation, moss, which remains readable."
+  },
+  "r9": {
+    "answer": "unknown",
+    "evidence": [
+      [
+        "k4",
+        "a3"
+      ]
+    ],
+    "explanation": "The location check concerns batch 57. The visitor note gives no batch number or equivalent identifier."
+  },
+  "s5": {
+    "answer": "directly_from_store",
+    "evidence": [
+      [
+        "d3"
+      ]
+    ],
+    "explanation": "The job register describes an independent tile feed."
+  }
+}

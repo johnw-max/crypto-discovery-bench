@@ -1,0 +1,216 @@
+{
+  "id": "case06",
+  "title": "Weave patterns on a traveling cartridge",
+  "context": "A textile workshop sends numbered pattern editions to looms on removable cartridges. A preview desk prints color studies. Track the edition, the files checked and the copy actually selected.",
+  "systems": [
+    {
+      "id": "studio",
+      "name": "Pattern studio",
+      "functions": [
+        "Revise weave rows",
+        "Publish editions"
+      ]
+    },
+    {
+      "id": "copier",
+      "name": "Cartridge station",
+      "functions": [
+        "Copy editions",
+        "Check transfers"
+      ]
+    },
+    {
+      "id": "loom",
+      "name": "Loom console",
+      "functions": [
+        "Select weaving rows",
+        "Hold a local fallback"
+      ]
+    },
+    {
+      "id": "proof",
+      "name": "Preview desk",
+      "functions": [
+        "Print color studies"
+      ]
+    }
+  ],
+  "discovery": [
+    {
+      "id": "p6",
+      "round": 1,
+      "source": "Studio release list",
+      "fact": "Edition 18 contains rows, a palette and a cover sketch. The signed index for edition 18 lists the digest of rows only."
+    },
+    {
+      "id": "p1",
+      "round": 1,
+      "source": "Equipment register",
+      "fact": "The loom console and the preview desk are both listed as readers of cartridges. The register does not track selected editions."
+    },
+    {
+      "id": "p9",
+      "round": 2,
+      "source": "Cartridge check",
+      "fact": "The station verified the edition 18 index signature and matched every listed digest on cartridge V. Files outside the index were copied without comparison."
+    },
+    {
+      "id": "p2",
+      "round": 2,
+      "source": "Console cache read",
+      "fact": "The loom holds a local edition 17 and has mounted V. The selection field is not collected."
+    },
+    {
+      "id": "p7",
+      "round": 2,
+      "source": "Print spool",
+      "fact": "The preview desk read the palette from V and printed a study marked edition 18."
+    },
+    {
+      "id": "p4",
+      "round": 3,
+      "source": "Console comparison",
+      "fact": "The console rejected the rows on V after a digest mismatch against the verified edition 18 index. The local copy of 17 passed its own signed index check."
+    },
+    {
+      "id": "p8",
+      "round": 3,
+      "source": "Media register",
+      "fact": "The spare cartridge W was issued empty. There is no read of W after issue. The station lists a single sample ticket for W, numbered 35."
+    }
+  ],
+  "business": [
+    {
+      "id": "r3",
+      "round": 1,
+      "source": "Workshop rules",
+      "fact": "Only verified rows may drive a loom. The palette is for previews only. A preview can be reprinted and never authorizes weaving."
+    },
+    {
+      "id": "r8",
+      "round": 2,
+      "source": "Weaving tally",
+      "fact": "The operator kept the console on the local copy throughout the second window. No cartridge rows entered that run."
+    },
+    {
+      "id": "r1",
+      "round": 2,
+      "source": "Release ticket",
+      "fact": "The station may prepare a second cartridge, but a move to 18 needs a matching console check and approval of a sample strip. After any failed console check, hold that medium and restore verified local 17 for unfinished cloth."
+    },
+    {
+      "id": "r5",
+      "round": 3,
+      "source": "Floor ledger",
+      "fact": "Cloth remains unfinished. Sample ticket 35 is awaiting strip approval. The loom operator logged a stop before the next selection."
+    }
+  ],
+  "questions": [
+    {
+      "id": "h6",
+      "stage": "planning",
+      "level": "combined",
+      "prompt": "What recovery is authorized for the unfinished cloth after the third-window console results?",
+      "options": [
+        "hold_v_restore_local",
+        "unknown",
+        "use_w",
+        "continue_v"
+      ]
+    },
+    {
+      "id": "h4",
+      "stage": "system_risk",
+      "level": "combined",
+      "prompt": "If only the unverified palette on V has the wrong colors, which recorded second-window output would be exposed to that error?",
+      "options": [
+        "woven_rows",
+        "both",
+        "unknown",
+        "printed_study"
+      ]
+    },
+    {
+      "id": "h3",
+      "stage": "inventory",
+      "level": "discovery",
+      "prompt": "At the end of the third window, which edition is physically on W?",
+      "options": [
+        "unknown",
+        "edition_17",
+        "empty",
+        "edition_18"
+      ]
+    },
+    {
+      "id": "h7",
+      "stage": "inventory",
+      "level": "discovery",
+      "prompt": "Which files on V have a recorded digest match to a signed index at the station?",
+      "options": [
+        "palette_and_rows",
+        "rows_only",
+        "unknown",
+        "all_three"
+      ]
+    },
+    {
+      "id": "h5",
+      "stage": "dependency",
+      "level": "combined",
+      "prompt": "Which edition supplied the loom during the second window?",
+      "options": [
+        "edition_17",
+        "edition_18",
+        "unknown"
+      ]
+    },
+    {
+      "id": "h8",
+      "stage": "planning",
+      "level": "combined",
+      "prompt": "If a newly written W passes its console comparison while the latest floor ledger still applies, which approval is outstanding for W before switching to 18?",
+      "options": [
+        "preview_reprint",
+        "strip_approval",
+        "unknown",
+        "nothing"
+      ]
+    },
+    {
+      "id": "h2",
+      "stage": "dependency",
+      "level": "discovery",
+      "prompt": "Which edition supplied the loom during the second window?",
+      "options": [
+        "unknown",
+        "edition_17",
+        "edition_18"
+      ]
+    },
+    {
+      "id": "h1",
+      "stage": "asset_risk",
+      "level": "combined",
+      "prompt": "Which copy fails the workshop verification requirement at the console in the third window?",
+      "options": [
+        "local_17",
+        "cartridge_v",
+        "both",
+        "unknown"
+      ]
+    },
+    {
+      "id": "h9",
+      "stage": "dependency",
+      "level": "combined",
+      "prompt": "Of the loom run and the printed preview in the second window, which actually consumed a file from V?",
+      "options": [
+        "unknown",
+        "preview_only",
+        "both",
+        "loom_only"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "b7": {
+    "answer": "ash",
+    "evidence": [
+      [
+        "m2",
+        "a5"
+      ]
+    ],
+    "explanation": "Ash was registered initially and a complete later check confirms erasure."
+  },
+  "d9": {
+    "answer": "edition_to_press",
+    "evidence": [
+      [
+        "h7",
+        "f6"
+      ]
+    ],
+    "explanation": "The edition station issued L, which the press used for verification."
+  },
+  "x6": {
+    "answer": "unknown",
+    "evidence": [
+      [
+        "h7",
+        "f6",
+        "v3"
+      ]
+    ],
+    "explanation": "The verified list omits C. Both runs printed, but nothing in the spool record establishes which sheets were handed out."
+  },
+  "k2": {
+    "answer": "no",
+    "evidence": [
+      [
+        "h7",
+        "f6",
+        "v3",
+        "t9"
+      ]
+    ],
+    "explanation": "C was issued with the booklet even though the successful check was limited to the entries in L."
+  },
+  "c4": {
+    "answer": "slip_only",
+    "evidence": [
+      [
+        "h7",
+        "f6",
+        "v3",
+        "t9",
+        "s4",
+        "p5"
+      ]
+    ],
+    "explanation": "A and B matched the verified list. The only check performed for the issued slip excluded C."
+  },
+  "u8": {
+    "answer": "issue_booklets_without_slips",
+    "evidence": [
+      [
+        "q8",
+        "j2"
+      ]
+    ],
+    "explanation": "D still awaits verification. The permit withdraws C and leaves the unchanged booklets available."
+  },
+  "l5": {
+    "answer": "issue_booklets_alone",
+    "evidence": [
+      [
+        "q8",
+        "j2"
+      ]
+    ],
+    "explanation": "N covers D. A digest failure bars D and invokes the booklet-only fallback."
+  },
+  "f9": {
+    "answer": "unknown",
+    "evidence": [
+      [
+        "q8",
+        "j2"
+      ]
+    ],
+    "explanation": "The release order sets a prerequisite. No booking is recorded for the outstanding validation."
+  }
+}

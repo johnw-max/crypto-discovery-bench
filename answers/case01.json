@@ -1,0 +1,95 @@
+{
+  "v8": {
+    "answer": "cue_list_only",
+    "evidence": [
+      [
+        "k3"
+      ]
+    ],
+    "explanation": "The manifest separates the colour sheet from the covered cue list."
+  },
+  "h2": {
+    "answer": "hall_consumes_desk",
+    "evidence": [
+      [
+        "k3",
+        "a6"
+      ]
+    ],
+    "explanation": "The desk signed 41 and the hall verified that bundle on receipt."
+  },
+  "p6": {
+    "answer": "unknown",
+    "evidence": [
+      [
+        "g8"
+      ]
+    ],
+    "explanation": "A rejected transfer leaves 41 available. The due sequence and opening time are missing from the trace."
+  },
+  "x3": {
+    "answer": "unknown",
+    "evidence": [
+      [
+        "u7",
+        "s2"
+      ]
+    ],
+    "explanation": "The prior listing establishes a baseline. No current list could be read."
+  },
+  "n7": {
+    "answer": "yes",
+    "evidence": [
+      [
+        "g8",
+        "j9"
+      ],
+      [
+        "g8",
+        "m4",
+        "j9"
+      ]
+    ],
+    "explanation": "The opening required 42 while the hall still held 41."
+  },
+  "e5": {
+    "answer": "acceptance_only",
+    "evidence": [
+      [
+        "g8",
+        "c5",
+        "b3"
+      ]
+    ],
+    "explanation": "Acceptance resumed after rejection. The permit separately requires a complete witnessed sequence."
+  },
+  "r9": {
+    "answer": "keep_closed_pending_full_rehearsal",
+    "evidence": [
+      [
+        "c5",
+        "b3"
+      ]
+    ],
+    "explanation": "The first cue falls short of the full rehearsal required for admission."
+  },
+  "d4": {
+    "answer": "sequence_41_for_staff",
+    "evidence": [
+      [
+        "a6",
+        "t6"
+      ]
+    ],
+    "explanation": "The hall verified 41, and the fallback order restricts it to setup with the tour closed."
+  },
+  "q4": {
+    "answer": "unknown",
+    "evidence": [
+      [
+        "b3"
+      ]
+    ],
+    "explanation": "The permit specifies a rehearsal condition but assigns no time slot."
+  }
+}

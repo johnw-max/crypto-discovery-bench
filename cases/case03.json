@@ -1,0 +1,186 @@
+{
+  "id": "case03",
+  "title": "Chamber rehearsal room swaps",
+  "context": "A chamber music centre fills gaps between rehearsals with room swaps. A foyer display and a steward terminal both show times from the booking calendar.",
+  "systems": [
+    {
+      "id": "calendar",
+      "name": "Booking calendar",
+      "functions": [
+        "Reserve rooms",
+        "Publish room changes"
+      ]
+    },
+    {
+      "id": "foyer",
+      "name": "Foyer display",
+      "functions": [
+        "Show room times"
+      ]
+    },
+    {
+      "id": "stand",
+      "name": "Steward terminal",
+      "functions": [
+        "Read changes",
+        "Confirm swaps"
+      ]
+    },
+    {
+      "id": "relay",
+      "name": "Bulletin relay",
+      "functions": [
+        "Forward calendar notices"
+      ]
+    }
+  ],
+  "discovery": [
+    {
+      "id": "y3",
+      "round": 1,
+      "source": "Connection register",
+      "fact": "The foyer and stand share a cabinet. The register assigns encrypted channel brook to the foyer. Channel names are unique, but endpoint labels were copied from a seating plan."
+    },
+    {
+      "id": "p8",
+      "round": 1,
+      "source": "Route manifest",
+      "fact": "The relay forwards calendar bulletins without editing them. Channel brook carries these bulletins from the relay to receiver slot 6."
+    },
+    {
+      "id": "r6",
+      "round": 2,
+      "source": "Receiver inventory",
+      "fact": "Slot 6 carries equipment tag viola. Its equipment record has no room or operator. The other slot uses tag cello."
+    },
+    {
+      "id": "j4",
+      "round": 2,
+      "source": "Session journal",
+      "fact": "At 13.00 the encrypted session on brook failed renewal. Slot 6 retained bulletin 18 until 13.12. The other slot received bulletin 19 at 13.01."
+    },
+    {
+      "id": "c7",
+      "round": 2,
+      "source": "Calendar history",
+      "fact": "Bulletin 19, valid from 13.02, moves the quartet from room blue to room green. Bulletin 18 lists the quartet in blue."
+    },
+    {
+      "id": "t5",
+      "round": 3,
+      "source": "Session journal",
+      "fact": "Brook renewed at 13.12. Slot 6 then received bulletin 19, still the latest edition. No confirmation transactions appear in this journal."
+    }
+  ],
+  "business": [
+    {
+      "id": "n2",
+      "round": 2,
+      "source": "Cabinet inspection",
+      "fact": "The steward read tag viola directly on the stand and cello on the foyer display. For this shift the physical tag reading supersedes the seating plan."
+    },
+    {
+      "id": "a8",
+      "round": 2,
+      "source": "Shift instructions",
+      "fact": "At 13.05 only the stand can confirm a room swap. The stand must show the current bulletin. Foyer times are advisory and a steward cannot override stale data."
+    },
+    {
+      "id": "h9",
+      "round": 3,
+      "source": "Restart permit",
+      "fact": "After the stand catches up, compare its room with the calendar and record a second steward’s approval before confirming swaps. If they disagree, suspend swaps and leave existing bookings intact."
+    },
+    {
+      "id": "w3",
+      "round": 3,
+      "source": "Shift handover",
+      "fact": "The stand and calendar both show green in the required room comparison. The approval box is blank and no substitute approval is permitted."
+    }
+  ],
+  "questions": [
+    {
+      "id": "z6",
+      "stage": "planning",
+      "level": "combined",
+      "prompt": "Given the session history and handover, which single step would complete the restart conditions for the stand?",
+      "options": [
+        "resume_immediately",
+        "unknown",
+        "obtain_second_approval",
+        "cancel_existing_bookings"
+      ]
+    },
+    {
+      "id": "s4",
+      "stage": "system_risk",
+      "level": "combined",
+      "prompt": "At 13.05, could a quartet swap be confirmed under the shift instructions?",
+      "options": [
+        "unknown",
+        "yes_at_stand",
+        "neither",
+        "yes_at_foyer"
+      ]
+    },
+    {
+      "id": "f9",
+      "stage": "dependency",
+      "level": "discovery",
+      "prompt": "What is the order of the data path from the publisher to slot 6?",
+      "options": [
+        "relay_calendar_slot",
+        "calendar_slot_relay",
+        "calendar_relay_slot",
+        "unknown"
+      ]
+    },
+    {
+      "id": "b5",
+      "stage": "inventory",
+      "level": "combined",
+      "prompt": "Which system should be recorded for brook this shift, using the register unless a later physical reading overrides it?",
+      "options": [
+        "unknown",
+        "stand",
+        "foyer",
+        "calendar"
+      ]
+    },
+    {
+      "id": "m7",
+      "stage": "system_risk",
+      "level": "combined",
+      "prompt": "Did a steward actually confirm a room swap during the interruption?",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ]
+    },
+    {
+      "id": "e2",
+      "stage": "inventory",
+      "level": "discovery",
+      "prompt": "Which system should be recorded for brook this shift, using the register unless a later physical reading overrides it?",
+      "options": [
+        "calendar",
+        "unknown",
+        "stand",
+        "foyer"
+      ]
+    },
+    {
+      "id": "g8",
+      "stage": "asset_risk",
+      "level": "combined",
+      "prompt": "At 13.05, what effect did the renewal failure have on the room shown by the steward terminal?",
+      "options": [
+        "no_bulletin",
+        "older_but_same_room",
+        "unknown",
+        "wrong_room"
+      ]
+    }
+  ]
+}

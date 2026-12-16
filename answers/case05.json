@@ -1,0 +1,100 @@
+{
+  "v3": {
+    "answer": "unknown",
+    "evidence": [
+      [
+        "k5"
+      ]
+    ],
+    "explanation": "No mixer read succeeded in that window. Presence after reconnect would not exclude a temporary removal."
+  },
+  "v8": {
+    "answer": "both",
+    "evidence": [
+      [
+        "k7"
+      ]
+    ],
+    "explanation": "The complete read includes both selectors."
+  },
+  "v1": {
+    "answer": "unknown",
+    "evidence": [
+      [
+        "k1"
+      ]
+    ],
+    "explanation": "The trace distinguishes inputs and senders but does not identify the public output."
+  },
+  "v7": {
+    "answer": "elm",
+    "evidence": [
+      [
+        "k1",
+        "m9"
+      ]
+    ],
+    "explanation": "C carries Elm and is the sole public input. The booth clip terminates elsewhere."
+  },
+  "v2": {
+    "answer": "elm",
+    "evidence": [
+      [
+        "k1",
+        "m9",
+        "m4"
+      ]
+    ],
+    "explanation": "Only the Elm path supplies required public event text. The separate rehearsal monitor cannot replace it."
+  },
+  "v5": {
+    "answer": "captions_only",
+    "evidence": [
+      [
+        "k9",
+        "m9",
+        "m4"
+      ]
+    ],
+    "explanation": "The numeric counter works without the mixer. Public text has no other route."
+  },
+  "v9": {
+    "answer": "unknown",
+    "evidence": [
+      [
+        "m6",
+        "k1"
+      ]
+    ],
+    "explanation": "The cue was accepted, but neither the score log nor the input event times its appearance on the ribbon."
+  },
+  "v4": {
+    "answer": "keep_selector_seek_new_window",
+    "evidence": [
+      [
+        "m7",
+        "m2"
+      ]
+    ],
+    "explanation": "Three beats exceed the shadow limit. The permit expires at restart, so a later switch needs another window."
+  },
+  "v6": {
+    "answer": "restore_elm",
+    "evidence": [
+      [
+        "k7",
+        "m7"
+      ]
+    ],
+    "explanation": "A single over-limit cue triggers restoration. The saved selector for C is Elm."
+  },
+  "k6": {
+    "answer": "unknown",
+    "evidence": [
+      [
+        "k5"
+      ]
+    ],
+    "explanation": "No mixer read succeeded in that window. Presence after reconnect would not exclude a temporary removal."
+  }
+}

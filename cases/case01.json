@@ -1,0 +1,206 @@
+{
+  "id": "case01",
+  "title": "After-dark exhibition cues",
+  "context": "A public exhibition changes its lighting sequence for evening tours. The venue keeps a preview bay alongside the gallery and records three rounds around a programme change.",
+  "systems": [
+    {
+      "id": "desk",
+      "name": "Cue desk",
+      "functions": [
+        "Compose shows",
+        "Sign cue bundles"
+      ]
+    },
+    {
+      "id": "bay",
+      "name": "Preview bay",
+      "functions": [
+        "Rehearse transitions"
+      ]
+    },
+    {
+      "id": "hall",
+      "name": "Gallery controller",
+      "functions": [
+        "Verify incoming bundles",
+        "Play a local sequence"
+      ]
+    }
+  ],
+  "discovery": [
+    {
+      "id": "u7",
+      "round": 1,
+      "source": "Asset register",
+      "fact": "The desk lists signature profiles slate and reed. The bay and hall are registered separately, both under the venue lighting team."
+    },
+    {
+      "id": "k3",
+      "round": 1,
+      "source": "Bundle manifest",
+      "fact": "The desk signed sequence 41 with slate. The signature covers the cue list only. The accompanying colour reference sheet sits outside the signed region."
+    },
+    {
+      "id": "a6",
+      "round": 1,
+      "source": "Controller trace",
+      "fact": "The hall verified 41 with slate and copied the sequence into its local playback slot."
+    },
+    {
+      "id": "g8",
+      "round": 2,
+      "source": "Receiver journal",
+      "fact": "The hall rejected sequence 42 from the desk at the signature check. Its active slot stayed at 41. The journal does not record audience hours or the programme due."
+    },
+    {
+      "id": "z4",
+      "round": 2,
+      "source": "Preview trace",
+      "fact": "The bay accepted 42 under reed and played the opening transition."
+    },
+    {
+      "id": "c5",
+      "round": 3,
+      "source": "Controller trace",
+      "fact": "The hall accepted a new transfer of 42 under reed and played the first cue in a closed test. There is no entry for the remaining cues."
+    },
+    {
+      "id": "s2",
+      "round": 3,
+      "source": "Inventory receipt",
+      "fact": "The desk profile list returned no rows. The collector could not open the profile store this round."
+    }
+  ],
+  "business": [
+    {
+      "id": "m4",
+      "round": 1,
+      "source": "Production brief",
+      "fact": "The tour uses the hall alone. Operators may use the previous sequence for setup, but the audience route changes at the opening bell and requires the sequence scheduled for that tour."
+    },
+    {
+      "id": "j9",
+      "round": 2,
+      "source": "Tour sheet",
+      "fact": "The opening bell rang in round 2 with 42 due. The hall was the designated audience controller for this opening."
+    },
+    {
+      "id": "b3",
+      "round": 3,
+      "source": "Release permit",
+      "fact": "Admission may resume only after the hall accepts 42 and completes every transition in a witnessed rehearsal. The closed test is the only rehearsal recorded so far."
+    },
+    {
+      "id": "t6",
+      "round": 3,
+      "source": "Fallback order",
+      "fact": "If the rehearsal stalls, restore 41 for staff setup and keep the tour closed. The bay cannot serve the audience route."
+    }
+  ],
+  "questions": [
+    {
+      "id": "r9",
+      "stage": "planning",
+      "level": "combined",
+      "prompt": "Which admission decision is authorised on the round 3 test record?",
+      "options": [
+        "keep_closed_pending_full_rehearsal",
+        "admit_using_preview",
+        "unknown",
+        "admit_on_first_cue"
+      ]
+    },
+    {
+      "id": "h2",
+      "stage": "dependency",
+      "level": "discovery",
+      "prompt": "For loading 41, which party consumed the signed output and which produced it?",
+      "options": [
+        "hall_consumes_desk",
+        "desk_consumes_hall",
+        "unknown",
+        "bay_consumes_hall"
+      ]
+    },
+    {
+      "id": "n7",
+      "stage": "system_risk",
+      "level": "combined",
+      "prompt": "At the end of round 2, did the failed hall update leave the opening tour without its required programme?",
+      "options": [
+        "no",
+        "yes",
+        "unknown"
+      ]
+    },
+    {
+      "id": "v8",
+      "stage": "inventory",
+      "level": "discovery",
+      "prompt": "What did the signature on sequence 41 cover?",
+      "options": [
+        "unknown",
+        "whole_delivery",
+        "colour_sheet_only",
+        "cue_list_only"
+      ]
+    },
+    {
+      "id": "q4",
+      "stage": "planning",
+      "level": "combined",
+      "prompt": "Which exact interval has the venue reserved for its next witnessed rehearsal?",
+      "options": [
+        "before_opening",
+        "unknown",
+        "after_closing"
+      ]
+    },
+    {
+      "id": "p6",
+      "stage": "system_risk",
+      "level": "discovery",
+      "prompt": "At the end of round 2, did the failed hall update leave the opening tour without its required programme?",
+      "options": [
+        "unknown",
+        "yes",
+        "no"
+      ]
+    },
+    {
+      "id": "d4",
+      "stage": "planning",
+      "level": "combined",
+      "prompt": "If the rehearsal stalls, which previously verified sequence and use match the fallback order?",
+      "options": [
+        "sequence_41_for_tours",
+        "unknown",
+        "sequence_42_for_tours",
+        "sequence_41_for_staff"
+      ]
+    },
+    {
+      "id": "e5",
+      "stage": "asset_risk",
+      "level": "combined",
+      "prompt": "Which release checks are documented for the hall by round 3 after the failed update?",
+      "options": [
+        "still_rejecting",
+        "unknown",
+        "acceptance_and_rehearsal_complete",
+        "acceptance_only"
+      ]
+    },
+    {
+      "id": "x3",
+      "stage": "inventory",
+      "level": "discovery",
+      "prompt": "Comparing the initial listing with the round 3 profile read, what can be concluded about removal of slate from the desk?",
+      "options": [
+        "retained",
+        "unknown",
+        "removed"
+      ]
+    }
+  ]
+}

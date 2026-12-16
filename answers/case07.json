@@ -1,0 +1,101 @@
+{
+  "j4": {
+    "answer": "reed_removed",
+    "evidence": [
+      [
+        "n7"
+      ]
+    ],
+    "explanation": "A complete read and the change record support removal, unlike an unreachable reader."
+  },
+  "j8": {
+    "answer": "unknown",
+    "evidence": [
+      [
+        "n8"
+      ]
+    ],
+    "explanation": "The trace identifies a slip type and a reader, not which device issued it."
+  },
+  "j1": {
+    "answer": "counter",
+    "evidence": [
+      [
+        "n8",
+        "t9"
+      ]
+    ],
+    "explanation": "The journal labels it an issue. Only the counter may originate that type."
+  },
+  "j6": {
+    "answer": "reed",
+    "evidence": [
+      [
+        "n4",
+        "n7",
+        "t3"
+      ]
+    ],
+    "explanation": "The queued item is a slot return. Its required reader is absent even though Amber remains installed."
+  },
+  "j3": {
+    "answer": "loan_open_other_issues_allowed",
+    "evidence": [
+      [
+        "n4",
+        "t1"
+      ]
+    ],
+    "explanation": "The only recorded return is still local. The drop slip has no closing effect and unrelated ready tools may still be issued."
+  },
+  "j9": {
+    "answer": "closed_awaiting_inspection",
+    "evidence": [
+      [
+        "n1",
+        "t3",
+        "t5"
+      ]
+    ],
+    "explanation": "Reconciliation posted closure. The independent inspection remains open, preventing release."
+  },
+  "j2": {
+    "answer": "unknown",
+    "evidence": [
+      [
+        "n6"
+      ]
+    ],
+    "explanation": "The board was unreachable. A posting at the journal is not a board read."
+  },
+  "j5": {
+    "answer": "restore_reed",
+    "evidence": [
+      [
+        "n7",
+        "t8"
+      ]
+    ],
+    "explanation": "The change record identifies the removed reader as Reed. Its restoration is the release condition."
+  },
+  "j7": {
+    "answer": "no_trigger",
+    "evidence": [
+      [
+        "n1",
+        "t9",
+        "t8"
+      ]
+    ],
+    "explanation": "Reprinting keeps the original loan. The permit requires duplicate closures, not duplicate pieces of paper."
+  },
+  "b8": {
+    "answer": "unknown",
+    "evidence": [
+      [
+        "n6"
+      ]
+    ],
+    "explanation": "The board was unreachable. A posting at the journal is not a board read."
+  }
+}

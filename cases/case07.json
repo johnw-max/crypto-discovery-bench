@@ -1,0 +1,225 @@
+{
+  "id": "case07",
+  "title": "Receipts at a community tool library",
+  "context": "Tool loans can be issued at a counter and returned through a drop slot. A reconciliation service processes numbered slips before the availability board changes. Listed functions are examples. Only a separate role record can establish exclusive authority.",
+  "systems": [
+    {
+      "id": "counter",
+      "name": "Loan counter",
+      "functions": [
+        "Issue loan slips",
+        "Print duplicate receipts"
+      ]
+    },
+    {
+      "id": "slot",
+      "name": "Return slot",
+      "functions": [
+        "Stamp drop slips",
+        "Queue slips during closure"
+      ]
+    },
+    {
+      "id": "journal",
+      "name": "Reconciliation journal",
+      "functions": [
+        "Check slip seals",
+        "Close loans"
+      ]
+    },
+    {
+      "id": "shelf",
+      "name": "Availability board",
+      "functions": [
+        "Display tools ready for loan"
+      ]
+    }
+  ],
+  "discovery": [
+    {
+      "id": "n2",
+      "round": 1,
+      "source": "Counter register",
+      "fact": "Both intake devices are listed under the same cabinet. The seal readers Amber and Reed are installed in the journal."
+    },
+    {
+      "id": "n8",
+      "round": 1,
+      "source": "Journal trace",
+      "fact": "The journal accepted an issue slip for loan 61 with Amber. Its export gives slip type and reader but no issuing device."
+    },
+    {
+      "id": "n4",
+      "round": 2,
+      "source": "Queue counter",
+      "fact": "The slot stored return slip 84 for loan 61 locally. Its delivery counter stayed at zero through the second window. This was the only return path for that loan through the end of the second window."
+    },
+    {
+      "id": "n7",
+      "round": 2,
+      "source": "Journal inventory",
+      "fact": "A complete journal read lists Amber alone. A change record confirms removal of Reed from the active set before the queue closed."
+    },
+    {
+      "id": "n1",
+      "round": 3,
+      "source": "Journal trace",
+      "fact": "After Reed was restored, the journal accepted return slip 84 with Reed and posted a single closure of loan 61. Amber accepted an unrelated issue at the same time."
+    },
+    {
+      "id": "n6",
+      "round": 3,
+      "source": "Board collection",
+      "fact": "The availability board did not respond. No board rows were collected after closure."
+    }
+  ],
+  "business": [
+    {
+      "id": "t9",
+      "round": 1,
+      "source": "Desk assignment",
+      "fact": "Only the loan counter originates issue slips. The slot can originate return slips only. Duplicate receipts replay the original number without creating a new loan."
+    },
+    {
+      "id": "t3",
+      "round": 1,
+      "source": "Register procedure",
+      "fact": "All slot returns require Reed at the journal. Closing the loan there is necessary for availability, but a separate shelf inspection must also pass before display."
+    },
+    {
+      "id": "t1",
+      "round": 2,
+      "source": "Closure instructions",
+      "fact": "During a backlog the counter may continue to issue other ready tools. A printed drop slip is proof of custody only. It does not close a loan."
+    },
+    {
+      "id": "t8",
+      "round": 2,
+      "source": "Service permit",
+      "fact": "Restore the removed reader before releasing the queue. If a replay posts two closures for one loan, pause the queue and return the journal to the saved pre-release state."
+    },
+    {
+      "id": "t5",
+      "round": 3,
+      "source": "Shelf checklist",
+      "fact": "The inspection for loan 61 is still open. The desk has not received the next shelf report."
+    }
+  ],
+  "questions": [
+    {
+      "id": "b8",
+      "stage": "inventory",
+      "level": "combined",
+      "prompt": "What did the availability board actually display for loan 61 after posting?",
+      "options": [
+        "unavailable",
+        "unknown",
+        "ready"
+      ]
+    },
+    {
+      "id": "j1",
+      "stage": "dependency",
+      "level": "combined",
+      "prompt": "Which device originated the issue processed with Amber for loan 61?",
+      "options": [
+        "unknown",
+        "counter",
+        "slot"
+      ]
+    },
+    {
+      "id": "j5",
+      "stage": "planning",
+      "level": "combined",
+      "prompt": "Before releasing the second-window queue under the service permit, what action is required?",
+      "options": [
+        "refresh_board",
+        "unknown",
+        "replace_amber",
+        "restore_reed"
+      ]
+    },
+    {
+      "id": "j3",
+      "stage": "system_risk",
+      "level": "combined",
+      "prompt": "What operational limitation follows at the end of the second window for loan 61 and other ready tools?",
+      "options": [
+        "unknown",
+        "loan_closed",
+        "loan_open_other_issues_allowed",
+        "all_issues_stop"
+      ]
+    },
+    {
+      "id": "j2",
+      "stage": "inventory",
+      "level": "discovery",
+      "prompt": "What did the availability board actually display for loan 61 after posting?",
+      "options": [
+        "ready",
+        "unavailable",
+        "unknown"
+      ]
+    },
+    {
+      "id": "j9",
+      "stage": "system_risk",
+      "level": "combined",
+      "prompt": "At the third checkpoint how far has loan 61 progressed under the availability rules?",
+      "options": [
+        "eligible_for_display",
+        "still_open",
+        "unknown",
+        "closed_awaiting_inspection"
+      ]
+    },
+    {
+      "id": "j7",
+      "stage": "planning",
+      "level": "combined",
+      "prompt": "If the desk also finds a duplicate printed receipt for loan 61, do that receipt and the observed third-window journal entries trigger the rollback clause?",
+      "options": [
+        "trigger",
+        "no_trigger",
+        "unknown"
+      ]
+    },
+    {
+      "id": "j4",
+      "stage": "inventory",
+      "level": "discovery",
+      "prompt": "What changed in the active journal reader set by the second read?",
+      "options": [
+        "no_change",
+        "unknown",
+        "amber_removed",
+        "reed_removed"
+      ]
+    },
+    {
+      "id": "j6",
+      "stage": "asset_risk",
+      "level": "combined",
+      "prompt": "If the second-window queue were delivered immediately to the observed journal, which missing reader would prevent verification of slip 84?",
+      "options": [
+        "unknown",
+        "neither",
+        "reed",
+        "amber"
+      ]
+    },
+    {
+      "id": "j8",
+      "stage": "dependency",
+      "level": "discovery",
+      "prompt": "Which device originated the issue processed with Amber for loan 61?",
+      "options": [
+        "unknown",
+        "counter",
+        "slot"
+      ]
+    }
+  ]
+}
