@@ -56,7 +56,7 @@
     },
     {
       "path": "containers/README.md",
-      "sha256": "9f43c7de439e34df5a71037ab0e42f92ce64db65660cad5e416ad2e85ec7f4ac",
+      "sha256": "52f72ad9011e5e1d5e3c47e0f7572e2743451eaef4034675e756ef5cca12d94f",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -86,7 +86,7 @@
     },
     {
       "path": "DIRECTORY.md",
-      "sha256": "26e61099270a87ebbccba22ec65b862ceb5f99945804e9cd0cc4f17bc99c4eed",
+      "sha256": "1542cd457439d8edcff69a3f33dd776528fce172c7c3303065c54ebe0d1c499c",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -6632,7 +6632,7 @@
     },
     {
       "path": "environments/manifest.json",
-      "sha256": "1452fc8613fbd56b1cd7c85435a1de059005ec3912306410c9b0e285023dbdac",
+      "sha256": "d64944959819bc7921ab4eee0d7545a854749d34cf1804b6e85a0a8734c3212a",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -6644,7 +6644,7 @@
     },
     {
       "path": "environments/README.md",
-      "sha256": "780698e319d1ef790fa54fa10e2d0584b5b940b581dbe92e0722e25812ea2b74",
+      "sha256": "4af27c889252eeeeba2c3b7097d606fbdf2d35930507c6c8d737a2f610c3f897",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -7118,13 +7118,13 @@
     },
     {
       "path": "evaluation/FORMAT.md",
-      "sha256": "89deb6155f14f67f2c562b9a02798fb5a477dc7b0846e8b6acfa88a6b69a92b3",
+      "sha256": "353ba03d8d1bcf757bf1d0277c5f45542d19bf09c2a25db43ec8ace8d48e8593",
       "license": "CC-BY-4.0",
       "origin": "Original project documentation, licensing and index"
     },
     {
       "path": "evaluation/GUIDE.zh.md",
-      "sha256": "d1f7a9e77c7bdf936b174c205290024cfad3e2bfd10655f72a1819a68b57cdde",
+      "sha256": "2f4b8fd5025527e6d464dfd03f000bc4a8100808c209c0f1510d7e62beaa3afc",
       "license": "CC-BY-4.0",
       "origin": "Original project documentation, licensing and index"
     },
@@ -7142,7 +7142,7 @@
     },
     {
       "path": "evaluation/manifest.json",
-      "sha256": "ba33d830fa904e58979d6b093c350d2266dbde3f6b9bff387a4cf65dc342a39a",
+      "sha256": "d2a4641d3b060318a98ad9e7c92dd5a9efbf852b72d45980d210276065458fcf",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -7154,7 +7154,7 @@
     },
     {
       "path": "evaluation/README.md",
-      "sha256": "d0bff7f3800863932ff4b301c0f9d51d364d66bda7f1736594d841cc2933d586",
+      "sha256": "db80b017a10be95f6b2aa2daf78bfec14ebd57cb19e68b9755c5f60dd2961f60",
       "license": "CC-BY-4.0",
       "origin": "Original project documentation, licensing and index"
     },
@@ -7340,13 +7340,13 @@
     },
     {
       "path": "README.md",
-      "sha256": "2240c835d4775232f8907efe84a811d85b57cc4c77ae13635c004b0ee0d86707",
+      "sha256": "699b973e02a094479b53db62b1dd4b5c76d841f2f361349115dc50db6c80cac1",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "README.zh-CN.md",
-      "sha256": "55db2f79bd4704fa9ee095f348387a6d0797239163d05a24d32a90cdad6c92e2",
+      "sha256": "6d0586cda04b2875164748c0f30b5086f1054eafe479aa2f0a2182d9d08963bf",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -7358,7 +7358,7 @@
     },
     {
       "path": "review/README.md",
-      "sha256": "32abbabd712d03d0dc47e08e45ec39ec67d8be5f1b2192f0af6890dcb878d3f5",
+      "sha256": "41d94e1b241b4d90a5cda85a0691a07b7b7052cd346ee0787ae49636d9a19815",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -7382,7 +7382,7 @@
     },
     {
       "path": "variants/README.md",
-      "sha256": "8d29651599c901ac449537e4530581592921d9d859a2fa7da76f17a5bc0e5926",
+      "sha256": "61a79b7b0f336b134e717101041907a347538ca31296672f4e153adc05c8f337",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },

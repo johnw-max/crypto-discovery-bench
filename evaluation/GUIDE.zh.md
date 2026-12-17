@@ -1,10 +1,12 @@
-# 怎样用这套题评估一个工具
+# 离线评测
 
-主卷有八个行业，每行业四家模拟机构。每家六问，分别考察资产盘点与归属、依赖、资产风险、系统风险、工程建议和迁移计划。题面、证据和公开判读说明都用中文。
+[English](README.md) · [机构目录](../DIRECTORY.md) · [数据格式与评分规则](FORMAT.md)
+
+主卷含 8 个行业、32 家模拟机构、254 个系统。每家六问，分别考察资产盘点与归属、依赖、资产风险、系统风险、工程建议和迁移计划。题面、证据和公开判读说明都用中文。
 
 ## 从一份题开始
 
-在本目录使用 Python 3.10 或更高版本，无需安装第三方库。命令只读本地文件，输出到标准输出。不要把整份仓库交给答题端。
+以下命令在 `evaluation/` 目录运行，使用 Python 3.10 或更高版本，无需安装第三方库。评分示例选择与[样例表](examples/coding.csv)配套的 `finance01`。如要继续[首页](../README.zh-CN.md)的文档平台题，请用 `show software02` 查看题面，用 `template --case software02` 生成新表。只交付指定层级的材料，不要把整个仓库交给答题者。
 
 ```console
 python -B bench.py validate
@@ -14,9 +16,9 @@ python -B bench.py template --case finance01
 python -B bench.py score examples/coding.csv --case finance01
 ```
 
-先交第一份 JSON，记录原答，再交第二份。第一份只含登记、模拟发现和能据此作答的问题。第二份附业务证据，只问新增问题。两份合计六问。跨机构的相同代号没有关联。样例表演示六题中三题判断和证据都符合，一题判断错误，一题证据不符，一题缺答。
+先交付 `discovery` 输出的 JSON，记录原答，再交付 `combined` 输出的 JSON。第一份只含登记、模拟发现和能据此作答的问题。第二份附业务证据，只问新增问题。两份合计六问。全卷第一组 54 问、第二组 138 问，共 192 问。跨机构的相同代号没有关联。样例表演示六题中三题判断和证据都符合，一题判断错误，一题证据不符，一题缺答。
 
-需要一次取出全部题面时，用 `python -B bench.py packet --level discovery` 和 `python -B bench.py packet --level combined`。将标准输出保存在自己的工作区。命令行重定向会覆盖同名文件，建议每次用新目录。Windows 用户可参考[保存方法](FORMAT.md#saving-output)。
+需要一次取出全部题面时，用 `python -B bench.py packet --level discovery` 和 `python -B bench.py packet --level combined`。将标准输出保存在自己的工作区。命令行重定向会覆盖同名文件，建议每次用新目录。使用 Windows PowerShell 时，请回到仓库根目录，按 [UTF-8 保存示例](FORMAT.md#saving-output)执行。填完表后回到 `evaluation/`，执行 `python -B bench.py score ../../my-run/review.csv`。运行 `python -B -m unittest -v` 可核验离线工具。
 
 ## 投递和判读
 
@@ -26,4 +28,4 @@ python -B bench.py score examples/coding.csv --case finance01
 4. 证据列填写原答实际指向的材料编号，用空格分开。标准组只供核对，不得替答题者补证。不同但充分的证据组合交另一人复核，保留机器严格计数与复核记录。工具只核对人工编码和证据集合，不自动理解自然语言。
 5. 分母保留全部投递题。题面有误、工具不接、接收后丢失、证据不足和判断与事实冲突分别说明。原答、受理证据和评分留在使用者自己的目录，不随题库分享。
 
-本卷从合成发现结果开始，不测试扫描器或页面操作。工程建议与计划题检验判断及条件，不证明执行、采纳或上线。公开判读可以被提前阅读，正式盲评需另备隔离样本。入门练习单独计数。
+本卷从合成发现结果开始，不测试扫描器或页面操作。工程建议与计划题检验判断及条件，不证明执行、采纳或上线。公开判读可以被提前阅读，正式盲评需另备隔离样本。[8 份入门练习](starter/README.md)单独计数。材料的来源与适用范围见[数据说明](ORIGIN.md)。

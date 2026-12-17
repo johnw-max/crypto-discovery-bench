@@ -45,14 +45,14 @@ For a product comparison keep a separate intake record with fields for presented
 
 ## Saving output
 
-The tools only read local files and write to standard output. For older PowerShell versions that transcode redirection, use the following commands from the repository root with a new destination. The shell writes the files. Set a different destination if a file already exists.
+Run this block from the **repository root**, one level above `evaluation/`. Use a new destination outside the checkout. The commands write UTF-8 text through PowerShell. Stop if the destination already exists to avoid overwriting a previous review.
 
 ```powershell
 New-Item -ItemType Directory -Path ../my-run -ErrorAction Stop
 $OutputEncoding = [Console]::OutputEncoding = [System.Text.UTF8Encoding]::new($false)
-python -B bench.py packet --level discovery | Set-Content -Encoding utf8 -LiteralPath ../my-run/discovery.json
-python -B bench.py packet --level combined | Set-Content -Encoding utf8 -LiteralPath ../my-run/combined.json
-python -B bench.py template | Set-Content -Encoding utf8 -LiteralPath ../my-run/review.csv
+python -B -X utf8 evaluation/bench.py packet --level discovery | Set-Content -Encoding utf8 -LiteralPath ../my-run/discovery.json
+python -B -X utf8 evaluation/bench.py packet --level combined | Set-Content -Encoding utf8 -LiteralPath ../my-run/combined.json
+python -B -X utf8 evaluation/bench.py template | Set-Content -Encoding utf8 -LiteralPath ../my-run/review.csv
 ```
 
 Use a local working directory. The validation command checks the packaged file inventory and evidence references. The manifest covers files other than itself. Verify its digest against the release you intended to use before relying on it.
