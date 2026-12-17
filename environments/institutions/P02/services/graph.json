@@ -1,0 +1,91 @@
+{
+  "nodes": [
+    {
+      "id": "decisions",
+      "title": "开放审核原次记录",
+      "parents": [],
+      "mode": "tls",
+      "inputs": [
+        "document"
+      ]
+    },
+    {
+      "id": "registrations",
+      "title": "衍生件登记簿",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "certificate-rule",
+      "title": "复制证明和馆内阅读规则",
+      "parents": [],
+      "mode": "file",
+      "data": [
+        {
+          "minApprovers": 2,
+          "originalsRemainSealed": true
+        },
+        {
+          "minApprovers": 2,
+          "originalsRemainSealed": true
+        }
+      ],
+      "inputs": [
+        "local"
+      ]
+    },
+    {
+      "id": "parse-history",
+      "title": "开闭决定的重到折叠",
+      "parents": [
+        "decisions"
+      ],
+      "mode": "tls",
+      "inputs": [
+        "index"
+      ]
+    },
+    {
+      "id": "decision-scope",
+      "title": "时点内本版最高决定",
+      "parents": [
+        "parse-history",
+        "registrations"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "authorizers",
+      "title": "单双签和开放复制分账",
+      "parents": [
+        "decision-scope",
+        "certificate-rule"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "copy-registry",
+      "title": "本版副本登记匹配",
+      "parents": [
+        "registrations"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "copy-desk",
+      "title": "开放证明交班",
+      "parents": [
+        "authorizers",
+        "copy-registry"
+      ],
+      "mode": "tls",
+      "inputs": []
+    }
+  ]
+}

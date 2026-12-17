@@ -1,0 +1,81 @@
+{
+  "nodes": [
+    {
+      "id": "archive-intake",
+      "title": "旧版交付件接收",
+      "parents": [],
+      "mode": "tls",
+      "inputs": [
+        "document"
+      ]
+    },
+    {
+      "id": "restore-ticket",
+      "title": "乙站恢复清单",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "chain-register",
+      "title": "站内签发链台账",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "witness-store",
+      "title": "时间见证本地保管",
+      "parents": [],
+      "mode": "tls",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "copy-selector",
+      "title": "制品唯一交付归档",
+      "parents": [
+        "archive-intake",
+        "restore-ticket"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "chain-reconcile",
+      "title": "交付链与恢复信任勾对",
+      "parents": [
+        "copy-selector",
+        "chain-register"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "time-evidence",
+      "title": "制品与本地见证匹配",
+      "parents": [
+        "copy-selector",
+        "witness-store"
+      ],
+      "mode": "file",
+      "inputs": []
+    },
+    {
+      "id": "restore-review",
+      "title": "恢复前原件验核交接",
+      "parents": [
+        "copy-selector",
+        "chain-reconcile",
+        "time-evidence"
+      ],
+      "mode": "tls",
+      "inputs": []
+    }
+  ]
+}

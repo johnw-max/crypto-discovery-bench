@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 from pathlib import Path
 import subprocess
 import tempfile
@@ -12,6 +13,7 @@ import channels
 import estate
 import handoff
 import lab
+import services
 from lifecycle import FixedEngine, configure_images, remove_owned
 
 VALID = [f"{group}{slot:02d}" for group in "FCTMHPRL" for slot in range(1, 5)]
@@ -86,7 +88,8 @@ def prepare(args):
         plan, index, documents = lab.source_case(root, observed, tag)
         bind_business_leaves(plan, observed, tag)
         has_channels = f"institutions/{tag}/channels.json" in source_pins_map
-        inputs.append((tag, plan, index, documents, has_channels))
+        graph = services.graph_source(root, observed, tag, source_pins_map)
+        inputs.append((tag, plan, index, documents, has_channels, graph))
     output.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(prefix=".institutions-build-", dir=output.parent) as scratch:
         temp = Path(scratch)
@@ -96,18 +99,24 @@ def prepare(args):
         node = lab.build(go, lab.KIT / "estate.go", temp / "estate", args.arch, temp)
         shared = {"lab": role, "estate": node, "etc/passwd": b"fixture:x:65532:65532:Synthetic fixture:/work:/nonexistent\n",
                   "etc/group": b"fixture:x:65532:\n"}
-        if any(item[-1] for item in inputs):
+        if any(item[4] for item in inputs):
             shared["site"] = lab.build(go, lab.KIT / "site.go", temp / "site", args.arch, temp)
-        for tag, plan, index, documents, sites in inputs:
+        if any(item[5] is not None for item in inputs):
+            source = lab.KIT / "graph.go"
+            shared["graph"] = lab.build(go, source, temp / "graph", args.arch, temp)
+            graph_verifier = temp / ("graph-check.exe" if os.name == "nt" else "graph-check")
+            lab.go_build(go, source, graph_verifier, temp)
+        for tag, plan, index, documents, sites, graph in inputs:
             here = installed / tag if len(inputs) > 1 else installed
             here.mkdir(exist_ok=True)
             source = temp / "main.go"
             source.write_bytes(index)
             native = lab.build(go, source, temp / "index", args.arch, temp)
-            binaries = {key: value for key, value in shared.items() if key != "site" or sites}
+            binaries = {key: value for key, value in shared.items()
+                        if (key != "site" or sites) and (key != "graph" or graph is not None)}
             plan.update({
                 "arch": args.arch, "roleELFSHA256": lab.sha(role), "elfSHA256": lab.sha(native),
-                "runnerBins": {key: lab.sha(binaries[key]) for key in ("estate", "site") if key in binaries},
+                "runnerBins": {key: lab.sha(binaries[key]) for key in ("estate", "site", "graph") if key in binaries},
                 "runtimeTarSHA256": lab.tar(here / "role.tar", binaries),
                 "receiverTarSHA256": lab.tar(here / "receiver.tar", {**binaries, "index": native}),
             })
@@ -115,14 +124,19 @@ def prepare(args):
                 (here / f"round-{number}.json").write_bytes(document)
             lab.record(here / "plan.json", plan)
             archive_plan = channels.plan_source(root, observed, here) if sites else None
-            node_plan = estate.inputs(observed / tag, plan, set(source_pins_map.values()))
+            node_plan = estate.inputs(observed / tag, plan, set(source_pins_map.values()), graph)
             node_plan["nodes"] = align_nodes(node_plan, archive_plan)
+            services.bind_roles(graph, node_plan["nodes"])
+            if graph is not None:
+                graph["corePlanSHA256"] = lab.sha((here / "plan.json").read_bytes())
+                graph["offlineVerification"] = services.verify_preparation(graph_verifier, graph)
+                lab.record(here / "service-graph.json", graph)
             if archive_plan is not None:
                 lab.record(here / "channels.json", archive_plan)
             lab.record(here / "estate.json", node_plan)
             lab.record(here / "bindings.json", {
                 name: lab.sha((here / name).read_bytes())
-                for name in ("plan.json", "estate.json", "channels.json") if (here / name).is_file()
+                for name in ("plan.json", "estate.json", "channels.json", "service-graph.json") if (here / name).is_file()
             })
             check_here(here)
         installed.rename(output)
@@ -131,7 +145,8 @@ def prepare(args):
 
 def check_here(path):
     bindings = lab.read_json(path / "bindings.json")
-    lab.require(set(bindings) in ({"plan.json", "estate.json"}, {"plan.json", "estate.json", "channels.json"}),
+    lab.require({"plan.json", "estate.json"} <= set(bindings) <=
+                {"plan.json", "estate.json", "channels.json", "service-graph.json"},
                 "prepared case bindings incomplete")
     for name, digest in bindings.items():
         lab.require(lab.sha((path / name).read_bytes()) == digest, f"prepared metadata changed: {name}")
@@ -143,7 +158,13 @@ def check_here(path):
     if sites:
         lab.require(sites["case"] == plan["case"] and sites["corePlanSHA256"] == bindings["plan.json"],
                     "archive plan is not bound to the core")
-    return plan, docs, nodes, sites
+    graph = lab.read_json(path / "service-graph.json") if "service-graph.json" in bindings else None
+    lab.require(("graph" in plan["runnerBins"]) == (graph is not None), "service runner binding differs")
+    if graph is not None:
+        lab.require(graph["case"] == plan["case"] and graph["corePlanSHA256"] == bindings["plan.json"],
+                    "signed service graph is not bound to the core")
+        services.bind_roles(graph, nodes["nodes"])
+    return plan, docs, nodes, sites, graph
 
 
 def select(path, case):
@@ -156,16 +177,18 @@ def select(path, case):
     return [path / tag for tag in cases]
 
 
-def run_case(engine, folder, dest):
-    plan, docs, nodes, sites = check_here(folder)
+def run_case(engine, folder, dest, pause=False):
+    plan, docs, nodes, sites, graph = check_here(folder)
     descriptors = nodes["nodes"]
     active = set(plan["participants"]) | set(EXISTING_CHANNEL_ROLES if sites is not None else ())
     state = {
         "prefix": "fixture-" + uuid.uuid4().hex[:16], "context": engine.context,
         "roles": sorted(set(plan["participants"]) | {"issuer"}),
+        "nativeHosts": {role: descriptor["sourceNode"] for role, descriptor in descriptors.items()},
         "estateRoles": sorted((set(descriptors) - active) |
                               ({"observer"} if any(node["lan"] for node in descriptors.values()) else set()) |
-                              (set(EXISTING_CHANNEL_ROLES) if sites is not None else set())),
+                              (set(EXISTING_CHANNEL_ROLES) if sites is not None else set()) |
+                              ({services.OBSERVER} if graph is not None else set())),
     }
     configure_images(state)
     dest.mkdir(parents=True, exist_ok=False)
@@ -176,6 +199,9 @@ def run_case(engine, folder, dest):
         "estate": {"containers": {}, "rounds": [], "omittedNodes": nodes["omittedNodes"],
                    "unmaterialized": nodes["unmaterialized"]},
         "channels": {"archiveRoles": {}, "rounds": []} if sites else None,
+        "serviceGraph": {"rounds": [], "sourceGraphSHA256": graph["sourceGraphSHA256"],
+                         "execution": "signed transactions verified, source JavaScript not recomputed"}
+                        if graph is not None else None,
         "preparedBindingsSHA256": lab.sha((folder / "bindings.json").read_bytes()),
     }
     receipt = dest / "receipt.json"
@@ -185,17 +211,40 @@ def run_case(engine, folder, dest):
         image = evidence["handoff"]["images"]["role"]
         virtual = channels.start(engine, state, sites, image, evidence["channels"]) if sites else None
         estate.start(engine, state, descriptors, image, active, evidence["estate"])
+        if graph is not None:
+            evidence["serviceGraph"]["observer"] = services.observer_start(engine, state, image)
         for stage in (1, 2):
             closures = estate.advance(engine, state, descriptors, stage, evidence["estate"])
             if virtual is not None:
                 channels.advance(engine, state, sites, evidence["channels"], virtual, stage)
+            if graph is not None:
+                graph_closures = services.advance(engine, state, graph, stage, evidence["serviceGraph"])
             handoff.advance(engine, state, plan, docs, evidence["handoff"], original, stage)
+            if pause:
+                evidence["checkpoint"] = {"stage": stage, "status": "ready"}
+                lab.record(receipt, evidence)
+                command = "next" if stage == 1 else "finish"
+                print(f'READY {plan["case"]} {stage} (type {command})', flush=True)
+                try:
+                    signal = input().strip()
+                except EOFError as exc:
+                    raise ValueError("checkpoint closed") from exc
+                lab.require(signal == command, "checkpoint cancelled")
+                evidence.setdefault("acknowledgements", []).append(stage)
+                del evidence["checkpoint"]
+            if graph is not None:
+                services.finish_round(engine, state, graph, stage, graph_closures)
             estate.finish_round(engine, stage, closures)
             lab.record(receipt, evidence)
         if virtual is not None:
             channels.finish(engine, state, sites, evidence["channels"], virtual)
         evidence["status"] = "completed"
+    except KeyboardInterrupt:
+        evidence.pop("checkpoint", None)
+        evidence["status"] = "interrupted"
+        raise
     except (ValueError, OSError, KeyError, subprocess.TimeoutExpired) as error:
+        evidence.pop("checkpoint", None)
         evidence["status"] = "failed"
         evidence["error"] = str(error)
         raise
@@ -214,13 +263,14 @@ def run_case(engine, folder, dest):
 def run(args):
     path = args.prepared.resolve(strict=True)
     selected = select(path, args.case)
+    lab.require(not args.pause or len(selected) == 1, "choose one case for live checkpoints")
     output = lab.distinct_destination(args.out, (path, lab.KIT))
     engine = FixedEngine(args.docker, args.context)
     errors = []
     for case in selected:
         tag = lab.read_json(case / "plan.json")["case"]
         try:
-            run_case(engine, case, output / tag if len(selected) > 1 else output)
+            run_case(engine, case, output / tag if len(selected) > 1 else output, pause=args.pause)
         except (ValueError, OSError, KeyError, subprocess.TimeoutExpired) as error:
             errors.append(f"{tag}: {error}")
     lab.require(not errors, "; ".join(errors))
@@ -230,7 +280,7 @@ def verify(args):
     path = args.prepared.resolve(strict=True)
     selected = select(path, args.case)
     for case in selected:
-        plan, _, _, _ = check_here(case)
+        plan, _, _, _, _ = check_here(case)
         print(f'{plan["case"]}: prepared artifact bindings verified')
 
 
@@ -265,6 +315,7 @@ def main():
     valid.set_defaults(handler=verify)
     live = sub.add_parser("run", help="run a prepared case or batch in an explicit local context")
     live.add_argument("--prepared", type=Path, required=True)
+    live.add_argument("--pause", action="store_true", help="hold one institution open at each ready checkpoint")
     live.set_defaults(handler=run)
     reset = sub.add_parser("stop", help="remove only resources recorded for an interrupted run")
     reset.set_defaults(handler=stop)

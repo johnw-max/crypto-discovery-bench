@@ -1,0 +1,82 @@
+{
+  "nodes": [
+    {
+      "id": "closing-journal",
+      "title": "关账原始日记账",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "document"
+      ]
+    },
+    {
+      "id": "report-control",
+      "title": "报送批号与应答控制",
+      "parents": [],
+      "mode": "tls",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "station-check",
+      "title": "清算核验号码登记",
+      "parents": [
+        "closing-journal"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "response-desk",
+      "title": "清算应答查收",
+      "parents": [
+        "closing-journal",
+        "report-control"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "replay-counter",
+      "title": "应答重复登记",
+      "parents": [
+        "response-desk"
+      ],
+      "mode": "file",
+      "inputs": []
+    },
+    {
+      "id": "filing-gate",
+      "title": "报表发送前置校验",
+      "parents": [
+        "station-check",
+        "response-desk",
+        "replay-counter"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "desk-observed",
+      "title": "报送岗实际结果读回",
+      "parents": [
+        "report-control"
+      ],
+      "mode": "file",
+      "inputs": [
+        "receipt"
+      ]
+    },
+    {
+      "id": "submission-note",
+      "title": "关账应答与报送交接封签",
+      "parents": [
+        "filing-gate",
+        "desk-observed"
+      ],
+      "mode": "file",
+      "inputs": []
+    }
+  ]
+}

@@ -130,5 +130,101 @@
       }
     },
     "after_collection": 2
+  },
+  {
+    "system": "固定和流动核票读头",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "固定和流动核票读头值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "当班院区排班票版",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "当班院区排班票版值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "现场签到单",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "现场签到单值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "核票帧校验",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "核票帧校验值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "核当日班次及票版",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "核当日班次及票版值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "同院区同班次重复登记",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "同院区同班次重复登记值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "区别信任材料和诊断帧",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "区别信任材料和诊断帧值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "容量岗占位前分流",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "容量岗占位前分流值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
   }
 ]

@@ -118,5 +118,101 @@
       }
     },
     "after_collection": 2
+  },
+  {
+    "system": "本地签发断言包",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "本地签发断言包值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "甲桌面公钥缓存",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "甲桌面公钥缓存值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "应用自身消费回条",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "应用自身消费回条值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "断言受众范围隔离",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "断言受众范围隔离值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "名册与实装缓存差异",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "名册与实装缓存差异值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "客服应用断言索引联接",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "客服应用断言索引联接值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "工作台凭据及回执联合检查",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "工作台凭据及回执联合检查值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "工作台证据边界回读",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "工作台证据边界回读值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
   }
 ]

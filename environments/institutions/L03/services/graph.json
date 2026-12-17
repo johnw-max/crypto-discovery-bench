@@ -1,0 +1,81 @@
+{
+  "nodes": [
+    {
+      "id": "station-merge",
+      "title": "乘次账簿和两站齐账时点",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "document"
+      ]
+    },
+    {
+      "id": "issued-tickets",
+      "title": "电子票及退票受理本",
+      "parents": [],
+      "mode": "tls",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "station-policy",
+      "title": "线路各必经账站",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "coverage-digest",
+      "title": "账期和去重索引核对",
+      "parents": [
+        "station-merge"
+      ],
+      "mode": "tls",
+      "inputs": [
+        "index"
+      ]
+    },
+    {
+      "id": "edition-book",
+      "title": "票版替代验核",
+      "parents": [
+        "issued-tickets"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "watermark",
+      "title": "缺站范围定位",
+      "parents": [
+        "edition-book",
+        "coverage-digest",
+        "station-policy"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "actual-ride",
+      "title": "同次正式乘次及重复到达",
+      "parents": [
+        "watermark",
+        "coverage-digest"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "refund-desk",
+      "title": "退票初核交班",
+      "parents": [
+        "actual-ride"
+      ],
+      "mode": "tls",
+      "inputs": []
+    }
+  ]
+}

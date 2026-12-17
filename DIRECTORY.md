@@ -51,7 +51,11 @@ Choose the short ID for the local runner or the linked ID for the offline case. 
 | exchange and operation records | Handoff, integrity and the boundaries of a signed statement |
 | Container receipt.json | Isolated roles, per-round traffic, negative controls and cleanup |
 
-The five deployed source trees include two workflow repositories and three reusable components. The archive publisher, archive reader and native library exercise share implementation. Each institution has its own publisher, receiver and indexing logic. Compare each workflow separately. Counting reused source lines as new scenarios inflates coverage. In the deployed trees, 97 to 184 lines per institution are in files with a unique SHA-256 across the 32 institutions. This counts whole files, including boilerplate within those files. It does not measure novel logic. Synthetic SSH public keys and pins support file comparisons. They do not establish a live SSH connection. A hardware inventory does not establish a key operation.
+Each institution deploys thirteen repository directories. Two cover publication and receipt, eight hold the individual processing steps and three supply common services. Count the service framework once when comparing implementations. The local worker signs the delivered input digest, parent digests, role, round and output. The [recalculation tool](review/README.md) reads these bindings and recomputes the graph.
+
+Observe a change from more than one place. A certificate can disappear from a file view while the service still presents it. A new issuer can sign a certificate over an unchanged public key. Neither event determines whether a particular business action was approved. SSH public keys and pins are file evidence only. Hardware inventories contain no device operations.
+
+For independent collection, withhold the service graph, role identities, technical receipts, transaction envelopes and fixed answer key. Select only the current round's authorized inputs and deployed materials.
 
 ## Provenance
 

@@ -1,0 +1,80 @@
+{
+  "nodes": [
+    {
+      "id": "device-events",
+      "title": "设备绑定原事件流",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "source"
+      ]
+    },
+    {
+      "id": "entry-seal",
+      "title": "入网逐会话签发索引",
+      "parents": [],
+      "mode": "tls",
+      "inputs": [
+        "document"
+      ]
+    },
+    {
+      "id": "warehouse-ledger",
+      "title": "库存签收会话台账",
+      "parents": [],
+      "mode": "tls",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "postings-ledger",
+      "title": "全站用量报送底单",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "binding-history",
+      "title": "指定时点绑定重建",
+      "parents": [
+        "device-events"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "warehouse-match",
+      "title": "不可跨时点报送的签收范围",
+      "parents": [
+        "entry-seal",
+        "binding-history",
+        "warehouse-ledger"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "usage-match",
+      "title": "用量报送和站外回条切开",
+      "parents": [
+        "warehouse-match",
+        "postings-ledger"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "station-close",
+      "title": "站点入网与用量汇报封存",
+      "parents": [
+        "usage-match",
+        "binding-history"
+      ],
+      "mode": "file",
+      "inputs": []
+    }
+  ]
+}

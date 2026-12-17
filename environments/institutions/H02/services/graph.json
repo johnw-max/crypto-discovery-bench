@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "id": "manifest",
+      "title": "分卷清册版本",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "document"
+      ]
+    },
+    {
+      "id": "policy",
+      "title": "北库批准范围和核签",
+      "parents": [],
+      "mode": "tls",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "read-journal",
+      "title": "两库实读记录",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "catalog-index",
+      "title": "分卷索引完整性",
+      "parents": [
+        "manifest"
+      ],
+      "mode": "tls",
+      "inputs": [
+        "index"
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "批准时段及清册核签",
+      "parents": [
+        "manifest",
+        "policy"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "copy-isolation",
+      "title": "同版同库实读提取",
+      "parents": [
+        "read-journal",
+        "manifest",
+        "scope"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "part-audit",
+      "title": "分件覆盖和摘要复点",
+      "parents": [
+        "catalog-index",
+        "copy-isolation"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "archive-lane",
+      "title": "北库复点移交",
+      "parents": [
+        "scope",
+        "catalog-index",
+        "part-audit"
+      ],
+      "mode": "tls",
+      "inputs": []
+    }
+  ]
+}

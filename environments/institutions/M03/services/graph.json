@@ -1,0 +1,81 @@
+{
+  "nodes": [
+    {
+      "id": "report-folders",
+      "title": "报告签件原始索引",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "document"
+      ]
+    },
+    {
+      "id": "time-register",
+      "title": "时间权威独立登记簿",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "dispatch-ledger",
+      "title": "交付与客户回单台账",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "production-filter",
+      "title": "生产签件与实验签件分账",
+      "parents": [
+        "report-folders"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "time-join",
+      "title": "批次域版号时间戳勾对",
+      "parents": [
+        "production-filter",
+        "time-register"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "delivery-join",
+      "title": "实际交付与见证签收分开",
+      "parents": [
+        "production-filter",
+        "dispatch-ledger"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "batch-review",
+      "title": "登记与交货证据并列",
+      "parents": [
+        "time-join",
+        "delivery-join"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "offline-dispatch",
+      "title": "生产交货离线归档",
+      "parents": [
+        "batch-review",
+        "production-filter",
+        "report-folders"
+      ],
+      "mode": "file",
+      "inputs": []
+    }
+  ]
+}

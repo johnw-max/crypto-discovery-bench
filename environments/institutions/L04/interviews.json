@@ -154,5 +154,101 @@
       }
     },
     "after_collection": 1
+  },
+  {
+    "system": "西区交单分件簿",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "西区交单分件簿值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "东区件数与同号重复",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "东区件数与同号重复值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "日结预报清单",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "日结预报清单值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "登记中心正式和演习回单",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "登记中心正式和演习回单值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "西区标签编码与分件总数",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "西区标签编码与分件总数值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "两区同流水分开计件",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "两区同流水分开计件值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "日结清单、计数和正式回单",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "日结清单、计数和正式回单值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "分件合票复核交班",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "分件合票复核交班值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
   }
 ]

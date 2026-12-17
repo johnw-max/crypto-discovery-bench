@@ -1,0 +1,81 @@
+{
+  "nodes": [
+    {
+      "id": "delivery-book",
+      "title": "时间回单原始流水",
+      "parents": [],
+      "mode": "tls",
+      "inputs": [
+        "document"
+      ]
+    },
+    {
+      "id": "bulletin",
+      "title": "正式标段公告窗口",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "custodian",
+      "title": "正式域封存和独立验签",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "timeline",
+      "title": "时间流水幂等核查",
+      "parents": [
+        "delivery-book"
+      ],
+      "mode": "tls",
+      "inputs": [
+        "index"
+      ]
+    },
+    {
+      "id": "open-window",
+      "title": "修订和截止边界对单",
+      "parents": [
+        "timeline",
+        "bulletin"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "seal-join",
+      "title": "同域回单和内容联合封存",
+      "parents": [
+        "open-window",
+        "custodian"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "signature-scope",
+      "title": "核签正文含接收时间",
+      "parents": [
+        "seal-join",
+        "custodian"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "sealed-handoff",
+      "title": "封存交付资格岗",
+      "parents": [
+        "signature-scope"
+      ],
+      "mode": "tls",
+      "inputs": []
+    }
+  ]
+}

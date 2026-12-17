@@ -30,6 +30,18 @@ python -I -B -X utf8 environments/launch.py start C02 --out ../document-live
 
 At `READY`, use only the listed loopback targets in the current round's `scope.json`, preserving the service name. Inspect the deployed repositories, software and selected node files. Type `next` to advance, then `reset` to stop. Keep outputs on your own machine, outside the checkout. Review the [collection boundary](DIRECTORY.md#what-to-observe) before handing anything to a tool.
 
+## Trace a transfer
+
+Each institution has eight additional processing roles. In the document case, follow the signed record from staging to customer acceptance. A verified TLS response identifies a peer at the time of the request. To check which inputs a process received and whether its output can be reproduced, run
+
+~~~powershell
+node review/recompute.mjs C02 ../document-run
+~~~
+
+The [review guide](review/README.md) shows how to compare the calculation with a Linux run. The container runner transfers and verifies these signed records. Recalculation is a separate local step. Use the Windows launcher for live collection pauses. The Linux exercise advances automatically unless you select --pause for one case. When collecting many cases, limit concurrent jobs to avoid exhausting local ports. Record an interrupted run separately and restart that case in a fresh directory.
+
+For a shorter exercise, [reverse the arrival order of two signed store journals](variants/README.md), or compare a missing regional reply with a correctly signed reply for a different case. Both run offline with Node 24.
+
 ## Try a decision without building anything
 
 ```console
@@ -37,7 +49,7 @@ python -B evaluation/bench.py validate
 python -B evaluation/bench.py show finance01 --level discovery
 ```
 
-The 192 questions cover inventory, dependencies, asset and system risk, engineering and migration planning. Reviewers code decisions and cite exhibits. The [scorer](evaluation/README.md) checks those choices against public keys for the fixed cases. It does not grade new live observations. Live runs have their own per-run receipts.
+The 192 questions cover inventory, dependencies, asset and system risk, engineering and migration planning. Reviewers code decisions and cite exhibits. The [scorer](evaluation/README.md) checks those choices against the published answer key for those exhibits. It does not grade new live observations. Live runs have their own per-run receipts.
 
 ## Scope
 

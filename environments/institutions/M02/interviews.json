@@ -94,5 +94,101 @@
       }
     },
     "after_collection": 2
+  },
+  {
+    "system": "读数与补传封套核验",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "读数与补传封套核验值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "结算账期基准",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "结算账期基准值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "公布账簿状态快照",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "公布账簿状态快照值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "现场样本与账期切分",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "现场样本与账期切分值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "迟到批补传调整",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "迟到批补传调整值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "当前批公布金额基础计数",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "当前批公布金额基础计数值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "非本期与未知数量隔离",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "非本期与未知数量隔离值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "周期结算与调整队列归档",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "周期结算与调整队列归档值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
   }
 ]

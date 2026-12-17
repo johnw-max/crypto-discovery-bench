@@ -94,5 +94,101 @@
       }
     },
     "after_collection": 1
+  },
+  {
+    "system": "库存路由换区申请",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "库存路由换区申请值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "北库原占位与撤位簿",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "北库原占位与撤位簿值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "南仓候选空位记录",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "南仓候选空位记录值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "核路由编码和可选撤位字段",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "核路由编码和可选撤位字段值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "按订单核北仓旧位",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "按订单核北仓旧位值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "验证撤位归属",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "验证撤位归属值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "南仓空位分配复核",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "南仓空位分配复核值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "占位后的拣货交班",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "占位后的拣货交班值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
   }
 ]

@@ -118,5 +118,101 @@
       }
     },
     "after_collection": 1
+  },
+  {
+    "system": "异地查询回传",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "异地查询回传值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "属地批准月表",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "属地批准月表值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "异地独立回条档案",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "异地独立回条档案值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "交接时段和路由标识",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "交接时段和路由标识值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "属地和月份授权核查",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "属地和月份授权核查值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "外区回条精确匹配",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "外区回条精确匹配值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "传输与资格来源读回",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "传输与资格来源读回值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "只读资格查询答复",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "只读资格查询答复值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
   }
 ]

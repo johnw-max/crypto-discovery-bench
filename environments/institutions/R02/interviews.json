@@ -106,5 +106,101 @@
       }
     },
     "after_collection": 2
+  },
+  {
+    "system": "山店离线柜台外送",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "山店离线柜台外送值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "中心收件时间及码头到件",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "中心收件时间及码头到件值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "此前已入账券号",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "此前已入账券号值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "分店券号去重和外送检验",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "分店券号去重和外送检验值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "不同柜台到件时序",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "不同柜台到件时序值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "复网合并首批券号",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "复网合并首批券号值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "额外券号分类复核",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "额外券号分类复核值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "中心合并回执",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "中心合并回执值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
   }
 ]

@@ -1,0 +1,83 @@
+{
+  "nodes": [
+    {
+      "id": "sensor-intake",
+      "title": "读数与补传封套核验",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "document"
+      ]
+    },
+    {
+      "id": "cycle-control",
+      "title": "结算账期基准",
+      "parents": [],
+      "mode": "tls",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "posting-ledger",
+      "title": "公布账簿状态快照",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "intake-queues",
+      "title": "现场样本与账期切分",
+      "parents": [
+        "sensor-intake",
+        "cycle-control"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "adjustment-path",
+      "title": "迟到批补传调整",
+      "parents": [
+        "intake-queues",
+        "posting-ledger"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "cycle-post",
+      "title": "当前批公布金额基础计数",
+      "parents": [
+        "intake-queues",
+        "posting-ledger"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "billing-hold",
+      "title": "非本期与未知数量隔离",
+      "parents": [
+        "intake-queues",
+        "adjustment-path"
+      ],
+      "mode": "file",
+      "inputs": []
+    },
+    {
+      "id": "settlement-out",
+      "title": "周期结算与调整队列归档",
+      "parents": [
+        "cycle-post",
+        "adjustment-path",
+        "billing-hold",
+        "sensor-intake"
+      ],
+      "mode": "tls",
+      "inputs": []
+    }
+  ]
+}

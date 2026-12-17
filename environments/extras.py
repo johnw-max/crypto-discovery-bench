@@ -76,10 +76,11 @@ def extend(pool,n,out,bank):
             for row in receipt['trust']['hsm_rows']:
                 writer.writerow([row[k] for k in pool.initial[0]] if isinstance(row,dict) else row)
         if n==1:shutil.copyfile(table,bank/'hsm-keys.csv')
+    extra+=pool.chain.advance(n,out)
     vol=read(out/'volumes.json')
     for host in (out/'nodes').iterdir():
         for item in host.iterdir():
-            if item.name not in ('archive','virtual','trust-evidence'):continue
+            if item.name not in ('archive','virtual','trust-evidence','unit'):continue
             name=host.name
             data={f.relative_to(item).as_posix():digest(f) for f in item.rglob('*') if f.is_file()}
             if item.name not in vol['selected'].setdefault(name,[]):vol['selected'][name].append(item.name)

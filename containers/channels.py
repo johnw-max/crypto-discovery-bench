@@ -184,7 +184,7 @@ def cli_call(engine, host, *action, data=None, detached=False, optional=False):
 
 
 def deployed(engine, state, role, image):
-    access = lab.flags(state["prefix"], state["prefix"], role)
+    access = lab.flags(state["prefix"], state["prefix"], role, hostname=lab.hostname(state, role))
     access[access.index("--entrypoint") + 1] = "/site"
     engine.call("run", "-d", *access, image, "idle")
     return lab.inspect_role(engine, state, role, state["prefix"], image)

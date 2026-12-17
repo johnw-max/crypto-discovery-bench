@@ -1,0 +1,79 @@
+{
+  "nodes": [
+    {
+      "id": "voucher-intake",
+      "title": "供应凭单入档",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "document"
+      ]
+    },
+    {
+      "id": "offers-desk",
+      "title": "外部报价登记",
+      "parents": [],
+      "mode": "tls",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "award-ledger",
+      "title": "中标回单原册",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "slot-filter",
+      "title": "正式时段放行",
+      "parents": [
+        "voucher-intake"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "parcel-fold",
+      "title": "供应重复量折叠",
+      "parents": [
+        "slot-filter"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "contract-proof",
+      "title": "采购合同凭据勾对",
+      "parents": [
+        "offers-desk",
+        "award-ledger"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "variance-desk",
+      "title": "容量与外部回单复核",
+      "parents": [
+        "parcel-fold",
+        "contract-proof"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "offline-close",
+      "title": "离线时段封存",
+      "parents": [
+        "parcel-fold",
+        "variance-desk"
+      ],
+      "mode": "file",
+      "inputs": []
+    }
+  ]
+}

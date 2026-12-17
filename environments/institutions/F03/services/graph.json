@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "id": "cash-wire",
+      "title": "现金腿回单校验",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "document"
+      ]
+    },
+    {
+      "id": "custody-desk",
+      "title": "托管腿独立交付簿",
+      "parents": [],
+      "mode": "tls",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "daily-cutoff",
+      "title": "日批观察与放行窗口",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "cash-timing",
+      "title": "现金腿日切与终态分类",
+      "parents": [
+        "cash-wire",
+        "daily-cutoff"
+      ],
+      "mode": "tls",
+      "inputs": [
+        "index"
+      ]
+    },
+    {
+      "id": "leg-match",
+      "title": "金额账户币种匹配",
+      "parents": [
+        "cash-timing",
+        "custody-desk",
+        "daily-cutoff"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "exceptions",
+      "title": "重复及迟到例外分账",
+      "parents": [
+        "leg-match"
+      ],
+      "mode": "file",
+      "inputs": []
+    },
+    {
+      "id": "pair-desk",
+      "title": "正式与演练放行分类",
+      "parents": [
+        "leg-match",
+        "exceptions"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "dvp-book",
+      "title": "双腿复核登记",
+      "parents": [
+        "pair-desk",
+        "exceptions",
+        "cash-timing"
+      ],
+      "mode": "file",
+      "inputs": []
+    }
+  ]
+}

@@ -106,5 +106,101 @@
       }
     },
     "after_collection": 1
+  },
+  {
+    "system": "分卷清册版本",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "分卷清册版本值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "北库批准范围和核签",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "北库批准范围和核签值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "两库实读记录",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "两库实读记录值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "分卷索引完整性",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "分卷索引完整性值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "批准时段及清册核签",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "批准时段及清册核签值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "同版同库实读提取",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "同版同库实读提取值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "分件覆盖和摘要复点",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "分件覆盖和摘要复点值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "北库复点移交",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "北库复点移交值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
   }
 ]

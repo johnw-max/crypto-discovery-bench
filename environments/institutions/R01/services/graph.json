@@ -1,0 +1,91 @@
+{
+  "nodes": [
+    {
+      "id": "share-book",
+      "title": "分成日账原始流水",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "document"
+      ]
+    },
+    {
+      "id": "approval-desk",
+      "title": "签批台当班登记",
+      "parents": [],
+      "mode": "tls",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "channel-policy",
+      "title": "银行回执范围记录",
+      "parents": [],
+      "mode": "file",
+      "data": [
+        {
+          "bankAuthorization": null,
+          "transportCanAuthorize": false
+        },
+        {
+          "bankAuthorization": null,
+          "transportCanAuthorize": false
+        }
+      ],
+      "inputs": [
+        "local"
+      ]
+    },
+    {
+      "id": "merchant-net",
+      "title": "按商户逐户抵扣",
+      "parents": [
+        "share-book"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "binary-ledger",
+      "title": "原始借贷诊断复算",
+      "parents": [
+        "merchant-net"
+      ],
+      "mode": "tls",
+      "inputs": [
+        "index"
+      ]
+    },
+    {
+      "id": "payable",
+      "title": "只汇总正分成",
+      "parents": [
+        "merchant-net"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "signature-queue",
+      "title": "双岗签批和生产格式",
+      "parents": [
+        "payable",
+        "approval-desk",
+        "binary-ledger"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "bank-transfer",
+      "title": "渠道交班与独立银行条件",
+      "parents": [
+        "signature-queue",
+        "channel-policy"
+      ],
+      "mode": "tls",
+      "inputs": []
+    }
+  ]
+}

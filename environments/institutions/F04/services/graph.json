@@ -1,0 +1,83 @@
+{
+  "nodes": [
+    {
+      "id": "signing-feed",
+      "title": "签章完成带核验",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "document"
+      ]
+    },
+    {
+      "id": "claim-requests",
+      "title": "理赔岗待结证明请求",
+      "parents": [],
+      "mode": "tls",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "caller-split",
+      "title": "理赔与其他业务隔离",
+      "parents": [
+        "signing-feed",
+        "claim-requests"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "proof-index",
+      "title": "理赔试算证明索引",
+      "parents": [
+        "caller-split"
+      ],
+      "mode": "file",
+      "inputs": []
+    },
+    {
+      "id": "claim-match",
+      "title": "待结与完成唯一匹配",
+      "parents": [
+        "claim-requests",
+        "proof-index"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "unmatched-claims",
+      "title": "缺件或多件案件篮",
+      "parents": [
+        "claim-match"
+      ],
+      "mode": "file",
+      "inputs": []
+    },
+    {
+      "id": "proof-report",
+      "title": "完成证明类型登记",
+      "parents": [
+        "claim-match",
+        "caller-split"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "claim-close",
+      "title": "理赔证明流转回读",
+      "parents": [
+        "proof-report",
+        "unmatched-claims",
+        "caller-split"
+      ],
+      "mode": "tls",
+      "inputs": [
+        "receipt"
+      ]
+    }
+  ]
+}

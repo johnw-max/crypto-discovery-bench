@@ -82,5 +82,101 @@
       }
     },
     "after_collection": 2
+  },
+  {
+    "system": "岸区接入文件索引",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "岸区接入文件索引值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "分区终端路由目录",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "分区终端路由目录值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "独立出站投递流水",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "独立出站投递流水值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "岸区连接到队列映射",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "岸区连接到队列映射值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "出站连接与批次核对",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "出站连接与批次核对值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "格式与路由差异待退",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "格式与路由差异待退值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "接入与出站通路分别记账",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "接入与出站通路分别记账值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "岸区投递册封签",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "岸区投递册封签值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
   }
 ]

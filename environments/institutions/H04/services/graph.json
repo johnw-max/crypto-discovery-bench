@@ -1,0 +1,100 @@
+{
+  "nodes": [
+    {
+      "id": "signed-content",
+      "title": "东区签收正文",
+      "parents": [],
+      "mode": "tls",
+      "inputs": [
+        "context",
+        "document"
+      ]
+    },
+    {
+      "id": "journal",
+      "title": "本地回单登记簿",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "policy",
+      "title": "分区接收规程",
+      "parents": [],
+      "mode": "file",
+      "data": [
+        {
+          "official": [
+            "accept",
+            "withdraw"
+          ],
+          "eastPort": 9443
+        },
+        {
+          "official": [
+            "accept",
+            "withdraw"
+          ],
+          "eastPort": 9443
+        }
+      ],
+      "inputs": [
+        "local"
+      ]
+    },
+    {
+      "id": "sequence-frame",
+      "title": "核查登记序号与签章字段边界",
+      "parents": [
+        "signed-content"
+      ],
+      "mode": "tls",
+      "inputs": [
+        "index"
+      ]
+    },
+    {
+      "id": "scope-sift",
+      "title": "按地区编号版次取正式回单",
+      "parents": [
+        "journal",
+        "signed-content",
+        "policy"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "max-register",
+      "title": "最高登记序号核查",
+      "parents": [
+        "scope-sift"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "outbound",
+      "title": "回单状态与呈报资格",
+      "parents": [
+        "max-register",
+        "policy"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "handover",
+      "title": "撤回冲突交接",
+      "parents": [
+        "outbound",
+        "sequence-frame",
+        "max-register"
+      ],
+      "mode": "tls",
+      "inputs": []
+    }
+  ]
+}

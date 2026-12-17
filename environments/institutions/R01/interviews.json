@@ -82,5 +82,101 @@
       }
     },
     "after_collection": 1
+  },
+  {
+    "system": "分成日账原始流水",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "分成日账原始流水值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "签批台当班登记",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "签批台当班登记值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "银行回执范围记录",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "银行回执范围记录值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "按商户逐户抵扣",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "按商户逐户抵扣值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "原始借贷诊断复算",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "原始借贷诊断复算值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "只汇总正分成",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "只汇总正分成值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "双岗签批和生产格式",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "双岗签批和生产格式值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "渠道交班与独立银行条件",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "渠道交班与独立银行条件值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
   }
 ]

@@ -3,7 +3,7 @@ import base64
 import json
 import re
 from lab import (
-    LABEL, ROLES, detached, dump, flags, inspect_role, public_tls, require, resource, sha, validate_result, wait_ready,
+    LABEL, ROLES, detached, dump, flags, hostname, inspect_role, public_tls, require, resource, sha, validate_result, wait_ready,
 )
 
 
@@ -27,7 +27,7 @@ def start(engine, state, prepared_dir, plan, receipt):
     deployment = prefix
     for role in plan["participants"]:
         image = images["receiver" if role == "receiver" else "role"]
-        engine.call("run", "-d", *flags(prefix, deployment, role), image, "idle")
+        engine.call("run", "-d", *flags(prefix, deployment, role, hostname=hostname(state, role)), image, "idle")
         receipt["roles"][role] = inspect_role(engine, state, role, deployment, image)
     require(len({info["id"] for info in receipt["roles"].values()}) == len(receipt["roles"]),
             "role containers are not independent")

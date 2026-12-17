@@ -1,0 +1,80 @@
+{
+  "nodes": [
+    {
+      "id": "issue-register",
+      "title": "委托提单传递",
+      "parents": [],
+      "mode": "tls",
+      "inputs": [
+        "document"
+      ]
+    },
+    {
+      "id": "carrier-books",
+      "title": "两承运方接管流水",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "offset-index",
+      "title": "按承运方分段的提单索引",
+      "parents": [
+        "issue-register"
+      ],
+      "mode": "tls",
+      "inputs": [
+        "index"
+      ]
+    },
+    {
+      "id": "current-edition",
+      "title": "各承运方最新签出版次",
+      "parents": [
+        "offset-index"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "formal-take",
+      "title": "分离正式接管、收到和练习",
+      "parents": [
+        "carrier-books"
+      ],
+      "mode": "file",
+      "inputs": []
+    },
+    {
+      "id": "receipt-match",
+      "title": "正式接管对同承运方同版",
+      "parents": [
+        "current-edition",
+        "formal-take"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "paper-condition",
+      "title": "无接管收据保留原清单",
+      "parents": [
+        "receipt-match"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "dispatch-close",
+      "title": "归档正式接管范围",
+      "parents": [
+        "receipt-match",
+        "paper-condition"
+      ],
+      "mode": "tls",
+      "inputs": []
+    }
+  ]
+}

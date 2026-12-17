@@ -130,5 +130,101 @@
       }
     },
     "after_collection": 2
+  },
+  {
+    "system": "现金腿回单校验",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "现金腿回单校验值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "托管腿独立交付簿",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "托管腿独立交付簿值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "日批观察与放行窗口",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "日批观察与放行窗口值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "现金腿日切与终态分类",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "现金腿日切与终态分类值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "金额账户币种匹配",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "金额账户币种匹配值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "重复及迟到例外分账",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "重复及迟到例外分账值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "正式与演练放行分类",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "正式与演练放行分类值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "双腿复核登记",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "双腿复核登记值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
   }
 ]

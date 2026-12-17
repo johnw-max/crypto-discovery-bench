@@ -166,5 +166,101 @@
       }
     },
     "after_collection": 2
+  },
+  {
+    "system": "委托提单传递",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "委托提单传递值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "两承运方接管流水",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "两承运方接管流水值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "按承运方分段的提单索引",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "按承运方分段的提单索引值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "各承运方最新签出版次",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "各承运方最新签出版次值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "分离正式接管、收到和练习",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "分离正式接管、收到和练习值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "正式接管对同承运方同版",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "正式接管对同承运方同版值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "无接管收据保留原清单",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "无接管收据保留原清单值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "归档正式接管范围",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "归档正式接管范围值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
   }
 ]

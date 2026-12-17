@@ -1,0 +1,80 @@
+{
+  "nodes": [
+    {
+      "id": "relay-inbox",
+      "title": "渠道回调原样登记",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "document"
+      ]
+    },
+    {
+      "id": "clearing-work",
+      "title": "本批待回单工作队列",
+      "parents": [],
+      "mode": "tls",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "queue-sla",
+      "title": "渠道保留政策版本",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "dedupe",
+      "title": "同渠道同列重投收敛",
+      "parents": [
+        "relay-inbox"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "expiry-calc",
+      "title": "验真延迟及留存窗口",
+      "parents": [
+        "dedupe",
+        "queue-sla"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "wait-coverage",
+      "title": "清算待项覆盖",
+      "parents": [
+        "clearing-work",
+        "expiry-calc"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "side-traffic",
+      "title": "回调旁路与数据质检",
+      "parents": [
+        "clearing-work",
+        "dedupe"
+      ],
+      "mode": "file",
+      "inputs": []
+    },
+    {
+      "id": "clearing-shift",
+      "title": "清算值班本批交接",
+      "parents": [
+        "wait-coverage",
+        "side-traffic"
+      ],
+      "mode": "tls",
+      "inputs": []
+    }
+  ]
+}

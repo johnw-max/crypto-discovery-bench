@@ -65,10 +65,11 @@ def public_only(raw):
     return True
 
 
-def inputs(case_root, source_plan, source_pins):
+def inputs(case_root, source_plan, source_pins, service_graph=None):
     case_root = case_root.resolve(strict=True)
     manifest = lab.read_json(case_root / "files.json")
     phases = {}
+    graph_repos = {(node["host"], node["id"]) for node in service_graph["nodes"]} if service_graph else set()
     material = defaultdict(dict)
     ports = defaultdict(set)
     for stage in (1, 2):
@@ -83,11 +84,16 @@ def inputs(case_root, source_plan, source_pins):
             node, alias, dns, fingerprint = [target[field] for field in ("node", "alias", "dns", "der")]
             if alias in ("dispatch", "handoff"):
                 continue
+            if alias == "workload":
+                lab.require(any(host == node for host, _ in graph_repos), "workload listener has no declared service")
+                continue
             lab.require(node in entries and ALIAS.fullmatch(alias) and DNS.fullmatch(dns) and
                         lab.DIGEST.fullmatch(fingerprint), "unrecognized source endpoint")
             ports[node].add((alias, dns))
             entries[node]["endpoints"].append({"alias": alias, "dns": dns, "sourceLeaf": fingerprint})
-        trustfiles.deploy(entries, case_root, manifest, source_pins)
+        repositories = trustfiles.deploy(entries, case_root, manifest, source_pins, graph_repos)
+        for host, name in sorted(repositories):
+            entries[host].setdefault("repositories", []).append(name)
         root = f"round-{stage}/nodes/"
         envelope = json.loads(lab.checked_file(case_root, f"round-{stage}/technical/readback.json", manifest, 1 << 20))
         pins = json.loads(lab.checked_file(case_root, "authorities/pins.json", manifest, 65536))
@@ -175,7 +181,7 @@ def command(engine, container, *args, data=None, detached=False, optional=False)
 
 
 def host_start(engine, state, role, network, image):
-    arguments = lab.flags(state["prefix"], network, role)
+    arguments = lab.flags(state["prefix"], network, role, hostname=lab.hostname(state, role))
     index = arguments.index("--entrypoint") + 1
     arguments[index] = "/estate"
     engine.call("run", "-d", *arguments, image, "idle")
@@ -222,7 +228,8 @@ def advance(engine, state, descriptors, number, report):
                 expect_absence(engine, item, name, role, descriptor, number, port)
             valid.append(item)
             continue
-        phase = {"node": descriptor["sourceNode"], "stage": number, **stage}
+        phase = {"node": descriptor["sourceNode"], "stage": number,
+                 "files": stage["files"], "endpoints": stage["endpoints"]}
         seeded = json.loads(command(engine, name, "seed", number, data=phase))
         read_back = json.loads(command(engine, name, "file-check", number))
         expected = sorted([{"path": file["path"], "sha256": file["sha256"]} for file in stage["files"]],
@@ -232,6 +239,12 @@ def advance(engine, state, descriptors, number, report):
                     read_back["files"] == expected, "node file readback mismatch")
         item["identity"] = read_back["identity"]
         item["files"] = expected
+        item["repositories"] = [
+            {"name": name, "files": [entry for entry in expected if entry["path"].startswith(f"apps/{name}/")]}
+            for name in stage.get("repositories", [])
+        ]
+        lab.require(all(repository["files"] for repository in item["repositories"]),
+                    "a declared node repository did not survive file readback")
         item["manifestSHA256"] = fingerprint
         listeners = {target["port"] for target in seeded["endpoints"]}
         for port in sorted(set(descriptor["ports"] or [PORT_START]).difference(listeners)):

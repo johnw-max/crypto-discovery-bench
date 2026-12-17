@@ -118,5 +118,101 @@
       }
     },
     "after_collection": 1
+  },
+  {
+    "system": "东区签收正文",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "东区签收正文值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "本地回单登记簿",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "本地回单登记簿值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "分区接收规程",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "分区接收规程值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "核查登记序号与签章字段边界",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "核查登记序号与签章字段边界值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "按地区编号版次取正式回单",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "按地区编号版次取正式回单值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "最高登记序号核查",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "最高登记序号核查值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "回单状态与呈报资格",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "回单状态与呈报资格值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "撤回冲突交接",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "撤回冲突交接值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
   }
 ]

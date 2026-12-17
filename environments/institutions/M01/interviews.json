@@ -94,5 +94,101 @@
       }
     },
     "after_collection": 2
+  },
+  {
+    "system": "量具重连记录字节核验",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "量具重连记录字节核验值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "本线许可工票与批号",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "本线许可工票与批号值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "质量岗独立首件签认",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "质量岗独立首件签认值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "重连量具与准用包核对",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "重连量具与准用包核对值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "首件审签按工位角色配对",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "首件审签按工位角色配对值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "恢复与批次释放分离",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "恢复与批次释放分离值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "产线继续加工前的证据分流",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "产线继续加工前的证据分流值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "首件复核结果登记",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "首件复核结果登记值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
   }
 ]

@@ -11,15 +11,15 @@ def entry(path, raw):
     return {"path": path, "sha256": lab.sha(raw), "data": base64.b64encode(raw).decode("ascii")}
 
 
-def deploy(entries, root, manifest, pins):
+def deploy(entries, root, manifest, pins, service_repositories):
     repositories = set()
     for key in sorted(manifest):
         if not key.startswith("repos/") or "/apps/" not in key:
             continue
-        match = re.fullmatch(r"repos/([A-Za-z0-9_-]+)/apps/([A-Za-z0-9_-]+)/([A-Za-z0-9_.-]+)", key)
+        match = re.fullmatch(r"repos/([A-Za-z0-9_-]+)/apps/([A-Za-z0-9_-]+)/([A-Za-z0-9_./-]{1,160})", key)
         lab.require(match is not None, "unexpected source entry")
         node, name, file = match.groups()
-        lab.require(node in entries and file not in (".", ".."), "source node missing")
+        lab.require(node in entries and all(part not in ("", ".", "..") for part in file.split("/")), "source node missing")
         raw = lab.checked_file(root, key, manifest, 128 * 1024)
         if file == "go.mod":
             lab.require(raw.replace(b"\r\n", b"\n") == f"module {name}.test/records\ngo 1.26.0\n".encode(),
@@ -29,7 +29,14 @@ def deploy(entries, root, manifest, pins):
                         and lab.sha(raw) in pins, "source outside published inventory")
         repositories.add((node, name))
         entries[node]["files"].append(entry(f"apps/{name}/{file}", raw))
-    lab.require(len(repositories) == 5, "incomplete deployed repositories")
+    service_repositories = set(service_repositories)
+    lab.require(service_repositories <= repositories and len(repositories - service_repositories) == 5,
+                "published repository graph differs from observed repositories")
+    for node, name in service_repositories:
+        located = {item["path"] for item in entries[node]["files"] if item["path"].startswith(f"apps/{name}/")}
+        lab.require(located == {f"apps/{name}/{name}.mjs", f"apps/{name}/worker.mjs"},
+                    f"source repository for {node} is incomplete")
+    return repositories
 
 
 def typed(relative, raw, base, tag, expected):

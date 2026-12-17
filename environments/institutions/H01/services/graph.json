@@ -1,0 +1,83 @@
+{
+  "nodes": [
+    {
+      "id": "reader",
+      "title": "固定和流动核票读头",
+      "parents": [],
+      "mode": "tls",
+      "inputs": [
+        "document"
+      ]
+    },
+    {
+      "id": "roster",
+      "title": "当班院区排班票版",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "signin",
+      "title": "现场签到单",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "frame",
+      "title": "核票帧校验",
+      "parents": [
+        "reader"
+      ],
+      "mode": "tls",
+      "inputs": [
+        "index"
+      ]
+    },
+    {
+      "id": "revision-check",
+      "title": "核当日班次及票版",
+      "parents": [
+        "reader",
+        "roster"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "check-in",
+      "title": "同院区同班次重复登记",
+      "parents": [
+        "reader",
+        "signin"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "trust-desk",
+      "title": "区别信任材料和诊断帧",
+      "parents": [
+        "reader",
+        "frame"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "capacity-intake",
+      "title": "容量岗占位前分流",
+      "parents": [
+        "revision-check",
+        "check-in",
+        "trust-desk"
+      ],
+      "mode": "tls",
+      "inputs": []
+    }
+  ]
+}

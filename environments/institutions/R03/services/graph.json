@@ -1,0 +1,83 @@
+{
+  "nodes": [
+    {
+      "id": "route-move",
+      "title": "库存路由换区申请",
+      "parents": [],
+      "mode": "tls",
+      "inputs": [
+        "document"
+      ]
+    },
+    {
+      "id": "former-holds",
+      "title": "北库原占位与撤位簿",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "south-capacity",
+      "title": "南仓候选空位记录",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "route-key",
+      "title": "核路由编码和可选撤位字段",
+      "parents": [
+        "route-move"
+      ],
+      "mode": "tls",
+      "inputs": [
+        "index"
+      ]
+    },
+    {
+      "id": "prior-lock",
+      "title": "按订单核北仓旧位",
+      "parents": [
+        "route-move",
+        "former-holds"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "release-line",
+      "title": "验证撤位归属",
+      "parents": [
+        "prior-lock",
+        "former-holds"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "allocate",
+      "title": "南仓空位分配复核",
+      "parents": [
+        "release-line",
+        "south-capacity",
+        "route-key"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "pick-handoff",
+      "title": "占位后的拣货交班",
+      "parents": [
+        "allocate",
+        "prior-lock"
+      ],
+      "mode": "tls",
+      "inputs": []
+    }
+  ]
+}

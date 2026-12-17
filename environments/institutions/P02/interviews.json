@@ -130,5 +130,101 @@
       }
     },
     "after_collection": 1
+  },
+  {
+    "system": "开放审核原次记录",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "开放审核原次记录值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "衍生件登记簿",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "衍生件登记簿值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "复制证明和馆内阅读规则",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "复制证明和馆内阅读规则值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "开闭决定的重到折叠",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "开闭决定的重到折叠值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "时点内本版最高决定",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "时点内本版最高决定值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "单双签和开放复制分账",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "单双签和开放复制分账值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "本版副本登记匹配",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "本版副本登记匹配值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "开放证明交班",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "开放证明交班值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
   }
 ]

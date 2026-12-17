@@ -40,3 +40,5 @@ def verify(tag,root,tool):
  validate(root,unit,tool)
  from extras import verify_archive
  verify_archive(root,unit)
+ from chain import verify_services
+ verify_services(root,unit,tool)

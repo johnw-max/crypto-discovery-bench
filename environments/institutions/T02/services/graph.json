@@ -1,0 +1,78 @@
+{
+  "nodes": [
+    {
+      "id": "cdr-envelope",
+      "title": "话单封套账额核验",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "document"
+      ]
+    },
+    {
+      "id": "reply-book",
+      "title": "对手方独立回报簿",
+      "parents": [],
+      "mode": "tls",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "contract-seal",
+      "title": "合同币种批次分区",
+      "parents": [
+        "cdr-envelope"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "reply-history",
+      "title": "重复与旧批回报索引",
+      "parents": [
+        "reply-book"
+      ],
+      "mode": "file",
+      "inputs": []
+    },
+    {
+      "id": "match-current",
+      "title": "当前批回报关联",
+      "parents": [
+        "contract-seal",
+        "reply-history"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "amount-check",
+      "title": "回执状态与总额对平",
+      "parents": [
+        "match-current"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "unsettled-book",
+      "title": "未核销金额按币种归账",
+      "parents": [
+        "amount-check"
+      ],
+      "mode": "file",
+      "inputs": []
+    },
+    {
+      "id": "batch-reconcile",
+      "title": "伙伴结算对账发版",
+      "parents": [
+        "amount-check",
+        "unsettled-book"
+      ],
+      "mode": "tls",
+      "inputs": []
+    }
+  ]
+}

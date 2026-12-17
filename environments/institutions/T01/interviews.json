@@ -70,5 +70,101 @@
       }
     },
     "after_collection": 1
+  },
+  {
+    "system": "南北开通策略公告",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "南北开通策略公告值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "终端回执底单",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "终端回执底单值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "抽户业务可用探测",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "抽户业务可用探测值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "恢复操作授权册",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "恢复操作授权册值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "跨日终端签收对齐",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "跨日终端签收对齐值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "登记、测试和恢复授权分离",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "登记、测试和恢复授权分离值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "区域恢复闸门",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "区域恢复闸门值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "区域开通恢复日结",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "区域开通恢复日结值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
   }
 ]

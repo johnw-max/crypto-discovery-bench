@@ -301,5 +301,101 @@
         "consequence": "high"
       }
     }
+  },
+  {
+    "system": "渠道回调原样登记",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "渠道回调原样登记值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "本批待回单工作队列",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "本批待回单工作队列值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "渠道保留政策版本",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "渠道保留政策版本值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "同渠道同列重投收敛",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "同渠道同列重投收敛值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "验真延迟及留存窗口",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "验真延迟及留存窗口值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "清算待项覆盖",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "清算待项覆盖值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "回调旁路与数据质检",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "回调旁路与数据质检值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "清算值班本批交接",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "清算值班本批交接值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
   }
 ]

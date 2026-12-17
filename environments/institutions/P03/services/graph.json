@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "id": "dispatch-pass",
+      "title": "调拨签发凭条",
+      "parents": [],
+      "mode": "tls",
+      "inputs": [
+        "document"
+      ]
+    },
+    {
+      "id": "shelf-book",
+      "title": "目的馆现有占位",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "cancellation",
+      "title": "原占位正式撤销回条",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "expiry-partition",
+      "title": "核凭条时区和索引帧",
+      "parents": [
+        "dispatch-pass"
+      ],
+      "mode": "tls",
+      "inputs": [
+        "index"
+      ]
+    },
+    {
+      "id": "pass-scope",
+      "title": "目的馆和有效期审批核对",
+      "parents": [
+        "dispatch-pass",
+        "shelf-book",
+        "expiry-partition"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "old-seat",
+      "title": "同册原占位和序号对单",
+      "parents": [
+        "dispatch-pass",
+        "shelf-book"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "release-merge",
+      "title": "撤销来源与原位合并",
+      "parents": [
+        "cancellation",
+        "old-seat"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "hold-desk",
+      "title": "馆际占位台",
+      "parents": [
+        "pass-scope",
+        "old-seat",
+        "release-merge"
+      ],
+      "mode": "tls",
+      "inputs": []
+    }
+  ]
+}

@@ -94,5 +94,101 @@
       }
     },
     "after_collection": 2
+  },
+  {
+    "system": "托管包装暂存变更",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "托管包装暂存变更值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "租户生产授权窗口",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "租户生产授权窗口值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "隔离存储读回记录",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "隔离存储读回记录值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "租户端确认记录",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "租户端确认记录值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "原指针与租户授权校验",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "原指针与租户授权校验值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "暂存目标版本读回勾对",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "暂存目标版本读回勾对值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "读回到签收的因果次序",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "读回到签收的因果次序值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "正文指针提交待办",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "正文指针提交待办值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
   }
 ]

@@ -1,0 +1,81 @@
+{
+  "nodes": [
+    {
+      "id": "west-folio",
+      "title": "西区交单分件簿",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "document"
+      ]
+    },
+    {
+      "id": "east-ledger",
+      "title": "东区件数与同号重复",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "target-manifest",
+      "title": "日结预报清单",
+      "parents": [],
+      "mode": "tls",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "center-counter",
+      "title": "登记中心正式和演习回单",
+      "parents": [],
+      "mode": "tls",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "index-label",
+      "title": "西区标签编码与分件总数",
+      "parents": [
+        "west-folio"
+      ],
+      "mode": "tls",
+      "inputs": [
+        "index"
+      ]
+    },
+    {
+      "id": "area-collate",
+      "title": "两区同流水分开计件",
+      "parents": [
+        "east-ledger",
+        "index-label"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "three-way",
+      "title": "日结清单、计数和正式回单",
+      "parents": [
+        "area-collate",
+        "target-manifest",
+        "center-counter"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "close-desk",
+      "title": "分件合票复核交班",
+      "parents": [
+        "three-way"
+      ],
+      "mode": "tls",
+      "inputs": []
+    }
+  ]
+}

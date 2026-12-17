@@ -1,0 +1,81 @@
+{
+  "nodes": [
+    {
+      "id": "shop-export",
+      "title": "山店离线柜台外送",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "document"
+      ]
+    },
+    {
+      "id": "center-arrival",
+      "title": "中心收件时间及码头到件",
+      "parents": [],
+      "mode": "tls",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "open-book",
+      "title": "此前已入账券号",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "store-index",
+      "title": "分店券号去重和外送检验",
+      "parents": [
+        "shop-export"
+      ],
+      "mode": "file",
+      "inputs": [
+        "index"
+      ]
+    },
+    {
+      "id": "collate",
+      "title": "不同柜台到件时序",
+      "parents": [
+        "store-index",
+        "center-arrival"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "first-sale",
+      "title": "复网合并首批券号",
+      "parents": [
+        "collate",
+        "open-book"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "review-counter",
+      "title": "额外券号分类复核",
+      "parents": [
+        "first-sale"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "recon-book",
+      "title": "中心合并回执",
+      "parents": [
+        "review-counter",
+        "first-sale"
+      ],
+      "mode": "tls",
+      "inputs": []
+    }
+  ]
+}

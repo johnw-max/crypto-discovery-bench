@@ -1,0 +1,80 @@
+{
+  "nodes": [
+    {
+      "id": "edge-uploads",
+      "title": "岸区接入文件索引",
+      "parents": [],
+      "mode": "tls",
+      "inputs": [
+        "document"
+      ]
+    },
+    {
+      "id": "shore-routes",
+      "title": "分区终端路由目录",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "dispatch-book",
+      "title": "独立出站投递流水",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "terminal-lookup",
+      "title": "岸区连接到队列映射",
+      "parents": [
+        "edge-uploads",
+        "shore-routes"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "egress-witness",
+      "title": "出站连接与批次核对",
+      "parents": [
+        "terminal-lookup",
+        "dispatch-book"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "format-return",
+      "title": "格式与路由差异待退",
+      "parents": [
+        "terminal-lookup"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "path-compare",
+      "title": "接入与出站通路分别记账",
+      "parents": [
+        "egress-witness",
+        "format-return"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "shore-report",
+      "title": "岸区投递册封签",
+      "parents": [
+        "path-compare",
+        "terminal-lookup"
+      ],
+      "mode": "file",
+      "inputs": []
+    }
+  ]
+}

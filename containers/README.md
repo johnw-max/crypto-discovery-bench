@@ -36,3 +36,18 @@ Within each run compare the negotiated service identity and the bytes actually d
 - Container, network, and image cleanup is scoped to the current run. The imported image IDs and unique tags are inspected after cleanup. Prepared image files and runtime receipts remain in the requested output paths.
 
 This runner does not use a collector, execute previously built executables, or invoke a model. Windows-only DLL execution, private keys, original signing secrets, virtual HSM claims, and operating-system-specific runtime capture are outside its Linux evidence. The encrypted archive's signature and envelope context can be checked without decrypting its contents. The containers directory contains only source and instructions. The sibling evaluation directory includes fictional data and public scoring guides. Keep prepared artifacts, runtime receipts, and any private grading material outside the source tree.
+
+## Signed service graph
+
+Where an institution declares `services/graph.json`, preparation checks the original published repository files, source host scope, and independently sealed Ed25519 keys and transaction bytes. Each complete eight-service round is verified using a host-native Go checker before the Linux bundle is accepted. The original standalone handoff, archive channels and ordinary node checks use the same entrypoints.
+
+A service runs in the container of its own source host, including hosts whose names contain hyphens or digits. A host can contain multiple separate source repositories. Their exact files are listed in the node readback. Declared TLS services serve the original signed transaction on the internal bridge after all their upstream transactions pass signature and parent-digest checks. Declared file services use a local file handoff and verify that their scoped port refuses connections. An independent role reads the graph's final output, and the receipt ties each successful delivery to a producer's served count. Scoped listeners are removed after their round, followed by the case-owned containers, network, and image IDs.
+
+This exercises actual Linux transport, declared service dependencies and receipt verification. It does not recompute the Windows JavaScript business record. Published files and service setup are independently bound to the observed source. Free-form material outside the declared repositories or observations does not cause a host to be created.
+
+
+## Observe the live checkpoints
+
+Add `--pause` to a single-case run to keep the current round open after the transfers and before the per-round listeners close. At the first READY type `next`, then at the second type `finish`. An unexpected line or closed input stops the exercise and triggers cleanup. The default run advances automatically. The flag never publishes a port or launches a collector. A checkpoint and its acknowledgement establish availability for inspection, not evidence of an external collection.
+
+Use the current case and round only. A source hostname that would collide with a different role's routing alias gets a separate local hostname. The container receipt preserves both `sourceHostname` and `hostname`. Keep full receipts with the organizer. The [review tool](../review/README.md) compares the transferred transactions with a fresh calculation from the corresponding local run.

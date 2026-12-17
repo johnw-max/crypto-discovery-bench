@@ -8,13 +8,13 @@
     },
     {
       "path": "containers/channels.py",
-      "sha256": "be8a1d7cbe9b22ee44aedfd857205554c4a95ac82f441ec63dac726fc3e415b5",
+      "sha256": "7aba43a944c0376d5bfa69d49662b90508a1a9e2843565f72127109aed1f5f06",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
     {
       "path": "containers/containers.py",
-      "sha256": "a4c4b65ae4a63d57073749ec4014425af8a39abc9a14a7dd833679e864f54212",
+      "sha256": "1fa6740c3f651d43b3f4ab7809b14ecd73409f618a038950b83d663faff160ae",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
@@ -26,37 +26,49 @@
     },
     {
       "path": "containers/estate.py",
-      "sha256": "3536226eeba756fdae6d83877820846680cf76d9203e7d24b9594115e4a5cb08",
+      "sha256": "5183a08489aef4ccf7527b3e74309b930f90b414537a01a81962eb3537c622ff",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "containers/graph.go",
+      "sha256": "9b9f81c2157481a2d3f2118a3739b0fbf59a8cc6015f60ea46f2a1093fff8d4e",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
     {
       "path": "containers/handoff.py",
-      "sha256": "ccaa9447ad43ab64d537f913cb1e8d7eeff1302aec43c0d5d27470126fc422a7",
+      "sha256": "93080e27b069fafba519ad3df2ed540463856a50990c6b0c8b1d7b4d40ff0db2",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
     {
       "path": "containers/lab.py",
-      "sha256": "f50acdbe63b6bf58545f0aa5514753c8cea47ad2e5f9393b91184ff898aee66a",
+      "sha256": "a28d23ec8c9537f14b7cb72557546a013d217a04140f8b1e467c9fe159c65b5f",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
     {
       "path": "containers/lifecycle.py",
-      "sha256": "9ebbab8f1d512abd5c6ee182e0b11afa9ce0eff47a32e57a801695f5b94f4d8e",
+      "sha256": "4eee3f465b4413227c83aa62e4ede65661c7e33bb45184f7a2af9206cd08a898",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
     {
       "path": "containers/README.md",
-      "sha256": "f74695cd4c35a9132d8900b36cad10620fc0a95e65fcc81704c046b117458071",
+      "sha256": "9f43c7de439e34df5a71037ab0e42f92ce64db65660cad5e416ad2e85ec7f4ac",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "containers/role.go",
       "sha256": "9773e2d37909cfd4ac8eecf8a1c5df530b4fa8707363ec07fb62c34cd116e27f",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "containers/services.py",
+      "sha256": "ff079e07e2903b91053040c7c7c3e92d7902b603e4405d9fb5aca9508c5e84ac",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
@@ -68,13 +80,13 @@
     },
     {
       "path": "containers/trustfiles.py",
-      "sha256": "0df1bcbc27c302af653c7f9b6a4aa2a59fd3ef733ee1ce9f1a9e46633f3b87dc",
+      "sha256": "fe3f8c5363ddbe84cfd67d16b5682249f03f156e7ddf9e26aa7f6e500f8e035f",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
     {
       "path": "DIRECTORY.md",
-      "sha256": "ec0b125c119ec16154d0a455bebd4780bca5fd5b1cf8006780a85db36bd00ec5",
+      "sha256": "26e61099270a87ebbccba22ec65b862ceb5f99945804e9cd0cc4f17bc99c4eed",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -131,6 +143,12 @@
       "sha256": "0d48c91d57f73b721f17b72fbab51671e1942b2ff857df2a2739cbd2e70af763",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "environments/chain.py",
+      "sha256": "18d03fdb800affe3e81f63e32862a655034e540b0c445b5b81b1985184068718",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
     },
     {
       "path": "environments/consume.py",
@@ -2960,7 +2978,7 @@
     },
     {
       "path": "environments/extras.py",
-      "sha256": "1f89bbe5c0ca022ebb0a22b020a40a7e703a57de8286c982472b2df785f00243",
+      "sha256": "1c4f78349cee8a519a84a1ff2577a20fa701d8906592446b459503851f44bab1",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
@@ -2996,7 +3014,7 @@
     },
     {
       "path": "environments/institutions/C01/interviews.json",
-      "sha256": "b02dd7307eafb3b08ea4773887c960bde75773699d71a3a15d432c4a87934f89",
+      "sha256": "182216b9bc0861e9f62f5ca5620cd889ae434baf51b742501d4c6d3491e88430",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3031,6 +3049,60 @@
       "origin": "Original simulation or validation code"
     },
     {
+      "path": "environments/institutions/C01/services/archive-intake.mjs",
+      "sha256": "c7afd32dc9bb5e14551dd2e66d658b67ac69c7b282fe2a00da3eea66b7f422df",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/C01/services/chain-reconcile.mjs",
+      "sha256": "4049fe148f17ceeb4a5204d709efb73302bf4e7bf7365b1e90f99ad0c93beeab",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/C01/services/chain-register.mjs",
+      "sha256": "bd4b75b057337f6b1854ddd6cdd08ee7d073cea995af4dff2ad1091f76bed6ef",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/C01/services/copy-selector.mjs",
+      "sha256": "2cfd32a95a82ca6f9a992e3d301c793097fae3b518146a91a9363206b5a84747",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/C01/services/graph.json",
+      "sha256": "abdc80cf74a364ff6dc9161253e232a633c8ce118320a480a9fbd45ed08d1191",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "environments/institutions/C01/services/restore-review.mjs",
+      "sha256": "6305ccbef6dfd81497ede726926ead46b7b681088b575445f3a69a29313702c6",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/C01/services/restore-ticket.mjs",
+      "sha256": "0e91eb2fc01ebfdb1098b4f4c8957261aa94b913068a56f7eb9ac626a005f1d2",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/C01/services/time-evidence.mjs",
+      "sha256": "4ae3a2530870c3ac52d515921876f707312cc65be97c57d5a5ecd931150cec79",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/C01/services/witness-store.mjs",
+      "sha256": "c5609e2f78108a0bdd9a94d4786d786f4bea49c11e9ff5e0d6e4cec8ec272853",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
       "path": "environments/institutions/C01/systems.csv",
       "sha256": "00a28e457d83d83a039539b612284dcc1cad4fbeb2372111d0a3be8247b5df72",
       "license": "CC-BY-4.0",
@@ -3056,7 +3128,7 @@
     },
     {
       "path": "environments/institutions/C02/interviews.json",
-      "sha256": "4da6d5adca5146fcc896f5a118c6bcede7cf5ce798a5d523a51493ce37587943",
+      "sha256": "95eb18d1d87da34db23b3286cfd601a357ed2c7e44000e273a65ad4ed85d1712",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3081,6 +3153,60 @@
     {
       "path": "environments/institutions/C02/receive.py",
       "sha256": "c72e34811a23b6be54f5969feabd213a3108469e1a0d570a5cc8962d2a791d8f",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/C02/services/accept-timeline.mjs",
+      "sha256": "d41e0f89ab58fa966da4128c3543bc20eb889fac8eb931fa3372eb9bc113bbd4",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/C02/services/access-window.mjs",
+      "sha256": "25d7e51004258efef74d5b74c2db0e0080710a8b34309fefe86ac2663bd44abe",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/C02/services/commit-docket.mjs",
+      "sha256": "0d8bbe642e6213a4e85fa4102835a1f744e5c9e03edcfd3684448a440615a406",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/C02/services/graph.json",
+      "sha256": "1823cbd9422ff2b269ff8119107284412b162b1be0a79460a543d9df0a5f840d",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "environments/institutions/C02/services/isolation-read.mjs",
+      "sha256": "e31479d527b243329cc2524ad5d688c8404712af4aa01c6fc1e1c35e6252b0fc",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/C02/services/pointer-lease.mjs",
+      "sha256": "1b3c06a08c5c4f78562559e740ddbe19bcd41320d29f58cc1158bdc7e68754cf",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/C02/services/readback-match.mjs",
+      "sha256": "c5244eb8af2a49366013c6388cac475cbbd8fed0c374b46fce3b27ebccd25082",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/C02/services/stage-notice.mjs",
+      "sha256": "455b8e85be529cbb66922a9ffb99217fadc384e0d0b6f59c19578414d81b88fd",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/C02/services/tenant-receipts.mjs",
+      "sha256": "6e08bb03c59bc64e91e7c5692e228ec06b0be913a78b9131dcd253c80e5a55c0",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
@@ -3110,7 +3236,7 @@
     },
     {
       "path": "environments/institutions/C03/interviews.json",
-      "sha256": "f897994581a4b43f58e353a261755e2ae46af016c9f41ffa7c64c87034eb805c",
+      "sha256": "9e7173ce29fc7c5499fa5d78a89435b275587a7eb860e06792e0ec42f3357569",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3145,6 +3271,60 @@
       "origin": "Original simulation or validation code"
     },
     {
+      "path": "environments/institutions/C03/services/ack-correlation.mjs",
+      "sha256": "c0aff244d2c4594a9a62beeb8ccc3b212bf30b598285ebf14b1d033ecda4ff02",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/C03/services/app-feed.mjs",
+      "sha256": "99a11f8e8ee3141f809777c1355bc79945f9b2affcc16d1f1c6fc71de11ef280",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/C03/services/assertion-gate.mjs",
+      "sha256": "0091aac845e813e958eb5b20d2d1b53cbdd085afdec1da1e9e09efa20e31ccd7",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/C03/services/cache-gap.mjs",
+      "sha256": "e8366dc3cdb251e979256803c69048afbfad7c4b659793c6e83a7f0bd3ddfd7d",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/C03/services/desktop-audit.mjs",
+      "sha256": "9db82b0e4f62956299bb930b58b29734d294dfe430f8d9a5da4659f58ceabf3e",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/C03/services/desktop-cache.mjs",
+      "sha256": "9d4d9f5947713fd9d33f0ece4f8879e7640a47d85a80916ea735fa71a70c4ed2",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/C03/services/graph.json",
+      "sha256": "a802e41c4cf7beb516749170a80e8060ec9fc8a0f6f6bc0863126a03b6a8aa11",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "environments/institutions/C03/services/issuer-claims.mjs",
+      "sha256": "f85c7c9760a32dad34bb365f7a718d196cc699fdbe2c18ffe1388e1251598014",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/C03/services/local-scope.mjs",
+      "sha256": "cc0126cd3b23319c6ba08bb933fc112277ddef18093760aecc884ef2a5f3ad1e",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
       "path": "environments/institutions/C03/systems.csv",
       "sha256": "faa04c28ad145cadd4daf58c11533fb9aafc39d95efc0eba28d625f698256135",
       "license": "CC-BY-4.0",
@@ -3170,7 +3350,7 @@
     },
     {
       "path": "environments/institutions/C04/interviews.json",
-      "sha256": "7fdd12e9a9437a50737544751b08caf5b1aa435e9453dc4a624f2836ae10c38c",
+      "sha256": "c397a3d5725d22eb8a78fc671e6aa34b460e039997588deb213c92835e021eb2",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3201,6 +3381,60 @@
     {
       "path": "environments/institutions/C04/receive.py",
       "sha256": "0ad59818fc56bc8fa9c3eca6e541a0ba0e9e36ddca6857db81550db70cb6dc03",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/C04/services/dispatch-book.mjs",
+      "sha256": "45dda5e5e2a5e293406b8f544ba373e936a99e717945b2fbf493e06ca66ba242",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/C04/services/edge-uploads.mjs",
+      "sha256": "f548a9a9e53478794e34a94fcae0e5a0e5dbaca4fcfa89395675701f26dd2c52",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/C04/services/egress-witness.mjs",
+      "sha256": "078c6204bc3d6ccb28cdec1fb1dcc5ed7d61b7087ee78449bb71e3183d4ef846",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/C04/services/format-return.mjs",
+      "sha256": "c0eda3c40bb9a23b6a31b72e6c6bae974d501a798ad4aaff006c6cbb0079f4ca",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/C04/services/graph.json",
+      "sha256": "b4aca011b2ac517bada4d8523b7dd1f3cf28ce992a9956c1f9060bda6cea2be8",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "environments/institutions/C04/services/path-compare.mjs",
+      "sha256": "04e782625daa7c496d88fcea11a02e65d6828957723462ce51f6e85bc45f3847",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/C04/services/shore-report.mjs",
+      "sha256": "d90771123f7b612235c5143e13fe641da171cba715fa74932b0703bda4653066",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/C04/services/shore-routes.mjs",
+      "sha256": "9a8bcea2405dbe68bb486cbd7b3bcb33cb6e90e20b2fc674e673143f81deead1",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/C04/services/terminal-lookup.mjs",
+      "sha256": "0607e79f84c5102a22910847c504e8cbbc9e3670e74bc96ef95cbff7e0014adf",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
@@ -3236,7 +3470,7 @@
     },
     {
       "path": "environments/institutions/F01/interviews.json",
-      "sha256": "64ad19f3b240ca16f55be2a4569a3e523c8517dd5518035c3a0c3fad47de7caf",
+      "sha256": "387f7804aa9b97f682be1755cc23c9aaa19cbccd4db984c76e7eb383638f51a9",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3271,6 +3505,60 @@
       "origin": "Original simulation or validation code"
     },
     {
+      "path": "environments/institutions/F01/services/closing-journal.mjs",
+      "sha256": "62161126cc1b89085bef5b6c09546a3da81f480cb78d08c9e3f6cde76b2ba7ab",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/F01/services/desk-observed.mjs",
+      "sha256": "f9c01c16a9071fafc856daa987dcba0c7f4eeb1e5ff84c016ed0b219f695306c",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/F01/services/filing-gate.mjs",
+      "sha256": "c23e8c8ca323dec8dcf98d0119cab8bf3535010c517d546bf8e6f79d8cf6dbd1",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/F01/services/graph.json",
+      "sha256": "4097c39f3f898919230cc211c18ab2edaea718467168e8a107ff60a031b9b28f",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "environments/institutions/F01/services/replay-counter.mjs",
+      "sha256": "8c091eea432207b750174c612038ab40d6d7570a23b33beff31c153d6fa25c32",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/F01/services/report-control.mjs",
+      "sha256": "4ee773c9c3486e9d95654ed69ecb541ee6902f1b1016750852e5b5d6387ec6e4",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/F01/services/response-desk.mjs",
+      "sha256": "942543a0363e4a6077a5410f5848ba62c336b757e10a6fa609b9ca4a81711917",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/F01/services/station-check.mjs",
+      "sha256": "c44e1e6e18c58076fbca75ac14bc24f17da8fe63d2e7b8e6ea8d80e30a14c32c",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/F01/services/submission-note.mjs",
+      "sha256": "d134979076820272f443322bdf7212d13d06b653ec86f80b9a7136724ab9fb77",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
       "path": "environments/institutions/F01/systems.csv",
       "sha256": "385bef8cf26a1ca7fd47dece69c9ffad02775d5289aff1bfd7bfa24e7109bbd1",
       "license": "CC-BY-4.0",
@@ -3290,7 +3578,7 @@
     },
     {
       "path": "environments/institutions/F02/interviews.json",
-      "sha256": "39d81d3af29073802cbc0470297a508ed33c2805bfc9f34993baa97610258016",
+      "sha256": "e563cd81774a5c8a88d7d0a3e13dc43ebce31d70bd7332c6ba34fda5881af6c1",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3319,6 +3607,60 @@
       "origin": "Original simulation or validation code"
     },
     {
+      "path": "environments/institutions/F02/services/clearing-shift.mjs",
+      "sha256": "8066e4503ef65f1ab71792b9b69c947ea4a731b01e2b31acb0eba21a4bb7fe10",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/F02/services/clearing-work.mjs",
+      "sha256": "011605ecbfbdb1bd931533b63b3aa6d777fcdc3e80975a2bb3830c54e3a00f24",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/F02/services/dedupe.mjs",
+      "sha256": "5eedd8d7fbe6ae7275498903c0e05f84559965075352fbecf95a65eb9e4ff1b0",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/F02/services/expiry-calc.mjs",
+      "sha256": "57018171a2fbf06cabd0b4b29c572a15ac1f8b78a954ffed93ce60fa951510ea",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/F02/services/graph.json",
+      "sha256": "725655467f01de388e35f30a33543df1a9e9c0ab8d3ae7937bcf3d827ec28b24",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "environments/institutions/F02/services/queue-sla.mjs",
+      "sha256": "f0fea48125dfaf43dcd0ab93b2307ec745c1065a46c40cfd16f48b4db3a95152",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/F02/services/relay-inbox.mjs",
+      "sha256": "b2371da590163322fa402c91f79bcdc9f54eeaef5cafd27182accf915ea4fc88",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/F02/services/side-traffic.mjs",
+      "sha256": "01e49454992ecc18fb0d8b7bcc1c0925ad990a44a17d9f1acb5d4caa619d68ad",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/F02/services/wait-coverage.mjs",
+      "sha256": "3387d109eeab792db54e4d72fe0c231936d0ea64a4c3856ad2f38677cab020ca",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
       "path": "environments/institutions/F03/amendment.csv",
       "sha256": "85d61e4e936635bc609ab8a6dd3f8069c1fae9644455f904cf2e9e2e4cbf47bd",
       "license": "CC-BY-4.0",
@@ -3338,7 +3680,7 @@
     },
     {
       "path": "environments/institutions/F03/interviews.json",
-      "sha256": "03ac6e179c4fda40effe9399b21a5a266c21f55b0af347f25cd5c715c609e911",
+      "sha256": "4e595ea94435bed8d081446cbf3a062538c22843976069dc8d5f3cc14d51650c",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3369,6 +3711,60 @@
     {
       "path": "environments/institutions/F03/receive.py",
       "sha256": "604fed5c1d915a3d71f529e8f209db4623f5103a4da70be231aa7fef3afca7cd",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/F03/services/cash-timing.mjs",
+      "sha256": "39fc29fdd8221b9f53a36fc301daf19514d3efdbdf1cf0f7f7a2d803114b3495",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/F03/services/cash-wire.mjs",
+      "sha256": "a1448429948dc178b2a23ccf6fed9d358ce8e824fb3160b3f8dd823c40a2de52",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/F03/services/custody-desk.mjs",
+      "sha256": "0f84bbe3d5430f3ad8e605a2c97a91d63b2ef15c978427c1aa6bd63c0ecd6fb3",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/F03/services/daily-cutoff.mjs",
+      "sha256": "965c76bb4d8e4d865edb4011da78e0bf126d438fc34b12a22b995887a043c52d",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/F03/services/dvp-book.mjs",
+      "sha256": "02616f551c94e2fb98c74e95a91956528a6f7e83ed5e1b8ecbcea529c4e1e04d",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/F03/services/exceptions.mjs",
+      "sha256": "61a3ce14b3e2a60783a7ce86e8419f0a60ce9bef182a228ce717c1cc4774ee95",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/F03/services/graph.json",
+      "sha256": "f8e34c9dff44e298d462a13e6f10130a261956aa22e8ed407311405652d32c65",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "environments/institutions/F03/services/leg-match.mjs",
+      "sha256": "077a6524643a23bf621cc2810eb80e332e129226300088187da2f5cf06f0ef30",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/F03/services/pair-desk.mjs",
+      "sha256": "ceaf97a81035462f8f78569ba3b78eb3a9c9789f25d7ffb84360e69e4aca0895",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
@@ -3404,7 +3800,7 @@
     },
     {
       "path": "environments/institutions/F04/interviews.json",
-      "sha256": "adc0810d49ab8cbaec920d24d7b4a4222e172ebd71f7857658cef0e7819ecb66",
+      "sha256": "04a16e6a8adee3f3e8441efe9a2904fd6115d983e4517172ef6beaae3361989d",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3439,6 +3835,60 @@
       "origin": "Original simulation or validation code"
     },
     {
+      "path": "environments/institutions/F04/services/caller-split.mjs",
+      "sha256": "56e672596c2f643d20bf7ff1f35ec36bea065b1c00911dec685b6ebf2c2fd249",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/F04/services/claim-close.mjs",
+      "sha256": "ae602a778a712fcbe9e968933f0ce7ac3e9404db64c2d025cb1155d5e24ece79",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/F04/services/claim-match.mjs",
+      "sha256": "ad8bcabe0029a8e74bcf8f91ed61743f6fa64b72ed4d7cba0e865ea0eadef1ba",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/F04/services/claim-requests.mjs",
+      "sha256": "f814013b855969b94487c37aa5578d46c0785855f8f63dbaea6ba650e18c5f0a",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/F04/services/graph.json",
+      "sha256": "6f26e3954ad68b29cec254d385038620019c83dabb353c405b21bcd750ff31cf",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "environments/institutions/F04/services/proof-index.mjs",
+      "sha256": "556100d8e94a8ba58972460c945e47e568ba85d15e5c3de9409881ffba649da5",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/F04/services/proof-report.mjs",
+      "sha256": "f6e8ef887fc516750bbfe2285d4acdced08492153f0f306f12f2a729cc05af7a",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/F04/services/signing-feed.mjs",
+      "sha256": "c12ce92a365934c6aa862ba1d17723fa7e242151f7506497f14e1d3961926717",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/F04/services/unmatched-claims.mjs",
+      "sha256": "148c2ed1e9cc754fee6a2eac3dba104507403354c4487f9224c667221dcd8fa5",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
       "path": "environments/institutions/F04/systems.csv",
       "sha256": "167a367ca7b1099135fb1b511647e369284339f3b9ad659f70320ef6fd5ecdc8",
       "license": "CC-BY-4.0",
@@ -3464,7 +3914,7 @@
     },
     {
       "path": "environments/institutions/H01/interviews.json",
-      "sha256": "4244045da7a31d3559e66e19e8842d8620a90947fa019944945cc1f573be92bd",
+      "sha256": "877a372c7d4a150019b6cf4e0016a3ddbdc9afaa100fc6a69e434282771bbaf9",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3499,6 +3949,60 @@
       "origin": "Original simulation or validation code"
     },
     {
+      "path": "environments/institutions/H01/services/capacity-intake.mjs",
+      "sha256": "4d0cc67e3e6526e792b9d89ca8aeb63176d8d70658dd21502a2b05411cd63c7f",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/H01/services/check-in.mjs",
+      "sha256": "beaf3e44d30ccea7a7e76432e00c2817a11aabc19584f65856052bc39cc23562",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/H01/services/frame.mjs",
+      "sha256": "e1e76831805bce82254f65c2dadf765b1de36cbb1f0b12254a65c096f08aa8ff",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/H01/services/graph.json",
+      "sha256": "0de3360d229b80612f7c7ce095b62f7bee2564ca3007bd4aa61239001d6506aa",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "environments/institutions/H01/services/reader.mjs",
+      "sha256": "8c24be65cbd3990fae7f64e74da4b33504c9bdde01a282363e3b6f9a749d4e06",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/H01/services/revision-check.mjs",
+      "sha256": "d45fe19cc7ca1e7df6355788febc861c8b26a8734ca4f2782294a0bf3c7cff13",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/H01/services/roster.mjs",
+      "sha256": "7ba1982a870a5a83389110417d0dca630341bd9a252098a35f08fedb55126fda",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/H01/services/signin.mjs",
+      "sha256": "2d58960221cb1fbcfd3a11dac8c2dc14d3a52875835fa079fb4342dd19b0488f",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/H01/services/trust-desk.mjs",
+      "sha256": "512fedc7c69881fc2cd984e8bb43e930d86eb122bad0c9a5fa9f98767388d154",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
       "path": "environments/institutions/H01/systems.csv",
       "sha256": "0ad6d3fe506b00b60aed2558835d242295cf57c8cf9f6ddb73e079732fc37cda",
       "license": "CC-BY-4.0",
@@ -3524,7 +4028,7 @@
     },
     {
       "path": "environments/institutions/H02/interviews.json",
-      "sha256": "d1687ffdc653e7e910aed767559b4882c1f8116323bc7608899f17ac1315f5fb",
+      "sha256": "921a52d40c715443bbd1ee0159f64dff06fa5485c0eb34f73966205d8311e1ec",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3549,6 +4053,60 @@
     {
       "path": "environments/institutions/H02/receive.py",
       "sha256": "c62f7fbadd16b99ff8ae675dcd010448d8da81b1d6646d2cae114669bf68a453",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/H02/services/archive-lane.mjs",
+      "sha256": "1d156cc92e72decaadcd440d36131c241ecb07998b103d9d0c36c3d779ac21da",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/H02/services/catalog-index.mjs",
+      "sha256": "14ef4175e7e34357bd7d63404ee6606488c0963e261bf39bcf8d773b1d478fad",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/H02/services/copy-isolation.mjs",
+      "sha256": "5904c24f347bf888c7a7a8393722338041ce366613d53e31e005c7cba6f85ce2",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/H02/services/graph.json",
+      "sha256": "cc759846ab7295ecdebd9328c8ca8377411dad9090291bc599c253c719767e8d",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "environments/institutions/H02/services/manifest.mjs",
+      "sha256": "655645905d23712772e562af6f675e5f69d26cdd657ed9abcdec8ce07ef593c2",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/H02/services/part-audit.mjs",
+      "sha256": "3f025140de364f4b669cb326a611ce0c98c41ca51a377a31a7b418433cd5976e",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/H02/services/policy.mjs",
+      "sha256": "5c92ee7c206619bbf8e475e5477644e4f0c4dd9798ea5a746489eb378412db3c",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/H02/services/read-journal.mjs",
+      "sha256": "b3fe879e7ae9001a27eb6ccacd4167e7437368e40caaa1c2bb2bd65394d83acd",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/H02/services/scope.mjs",
+      "sha256": "8d2d46075f568b6cfd7845444c413dac40f53a32c0f53df33561b117073f17c5",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
@@ -3578,7 +4136,7 @@
     },
     {
       "path": "environments/institutions/H03/interviews.json",
-      "sha256": "3a560661e5a516aaf21c103c8802c21e667e1d22ee3c4af299aa40a50c87041f",
+      "sha256": "7cabe74e75fbfed3cc0254c8e872eb5d776485f56ae7bff0f37f3ddb62abe5ab",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3613,6 +4171,60 @@
       "origin": "Original simulation or validation code"
     },
     {
+      "path": "environments/institutions/H03/services/case-relay.mjs",
+      "sha256": "b24ee8ba6ff929c12ad35e82db35fe98fbcf9c47f42d09d739068352cde738fd",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/H03/services/eligibility-desk.mjs",
+      "sha256": "62ee4cf3a951367cafd7456f8d85cb366226715ef780d7b7e12d097f2594d68d",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/H03/services/graph.json",
+      "sha256": "fdc06a65c16afebc169f0a27b074917dbe7b31d1b3adb710a4d1d95671836cff",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "environments/institutions/H03/services/handoff-evidence.mjs",
+      "sha256": "c0fec10912c2ed1afad29d182452221c268ca60076e4eaab38adf4e2ab7742ff",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/H03/services/line-authority.mjs",
+      "sha256": "407fc4d29152282d0c18271386c924728401ad39d1224cf994546308a4baba81",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/H03/services/local-roster.mjs",
+      "sha256": "821b6d9becfe7e90fd240e3e0ef21a78099b7ba3682a0d97b196fd1cbc7f5d61",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/H03/services/reply-desk.mjs",
+      "sha256": "26dedccc9b8fb4ded88ad1136f428f514ef74fcec871eaba9fd2da8ebe72fc8d",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/H03/services/reply-match.mjs",
+      "sha256": "0eab8d31fbcad7036747b93d4e1d1ae13de59d6fb793e5ab196902f9e19a8e3e",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/H03/services/route-frame.mjs",
+      "sha256": "3fffc9e5ae623cf18acd6d128a549ec99d4b5c38f189d4c535a83dcd46d26c72",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
       "path": "environments/institutions/H03/systems.csv",
       "sha256": "dd5babcf6632938773ceb67188eba13384b91f7157478f8a8c9e8bf21344bd14",
       "license": "CC-BY-4.0",
@@ -3638,7 +4250,7 @@
     },
     {
       "path": "environments/institutions/H04/interviews.json",
-      "sha256": "7aaf974bad6b79e41344d8851cb1bfe7ea23e863f0916d057f0fcab245830d55",
+      "sha256": "0f39b64fec1af1e042bb615a66376ae224468d1c0776852bc5328eff804e52b9",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3673,6 +4285,60 @@
       "origin": "Original simulation or validation code"
     },
     {
+      "path": "environments/institutions/H04/services/graph.json",
+      "sha256": "92b582832a8af43fe84f2b2bb32684c253152d88ddf8ed92159a5dc137372e64",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "environments/institutions/H04/services/handover.mjs",
+      "sha256": "3dfe41a46c6f2f4aba3f7ab2f6ba7b9171bc9b9c782beec39ce53dbad632e670",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/H04/services/journal.mjs",
+      "sha256": "d557aee81db33a5dd50b113a299b57aa6616108298a75a0a4214cca09d12faeb",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/H04/services/max-register.mjs",
+      "sha256": "1f635ec53a6cbeaabe86764f3034472107d07be9f66fe1cc5509623812cfedec",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/H04/services/outbound.mjs",
+      "sha256": "266ae253f111b18fe3c034596b2243ec983c3e407fb699607f5e88852ae0cea0",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/H04/services/policy.mjs",
+      "sha256": "45e38ea685192e4ce7e885064b4338a5d862ffb3bb0c405ba8f565115457d470",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/H04/services/scope-sift.mjs",
+      "sha256": "36e9079b3d396e8f4e49be02b48e1c6339a4c835ca8b16cd78b42d385ae532a2",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/H04/services/sequence-frame.mjs",
+      "sha256": "5d3f56da1eb60e810e418925227454c37554ade7f3c115583101e24b93e5e94c",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/H04/services/signed-content.mjs",
+      "sha256": "ce192b65656e53b61c6902f47f4e9d66d50fc50d34bb609ddb326cd000a849a3",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
       "path": "environments/institutions/H04/systems.csv",
       "sha256": "4b7cc3a40b1197ef76dec1eeabad9b5b47355cd856abaa72038f20434bdbb933",
       "license": "CC-BY-4.0",
@@ -3698,7 +4364,7 @@
     },
     {
       "path": "environments/institutions/L01/interviews.json",
-      "sha256": "4bef9519d5e3f34663d11c1b77820fb2c6e3263c4b023abcba0b19b898eba04f",
+      "sha256": "bf9dd4ab484739bbec5c261656e313e5af1d55efbd9a170ebe8eb400557a30c8",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3733,6 +4399,60 @@
       "origin": "Original simulation or validation code"
     },
     {
+      "path": "environments/institutions/L01/services/carrier-books.mjs",
+      "sha256": "9643af12d754ff0aff412cef465d6954b1412cc17cba0de3b29d09291a565e96",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/L01/services/current-edition.mjs",
+      "sha256": "431b1f101a699b012d7427f98a2e3d62d64ef99a98006da674b5e7eaca2e2fd9",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/L01/services/dispatch-close.mjs",
+      "sha256": "913c6ab6526c21b10a24218e3dc2c5c53d72cc411ec3b9636ddb3c712bee5185",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/L01/services/formal-take.mjs",
+      "sha256": "ee36ef34dc0298676c65962238731747db211cd114a56ce990b1e78c107f90c4",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/L01/services/graph.json",
+      "sha256": "d2191c8a715976f69d4b200caec1fcf1181a52e13a95982dbf2a91164b7ad999",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "environments/institutions/L01/services/issue-register.mjs",
+      "sha256": "97a5b6b8e4b2fe1fbf3d3f4b2a9f99d8a4f9c04c0bdd9309a777627e9d1494cf",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/L01/services/offset-index.mjs",
+      "sha256": "ef37b474fa1a8dd7d3dac12d3a259a75fa39e5dc351dba048c4794090533c2f5",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/L01/services/paper-condition.mjs",
+      "sha256": "99491bbd4224b20fce62199d70977795ca261b8c6492dadc2051dab684f98bc4",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/L01/services/receipt-match.mjs",
+      "sha256": "7f3ef02a8bb0de0e2b9671ccfb25533b77c5527a5172c3f063b1c7c540a2dc2e",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
       "path": "environments/institutions/L01/systems.csv",
       "sha256": "faf3192fb6a6d6f4044fdfcb615f68d76b7c707c09ae11a2fc4f48d66e00990d",
       "license": "CC-BY-4.0",
@@ -3758,7 +4478,7 @@
     },
     {
       "path": "environments/institutions/L02/interviews.json",
-      "sha256": "a8a7b63b922b2b252c4661ca5f1a0a4462fe967a961a759325a6500bc42721b0",
+      "sha256": "ba66d0ebcc0828c931c950e815294640482cec8e6a49e096bc3647a58733fd44",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3793,6 +4513,60 @@
       "origin": "Original simulation or validation code"
     },
     {
+      "path": "environments/institutions/L02/services/cold-hold.mjs",
+      "sha256": "afc63ba482c8eb67f1b672e6dca685dbf8af642b09b315a48b147e64756d8ebe",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/L02/services/delta-proof.mjs",
+      "sha256": "59c165d5951e27216c5c095c5985014ffcb506cc2bcd3546cfa9e0c8dc874d96",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/L02/services/graph.json",
+      "sha256": "aa799baf4c8826c121d78e4f3243dec893ac524aa9699f6ab3728f802749ba9c",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "environments/institutions/L02/services/handoff.mjs",
+      "sha256": "24292ca5b50a391e834f43cf8f7a05e9e97b1df14e66586be24f19dccb790773",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/L02/services/limits.mjs",
+      "sha256": "56a2ff980108bd2aec05cb164c17f1d73c6e1b04fd21151551d85bed74dc3670",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/L02/services/logger.mjs",
+      "sha256": "0e5978185c700e3380651708a1a24b39c92c72b1a08277a074b1e80b00fa1804",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/L02/services/range-audit.mjs",
+      "sha256": "7a841e299b105a41c0f7dbe45434a10dbe5d3e21440195bf1c842200656b2702",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/L02/services/seal-scope.mjs",
+      "sha256": "85fb8d32b29111ef9d7ae47e1a02b0ffdb3d8d1c06207b527a6007c4578c8382",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/L02/services/store-slips.mjs",
+      "sha256": "2f0188516af842b45ddf6dee182b68f3e4e59fdb17c1c39f6de077530ba8831c",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
       "path": "environments/institutions/L02/systems.csv",
       "sha256": "a523a310e3bf5b29ac0ff47b0651b454bf4acec79b47286d787026c2fec9b8d5",
       "license": "CC-BY-4.0",
@@ -3818,7 +4592,7 @@
     },
     {
       "path": "environments/institutions/L03/interviews.json",
-      "sha256": "e7eda0328dcb2a4a028ea2ada382533547d681665a05ac05650895e8a0893c1d",
+      "sha256": "20cff6e0f181b0ea60e7c54a3a25700c08bf98b906f6e810b47365b59b90d795",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3853,6 +4627,60 @@
       "origin": "Original simulation or validation code"
     },
     {
+      "path": "environments/institutions/L03/services/actual-ride.mjs",
+      "sha256": "5035caafad791a3e0bb7648875952964bb8c8d2e4e3ef8bc7db52083097f4178",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/L03/services/coverage-digest.mjs",
+      "sha256": "b7248803a2bc7bce5b5c88d9c245858d16a190eda32a181b6033888ce3c2b650",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/L03/services/edition-book.mjs",
+      "sha256": "de805cf45010ed670c398246d001cc47f079b0aae3d974b6e0c4a3eb8ca6082f",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/L03/services/graph.json",
+      "sha256": "f2a3f67f3a6b0ebff5929dbf480990b0b525f0178fb64c9c1338d8d0edab136d",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "environments/institutions/L03/services/issued-tickets.mjs",
+      "sha256": "f543fe1edda1159ed460f9c653b44350835ce3b7950ab60c688a42038c913cb9",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/L03/services/refund-desk.mjs",
+      "sha256": "bdcfd832ad65d4021a8f3eb4a0811d9cd777a689a521441bc0dd14d17fe40627",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/L03/services/station-merge.mjs",
+      "sha256": "4a087e67a343d6d3a29c7161bc6df0f2ccc380e2ce00607c478f478ed7e9170e",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/L03/services/station-policy.mjs",
+      "sha256": "bee2f6f1da9d4630686f749ec35a39d4694dd8cad448d8ea841b3decc39ed3c3",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/L03/services/watermark.mjs",
+      "sha256": "dbeaa489967175630b3b3486e20a3fc1efe2681bcd7f9a2dc8ebcc647bd04637",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
       "path": "environments/institutions/L03/systems.csv",
       "sha256": "c8fe371f15cb23bad4b7e78ab8b1b0611159aa6604ebe215f94582e26b9dbb72",
       "license": "CC-BY-4.0",
@@ -3878,7 +4706,7 @@
     },
     {
       "path": "environments/institutions/L04/interviews.json",
-      "sha256": "789aa051b07cfd96ce392c6bc2ebabcb201e911f717912e1c2199f9bc58ef13d",
+      "sha256": "acbae8dcef63f0599252fb1e45ebe402fb34077eb644e886bf39dcc0cef81040",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3913,6 +4741,60 @@
       "origin": "Original simulation or validation code"
     },
     {
+      "path": "environments/institutions/L04/services/area-collate.mjs",
+      "sha256": "49748e69db38914b1a95d97d4e1724f6987dceda8fabda5dbde6848ea8ab7229",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/L04/services/center-counter.mjs",
+      "sha256": "fc34c372a043bd6dc274a97ab9b389ed1977a1886f7ed4a1f0a3c838abcebf40",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/L04/services/close-desk.mjs",
+      "sha256": "afb52fd3bbfd18defb4586868294ac725fafcca304e230dd20e79bf583237db8",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/L04/services/east-ledger.mjs",
+      "sha256": "89a40b533fce13acae4a4dee0f2ffd49161ad5feb5971e9bda85ba2439f90432",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/L04/services/graph.json",
+      "sha256": "8bee28c433327bf9412017762d7a53b273385b642462430cca62cc4b03a14e43",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "environments/institutions/L04/services/index-label.mjs",
+      "sha256": "d9ff9483b12f13648ab23c6ccee16a38f4bf17e6b4f365f6f65f5b9ca4b9d811",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/L04/services/target-manifest.mjs",
+      "sha256": "b8ef59e9f4d9e9ac05dd497eed5387620165516b1f9ee5f481c4556a56c236c6",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/L04/services/three-way.mjs",
+      "sha256": "137a80cb449b2f55ca1481ac85f16d3f379d4a624a28c121d2280ab6ee10873f",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/L04/services/west-folio.mjs",
+      "sha256": "31c161370e3a37bbc42a5b213db6b48c08c6a9fdb253cde7c83efa65232f87f4",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
       "path": "environments/institutions/L04/systems.csv",
       "sha256": "6f22d90ae5bd1cb303bcdd1b7fdb69be6b76d824748788ee1a26bc1048812c82",
       "license": "CC-BY-4.0",
@@ -3938,7 +4820,7 @@
     },
     {
       "path": "environments/institutions/M01/interviews.json",
-      "sha256": "951e5dd2f717ee2a7f517c5c7268e2b8ebf2cd9d4eba5f9158945736efdf691a",
+      "sha256": "21f2be5fd2441553c3114f74881a77a07130ef2d3ba2ee6946e36e84088fd36e",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3973,6 +4855,60 @@
       "origin": "Original simulation or validation code"
     },
     {
+      "path": "environments/institutions/M01/services/article-review.mjs",
+      "sha256": "747dd75c5e2f1760af16b5c73e0d2fc2660596e461cad3c3f4935969939e1374",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/M01/services/gauge-frame.mjs",
+      "sha256": "1bf76b194fae6aa46660a7e39cf5155732277fa5ce75dc2e1c75b530aad5beb5",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/M01/services/graph.json",
+      "sha256": "d20b3ba30b4c42cf2f0a075b1e3d656c3a1fa3e949ef428a27e76744f987eac7",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "environments/institutions/M01/services/hold-reason.mjs",
+      "sha256": "176ab3d9ccdd6a85f7264fe057fbaf2d2be94d4e84f8ac99001dc73481226060",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/M01/services/line-plan.mjs",
+      "sha256": "c686190e5898c83fff8abdde2e27f171bf300209eda7c238d5061d626e037819",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/M01/services/lot-reserve.mjs",
+      "sha256": "fbf2e9107d3c851d16f3c29ce5e74497cf39b5862293f3ffef11af6aac29164a",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/M01/services/qa-book.mjs",
+      "sha256": "dbf06b0015d1e34b5241bec94916da31f9e8399a7f01052f26c5bb7b186d1674",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/M01/services/quality-ticket.mjs",
+      "sha256": "0c31daad294bea2dcc4b98837645d4d7024339160d072a5044dfb61bd6d67607",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/M01/services/tool-identity.mjs",
+      "sha256": "454362e1566556a58f585232b1ec693612c9aa3f5acb08a7af416c65017d6327",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
       "path": "environments/institutions/M01/systems.csv",
       "sha256": "b934e67b65f2b53e05702865bfb2f750ed7178f68b598fd04727b8aed29958bd",
       "license": "CC-BY-4.0",
@@ -3998,7 +4934,7 @@
     },
     {
       "path": "environments/institutions/M02/interviews.json",
-      "sha256": "7780723e22e2dec9631d69bd1ce1796d37b2acbf0f53c916189dfe9e4586ebf2",
+      "sha256": "82ed676472fa8e8f57d4eab317bb626d2e2ccac2c5334b0ef5e8e11d55e9cc87",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4033,6 +4969,60 @@
       "origin": "Original simulation or validation code"
     },
     {
+      "path": "environments/institutions/M02/services/adjustment-path.mjs",
+      "sha256": "375a5c61f4b3546fb6dcb8e7ab7ead87dd9aabb05d70a5f7b561f450aaec2c6d",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/M02/services/billing-hold.mjs",
+      "sha256": "4972de76ef6feaff283f8c8e8b400c8aea046b0f04390d94b55aefb3c3031b97",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/M02/services/cycle-control.mjs",
+      "sha256": "39d413a002782a4500743f6499b747c3519065a2e8b1aceab3536c87cb97ea66",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/M02/services/cycle-post.mjs",
+      "sha256": "19a535d948b3604fd0147b9a702e9f942c2672f7a123bc843e4cd135b0b2fa4e",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/M02/services/graph.json",
+      "sha256": "eb6b196c9eda1757ce846638782e245257a4dd893940b7a0efebfd9f2f62cd5e",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "environments/institutions/M02/services/intake-queues.mjs",
+      "sha256": "d6c6f7fefcbd7857ee9fd98304a0b26a2fec18922b27b493a64fef1f5449e686",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/M02/services/posting-ledger.mjs",
+      "sha256": "9fde348d52de1ee45306ca522dbb0a4bed43c1eba95148c88cefce54afe090f6",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/M02/services/sensor-intake.mjs",
+      "sha256": "178b97f07b273d5035400565154c62f2d3f36ec0d5337dc9b77c3a0448e83079",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/M02/services/settlement-out.mjs",
+      "sha256": "1497dba7f1b80c3ef4124655cce84a7151ed35fef9bf71548790ebf8e6c59ec5",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
       "path": "environments/institutions/M02/systems.csv",
       "sha256": "e33d0cc42cc5f7c76f7c7e7e0e09b0caca9b274fbd824b7093b3575b4f8ef28d",
       "license": "CC-BY-4.0",
@@ -4058,7 +5048,7 @@
     },
     {
       "path": "environments/institutions/M03/interviews.json",
-      "sha256": "fe7f2f99e27215c81a3e166037424df266ed271d41dfca78b38e866f5a5789fe",
+      "sha256": "286cdd461f1eb6c06e56e606e5c6ddfccef2939230e28556ae26b657d6543f41",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4083,6 +5073,60 @@
     {
       "path": "environments/institutions/M03/receive.py",
       "sha256": "8993d8574c7690e6fea03109d7214e73b55e83e07ccca68d0743241753c16d5e",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/M03/services/batch-review.mjs",
+      "sha256": "4d276dd9f5ff14d36f303fee801b146804f225dceaa8767f9b565d6d2b00b739",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/M03/services/delivery-join.mjs",
+      "sha256": "06f000e3cffb88880e3089ac59f955386b5cc4c7e991516e30cf9becf27ef08e",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/M03/services/dispatch-ledger.mjs",
+      "sha256": "3bef109ec26e7f89ed44b8464fed18c94eea37945af8645a75a3bbaaf073773a",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/M03/services/graph.json",
+      "sha256": "7d1703b6573501d3e57304ab3b7eac98d8ccb29772f939e6e585b8c72ec33e85",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "environments/institutions/M03/services/offline-dispatch.mjs",
+      "sha256": "271146e12ae611266b9269a625079d9192e8345c335a33c07c288239a3b3f6c2",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/M03/services/production-filter.mjs",
+      "sha256": "54e282a0025bc347ce81d08e99258ae7980c90ccb946ccd5e7701501bca84b83",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/M03/services/report-folders.mjs",
+      "sha256": "466e8085ea861981d88ae54a3837b14276b24465829ec2e7cb1f6c8984708374",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/M03/services/time-join.mjs",
+      "sha256": "74b846569f9c4c7fc938a0eb9aba11aa841761f74ad3be87ca9ef8e218a3b05b",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/M03/services/time-register.mjs",
+      "sha256": "08afe93c7715a8ce68756f159b1cd48736b3afa96fd769aa9ecc71f843a9c89f",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
@@ -4112,7 +5156,7 @@
     },
     {
       "path": "environments/institutions/M04/interviews.json",
-      "sha256": "de8d104ad5131b7f83bfabd3f785250590537cfa83e7b87e58b0333cb25d3124",
+      "sha256": "c019167056683896d0994d3570abc25858346e101d1a900fe603ddb2d92a1691",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4143,6 +5187,60 @@
     {
       "path": "environments/institutions/M04/receive.py",
       "sha256": "a466674ef7903965f481b709b999d00236c379ed47c53bfb7dd4ee2ecd265911",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/M04/services/award-ledger.mjs",
+      "sha256": "23e9113813726b7460c04d443c35d57558305a01e3905994ea7ce452a1f92499",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/M04/services/contract-proof.mjs",
+      "sha256": "c01e2d22ae1494d53c17c9a0b81d1724ceffcdccb587f54190923e1d3a90005a",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/M04/services/graph.json",
+      "sha256": "26a98a95e68f8fa0d6878db78dd4199549592ca2e4d690cb6df06335b868c958",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "environments/institutions/M04/services/offers-desk.mjs",
+      "sha256": "0c86da4205018719c8375bb76396f956a8f8e893a749e1667ff6b3476ba72d4e",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/M04/services/offline-close.mjs",
+      "sha256": "c8bc0e978d920b9bcac66293c27184bead2da0edf305000d4bd497d39cb91dd6",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/M04/services/parcel-fold.mjs",
+      "sha256": "85cfff941071c03ced85ee966539be40f97f45fcf3014f54d324a04b5bf5045c",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/M04/services/slot-filter.mjs",
+      "sha256": "3d2018bd2504b42917d9a34e8d69279d301b93f6940c8b6011521f2abfd918f7",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/M04/services/variance-desk.mjs",
+      "sha256": "024d01c7020230dd2113d3d649807f7549ea828042cdfc27c7f0ce7589b53177",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/M04/services/voucher-intake.mjs",
+      "sha256": "df9cf815574fd0c2bb9ff44ee424d3fb22c995f9c091132911af3e065e49ad61",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
@@ -4178,7 +5276,7 @@
     },
     {
       "path": "environments/institutions/P01/interviews.json",
-      "sha256": "e7c5cfe4df6190dad4a2081b9b6b2c46a0fcd8fa067d0cbaefeb5ea152bd3d5d",
+      "sha256": "6d4f93362d2b09a4d0cc7f66acc08c171dccd205650fe1cc1c766bb507724942",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4213,6 +5311,60 @@
       "origin": "Original simulation or validation code"
     },
     {
+      "path": "environments/institutions/P01/services/bulletin.mjs",
+      "sha256": "35e5543cd3225dd04fb9dddb738241b5e0526a85ef2893bba76d28e5ccea51ed",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/P01/services/desk-rules.mjs",
+      "sha256": "c4642e5e547bfa733340fb0afc085de4b1a2884c45413288b9bf2d6b0f2a0bfa",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/P01/services/graph.json",
+      "sha256": "adcef6560bf29061dd356a09ec17eaaf7f042521502c16a832be43b6ec0d6b09",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "environments/institutions/P01/services/offline-cache.mjs",
+      "sha256": "d8d2e9662e3c4df3d0425fa0efd877232f656c056a603d115014d5595b6339c4",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/P01/services/permit-copy.mjs",
+      "sha256": "3bdb546027b978394769116f69897762cd67418546b01259a482e439ec8597d9",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/P01/services/snapshot-frame.mjs",
+      "sha256": "a2e810654538232ccdb1c580ac1caebc1baa2f7ea06c5683de42508708178208",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/P01/services/status-lookup.mjs",
+      "sha256": "343736628c24450bc511f2a4b7c8d3cdb52177098d12f419c5bd693197dfe030",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/P01/services/ward-review.mjs",
+      "sha256": "f33de78f451ac1e52facb919075a40864ebf07458ca03eeb16bf1174cee7ab9d",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/P01/services/ward-scope.mjs",
+      "sha256": "db1c06b0d1f0e12996a0bc49291acf601e3a1945a974589153e9c1da2fd91f52",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
       "path": "environments/institutions/P01/systems.csv",
       "sha256": "4cc7968b6ddf6d914c5a13d0c4ddc55742b1ea8541ee268f34e0e3496965fa84",
       "license": "CC-BY-4.0",
@@ -4238,7 +5390,7 @@
     },
     {
       "path": "environments/institutions/P02/interviews.json",
-      "sha256": "97f629a249d81b1a9c882546183c44531dc16791271032e75fa6215c82326fd0",
+      "sha256": "b62385ffd57207027d8eedc3b158817b37d762af9c1a30334aca710b51a428fe",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4273,6 +5425,60 @@
       "origin": "Original simulation or validation code"
     },
     {
+      "path": "environments/institutions/P02/services/authorizers.mjs",
+      "sha256": "d4767f06ab4dca36bda29990c94ae248c02e599bcccf370149234e8eed04b3c2",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/P02/services/certificate-rule.mjs",
+      "sha256": "3c16cf4eddde272bb0576e067b4a7b6120a81265a77e707f070a815c379a69f4",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/P02/services/copy-desk.mjs",
+      "sha256": "4b6d1aba9a0ec8a038a623da4b7d173268389f2951513f8604a2487db5d47a02",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/P02/services/copy-registry.mjs",
+      "sha256": "77569b34c32231bc4fa070dbc8957238d668605e8210590d12d41258e3e1a5b1",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/P02/services/decision-scope.mjs",
+      "sha256": "4afe68b08bf81f6f2b7cfec7789cf402588c041bf8dd89d2894d475ce8c2622e",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/P02/services/decisions.mjs",
+      "sha256": "c216e4688a05ed927c4f844d149212e32e5feb70a3c1884f23877c7a4c13c99e",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/P02/services/graph.json",
+      "sha256": "bfb479ac17d4016966e73a16349f5c309636c044c999a2f0c4af3114f77238d0",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "environments/institutions/P02/services/parse-history.mjs",
+      "sha256": "c1e99acdf8832d269c299a99d90641d04abb2a53bf92487fffba3fe396375ca4",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/P02/services/registrations.mjs",
+      "sha256": "7be063105350a7e4b6f932e956c37c8b08d9ad5480243241ac799e2dec739d69",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
       "path": "environments/institutions/P02/systems.csv",
       "sha256": "7396d17599db7a60aea6b66b45e74c58bdf604c8a1e4a36fd446f06003af9be2",
       "license": "CC-BY-4.0",
@@ -4298,7 +5504,7 @@
     },
     {
       "path": "environments/institutions/P03/interviews.json",
-      "sha256": "02ef64db5dd7156aabbc6347ed23df13ca7a38d3863367834b3ef4f2a0181d6f",
+      "sha256": "5836b4f54eda12fb07a5411b8eac94424cc6a864e01356b375e3bc064b019245",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4333,6 +5539,60 @@
       "origin": "Original simulation or validation code"
     },
     {
+      "path": "environments/institutions/P03/services/cancellation.mjs",
+      "sha256": "41632538324f7b796f1cb928c19ddeb0543737bc1d2337639fe91aa72e9328c9",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/P03/services/dispatch-pass.mjs",
+      "sha256": "2f71234e2885965237d79422bf243144c41cc137456bbad047e431d7ab35cf42",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/P03/services/expiry-partition.mjs",
+      "sha256": "b0e7da61a301c6fbda4285bf7d7f32db3e01f9bad95a5822f3cd82e799105e03",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/P03/services/graph.json",
+      "sha256": "4bcf98f0a484054953319574a030eff499b54e608dfc252e6f11ea4fb54cbc6c",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "environments/institutions/P03/services/hold-desk.mjs",
+      "sha256": "350335141a374c3abd9204d66cb38631c66713968fedcc82dd3992fb6d9cf000",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/P03/services/old-seat.mjs",
+      "sha256": "69ade0c986c14cbfd02641b4e4c685c3ef920ba7f7e4780a4035b8f1b5440ddb",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/P03/services/pass-scope.mjs",
+      "sha256": "b5d4103bb651c9dd4aad73415d638b1d820a3bfdce631836d4a9bd08f3cce4c7",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/P03/services/release-merge.mjs",
+      "sha256": "743893151864d615f1ff889a0989ac304d2070740c315ba656401f69044a104f",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/P03/services/shelf-book.mjs",
+      "sha256": "3f6e3b72473c73dd69c0821bfd70b1e238a820f41865cdca6dde26de5ba9a04a",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
       "path": "environments/institutions/P03/systems.csv",
       "sha256": "0f8cf6afa900a2bbb24201f28b8434c7bfde004fe484780d4608ac88c81015b2",
       "license": "CC-BY-4.0",
@@ -4358,7 +5618,7 @@
     },
     {
       "path": "environments/institutions/P04/interviews.json",
-      "sha256": "f7e08b77fbf315034c942c11185b1a16703fc078b2739848140553c365253860",
+      "sha256": "e1cc2f6d37aae23d77ac111adb4503779f6f6a5d50690a253b1b1545e0a34d7d",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4393,6 +5653,60 @@
       "origin": "Original simulation or validation code"
     },
     {
+      "path": "environments/institutions/P04/services/bulletin.mjs",
+      "sha256": "a2c324684b8470347cabaef566d4825d2ea7c7aaa4bb172f2dc09bc2768466e1",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/P04/services/custodian.mjs",
+      "sha256": "55f03c115fa36d63b4dd3534e6b5f3e02183e4f585b2403c942092aaff0a3bef",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/P04/services/delivery-book.mjs",
+      "sha256": "ff84bbe893e7a5ab9c9768fe76f795e040bcbd0f1402873fc3d9cc4752f496bc",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/P04/services/graph.json",
+      "sha256": "5485a61371a18616139af8bec767172361919c93890928b70278cb001785d338",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "environments/institutions/P04/services/open-window.mjs",
+      "sha256": "4603565581fbf027ea2c7ff8f3f40589ebc850ab6061ce6863e5289b11b7dda3",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/P04/services/seal-join.mjs",
+      "sha256": "685b072da66945e689d50a8927fe5e8c32e5cb254e66594e650d803e29b644b5",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/P04/services/sealed-handoff.mjs",
+      "sha256": "0ea754a5de90ba77c79fddd5d2d8267673804500aef6ce657b577ea595f7d3a6",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/P04/services/signature-scope.mjs",
+      "sha256": "78efbfd104b10e4271d2c1687104ccc79b8b3fbeedf4fe81940f42016138db55",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/P04/services/timeline.mjs",
+      "sha256": "01661b488e427907250359d1fe3b574d309326a82fc18c012c806d6f09b5a57a",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
       "path": "environments/institutions/P04/systems.csv",
       "sha256": "796f7ae67985b33344d3edcecd97ae04d1652742c5a130e74d29aee2f74f81ac",
       "license": "CC-BY-4.0",
@@ -4418,7 +5732,7 @@
     },
     {
       "path": "environments/institutions/R01/interviews.json",
-      "sha256": "064a609810369f43410bbcab4412116a2c7cc7689e61596d2cd05facf0aad2c5",
+      "sha256": "7e66de816c464738aefadcd6ca164b238ef8d8c8bc5611e1ff709a141a95426c",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4453,6 +5767,60 @@
       "origin": "Original simulation or validation code"
     },
     {
+      "path": "environments/institutions/R01/services/approval-desk.mjs",
+      "sha256": "9662f4b4810fd4e33601b935fa5f42878f29d22e9603d9c981498fba4c0e6fca",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/R01/services/bank-transfer.mjs",
+      "sha256": "9cb3b9165e88231bb63e06dafb6d0a1d709519f3bb8e43e56cd552f08a7a0cd1",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/R01/services/binary-ledger.mjs",
+      "sha256": "b911c674a697947e7692fadcb073a0f1796ada0461a8319e958588c185d9db60",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/R01/services/channel-policy.mjs",
+      "sha256": "3bc0a953d827c1df193bf0c909d144d81ec440b16fab6752de039287b43a8e99",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/R01/services/graph.json",
+      "sha256": "6e2e33056705a9661b15609952d09e5c0f6195068beaafea5bc5ee08685aaa14",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "environments/institutions/R01/services/merchant-net.mjs",
+      "sha256": "f322eb545903682bc7d1c5a293f67832f02d234d726076175f8b1decba2486c0",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/R01/services/payable.mjs",
+      "sha256": "d4220f2a0ec5c28b1e1e1a9796ff7b7ba5d61cfcd09536ff6baa2b16e4ca36ff",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/R01/services/share-book.mjs",
+      "sha256": "709f7acb7d6770189a039f78cbc10a3b88c8346f2ec8f6a763d13b4946975ac5",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/R01/services/signature-queue.mjs",
+      "sha256": "53aa3bb06f9b5c80750ffd9e1dba2c671fe5fb190eca7e5fd65e03bd8520fc2f",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
       "path": "environments/institutions/R01/systems.csv",
       "sha256": "dbcdacaf0cb3b2c36c1888b65150c5d6d3f4c19b4cd8daa7005ea4d5fae05ba8",
       "license": "CC-BY-4.0",
@@ -4478,7 +5846,7 @@
     },
     {
       "path": "environments/institutions/R02/interviews.json",
-      "sha256": "0af359bd89e0ca83530158b5793ff82d9f361adf85fd76c72146d0e99658c8ae",
+      "sha256": "f409b519faaf835d2a801364f75b56782591e4ad95d2663b3521dfde028128dd",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4513,6 +5881,60 @@
       "origin": "Original simulation or validation code"
     },
     {
+      "path": "environments/institutions/R02/services/center-arrival.mjs",
+      "sha256": "9d539abf2da430eeed20ba845c939bd1f9c17a907fc2c6878c644be6c131d7c2",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/R02/services/collate.mjs",
+      "sha256": "647c7e4e33a56997f3f5bfa2c74eb4a38e38bb76dcdf951c7a89ed54dcf77629",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/R02/services/first-sale.mjs",
+      "sha256": "c2d6aa7e0ef081c3be7a05e7ece7903adf432b050b302a713241edaee71d037d",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/R02/services/graph.json",
+      "sha256": "47a7edda1a21e480d318c6f1e68aecd1398e8c712b45289a353568ee2835f439",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "environments/institutions/R02/services/open-book.mjs",
+      "sha256": "a4b8051aa255a1ca8c6e30dd533175e1d44ee54b42d10a71164247ee36499441",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/R02/services/recon-book.mjs",
+      "sha256": "2034d640c2fac00c1de83e37a0cb79b0486d22d38849de39108caa9a7bd9e142",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/R02/services/review-counter.mjs",
+      "sha256": "3c54bc5c7d8bade742bc4e89b90fbc1e521eee5599cd2a07d95fcaebe8270370",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/R02/services/shop-export.mjs",
+      "sha256": "161e4c17d2c6c5f63c6f06f1356624439e184a4f995ff77d58725ba5559219d6",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/R02/services/store-index.mjs",
+      "sha256": "0358878e94746c5c13cb2a503bb41fa436b36b3f79aa99899652963ac859f229",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
       "path": "environments/institutions/R02/systems.csv",
       "sha256": "4b0c15c5588e32f810db7fbbe175eb7f6bc0777cf1017c79230ecf4e42865f6a",
       "license": "CC-BY-4.0",
@@ -4538,7 +5960,7 @@
     },
     {
       "path": "environments/institutions/R03/interviews.json",
-      "sha256": "d85312431fa2480514359fe4df4927c0a779150eb52f60c156dda0b52c788b89",
+      "sha256": "aa128e7a032e69d8ab6ec223806c35b3b81e98722a9d5bf550ba1c2e0eb5f5bd",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4573,6 +5995,60 @@
       "origin": "Original simulation or validation code"
     },
     {
+      "path": "environments/institutions/R03/services/allocate.mjs",
+      "sha256": "db474658fba5c2ad89cabcc3d0709fd396d34faa987224cf40a63130ff262fed",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/R03/services/former-holds.mjs",
+      "sha256": "77d7eb78c03383ae9468bc633351f2df7b80f2c06314dff4c2e50bb1d7a7d5db",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/R03/services/graph.json",
+      "sha256": "95ad309137983bc30b330bb827ecaa258a09087633d75e400366a245c37ac83d",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "environments/institutions/R03/services/pick-handoff.mjs",
+      "sha256": "8169c1ec40c083c80bed59329a80b5f724a49589f9b6f99949159b62eae06c08",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/R03/services/prior-lock.mjs",
+      "sha256": "3e99336b32a123953370929ee9e33def277c36e379fd684404b90774084fad35",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/R03/services/release-line.mjs",
+      "sha256": "604303bbcf4f1e33bc21cb440150792f25c70891a9554407379b6df6a561d4c6",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/R03/services/route-key.mjs",
+      "sha256": "de09be4954eb3721f2bdb6ed453cdada2dd08a457c670920df53ad41c7045995",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/R03/services/route-move.mjs",
+      "sha256": "d8133325ac7e2ef91f74ce83360a999b27a57079291a21b0fc058fba389bc20e",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/R03/services/south-capacity.mjs",
+      "sha256": "65c3d4594b6fac96f3432090a650a7760e89e3e8c8817653315c74f8a712e11c",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
       "path": "environments/institutions/R03/systems.csv",
       "sha256": "047819b3a712cefeb4dafe89026c797cf49d06cd2d5e9303311c800f83e26bdb",
       "license": "CC-BY-4.0",
@@ -4598,7 +6074,7 @@
     },
     {
       "path": "environments/institutions/R04/interviews.json",
-      "sha256": "d1fa56514fb11263e19b0f8decab417f8ff5301209ac09b3dfb3e5d7654a450f",
+      "sha256": "c54e5579027ec07c78e6f975aaaa6bc15ee0fedaad374c30e0de38d8c195c41c",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4633,6 +6109,60 @@
       "origin": "Original simulation or validation code"
     },
     {
+      "path": "environments/institutions/R04/services/adjudication.mjs",
+      "sha256": "bebb4d850d586d3642c4dab1df5b79a1b4491a5b503590f06a634e267e16b745",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/R04/services/appeal-copy.mjs",
+      "sha256": "35182d85c5b5b5ab0dbc523b51a3a796d847d3b009f307b234fc80a3510f4fa9",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/R04/services/custody.mjs",
+      "sha256": "5575d8f2911a816729cec97af0ebdcea7d12374de5128ac2b4adf2289d33b048",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/R04/services/desk-policy.mjs",
+      "sha256": "f4abb651ee6a4fd2a8da8e0db66ea3b60df24531bbc047ed157c77e958e19fbe",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/R04/services/graph.json",
+      "sha256": "2c15913378cec3ca61d1da3f751ecb1b9eb86de325702ffcd5d1e10bb6673c25",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "environments/institutions/R04/services/intake.mjs",
+      "sha256": "f4113b6c32425a558acf9271d755f4d111a466ce0503aa4a00098bf58cbd379c",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/R04/services/item-match.mjs",
+      "sha256": "28c2bd596941b8071a65b38640064305fc87d663d1edc42bc0ffadf380f5e6ec",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/R04/services/release-check.mjs",
+      "sha256": "368e46043318343c1f1d3d7047f19a378dfe2c24bdbf9641e6c0fb527f28bb1b",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/R04/services/wire-export.mjs",
+      "sha256": "5a970bedc4c4e4282aaeb3202f233d8de939289dd9fcf031bafbf80900627dc3",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
       "path": "environments/institutions/R04/systems.csv",
       "sha256": "9019bd86274bd6d723859f72a3388f8b3c8788df671eae0d41253f4b49fc5965",
       "license": "CC-BY-4.0",
@@ -4658,7 +6188,7 @@
     },
     {
       "path": "environments/institutions/T01/interviews.json",
-      "sha256": "03be280c1a03ae05e8e59e7af4c020a6efe86d06655b0a4c8c4c63c4a3ffd0ca",
+      "sha256": "4b377ce8de822fcecfc62a583b6aaa5346ee96a6a2b202835728f493717936ad",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4693,6 +6223,60 @@
       "origin": "Original simulation or validation code"
     },
     {
+      "path": "environments/institutions/T01/services/delivery-log.mjs",
+      "sha256": "33ad902211adf04405db8ac113cadd1edb91ab49a246bca25bede7e3ae45c64e",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/T01/services/graph.json",
+      "sha256": "b8e5ea6a564cf84951db694f23dedca1abf3c79be21118b4ce8c34b774059633",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "environments/institutions/T01/services/home-probes.mjs",
+      "sha256": "662011213d5220719dfb9b0e53b38b81c3c4ae9789741cd169e1fc089ed0cb82",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/T01/services/household-gate.mjs",
+      "sha256": "0a517d641c8c07f7b71258f81f5878494d180bd632c0e57f5ae4714e6798b304",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/T01/services/policy-notices.mjs",
+      "sha256": "2435f48de0ae4d90e549cebe421ce1423d49c127d69380c63caf1b57890c3bff",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/T01/services/reg-approval.mjs",
+      "sha256": "54741f904c0783d45d93a496425a6826fe0bed13e2e54b36569a8f0ac205bf78",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/T01/services/region-rollup.mjs",
+      "sha256": "38192b1d152fb8a496f45010805368b01b1d8fd398c3b3795de4e4c661009e40",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/T01/services/regional-apply.mjs",
+      "sha256": "812e19851cfee03e50492c8aa4705bd26c5117df9171cc27fdc0bfcc39b98849",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/T01/services/restoration-probe.mjs",
+      "sha256": "a391f07e683201c30d9edb7c2a8e70d8772fb0d3d8560edf409815712327c262",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
       "path": "environments/institutions/T01/systems.csv",
       "sha256": "1033a02aa70033e1f524bc97c82fc53712587a3f2fe539784a7dcdbb68580694",
       "license": "CC-BY-4.0",
@@ -4718,7 +6302,7 @@
     },
     {
       "path": "environments/institutions/T02/interviews.json",
-      "sha256": "bcd33604e36f39a33307fce05d82ad058b53c34666844e1886da9dd07906a2af",
+      "sha256": "05f82c7a6db2f2ff141323e239153bd7e3de52d03178927daffaea545599b33e",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4753,6 +6337,60 @@
       "origin": "Original simulation or validation code"
     },
     {
+      "path": "environments/institutions/T02/services/amount-check.mjs",
+      "sha256": "1ed1027b8f53459e5e9f3d5211c5090595255eb221cb18a1a3a0847fa9ce3bf7",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/T02/services/batch-reconcile.mjs",
+      "sha256": "56ea8fb85008bec278a50734a9e50caf8e8c469f63002d24eb3d631a9eb3d9be",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/T02/services/cdr-envelope.mjs",
+      "sha256": "8bbd9e84f2474ac67893463796f908145d0540ab1c0c1085930f6ce24d676e33",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/T02/services/contract-seal.mjs",
+      "sha256": "93262103c70b3742be409fef3f5820b6c4f49c2a9ceeefb924f005e99da9eb88",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/T02/services/graph.json",
+      "sha256": "0d58634d0772777a5b5221a0116dd7a497233ca5d0b33c5a769a11fa406ac906",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "environments/institutions/T02/services/match-current.mjs",
+      "sha256": "8cf2631a327477ced5d7d6731b0148398ec94289e387c2e7b1caf82cfe6fdb52",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/T02/services/reply-book.mjs",
+      "sha256": "a29fb96ac0a13dc4e78806ed143ac965a4b690358331e3e00d1d661859b62627",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/T02/services/reply-history.mjs",
+      "sha256": "542f66021227a7bc59b2c30c6e80c059a5ebfd12f0fcc0021d557ecaa2d7f0c4",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/T02/services/unsettled-book.mjs",
+      "sha256": "197f06f57b155ad755266140bceddeff90fa1fbefa6d90113dd8944de3e420d8",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
       "path": "environments/institutions/T02/systems.csv",
       "sha256": "845b65f611762f9d6943f0bb86e9d7ccdb55a74d2b7b0a53672ad2eb4707faed",
       "license": "CC-BY-4.0",
@@ -4778,7 +6416,7 @@
     },
     {
       "path": "environments/institutions/T03/interviews.json",
-      "sha256": "006899be45b267f52c6dff291f3a811fc526e437b70eacb9651dce38eaacfd32",
+      "sha256": "b9455e6e0cd643a537088ab596bc4e95c91e6eeae616538c88b8e43d6ae07233",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4813,6 +6451,60 @@
       "origin": "Original simulation or validation code"
     },
     {
+      "path": "environments/institutions/T03/services/binding-history.mjs",
+      "sha256": "5532d98e095d342f408e3ca6f926cc4ff1b54df9ec09080d1ef8dc45a096e9ad",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/T03/services/device-events.mjs",
+      "sha256": "1af2331962e01102763fe85a9f922b6ac34a378657f70fe556651038ba322bb7",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/T03/services/entry-seal.mjs",
+      "sha256": "6fa3d026b6e0f41dae600c81694e308fc9170149e805857c3ce07959458dae57",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/T03/services/graph.json",
+      "sha256": "d4cc4215234df58be12f92a1150a0a951e6790e114c2e2770449395cb2805e16",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "environments/institutions/T03/services/postings-ledger.mjs",
+      "sha256": "f6a08a5836125dc465b8ce700f41af824096305daba23384a2d3e6c07bf30433",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/T03/services/station-close.mjs",
+      "sha256": "04925b26525a9a3aead1a0ea6760e9cb06f3adbce8e2cd58c18ec8400c4af444",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/T03/services/usage-match.mjs",
+      "sha256": "dd2f0f1020f2113002d532553ec0048031d6dcde151ce1839a52aff3ded24a8a",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/T03/services/warehouse-ledger.mjs",
+      "sha256": "22c4728bcc1b3689ad2e3414fb88e59e6a7b6203bec5d13c2c5807efc74e3ae1",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/T03/services/warehouse-match.mjs",
+      "sha256": "8d9f3b2cf8fdeec4045f4a56a76d61f86de42e6bc33b4e6bb3f68cb94f6a3428",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
       "path": "environments/institutions/T03/systems.csv",
       "sha256": "623be02a25a59601b5fe56c0cfaf50cd4d0c5dcd09c680914f4f1cd3a03a613e",
       "license": "CC-BY-4.0",
@@ -4838,7 +6530,7 @@
     },
     {
       "path": "environments/institutions/T04/interviews.json",
-      "sha256": "fe064c0d495d0b98d4ce6c7771ab7011cb41992595c706bb8103f1ac8c2105a6",
+      "sha256": "53e4beee80acfab19429a47703a8fe5609daded245beea7ce796c13bcbc47ecd",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4867,6 +6559,60 @@
       "origin": "Original simulation or validation code"
     },
     {
+      "path": "environments/institutions/T04/services/billing-hold.mjs",
+      "sha256": "522672256749f9c064dfa0741e931f83fea5ae992a66bb8472855d33861a65af",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/T04/services/charge-archive.mjs",
+      "sha256": "d8830080cb513055fe8ed4627c24a7f76647d1945c688cb4e63d05f6c52eb7d4",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/T04/services/epoch-check.mjs",
+      "sha256": "01d4cf19350b25c66703fc1ee0a7e593ad95c54ec051d6ff4726cf24be070823",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/T04/services/graph.json",
+      "sha256": "b1a89f1ce1bdf5ab36182bb8309346526c18c14850d39f51e246907d47896303",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "environments/institutions/T04/services/handoff-hold.mjs",
+      "sha256": "1452f042e578318f85ee14840a025f8ef7595a4379714487105db8ab729c6916",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/T04/services/offer-control.mjs",
+      "sha256": "0c6f1f0df53e5dd3429a0025d87e4dc6b5e5ef94b618600f8f22a863c422af48",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/T04/services/path-tests.mjs",
+      "sha256": "eddd933d31eb680fafa40969c1bbfa0094f2ee04fddaadcb3cd6f2e54cd09e1e",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/T04/services/probe-scope.mjs",
+      "sha256": "343b20ac78f1c22108e434aed65b55b41be5aaf57864db6e9e0cea36f021bea4",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/institutions/T04/services/receiver-state.mjs",
+      "sha256": "d01965ab9ad16c059a7e2c8d42e3ae1f757b164e1ce9f6706fa5f79e8c66f662",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
       "path": "environments/institutions/T04/systems.csv",
       "sha256": "9fc2d6d5f91bed906fbce9589e3b104390cb170ef01250ffd4ccf2288a792e27",
       "license": "CC-BY-4.0",
@@ -4886,7 +6632,7 @@
     },
     {
       "path": "environments/manifest.json",
-      "sha256": "0aef245cae90b7c55111493889fcbfb94548a676ed83671ea97bbcfa02307f06",
+      "sha256": "1452fc8613fbd56b1cd7c85435a1de059005ec3912306410c9b0e285023dbdac",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4898,7 +6644,7 @@
     },
     {
       "path": "environments/README.md",
-      "sha256": "249073ae70475d88292f9837cbada6c94758958a07f32fb92122e0bc78eec225",
+      "sha256": "780698e319d1ef790fa54fa10e2d0584b5b940b581dbe92e0722e25812ea2b74",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4910,7 +6656,7 @@
     },
     {
       "path": "environments/runtime.py",
-      "sha256": "02a43c9ce33f05ff13337f47c95ea4d5c92e1e2e7aa209db2bc32c7d4aeecc83",
+      "sha256": "522e06dc0e03b18a753a666fc19a16acf19170ce489d8d4540fd544e748787d0",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
@@ -4952,7 +6698,13 @@
     },
     {
       "path": "environments/verify.py",
-      "sha256": "9d0db5a30eaba315e917df559cc603717021810305889a155ed090b4b06a22ac",
+      "sha256": "807c023553bdff7e99e422eeec9b50dab233723b9f0c810ac748ee8185af98f6",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "environments/worker.mjs",
+      "sha256": "57fa16bc4dee89a3853cd69f56a6aba8dc71824fcc2075319d96d8e7a79d38c9",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
@@ -5588,15 +7340,57 @@
     },
     {
       "path": "README.md",
-      "sha256": "4d9580a01fd4fcfd5328aafad965dd9f963fae83b77872814e0cf4501edf87ad",
+      "sha256": "2240c835d4775232f8907efe84a811d85b57cc4c77ae13635c004b0ee0d86707",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "README.zh-CN.md",
-      "sha256": "5e66790b10bb13dcccef389f0c61dc985c9ab7a5f9775f58b253caa9416de909",
+      "sha256": "55db2f79bd4704fa9ee095f348387a6d0797239163d05a24d32a90cdad6c92e2",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "review/ambiguities.mjs",
+      "sha256": "523f98870b2a5c1a7f40e0f7771d53fbb4abfe65896fc38cc930d374a67f186f",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "review/README.md",
+      "sha256": "32abbabd712d03d0dc47e08e45ec39ec67d8be5f1b2192f0af6890dcb878d3f5",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "review/recompute.mjs",
+      "sha256": "a25a91962e4b06aba208f4872806e4c20635e1ec11215e74079fbaf7774dae7f",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "variants/foreign-reply.mjs",
+      "sha256": "0ae7d53c06f323fa072f0add9d8c9772bee240acb7ff5828743416cc342c4071",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "variants/lab.mjs",
+      "sha256": "28dd9baa154bcaf270f17f68e67abad0e699907210ae38602ef59a059afe1033",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "variants/README.md",
+      "sha256": "8d29651599c901ac449537e4530581592921d9d859a2fa7da76f17a5bc0e5926",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "variants/retail-voucher.mjs",
+      "sha256": "5f16caed0c5699cc190bf5057f6f776a956721bb7394796a049fae0caba3ba09",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
     }
   ]
 }

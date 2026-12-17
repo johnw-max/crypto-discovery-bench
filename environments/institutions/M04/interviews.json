@@ -154,5 +154,101 @@
       }
     },
     "after_collection": 2
+  },
+  {
+    "system": "供应凭单入档",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "供应凭单入档值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "外部报价登记",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "外部报价登记值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "中标回单原册",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "中标回单原册值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "正式时段放行",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "正式时段放行值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "供应重复量折叠",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "供应重复量折叠值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "采购合同凭据勾对",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "采购合同凭据勾对值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "容量与外部回单复核",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "容量与外部回单复核值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "离线时段封存",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "离线时段封存值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
   }
 ]

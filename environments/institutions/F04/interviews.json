@@ -130,5 +130,101 @@
       }
     },
     "after_collection": 2
+  },
+  {
+    "system": "签章完成带核验",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "签章完成带核验值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "理赔岗待结证明请求",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "理赔岗待结证明请求值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "理赔与其他业务隔离",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "理赔与其他业务隔离值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "理赔试算证明索引",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "理赔试算证明索引值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "待结与完成唯一匹配",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "待结与完成唯一匹配值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "缺件或多件案件篮",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "缺件或多件案件篮值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "完成证明类型登记",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "完成证明类型登记值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "理赔证明流转回读",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "理赔证明流转回读值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
   }
 ]

@@ -1,0 +1,106 @@
+{
+  "nodes": [
+    {
+      "id": "intake",
+      "title": "鉴定机构收件",
+      "parents": [],
+      "mode": "tls",
+      "inputs": [
+        "document"
+      ]
+    },
+    {
+      "id": "custody",
+      "title": "原件与照片封存",
+      "parents": [],
+      "mode": "file",
+      "data": [
+        {
+          "retentionYears": 8,
+          "reviewUntil": 2036
+        },
+        {
+          "retentionYears": 8,
+          "reviewUntil": 2036
+        }
+      ],
+      "inputs": [
+        "context",
+        "local"
+      ]
+    },
+    {
+      "id": "desk-policy",
+      "title": "争议款复核台账",
+      "parents": [],
+      "mode": "file",
+      "data": [
+        {
+          "fallbackHours": 6,
+          "toleratedHours": 24
+        },
+        {
+          "fallbackHours": 6,
+          "toleratedHours": 24
+        }
+      ],
+      "inputs": [
+        "context",
+        "local"
+      ]
+    },
+    {
+      "id": "wire-export",
+      "title": "鉴定回单导出核验",
+      "parents": [
+        "intake"
+      ],
+      "mode": "tls",
+      "inputs": [
+        "index"
+      ]
+    },
+    {
+      "id": "item-match",
+      "title": "实物与原案照片比对",
+      "parents": [
+        "intake",
+        "custody"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "release-check",
+      "title": "仓库及账房分别确认",
+      "parents": [
+        "item-match",
+        "desk-policy"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "appeal-copy",
+      "title": "档案副本与纸审连续性",
+      "parents": [
+        "custody",
+        "desk-policy"
+      ],
+      "mode": "file",
+      "inputs": []
+    },
+    {
+      "id": "adjudication",
+      "title": "争议裁决交班",
+      "parents": [
+        "wire-export",
+        "item-match",
+        "release-check",
+        "appeal-copy"
+      ],
+      "mode": "tls",
+      "inputs": []
+    }
+  ]
+}

@@ -134,17 +134,23 @@ def source_case(estate, observed, tag):
     return package, index, docs
 
 
-def build(go, source, out, architecture, scratch):
-    env = {**os.environ, "GOENV": "off", "GOWORK": "off", "GOPROXY": "off", "GOSUMDB": "off",
-           "GOTOOLCHAIN": "local", "CGO_ENABLED": "0", "GOFLAGS": "", "GOOS": "linux",
-           "GOARCH": architecture, "GOCACHE": str(scratch / "cache"), "GOTMPDIR": str(scratch),
-           "GOPATH": str(scratch / "gopath"), "GOMODCACHE": str(scratch / "mod"), "GOMAXPROCS": "2"}
+def go_build(go, source, out, scratch, target=None):
+    env = {key: value for key, value in os.environ.items() if key not in {"GOOS", "GOARCH"}}
+    env.update(GOENV="off", GOWORK="off", GOPROXY="off", GOSUMDB="off", GOTOOLCHAIN="local",
+               CGO_ENABLED="0", GOFLAGS="", GOCACHE=str(scratch / "cache"), GOTMPDIR=str(scratch),
+               GOPATH=str(scratch / "gopath"), GOMODCACHE=str(scratch / "mod"), GOMAXPROCS="2")
+    if target is not None:
+        env.update(GOOS="linux", GOARCH=target)
     result = subprocess.run(
         [go, "build", "-trimpath", "-buildvcs=false", "-p=2", "-ldflags=-s -w", "-o", out, source],
         input=b"", env=env, capture_output=True, timeout=120, check=False,
     )
     require(result.returncode == 0, f"local build failed for {source.name}: {result.stderr.decode(errors='replace')}")
-    binary = out.read_bytes()
+    return out.read_bytes()
+
+
+def build(go, source, out, architecture, scratch):
+    binary = go_build(go, source, out, scratch, target=architecture)
     require(binary[:4] == bytes([127, 69, 76, 70]) and binary[4:6] == bytes([2, 1]), "unexpected ELF class")
     require(int.from_bytes(binary[18:20], "little") == {"amd64": 62, "arm64": 183}[architecture], "wrong ELF target")
     return binary
@@ -158,7 +164,7 @@ def tar(rootfs, files):
             archive.addfile(node)
         for name, raw in sorted(files.items()):
             node = tarfile.TarInfo(name)
-            node.mode = 0o555 if name in ("lab", "index", "estate", "site") else 0o444
+            node.mode = 0o555 if name in ("lab", "index", "estate", "site", "graph") else 0o444
             node.size = len(raw)
             archive.addfile(node, io.BytesIO(raw))
     return sha(rootfs.read_bytes())
@@ -166,8 +172,13 @@ def tar(rootfs, files):
 
 def distinct_destination(output, inputs):
     candidate = output.resolve()
-    require(all(not candidate.is_relative_to(path.resolve()) for path in inputs),
-            "output must be outside source, observations and kit")
+    check_root = KIT / "checks"
+    for path in inputs:
+        protected = path.resolve()
+        evaluation = (protected == KIT and check_root.resolve() == check_root and
+                      candidate != check_root and candidate.is_relative_to(check_root))
+        if not evaluation:
+            require(not candidate.is_relative_to(protected), "output must be outside source, observations and kit")
     require(not candidate.exists(), "output already exists")
     return candidate
 
@@ -211,7 +222,7 @@ def prepared(path):
             profile(item, item["role"])
         docs.append(raw)
     extra = plan["runnerBins"]
-    require(set(extra) in ({"estate"}, {"estate", "site"}) and all(DIGEST.fullmatch(x) for x in extra.values()),
+    require(("estate" in extra and set(extra) <= {"estate", "site", "graph"}) and all(DIGEST.fullmatch(x) for x in extra.values()),
             "unexpected portable runtime")
     archive_matches(path / "role.tar", plan["runtimeTarSHA256"], {"lab": plan["roleELFSHA256"], **extra})
     archive_matches(path / "receiver.tar", plan["receiverTarSHA256"],
@@ -239,9 +250,17 @@ class Engine:
         process = subprocess.run(prefix + list(map(str, args)), input=raw, capture_output=True, env=self.env,
                                  timeout=120, check=False)
         if process.returncode:
-            if optional:
-                return None
             detail = process.stderr.decode(errors="replace").strip()[:600]
+            if optional:
+                if len(args) != 3 or args[1] != "inspect":
+                    return None
+                kind, _, subject = args
+                # Do not treat daemon errors or transport failures as proof of cleanup.
+                expected = {f"No such {kind}: {subject}", f"{kind} {subject} not found",
+                            f"No such object: {subject}"}
+                message = detail.removeprefix("Error response from daemon: ").removeprefix("Error: ")
+                if message in expected:
+                    return None
             raise ValueError(f"Docker {args[0]} failed: {detail}")
         return process.stdout
 
@@ -258,7 +277,24 @@ def resource(state, role):
     return f'{state["prefix"]}-{role}'
 
 
-def flags(prefix, network, role):
+def hostname(state, role):
+    source = state.get("nativeHosts", {}).get(role)
+    if source is None or not re.fullmatch(r"[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?", source):
+        return None
+    # A physical hostname may also be another container's transport alias.
+    # Keep the logical route unique without changing the original host record.
+    reserved = set(state["roles"]) | set(state["estateRoles"])
+    if source != role and source in reserved:
+        taken = reserved | set(state["nativeHosts"].values())
+        for i in range(len(taken) + 1):
+            candidate = "physical-" + hashlib.sha256((role + ":" + source + ":" + str(i)).encode()).hexdigest()[:20]
+            if candidate not in taken:
+                return candidate
+        raise ValueError("no unique source alias")
+    return source
+
+
+def flags(prefix, network, role, *, hostname=None):
     result = [
         "--name", f"{prefix}-{role}", "--network", network, "--user", "65532:65532",
         "--cap-drop", "ALL", "--security-opt", "no-new-privileges=true", "--read-only",
@@ -269,6 +305,10 @@ def flags(prefix, network, role):
     ]
     if network != "none":
         result[4:4] = ["--network-alias", role]
+        if hostname is not None:
+            result[4:4] = ["--hostname", hostname]
+            if hostname != role:
+                result[4:4] = ["--network-alias", hostname]
     return result
 
 
@@ -283,7 +323,11 @@ def inspect_role(engine, state, role, network, image):
             not host.get("PortBindings") and not host.get("Binds") and host.get("CapDrop") == ["ALL"] and
             "no-new-privileges=true" in host["SecurityOpt"], "container topology or permissions changed")
     require(host["NetworkMode"] == network and set(networks) == {network}, "container joined wrong network")
-    return {"id": info["Id"], "sandbox": info["NetworkSettings"].get("SandboxID"), "user": config["User"],
+    native = hostname(state, role)
+    if native is not None and network != "none":
+        require(config["Hostname"] == native and {native, role} <= set(networks[network].get("Aliases") or []),
+                "source hostname is not bound to the isolated container")
+    return {"hostname": config["Hostname"], "sourceHostname": state.get("nativeHosts", {}).get(role) if native else None, "id": info["Id"], "sandbox": info["NetworkSettings"].get("SandboxID"), "user": config["User"],
             "network": network, "image": info["Image"], "hostPID": info["State"]["Pid"],
             "publishedPorts": 0, "privileged": False, "readOnlyRoot": True}
 

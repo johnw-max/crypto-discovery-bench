@@ -1,0 +1,83 @@
+{
+  "nodes": [
+    {
+      "id": "offer-control",
+      "title": "P区存量会话交接令",
+      "parents": [],
+      "mode": "tls",
+      "inputs": [
+        "document",
+        "index"
+      ]
+    },
+    {
+      "id": "receiver-state",
+      "title": "Q区代次与拒收记载",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "path-tests",
+      "title": "接管探测记录",
+      "parents": [],
+      "mode": "tls",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "charge-archive",
+      "title": "独立计费及双岗签认",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "epoch-check",
+      "title": "归属与代次双重校验",
+      "parents": [
+        "offer-control",
+        "receiver-state"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "probe-scope",
+      "title": "演练探测移出真实接管",
+      "parents": [
+        "offer-control",
+        "path-tests"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "billing-hold",
+      "title": "有效收费与冲销申请分列",
+      "parents": [
+        "offer-control",
+        "charge-archive"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "handoff-hold",
+      "title": "保留源会话与接管结论",
+      "parents": [
+        "offer-control",
+        "epoch-check",
+        "probe-scope",
+        "billing-hold"
+      ],
+      "mode": "file",
+      "inputs": []
+    }
+  ]
+}

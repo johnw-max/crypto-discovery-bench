@@ -1,0 +1,82 @@
+{
+  "nodes": [
+    {
+      "id": "issuer-claims",
+      "title": "本地签发断言包",
+      "parents": [],
+      "mode": "tls",
+      "inputs": [
+        "document"
+      ]
+    },
+    {
+      "id": "desktop-cache",
+      "title": "甲桌面公钥缓存",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "app-feed",
+      "title": "应用自身消费回条",
+      "parents": [],
+      "mode": "tls",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "local-scope",
+      "title": "断言受众范围隔离",
+      "parents": [
+        "issuer-claims",
+        "desktop-cache"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "cache-gap",
+      "title": "名册与实装缓存差异",
+      "parents": [
+        "issuer-claims",
+        "desktop-cache"
+      ],
+      "mode": "file",
+      "inputs": []
+    },
+    {
+      "id": "ack-correlation",
+      "title": "客服应用断言索引联接",
+      "parents": [
+        "local-scope",
+        "app-feed"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "assertion-gate",
+      "title": "工作台凭据及回执联合检查",
+      "parents": [
+        "ack-correlation",
+        "cache-gap"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "desktop-audit",
+      "title": "工作台证据边界回读",
+      "parents": [
+        "assertion-gate",
+        "cache-gap",
+        "ack-correlation"
+      ],
+      "mode": "file",
+      "inputs": []
+    }
+  ]
+}

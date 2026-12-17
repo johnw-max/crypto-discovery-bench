@@ -154,5 +154,101 @@
       }
     },
     "after_collection": 1
+  },
+  {
+    "system": "北库记录器读数补传",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "北库记录器读数补传值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "本封条序列和温区约束",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "本封条序列和温区约束值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "独立门店回单管道",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "独立门店回单管道值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "序号差分及重复读数核验",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "序号差分及重复读数核验值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "连续序列、差温和签名检查",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "连续序列、差温和签名检查值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "按站箱封条核独立回单",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "按站箱封条核独立回单值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "待核区是否继续留箱",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "待核区是否继续留箱值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "验核岗对当班复核交接",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "验核岗对当班复核交接值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
   }
 ]

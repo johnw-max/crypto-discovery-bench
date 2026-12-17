@@ -70,5 +70,101 @@
       }
     },
     "after_collection": 2
+  },
+  {
+    "system": "旧版交付件接收",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "旧版交付件接收值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "乙站恢复清单",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "乙站恢复清单值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "站内签发链台账",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "站内签发链台账值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "时间见证本地保管",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "时间见证本地保管值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "制品唯一交付归档",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "制品唯一交付归档值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "交付链与恢复信任勾对",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "交付链与恢复信任勾对值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "制品与本地见证匹配",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "制品与本地见证匹配值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "恢复前原件验核交接",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "恢复前原件验核交接值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
   }
 ]

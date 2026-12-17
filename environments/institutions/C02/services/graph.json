@@ -1,0 +1,82 @@
+{
+  "nodes": [
+    {
+      "id": "stage-notice",
+      "title": "托管包装暂存变更",
+      "parents": [],
+      "mode": "tls",
+      "inputs": [
+        "document",
+        "index"
+      ]
+    },
+    {
+      "id": "access-window",
+      "title": "租户生产授权窗口",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "isolation-read",
+      "title": "隔离存储读回记录",
+      "parents": [],
+      "mode": "tls",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "tenant-receipts",
+      "title": "租户端确认记录",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "pointer-lease",
+      "title": "原指针与租户授权校验",
+      "parents": [
+        "stage-notice",
+        "access-window"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "readback-match",
+      "title": "暂存目标版本读回勾对",
+      "parents": [
+        "stage-notice",
+        "isolation-read",
+        "access-window"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "accept-timeline",
+      "title": "读回到签收的因果次序",
+      "parents": [
+        "readback-match",
+        "tenant-receipts"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "commit-docket",
+      "title": "正文指针提交待办",
+      "parents": [
+        "pointer-lease",
+        "accept-timeline"
+      ],
+      "mode": "file",
+      "inputs": []
+    }
+  ]
+}

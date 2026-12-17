@@ -1,0 +1,83 @@
+{
+  "nodes": [
+    {
+      "id": "gauge-frame",
+      "title": "量具重连记录字节核验",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "document"
+      ]
+    },
+    {
+      "id": "line-plan",
+      "title": "本线许可工票与批号",
+      "parents": [],
+      "mode": "tls",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "qa-book",
+      "title": "质量岗独立首件签认",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "tool-identity",
+      "title": "重连量具与准用包核对",
+      "parents": [
+        "gauge-frame",
+        "line-plan"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "article-review",
+      "title": "首件审签按工位角色配对",
+      "parents": [
+        "tool-identity",
+        "qa-book",
+        "line-plan"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "lot-reserve",
+      "title": "恢复与批次释放分离",
+      "parents": [
+        "line-plan",
+        "tool-identity"
+      ],
+      "mode": "file",
+      "inputs": []
+    },
+    {
+      "id": "hold-reason",
+      "title": "产线继续加工前的证据分流",
+      "parents": [
+        "article-review",
+        "lot-reserve"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "quality-ticket",
+      "title": "首件复核结果登记",
+      "parents": [
+        "hold-reason",
+        "lot-reserve",
+        "article-review"
+      ],
+      "mode": "file",
+      "inputs": []
+    }
+  ]
+}

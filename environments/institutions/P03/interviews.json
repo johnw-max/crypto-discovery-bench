@@ -118,5 +118,101 @@
       }
     },
     "after_collection": 1
+  },
+  {
+    "system": "调拨签发凭条",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "调拨签发凭条值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "目的馆现有占位",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "目的馆现有占位值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "原占位正式撤销回条",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "原占位正式撤销回条值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "核凭条时区和索引帧",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "核凭条时区和索引帧值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "目的馆和有效期审批核对",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "目的馆和有效期审批核对值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "同册原占位和序号对单",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "同册原占位和序号对单值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "撤销来源与原位合并",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "撤销来源与原位合并值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "馆际占位台",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "馆际占位台值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
   }
 ]

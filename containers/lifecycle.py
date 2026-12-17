@@ -50,7 +50,7 @@ def remove_owned(engine, state):
     roles = list(dict.fromkeys([*state["roles"], *state.get("estateRoles", [])]))
     details = {"containers": [], "network": None, "images": [], "verifiedAbsentImages": []}
     for role in roles:
-        lab.require(role in (*lab.ROLES, "issuer", "observer", "edge", "origin-1", "origin-2", "sni-observer") or NODE_ROLE.fullmatch(role), "unknown cleanup role")
+        lab.require(role in (*lab.ROLES, "issuer", "observer", "edge", "origin-1", "origin-2", "sni-observer", "graph-observer") or NODE_ROLE.fullmatch(role), "unknown cleanup role")
         name = lab.resource(state, role)
         info = engine.info("container", name, optional=True)
         if info is not None:

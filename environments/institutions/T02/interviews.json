@@ -106,5 +106,101 @@
       }
     },
     "after_collection": 2
+  },
+  {
+    "system": "话单封套账额核验",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "话单封套账额核验值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "对手方独立回报簿",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "对手方独立回报簿值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "合同币种批次分区",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "合同币种批次分区值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "重复与旧批回报索引",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "重复与旧批回报索引值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "当前批回报关联",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "当前批回报关联值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "回执状态与总额对平",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "回执状态与总额对平值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "未核销金额按币种归账",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "未核销金额按币种归账值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "伙伴结算对账发版",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "伙伴结算对账发版值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
   }
 ]

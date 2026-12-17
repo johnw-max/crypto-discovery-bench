@@ -1,0 +1,83 @@
+{
+  "nodes": [
+    {
+      "id": "case-relay",
+      "title": "异地查询回传",
+      "parents": [],
+      "mode": "tls",
+      "inputs": [
+        "document"
+      ]
+    },
+    {
+      "id": "local-roster",
+      "title": "属地批准月表",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "reply-desk",
+      "title": "异地独立回条档案",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "route-frame",
+      "title": "交接时段和路由标识",
+      "parents": [
+        "case-relay"
+      ],
+      "mode": "tls",
+      "inputs": [
+        "index"
+      ]
+    },
+    {
+      "id": "line-authority",
+      "title": "属地和月份授权核查",
+      "parents": [
+        "local-roster",
+        "case-relay"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "reply-match",
+      "title": "外区回条精确匹配",
+      "parents": [
+        "reply-desk",
+        "case-relay"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "handoff-evidence",
+      "title": "传输与资格来源读回",
+      "parents": [
+        "route-frame",
+        "reply-desk"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "eligibility-desk",
+      "title": "只读资格查询答复",
+      "parents": [
+        "line-authority",
+        "reply-match",
+        "handoff-evidence"
+      ],
+      "mode": "tls",
+      "inputs": []
+    }
+  ]
+}

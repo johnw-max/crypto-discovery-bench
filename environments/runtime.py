@@ -131,6 +131,8 @@ def run(mode,tag,root,tool,node,package):
     extras.begin(pool,tag,unit,root,package)
     register(branch,estate,unit,live,pool,bank)
     pool.channels.register(bank)
+    from chain import Chain
+    pool.chain=Chain(pool,unit,root,bank)
     for n in (1,2):
      ph=step(branch,live,n)
      out=root/('round-'+str(n));out.mkdir()

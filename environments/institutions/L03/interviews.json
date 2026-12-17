@@ -154,5 +154,101 @@
       }
     },
     "after_collection": 1
+  },
+  {
+    "system": "乘次账簿和两站齐账时点",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "乘次账簿和两站齐账时点值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "电子票及退票受理本",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "电子票及退票受理本值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "线路各必经账站",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "线路各必经账站值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "账期和去重索引核对",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "账期和去重索引核对值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "票版替代验核",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "票版替代验核值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "缺站范围定位",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "缺站范围定位值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "同次正式乘次及重复到达",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "同次正式乘次及重复到达值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "退票初核交班",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "退票初核交班值班组",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
   }
 ]

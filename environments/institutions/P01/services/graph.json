@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "id": "bulletin",
+      "title": "南区状态表发布",
+      "parents": [],
+      "mode": "tls",
+      "inputs": [
+        "document"
+      ]
+    },
+    {
+      "id": "permit-copy",
+      "title": "街道离线许可原件",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "desk-rules",
+      "title": "区划与最低状态批次",
+      "parents": [],
+      "mode": "file",
+      "inputs": [
+        "context"
+      ]
+    },
+    {
+      "id": "snapshot-frame",
+      "title": "撤销表空值和序列化核验",
+      "parents": [
+        "bulletin"
+      ],
+      "mode": "tls",
+      "inputs": [
+        "index"
+      ]
+    },
+    {
+      "id": "ward-scope",
+      "title": "验照范围和双表资质",
+      "parents": [
+        "permit-copy",
+        "desk-rules",
+        "bulletin"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "status-lookup",
+      "title": "同证号同版次查撤销",
+      "parents": [
+        "bulletin",
+        "permit-copy"
+      ],
+      "mode": "tls",
+      "inputs": []
+    },
+    {
+      "id": "offline-cache",
+      "title": "只核当前主机有效表",
+      "parents": [
+        "snapshot-frame",
+        "ward-scope",
+        "bulletin"
+      ],
+      "mode": "file",
+      "inputs": []
+    },
+    {
+      "id": "ward-review",
+      "title": "街道核照出件",
+      "parents": [
+        "offline-cache",
+        "status-lookup"
+      ],
+      "mode": "tls",
+      "inputs": []
+    }
+  ]
+}
