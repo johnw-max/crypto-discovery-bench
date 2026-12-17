@@ -1,0 +1,68 @@
+{
+  "district": "south",
+  "minimum": 33,
+  "issued": [
+    [
+      "south",
+      "L29",
+      1,
+      null
+    ],
+    [
+      "south",
+      "L29",
+      2,
+      "10:18"
+    ]
+  ],
+  "revoked": [
+    [
+      "south",
+      "L29",
+      1,
+      "10:12"
+    ]
+  ],
+  "checks": [
+    [
+      "09:55",
+      "desk",
+      "south",
+      "L29",
+      1,
+      32,
+      true,
+      true
+    ],
+    [
+      "10:25",
+      "portal",
+      "south",
+      "L29",
+      1,
+      33,
+      true,
+      true
+    ],
+    [
+      "10:26",
+      "portal",
+      "south",
+      "L29",
+      2,
+      33,
+      true,
+      true
+    ],
+    [
+      "11:00",
+      "desk",
+      "south",
+      "L29",
+      2,
+      33,
+      true,
+      true
+    ]
+  ]
+}

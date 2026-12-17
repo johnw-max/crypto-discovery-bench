@@ -1,0 +1,26 @@
+{
+  "L8": {
+    "groups": [
+      "X25519"
+    ],
+    "peerAuth": "RSA-PSS-SHA256"
+  },
+  "N3": {
+    "groups": [
+      "X25519MLKEM768",
+      "X25519"
+    ],
+    "peerAuth": "ECDSA-P256"
+  },
+  "N4": {
+    "groups": [
+      "X25519MLKEM768"
+    ],
+    "peerAuth": "ML-DSA-65"
+  },
+  "J1": {
+    "operation": "journal verification",
+    "verificationKey": "JV6",
+    "allowed": "RSA-PSS-SHA256"
+  }
+}

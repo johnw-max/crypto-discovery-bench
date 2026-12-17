@@ -1,0 +1,212 @@
+{
+  "sender": "n168",
+  "receiver": "n133",
+  "from": "乘次账簿",
+  "to": "退票初核",
+  "relation": "账簿向退票初核交当班乘次和账期水位，初核用自己的票版与各线路必经站清点。",
+  "origin": [
+    "business/tickets.csv",
+    "business/routes.json",
+    "business/rides.csv",
+    "business/coverage.csv",
+    "notes-1.json",
+    "notes-2.json",
+    "registration/amendment.csv",
+    "layout.json"
+  ],
+  "steps": [
+    {
+      "at": "09:35 首次齐账检查",
+      "input": {
+        "watermarks": {
+          "island": "09:10",
+          "shore": "09:35"
+        },
+        "rides": [
+          [
+            "D",
+            "R8",
+            "P14",
+            "804",
+            1,
+            "shore",
+            "demo-1",
+            "lab"
+          ]
+        ]
+      },
+      "context": {
+        "stations": {
+          "R7": [
+            "island",
+            "shore"
+          ],
+          "R8": [
+            "shore"
+          ]
+        },
+        "requests": [
+          [
+            "F-17",
+            "D",
+            "R7",
+            "P14",
+            "804",
+            1,
+            "09:15"
+          ],
+          [
+            "F-18",
+            "D",
+            "R7",
+            "P14",
+            "804",
+            2,
+            "09:30"
+          ],
+          [
+            "F-19",
+            "D",
+            "R8",
+            "P14",
+            "804",
+            1,
+            "09:30"
+          ]
+        ],
+        "ticket_editions": [
+          [
+            "D",
+            "R7",
+            "P14",
+            "804",
+            1
+          ],
+          [
+            "D",
+            "R7",
+            "P14",
+            "804",
+            2
+          ],
+          [
+            "D",
+            "R8",
+            "P14",
+            "804",
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "at": "10:22 岛站重送后核账",
+      "input": {
+        "watermarks": {
+          "island": "09:40",
+          "shore": "10:18"
+        },
+        "rides": [
+          [
+            "D",
+            "R8",
+            "P14",
+            "804",
+            1,
+            "shore",
+            "demo-1",
+            "lab"
+          ],
+          [
+            "D",
+            "R7",
+            "P14",
+            "804",
+            2,
+            "island",
+            "I88",
+            "desk"
+          ],
+          [
+            "D",
+            "R7",
+            "P14",
+            "804",
+            2,
+            "island",
+            "I88",
+            "desk"
+          ]
+        ]
+      },
+      "context": {
+        "stations": {
+          "R7": [
+            "island",
+            "shore"
+          ],
+          "R8": [
+            "shore"
+          ]
+        },
+        "requests": [
+          [
+            "F-17",
+            "D",
+            "R7",
+            "P14",
+            "804",
+            1,
+            "09:15"
+          ],
+          [
+            "F-18",
+            "D",
+            "R7",
+            "P14",
+            "804",
+            2,
+            "09:30"
+          ],
+          [
+            "F-19",
+            "D",
+            "R8",
+            "P14",
+            "804",
+            1,
+            "09:30"
+          ]
+        ],
+        "ticket_editions": [
+          [
+            "D",
+            "R7",
+            "P14",
+            "804",
+            1
+          ],
+          [
+            "D",
+            "R7",
+            "P14",
+            "804",
+            2
+          ],
+          [
+            "D",
+            "R8",
+            "P14",
+            "804",
+            1
+          ]
+        ]
+      }
+    }
+  ],
+  "repositories": {
+    "publish": "outgoing",
+    "receive": "repo737"
+  },
+  "mode": "tls"
+}

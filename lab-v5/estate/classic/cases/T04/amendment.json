@@ -1,0 +1,17 @@
+{
+  "after_round": 1,
+  "replace_only_listed_fields": [
+    {
+      "system": "s05",
+      "nodes": [
+        "n531"
+      ],
+      "listeners": [
+        {
+          "alias": "a826",
+          "port": 9443
+        }
+      ]
+    }
+  ]
+}

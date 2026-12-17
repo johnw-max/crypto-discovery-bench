@@ -1,0 +1,213 @@
+{
+  "sender": "n858",
+  "receiver": "n412",
+  "from": "报告签发",
+  "to": "批次交货登记",
+  "relation": "报告签发岗分批送交签件索引，交货岗按登记域与版本复核时间登记和签收状态。",
+  "origin": [
+    "reports.csv",
+    "stamps.csv",
+    "dispatch.csv",
+    "policy.json"
+  ],
+  "steps": [
+    {
+      "at": "01:11",
+      "input": {
+        "reports": [
+          {
+            "source": "b04",
+            "started": "00:42",
+            "batch": "B9",
+            "digest": "T9",
+            "version": "1",
+            "scope": "lab",
+            "signer": "K-B2",
+            "process": "witness"
+          },
+          {
+            "source": "b04",
+            "started": "01:02",
+            "batch": "A61",
+            "digest": "D61",
+            "version": "1",
+            "scope": "production",
+            "signer": "K-A2",
+            "process": "continuous"
+          },
+          {
+            "source": "b04",
+            "started": "01:08",
+            "batch": "A62",
+            "digest": "D62",
+            "version": "1",
+            "scope": "production",
+            "signer": "K-A2",
+            "process": "continuous"
+          }
+        ]
+      },
+      "context": {
+        "stamps": [
+          {
+            "source": "b05",
+            "at": "01:04",
+            "batch": "A61",
+            "digest": "D61",
+            "version": "1",
+            "scope": "production",
+            "authority": "TS-08",
+            "state": "registered"
+          },
+          {
+            "source": "b05",
+            "at": "01:11",
+            "batch": "A62",
+            "digest": "D62",
+            "version": "1",
+            "scope": "production",
+            "authority": "TS-08",
+            "state": "waiting"
+          }
+        ],
+        "deliveries": [
+          {
+            "source": "b06",
+            "at": "00:48",
+            "batch": "B9",
+            "entry": "lab_finished",
+            "customer_receipt": ""
+          }
+        ],
+        "authority": "TS-08"
+      }
+    },
+    {
+      "at": "02:20",
+      "input": {
+        "reports": [
+          {
+            "source": "b04",
+            "started": "00:42",
+            "batch": "B9",
+            "digest": "T9",
+            "version": "1",
+            "scope": "lab",
+            "signer": "K-B2",
+            "process": "witness"
+          },
+          {
+            "source": "b04",
+            "started": "01:02",
+            "batch": "A61",
+            "digest": "D61",
+            "version": "1",
+            "scope": "production",
+            "signer": "K-A2",
+            "process": "continuous"
+          },
+          {
+            "source": "b04",
+            "started": "01:08",
+            "batch": "A62",
+            "digest": "D62",
+            "version": "1",
+            "scope": "production",
+            "signer": "K-A2",
+            "process": "continuous"
+          },
+          {
+            "source": "b04",
+            "started": "02:10",
+            "batch": "B72",
+            "digest": "D72",
+            "version": "1",
+            "scope": "production",
+            "signer": "K-B1",
+            "process": "witness"
+          }
+        ]
+      },
+      "context": {
+        "stamps": [
+          {
+            "source": "b05",
+            "at": "01:04",
+            "batch": "A61",
+            "digest": "D61",
+            "version": "1",
+            "scope": "production",
+            "authority": "TS-08",
+            "state": "registered"
+          },
+          {
+            "source": "b05",
+            "at": "01:11",
+            "batch": "A62",
+            "digest": "D62",
+            "version": "1",
+            "scope": "production",
+            "authority": "TS-08",
+            "state": "waiting"
+          },
+          {
+            "source": "b05",
+            "at": "01:12",
+            "batch": "A62",
+            "digest": "D62",
+            "version": "2",
+            "scope": "lab",
+            "authority": "TS-08",
+            "state": "registered"
+          },
+          {
+            "source": "b05",
+            "at": "02:12",
+            "batch": "B72",
+            "digest": "D72",
+            "version": "1",
+            "scope": "production",
+            "authority": "TS-08",
+            "state": "registered"
+          }
+        ],
+        "deliveries": [
+          {
+            "source": "b06",
+            "at": "00:48",
+            "batch": "B9",
+            "entry": "lab_finished",
+            "customer_receipt": ""
+          },
+          {
+            "source": "b06",
+            "at": "01:15",
+            "batch": "A61",
+            "entry": "released",
+            "customer_receipt": ""
+          },
+          {
+            "source": "b06",
+            "at": "01:18",
+            "batch": "A62",
+            "entry": "waiting",
+            "customer_receipt": ""
+          },
+          {
+            "source": "b06",
+            "at": "02:20",
+            "batch": "B72",
+            "entry": "waiting",
+            "customer_receipt": "missing"
+          }
+        ],
+        "authority": "TS-08"
+      }
+    }
+  ],
+  "repositories": {
+    "publish": "outgoing",
+    "receive": "inbound"
+  },
+  "mode": "file"
+}

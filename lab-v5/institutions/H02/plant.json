@@ -1,0 +1,46 @@
+{
+  "utility": "volumes",
+  "service": "recovery",
+  "history": [
+    {
+      "via": false,
+      "credentials": {
+        "index": {
+          "leaf": "8",
+          "kid": "material8",
+          "issuer": "A",
+          "alg": "EC"
+        },
+        "dispatch": {
+          "leaf": "1",
+          "kid": "material1",
+          "issuer": "A",
+          "alg": "RSA"
+        }
+      }
+    },
+    {
+      "via": false,
+      "credentials": {
+        "index": {
+          "leaf": "8",
+          "kid": "material8",
+          "issuer": "A",
+          "alg": "EC"
+        },
+        "dispatch": {
+          "leaf": "2",
+          "kid": "material1",
+          "issuer": "B",
+          "alg": "RSA"
+        }
+      }
+    }
+  ],
+  "backend": "named",
+  "distribution": [
+    2
+  ],
+  "journal": false,
+  "archive": "refresh"
+}

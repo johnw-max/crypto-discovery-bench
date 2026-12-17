@@ -1,0 +1,122 @@
+[
+  {
+    "system": "公众验照",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "公众验照 · 接入维护",
+      "answers": {
+        "reach": "yes"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "许可申请受理",
+    "function": "申请资料递交",
+    "body": {
+      "subject": "function",
+      "answered_by": "许可申请受理 · 档案岗",
+      "answers": {
+        "sensitive": "<1"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "许可申请受理",
+    "function": "申请资料递交",
+    "body": {
+      "subject": "function",
+      "answered_by": "许可申请受理 · 档案岗",
+      "answers": {
+        "sensitive": ""
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "许可申请受理",
+    "function": "申请资料递交",
+    "body": {
+      "subject": "function",
+      "answered_by": "许可申请受理 · 档案岗",
+      "answers": {
+        "sensitive": ">5"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "许可申请受理",
+    "function": "申请资料递交",
+    "body": {
+      "subject": "function",
+      "answered_by": "许可申请受理 · 连续性管理",
+      "answers": {
+        "consequence": "high"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "许可签发",
+    "function": "签发许可凭证",
+    "body": {
+      "subject": "function",
+      "answered_by": "许可签发 · 档案岗",
+      "answers": {
+        "verify_until": "2037"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "许可签发",
+    "function": "签发许可凭证",
+    "body": {
+      "subject": "function",
+      "answered_by": "许可签发 · 连续性管理",
+      "answers": {
+        "critical": "yes"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "许可签发",
+    "function": "签发许可凭证",
+    "body": {
+      "subject": "function",
+      "answered_by": "许可签发 · 连续性管理",
+      "answers": {
+        "irreversible": "yes"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "许可签发",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "许可签发 · 接入维护",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "撤销状态发布",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "撤销状态发布 · 接入维护",
+      "answers": {
+        "reach": "partners"
+      }
+    },
+    "after_collection": 1
+  }
+]

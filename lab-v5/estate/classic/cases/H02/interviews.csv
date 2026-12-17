@@ -1,0 +1,10 @@
+seq,system,scope,field,event,value
+1,s01,system,access,state,yes
+2,s01,system,access,withdraw,
+3,s01,system,access,state,partners
+4,s01,function,confidential_years,state,>5
+5,s01,function,impact,state,high
+6,s01,function,unrecoverable,state,no
+7,s02,function,verify_through,state,2039
+8,s04,system,access,state,internal
+9,s06,system,access,state,yes

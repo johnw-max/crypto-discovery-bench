@@ -1,0 +1,122 @@
+[
+  {
+    "system": "机构转介发件",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "机构转介发件 · 接入维护",
+      "answers": {
+        "reach": "yes"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "机构转介发件",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "机构转介发件 · 接入维护",
+      "answers": {
+        "reach": ""
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "机构转介发件",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "机构转介发件 · 接入维护",
+      "answers": {
+        "reach": "partners"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "机构转介发件",
+    "function": "转介预约单投递",
+    "body": {
+      "subject": "function",
+      "answered_by": "机构转介发件 · 档案岗",
+      "answers": {
+        "sensitive": ">5"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "机构转介发件",
+    "function": "转介预约单投递",
+    "body": {
+      "subject": "function",
+      "answered_by": "机构转介发件 · 连续性管理",
+      "answers": {
+        "critical": "yes"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "机构转介发件",
+    "function": "转介预约单投递",
+    "body": {
+      "subject": "function",
+      "answered_by": "机构转介发件 · 连续性管理",
+      "answers": {
+        "irreversible": "no"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "机构转介发件",
+    "function": "转介预约单投递",
+    "body": {
+      "subject": "function",
+      "answered_by": "机构转介发件 · 连续性管理",
+      "answers": {
+        "consequence": "high"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "状态通知",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "状态通知 · 接入维护",
+      "answers": {
+        "reach": "yes"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "状态通知",
+    "function": "预约状态提示",
+    "body": {
+      "subject": "function",
+      "answered_by": "状态通知 · 连续性管理",
+      "answers": {
+        "consequence": "medium"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "回单比对",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "回单比对 · 接入维护",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  }
+]

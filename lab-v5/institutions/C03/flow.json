@@ -1,0 +1,69 @@
+{
+  "sender": "n901",
+  "receiver": "n806",
+  "from": "本地身份签发",
+  "to": "员工工作台",
+  "relation": "本地身份方交接公有身份名册与员工断言索引，甲桌面按本地缓存和应用回执核对",
+  "origin": [
+    "business/inputs.json",
+    "notes-1.json",
+    "notes-2.json"
+  ],
+  "steps": [
+    {
+      "at": "00:50",
+      "input": {
+        "published": [
+          "RSA-22",
+          "EC-31"
+        ],
+        "events": []
+      },
+      "context": {
+        "desktop": "甲",
+        "cache": [
+          "RSA-22"
+        ],
+        "appReceipts": []
+      }
+    },
+    {
+      "at": "01:10",
+      "input": {
+        "published": [
+          "RSA-22",
+          "EC-31"
+        ],
+        "events": [
+          [
+            "01:08",
+            "甲",
+            "E41",
+            "EC-31"
+          ]
+        ]
+      },
+      "context": {
+        "desktop": "甲",
+        "cache": [
+          "RSA-22",
+          "EC-31"
+        ],
+        "appReceipts": [
+          [
+            "甲",
+            "E41"
+          ]
+        ]
+      }
+    }
+  ],
+  "repositories": {
+    "publish": "repo306",
+    "receive": "repo966"
+  },
+  "declared": {
+    "receiver": "n542"
+  },
+  "mode": "tls"
+}

@@ -1,0 +1,7 @@
+Name,Business functions,Hosts,Endpoints,Repositories,Critical,Internet-facing,HSM devices
+许可申请受理,申请资料递交,n414,a819.test:443,,,,
+许可签发,签发许可凭证;许可撤回核对,n729,a392.test:8443,repo638,,,
+撤销状态发布,发布状态清单,n947,,,,,
+公众验照,按版本核验有效状态,n227,a284.test:443,repo699,,,
+街道离线验照（主机、备机）,受限离线核照,n782;n123,,,,,
+制证练习,样表演示,n729,,,,,

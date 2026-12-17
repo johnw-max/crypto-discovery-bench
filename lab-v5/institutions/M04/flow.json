@@ -1,0 +1,104 @@
+{
+  "sender": "n514",
+  "receiver": "n262",
+  "from": "供应凭单验收",
+  "to": "分时申报与中标登记",
+  "relation": "供应凭单按时段封装，登记台按凭单号折叠重复送达，另与外部回单匹配。",
+  "origin": [
+    "business/inputs.json",
+    "notes-1.json"
+  ],
+  "steps": [
+    {
+      "at": "06:55",
+      "input": {
+        "slot": "07:30",
+        "receipts": [
+          [
+            "06:12",
+            "bench",
+            "M3",
+            "J90",
+            40
+          ],
+          [
+            "06:55",
+            "live",
+            "A7",
+            "T11",
+            13
+          ]
+        ]
+      },
+      "context": {
+        "slot": "07:30",
+        "minimum": 20,
+        "offers": []
+      }
+    },
+    {
+      "at": "07:12",
+      "input": {
+        "slot": "07:30",
+        "receipts": [
+          [
+            "06:12",
+            "bench",
+            "M3",
+            "J90",
+            40
+          ],
+          [
+            "06:55",
+            "live",
+            "A7",
+            "T11",
+            13
+          ],
+          [
+            "06:56",
+            "live",
+            "M2",
+            "T12",
+            8
+          ],
+          [
+            "06:58",
+            "live",
+            "A7",
+            "T11",
+            13
+          ]
+        ]
+      },
+      "context": {
+        "slot": "07:30",
+        "minimum": 20,
+        "offers": [
+          {
+            "slot": "07:30",
+            "id": "OF71",
+            "receipt": "RC71",
+            "contract": "F-18",
+            "units": 21
+          }
+        ],
+        "ledger": [
+          {
+            "contract": "F-18",
+            "offer": "OF71",
+            "slot": "07:30",
+            "units": 21,
+            "receipt": "RC71",
+            "decision": "awarded"
+          }
+        ]
+      }
+    }
+  ],
+  "repositories": {
+    "publish": "outgoing",
+    "receive": "inbound"
+  },
+  "mode": "file"
+}

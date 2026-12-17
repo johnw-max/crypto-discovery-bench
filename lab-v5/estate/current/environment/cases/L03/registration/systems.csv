@@ -1,0 +1,8 @@
+Name,Business functions,Hosts,Endpoints,Repositories,Critical,Internet-facing,HSM devices
+联程自助,网上改签,n710,a703.test:443,,,,
+电子出票,签发当日电子凭证,n876,a318.test:9443,,,,
+岛站交账,补送离岛票据,n460,,,,,
+岸站交账,报送岸站乘次,n725,a530.test:7443,,,,
+退票初核,核查可退资格,n133,a164.test:8443,repo737,,,
+乘次账簿,合并晚到乘次;迟到乘次冲销,n512,,,,,
+改签预演,离线验票演练,n106,a147.test:443,,,,

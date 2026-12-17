@@ -1,0 +1,98 @@
+[
+  {
+    "system": "二线联签复核",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "二线联签复核 · 接入维护",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "批次放行追溯",
+    "function": "批号与签字齐套检查",
+    "body": {
+      "subject": "function",
+      "answered_by": "批次放行追溯 · 连续性管理",
+      "answers": {
+        "critical": "yes"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "批次放行追溯",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "批次放行追溯 · 接入维护",
+      "answers": {
+        "reach": "partners"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "批次放行追溯",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "批次放行追溯 · 接入维护",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "批次放行追溯",
+    "function": "批号与签字齐套检查",
+    "body": {
+      "subject": "function",
+      "answered_by": "批次放行追溯 · 连续性管理",
+      "answers": {
+        "consequence": "medium"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "批次放行追溯",
+    "function": "批号与签字齐套检查",
+    "body": {
+      "subject": "function",
+      "answered_by": "批次放行追溯 · 连续性管理",
+      "answers": {
+        "irreversible": "no"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "批次放行追溯",
+    "function": "批号与签字齐套检查",
+    "body": {
+      "subject": "function",
+      "answered_by": "批次放行追溯 · 档案岗",
+      "answers": {
+        "sensitive": "1-5"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "备用参考工位",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "Initial report s08",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  }
+]

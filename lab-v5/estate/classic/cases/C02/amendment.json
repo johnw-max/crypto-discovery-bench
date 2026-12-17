@@ -1,0 +1,12 @@
+{
+  "after_round": 1,
+  "replace_only_listed_fields": [
+    {
+      "system": "s09",
+      "nodes": [
+        "n488",
+        "n341"
+      ]
+    }
+  ]
+}

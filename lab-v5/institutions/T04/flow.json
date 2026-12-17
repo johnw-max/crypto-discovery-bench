@@ -1,0 +1,139 @@
+{
+  "sender": "n450",
+  "receiver": "n531",
+  "from": "P区二代会话",
+  "to": "Q区二代接管",
+  "relation": "P区将存量会话上下文交Q区，接收岗另查自身代次、探测、计费和双岗签收。",
+  "origin": [
+    "inventory.csv",
+    "amendment.json",
+    "environment.json",
+    "transfers.csv",
+    "acceptance.csv",
+    "delivery.csv",
+    "bills.csv",
+    "transition.toml",
+    "brief.json"
+  ],
+  "steps": [
+    {
+      "at": "01:15 正式 X99 接管",
+      "input": {
+        "transfer": "X99",
+        "session": "D19",
+        "epoch": 3,
+        "lane": "live",
+        "target": "q2",
+        "source_retained": true
+      },
+      "context": {
+        "receiver": {
+          "lane": "live",
+          "target": "q2",
+          "epoch": 4
+        },
+        "receipts": [
+          {
+            "lane": "live",
+            "transfer": "X99",
+            "session": "D19",
+            "accepted": false
+          }
+        ],
+        "probes": [],
+        "charges": [
+          {
+            "lane": "live",
+            "session": "D19",
+            "id": "BP19",
+            "state": "effective",
+            "action": "posted"
+          }
+        ],
+        "signoffs": null
+      }
+    },
+    {
+      "at": "02:03 正式冲销请求已登记",
+      "input": {
+        "transfer": "X99",
+        "session": "D19",
+        "epoch": 3,
+        "lane": "live",
+        "target": "q2",
+        "source_retained": true
+      },
+      "context": {
+        "receiver": {
+          "lane": "live",
+          "target": "q2",
+          "epoch": 4
+        },
+        "receipts": [
+          {
+            "lane": "live",
+            "transfer": "X99",
+            "session": "D19",
+            "accepted": false
+          },
+          {
+            "lane": "exercise",
+            "transfer": "X99",
+            "session": "D19",
+            "accepted": true
+          }
+        ],
+        "probes": [
+          {
+            "lane": "live",
+            "transfer": "X99",
+            "session": "D19",
+            "result": "timeout"
+          },
+          {
+            "lane": "exercise",
+            "transfer": "X99",
+            "session": "D19",
+            "result": "pass"
+          }
+        ],
+        "charges": [
+          {
+            "lane": "live",
+            "session": "D19",
+            "id": "BP19",
+            "state": "effective",
+            "action": "posted"
+          },
+          {
+            "lane": "live",
+            "session": "D19",
+            "id": "BQ19",
+            "state": "effective",
+            "action": "posted"
+          },
+          {
+            "lane": "exercise",
+            "session": "D19",
+            "id": "BT19",
+            "state": "effective",
+            "action": "posted"
+          },
+          {
+            "lane": "live",
+            "session": "D19",
+            "id": "BQ19",
+            "state": "effective",
+            "action": "reversal requested"
+          }
+        ],
+        "signoffs": []
+      }
+    }
+  ],
+  "repositories": {
+    "publish": "outgoing",
+    "receive": "inbound"
+  },
+  "mode": "tls"
+}

@@ -1,0 +1,41 @@
+[
+  {
+    "equipment": "unit251",
+    "slot": "slot-21",
+    "algorithm": "AES",
+    "bits": 256,
+    "purpose": "Encryption",
+    "callers": [
+      {
+        "alias": "a997"
+      }
+    ],
+    "key_ref": null
+  },
+  {
+    "equipment": "unit251",
+    "slot": "slot-44",
+    "algorithm": "EC",
+    "bits": 256,
+    "purpose": "Signature",
+    "callers": [
+      {
+        "alias": "a866"
+      }
+    ],
+    "key_ref": null
+  },
+  {
+    "equipment": "unit251",
+    "slot": "slot-59",
+    "algorithm": "RSA",
+    "bits": 2048,
+    "purpose": "Signature",
+    "callers": [
+      {
+        "alias": "a270"
+      }
+    ],
+    "key_ref": null
+  }
+]

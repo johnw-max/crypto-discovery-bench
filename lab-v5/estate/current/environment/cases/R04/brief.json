@@ -1,0 +1,37 @@
+{
+  "systems": [
+    {
+      "id": "s01",
+      "name": "客诉登记"
+    },
+    {
+      "id": "s02",
+      "name": "鉴定收件"
+    },
+    {
+      "id": "s03",
+      "name": "保全库"
+    },
+    {
+      "id": "s04",
+      "name": "争议裁决"
+    },
+    {
+      "id": "s05",
+      "name": "退款挂账"
+    },
+    {
+      "id": "s06",
+      "name": "案卷复制"
+    }
+  ],
+  "context": "售后和鉴定机构各自递交材料，平台负责封存、裁决和上诉包制作。",
+  "functions": {
+    "s01": "submit returns",
+    "s02": "receive appraisals",
+    "s03": "seal return photographs",
+    "s04": "adjudicate item condition",
+    "s05": "hold disputed refunds",
+    "s06": "verify appeal packets"
+  }
+}

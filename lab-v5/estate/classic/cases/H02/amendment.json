@@ -1,0 +1,17 @@
+{
+  "after_round": 1,
+  "replace_only_listed_fields": [
+    {
+      "system": "s03",
+      "nodes": [
+        "n119"
+      ],
+      "listeners": [
+        {
+          "alias": "a430",
+          "port": 443
+        }
+      ]
+    }
+  ]
+}

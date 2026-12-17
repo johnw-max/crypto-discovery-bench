@@ -1,0 +1,35 @@
+{
+  "utility": "offers",
+  "service": "portfolio",
+  "history": [
+    {
+      "via": false,
+      "credentials": {
+        "index": {
+          "leaf": "1",
+          "kid": "material1",
+          "issuer": "A",
+          "alg": "RSA"
+        }
+      }
+    },
+    {
+      "via": false,
+      "credentials": {
+        "index": {
+          "leaf": "2",
+          "kid": "material1",
+          "issuer": "A",
+          "alg": "RSA"
+        }
+      }
+    }
+  ],
+  "backend": "named",
+  "distribution": [
+    1,
+    2
+  ],
+  "journal": false,
+  "archive": "refresh"
+}

@@ -1,0 +1,11 @@
+{
+  "mechanism": "assays",
+  "config": [
+    [
+      "1",
+      "n412",
+      "config/quality-policy.json"
+    ]
+  ],
+  "services": []
+}

@@ -1,0 +1,57 @@
+{
+  "systems": [
+    {
+      "id": "s01",
+      "name": "构建与清单"
+    },
+    {
+      "id": "s02",
+      "name": "在线制品签发"
+    },
+    {
+      "id": "s03",
+      "name": "旧版存档"
+    },
+    {
+      "id": "s04",
+      "name": "制品分发"
+    },
+    {
+      "id": "s05",
+      "name": "推广审批"
+    },
+    {
+      "id": "s06",
+      "name": "托管更新"
+    },
+    {
+      "id": "s07",
+      "name": "企业交付"
+    },
+    {
+      "id": "s08",
+      "name": "离线交付"
+    },
+    {
+      "id": "s09",
+      "name": "冷备安装与回退"
+    },
+    {
+      "id": "s10",
+      "name": "时间见证保管"
+    }
+  ],
+  "context": "同一构建代理面向托管、企业与离线客户。审查一次版本推广和两处冷备演练。",
+  "functions": {
+    "s01": "build and produce manifest",
+    "s02": "online release signing",
+    "s03": "previous release archive",
+    "s04": "release distribution",
+    "s05": "promotion control",
+    "s06": "managed cloud updater",
+    "s07": "enterprise update channel",
+    "s08": "offline package channel",
+    "s09": "cold install and rollback",
+    "s10": "signing-time evidence store"
+  }
+}

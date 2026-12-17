@@ -1,0 +1,26 @@
+[
+  {
+    "system": "岸区接入",
+    "function": "岸区监管件提交",
+    "field": "consequence",
+    "received": false
+  },
+  {
+    "system": "岸区接入",
+    "function": "岸区监管件提交",
+    "field": "irreversible",
+    "received": false
+  },
+  {
+    "system": "岸区投递桥",
+    "function": "岸区待投递件处理",
+    "field": "consequence",
+    "received": false
+  },
+  {
+    "system": "岸区投递桥",
+    "function": "岸区待投递件处理",
+    "field": "irreversible",
+    "received": false
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "system": "供应凭单验收",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "供应凭单验收 · 接入维护",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "供应凭单验收",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "供应凭单验收 · 接入维护",
+      "answers": {
+        "reach": "partners"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "供应凭单验收",
+    "function": "供应容量凭单核验",
+    "body": {
+      "subject": "function",
+      "answered_by": "供应凭单验收 · 档案岗",
+      "answers": {
+        "sensitive": "<1"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "供应凭单验收",
+    "function": "供应容量凭单核验",
+    "body": {
+      "subject": "function",
+      "answered_by": "供应凭单验收 · 档案岗",
+      "answers": {
+        "sensitive": "1-5"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "分时申报与中标登记",
+    "function": "时段申报与中标签回",
+    "body": {
+      "subject": "function",
+      "answered_by": "分时申报与中标登记 · 连续性管理",
+      "answers": {
+        "critical": "yes"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "分时申报与中标登记",
+    "function": "时段申报与中标签回",
+    "body": {
+      "subject": "function",
+      "answered_by": "分时申报与中标登记 · 连续性管理",
+      "answers": {
+        "consequence": "medium"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "分时申报与中标登记",
+    "function": "时段申报与中标签回",
+    "body": {
+      "subject": "function",
+      "answered_by": "分时申报与中标登记 · 档案岗",
+      "answers": {
+        "verify_until": "2033"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "中标账及索引恢复",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "中标账及索引恢复 · 接入维护",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "中标账及索引恢复",
+    "function": "中标与去重簿恢复",
+    "body": {
+      "subject": "function",
+      "answered_by": "中标账及索引恢复 · 连续性管理",
+      "answers": {
+        "critical": "yes"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "小时容量估算",
+    "function": "小时容量估计",
+    "body": {
+      "subject": "function",
+      "answered_by": "小时容量估算 · 连续性管理",
+      "answers": {
+        "critical": "no"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "小时容量估算",
+    "function": "小时容量估计",
+    "body": {
+      "subject": "function",
+      "answered_by": "小时容量估算 · 连续性管理",
+      "answers": {
+        "consequence": "minor"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "分时申报与中标登记",
+    "function": "时段申报与中标签回",
+    "body": {
+      "subject": "function",
+      "answered_by": "分时申报与中标登记 · 连续性管理",
+      "answers": {
+        "irreversible": "yes"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "分时申报与中标登记",
+    "function": "核对中标重复申报",
+    "body": {
+      "subject": "function",
+      "answered_by": "交易复核岗",
+      "answers": {
+        "irreversible": "yes"
+      }
+    },
+    "after_collection": 2
+  }
+]

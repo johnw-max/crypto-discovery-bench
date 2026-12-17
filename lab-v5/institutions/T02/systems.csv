@@ -1,0 +1,7 @@
+Name,Business functions,Hosts,Endpoints,Repositories,Critical,Internet-facing,HSM devices
+入境消息校验,伙伴消息验证,n439;n943,a878.test:443;a727.test:7443,repo688,,,
+话单批次递送,批次投件,n135,a761.test:8443,repo942,,,
+清算总额对账,总额核销;原批金额差异复核,n368,,repo279,,,
+历史签章托管,原批凭证重读,n847;n372,,,,,
+伙伴协议演练,伙伴试验,n147,a922.test:443,,,,
+争议批次工单,冻结争议批,n762,a744.test:8081,repo952,,,

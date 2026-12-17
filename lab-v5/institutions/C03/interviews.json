@@ -1,0 +1,122 @@
+[
+  {
+    "system": "员工工作台",
+    "function": "员工桌面登录",
+    "body": {
+      "subject": "function",
+      "answered_by": "员工工作台 · 连续性管理",
+      "answers": {
+        "consequence": "medium"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "员工工作台",
+    "function": "员工桌面登录",
+    "body": {
+      "subject": "function",
+      "answered_by": "员工工作台 · 连续性管理",
+      "answers": {
+        "consequence": "high"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "员工工作台",
+    "function": "员工桌面登录",
+    "body": {
+      "subject": "function",
+      "answered_by": "员工工作台 · 连续性管理",
+      "answers": {
+        "irreversible": "no"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "员工工作台",
+    "function": "员工桌面登录",
+    "body": {
+      "subject": "function",
+      "answered_by": "员工工作台 · 档案岗",
+      "answers": {
+        "sensitive": "1-5"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "本地身份签发",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "本地身份签发 · 接入维护",
+      "answers": {
+        "reach": "partners"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "员工工作台",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "员工工作台 · 接入维护",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "报表保管",
+    "function": "旧报表原件核验",
+    "body": {
+      "subject": "function",
+      "answered_by": "报表保管 · 档案岗",
+      "answers": {
+        "sensitive": ">5"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "合作代理",
+    "function": "合作方登录交接",
+    "body": {
+      "subject": "function",
+      "answered_by": "合作代理 · 连续性管理",
+      "answers": {
+        "consequence": "high"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "本地身份签发",
+    "function": "人员断言签发",
+    "body": {
+      "subject": "function",
+      "answered_by": "本地身份签发 · 连续性管理",
+      "answers": {
+        "consequence": "high"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "本地身份签发",
+    "function": "撤销原断言",
+    "body": {
+      "subject": "function",
+      "answered_by": "身份撤销岗",
+      "answers": {
+        "consequence": "high"
+      }
+    },
+    "after_collection": 2
+  }
+]

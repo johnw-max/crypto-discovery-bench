@@ -1,0 +1,9 @@
+Name,Business functions,Hosts,Endpoints,Repositories,Critical,Internet-facing,HSM devices
+标段版本公示,公示版本及截止时刻,n203;n129,a675.test:443;a750.test:443,repo539,,,
+递件窗口,出具投递时间凭据,n885,a202.test:9443,repo352,,,
+时间回单登记,按轮次固化签收顺序;版本截止校核,n694,,repo310,,,
+材料封存,截止后交付封存文件,n432,,repo566,,,
+资格名单复核,按截止版本对名单,n203,,repo182,,,
+只读离线复查,按批次恢复只读副本,n642,,repo635,,,
+公告排版,编辑预览,n943,,repo468,,,
+模拟柜台,模拟受理,n923,,repo935,,,

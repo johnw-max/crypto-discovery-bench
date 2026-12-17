@@ -1,0 +1,8 @@
+Name,Business functions,Hosts,Endpoints,Repositories,Critical,Internet-facing,HSM devices
+西区受理,西区件数登记,n290,a700.test:8443,,,,
+东区受理,东区件数登记,n395,a237.test:8443,,,,
+分件合票,合并分区交单;分区交单缺口复核,n800,a765.test:9443,repo713,,,
+回执登记,分拨中心回单核对,,,,,,
+原件柜,保留原版件数凭据,n666,,,,,
+补录台,日终登记回查,n800,a474.test:7443,,,,
+隔离演习,新格式接收联测,n980,,,,,

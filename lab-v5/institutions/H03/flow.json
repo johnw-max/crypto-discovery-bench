@@ -1,0 +1,77 @@
+{
+  "sender": "n702",
+  "receiver": "n149",
+  "from": "异地查询转接",
+  "to": "机构申报入口",
+  "relation": "转接岗回传外区查询进展，申报入口在本地受信装载与独立回条之间按属地分流",
+  "origin": [
+    "business/input.json",
+    "notes-1.json",
+    "notes-2.json",
+    "registration/systems.csv",
+    "registration/amendment.csv"
+  ],
+  "steps": [
+    {
+      "at": "2026-12-16T00:39:00Z",
+      "input": {
+        "key": [
+          "W",
+          "2026-12",
+          "X51",
+          2
+        ],
+        "channel": "relay",
+        "time": "00:39"
+      },
+      "context": {
+        "snapshot": null,
+        "rows": [],
+        "foreignReplies": []
+      }
+    },
+    {
+      "at": "2026-12-16T03:48:00Z",
+      "input": {
+        "key": [
+          "W",
+          "2026-12",
+          "X51",
+          2
+        ],
+        "channel": "transport",
+        "time": "03:48"
+      },
+      "context": {
+        "snapshot": [
+          "D",
+          "2026-12",
+          2,
+          true
+        ],
+        "rows": [
+          [
+            "D",
+            "2026-12",
+            "X51",
+            2
+          ]
+        ],
+        "foreignReplies": [],
+        "relayRegistration": {
+          "previous": "n143",
+          "current": "n702",
+          "endpoint": "a175.test:8443"
+        }
+      }
+    }
+  ],
+  "repositories": {
+    "publish": "outgoing",
+    "receive": "repo994"
+  },
+  "declared": {
+    "sender": "n143"
+  },
+  "mode": "tls"
+}

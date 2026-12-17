@@ -1,0 +1,70 @@
+{
+  "sender": "n793",
+  "receiver": "n205",
+  "from": "门店柜台",
+  "to": "中心合并",
+  "relation": "山店在复网后外送本地已放行券号，柜台不监听入站；中心再与另一门店的到件记录合并。",
+  "origin": [
+    "business/terminal.csv",
+    "business/merge.csv",
+    "business/rollout.json",
+    "notes-1.json",
+    "notes-2.json",
+    "registration/names.csv",
+    "layout.json"
+  ],
+  "steps": [
+    {
+      "at": "14日07:02 中心收到两店账",
+      "input": {
+        "store": "H",
+        "vouchers": [
+          {
+            "serial": "S18",
+            "sale": "H1",
+            "cents": 200
+          }
+        ]
+      },
+      "context": {
+        "book": {},
+        "received_at": "14 07:00",
+        "other_intake": [
+          {
+            "store": "P",
+            "serial": "S18",
+            "sale": "P1",
+            "cents": 200,
+            "arrived": "14 07:02"
+          }
+        ]
+      }
+    },
+    {
+      "at": "16日山店离线成交后的补报演练",
+      "input": {
+        "store": "H",
+        "vouchers": [
+          {
+            "serial": "S22",
+            "sale": "H3",
+            "cents": 200
+          }
+        ]
+      },
+      "context": {
+        "book": {
+          "S18": "H1"
+        },
+        "received_at": "16 模拟补报",
+        "other_intake": []
+      }
+    }
+  ],
+  "delivery": "file",
+  "repositories": {
+    "publish": "repo884",
+    "receive": "inbound"
+  },
+  "mode": "file"
+}

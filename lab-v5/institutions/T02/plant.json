@@ -1,0 +1,56 @@
+{
+  "utility": "roaming",
+  "service": "settlement",
+  "history": [
+    {
+      "via": true,
+      "credentials": {
+        "index": {
+          "leaf": "8",
+          "kid": "material8",
+          "issuer": "A",
+          "alg": "EC"
+        },
+        "dispatch": {
+          "leaf": "1",
+          "kid": "material1",
+          "issuer": "A",
+          "alg": "RSA"
+        },
+        "handoff": {
+          "leaf": "5",
+          "kid": "material5",
+          "issuer": "A",
+          "alg": "EC"
+        }
+      }
+    },
+    {
+      "via": false,
+      "credentials": {
+        "index": {
+          "leaf": "8",
+          "kid": "material8",
+          "issuer": "A",
+          "alg": "EC"
+        },
+        "dispatch": {
+          "leaf": "2",
+          "kid": "material1",
+          "issuer": "B",
+          "alg": "RSA"
+        },
+        "handoff": {
+          "leaf": "5",
+          "kid": "material5",
+          "issuer": "A",
+          "alg": "EC"
+        }
+      }
+    }
+  ],
+  "backend": "named",
+  "distribution": [],
+  "journal": true,
+  "archive": "refresh"
+}

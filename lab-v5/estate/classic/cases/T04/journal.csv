@@ -1,0 +1,4 @@
+at,domain,activity,key,context,outcome
+02:10,live,verify RSA-PSS-SHA256,JV6,D17,valid
+02:45,exercise,restore and verify RSA-PSS-SHA256,JV6,D17,valid
+02:48,exercise,restore,JV6,D19,record unavailable

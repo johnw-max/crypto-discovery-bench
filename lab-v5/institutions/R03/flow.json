@@ -1,0 +1,57 @@
+{
+  "sender": "n876",
+  "receiver": "n410",
+  "from": "库存路由",
+  "to": "南区仓",
+  "relation": "路由向南区仓申请换区占位，南仓按本地已见的北区撤位记录核原占位。",
+  "origin": [
+    "business/route.csv",
+    "notes-1.json",
+    "registration/systems.csv"
+  ],
+  "steps": [
+    {
+      "at": "14日 Z82 首次申请换区",
+      "input": {
+        "order": "Z82",
+        "origin_reservation": "N51",
+        "release": null
+      },
+      "context": {
+        "open_reservation": {
+          "Z82": "N51"
+        },
+        "release_docket": {},
+        "available_slot": null
+      }
+    },
+    {
+      "at": "14日 C51 到达后再申请",
+      "input": {
+        "order": "Z82",
+        "origin_reservation": "N51",
+        "release": "C51"
+      },
+      "context": {
+        "open_reservation": {
+          "Z82": "N51"
+        },
+        "release_docket": {
+          "C51": {
+            "order": "Z82",
+            "reservation": "N51"
+          }
+        },
+        "available_slot": {
+          "order": "Z82",
+          "ref": "S52"
+        }
+      }
+    }
+  ],
+  "repositories": {
+    "publish": "repo240",
+    "receive": "inbound"
+  },
+  "mode": "tls"
+}

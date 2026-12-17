@@ -1,0 +1,44 @@
+{
+  "utility": "revocation",
+  "service": "permits",
+  "history": [
+    {
+      "via": false,
+      "credentials": {
+        "index": {
+          "leaf": "8",
+          "kid": "material8",
+          "issuer": "A",
+          "alg": "EC"
+        },
+        "dispatch": {
+          "leaf": "1",
+          "kid": "material1",
+          "issuer": "A",
+          "alg": "EC"
+        }
+      }
+    },
+    {
+      "via": false,
+      "credentials": {
+        "index": {
+          "leaf": "8",
+          "kid": "material8",
+          "issuer": "A",
+          "alg": "EC"
+        },
+        "dispatch": {
+          "leaf": "2",
+          "kid": "material1",
+          "issuer": "B",
+          "alg": "EC"
+        }
+      }
+    }
+  ],
+  "backend": "endpoint",
+  "distribution": [],
+  "journal": true,
+  "archive": "hold"
+}

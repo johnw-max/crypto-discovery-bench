@@ -1,0 +1,57 @@
+{
+  "sender": "n358",
+  "receiver": "n347",
+  "from": "鉴定收件",
+  "to": "争议裁决",
+  "relation": "鉴定收件把机构来件索引送争议裁决，裁决用自己保管的案件和实物编号交叉复核。",
+  "origin": [
+    "business/opinions.csv",
+    "business/intake.json",
+    "notes-1.json",
+    "notes-2.json",
+    "registration/systems.csv"
+  ],
+  "steps": [
+    {
+      "at": "14日 A21 来件",
+      "input": {
+        "report": "A21",
+        "case": "D21",
+        "object": "OBJ6",
+        "signature_status": "valid"
+      },
+      "context": {
+        "file": {
+          "case": "D21",
+          "object": "OBJ5",
+          "photo": "P5"
+        },
+        "warehouse": null,
+        "ledger": null
+      }
+    },
+    {
+      "at": "15日 A22 来件及复核",
+      "input": {
+        "report": "A22",
+        "case": "D21",
+        "object": "OBJ5",
+        "signature_status": "received"
+      },
+      "context": {
+        "file": {
+          "case": "D21",
+          "object": "OBJ5",
+          "photo": "P5"
+        },
+        "warehouse": null,
+        "ledger": null
+      }
+    }
+  ],
+  "repositories": {
+    "publish": "outgoing",
+    "receive": "repo352"
+  },
+  "mode": "tls"
+}

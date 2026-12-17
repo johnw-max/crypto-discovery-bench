@@ -1,0 +1,53 @@
+{
+  "sender": "n517",
+  "receiver": "n433",
+  "from": "旧版存档",
+  "to": "冷备安装与回退",
+  "relation": "冷备乙预取旧版存档交付件，与本地恢复清单及时间证明对照",
+  "origin": [
+    "business/inputs.json",
+    "notes-1.json",
+    "notes-2.json"
+  ],
+  "steps": [
+    {
+      "at": "05:04",
+      "input": {
+        "archiveEntries": []
+      },
+      "context": {
+        "manifest": 21,
+        "product": "17",
+        "trustedChain": 6,
+        "witnesses": [
+          41
+        ]
+      }
+    },
+    {
+      "at": "05:10",
+      "input": {
+        "archiveEntries": [
+          {
+            "product": "17",
+            "chain": 6,
+            "witness": 41
+          }
+        ]
+      },
+      "context": {
+        "manifest": 21,
+        "product": "17",
+        "trustedChain": 6,
+        "witnesses": [
+          41
+        ]
+      }
+    }
+  ],
+  "repositories": {
+    "publish": "outgoing",
+    "receive": "repo304"
+  },
+  "mode": "tls"
+}

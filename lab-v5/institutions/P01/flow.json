@@ -1,0 +1,71 @@
+{
+  "sender": "n320",
+  "receiver": "n782",
+  "from": "撤销状态发布",
+  "to": "街道离线验照（主机、备机）",
+  "relation": "发布岗送达南区撤销批次，街道主机用本地验过的许可用地区、编号与版次查询",
+  "origin": [
+    "business/input.json",
+    "notes-1.json",
+    "notes-2.json",
+    "registration/systems.csv",
+    "registration/amendment.csv"
+  ],
+  "steps": [
+    {
+      "at": "2026-12-16T09:55:00Z",
+      "input": {
+        "district": "south",
+        "batch": 32
+      },
+      "context": {
+        "district": "south",
+        "minimum": 33,
+        "permit": [
+          "south",
+          "L29",
+          1
+        ],
+        "permitVerified": true,
+        "listVerified": true
+      }
+    },
+    {
+      "at": "2026-12-16T11:00:00Z",
+      "input": {
+        "district": "south",
+        "batch": 33,
+        "revocations": [
+          {
+            "number": "L29",
+            "version": 1,
+            "time": "10:12"
+          }
+        ]
+      },
+      "context": {
+        "district": "south",
+        "minimum": 33,
+        "permit": [
+          "south",
+          "L29",
+          2
+        ],
+        "permitVerified": true,
+        "listVerified": true,
+        "publisherRegistration": {
+          "previous": "n947",
+          "current": "n320"
+        }
+      }
+    }
+  ],
+  "repositories": {
+    "publish": "outgoing",
+    "receive": "inbound"
+  },
+  "declared": {
+    "sender": "n947"
+  },
+  "mode": "tls"
+}

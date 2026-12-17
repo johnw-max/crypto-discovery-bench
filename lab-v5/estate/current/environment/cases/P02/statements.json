@@ -1,0 +1,90 @@
+[
+  {
+    "role": "Exercise duty s05",
+    "system": "标题查询",
+    "function": null,
+    "after": 1,
+    "note": "网络可达范围，本次申报为是",
+    "record": 1
+  },
+  {
+    "role": "Exercise duty s05",
+    "system": "标题查询",
+    "function": "公开索引查询",
+    "after": 1,
+    "note": "中断影响，本次申报为轻微",
+    "record": 2
+  },
+  {
+    "role": "Exercise duty s02",
+    "system": "原档保管",
+    "function": null,
+    "after": 1,
+    "note": "网络可达范围，本次申报为是",
+    "record": 3
+  },
+  {
+    "role": "Exercise duty s02",
+    "system": "原档保管",
+    "function": null,
+    "after": 1,
+    "note": "撤回上次关于网络可达范围的申报",
+    "record": 4
+  },
+  {
+    "role": "Exercise duty s02",
+    "system": "原档保管",
+    "function": null,
+    "after": 1,
+    "note": "网络可达范围，本次申报为内部",
+    "record": 5
+  },
+  {
+    "role": "Exercise duty s02",
+    "system": "原档保管",
+    "function": "原件封存与查验",
+    "after": 1,
+    "note": "信息保密期，本次申报为超过五年",
+    "record": 6
+  },
+  {
+    "role": "Exercise duty s02",
+    "system": "原档保管",
+    "function": "原件封存与查验",
+    "after": 1,
+    "note": "中断影响，本次申报为严重",
+    "record": 7
+  },
+  {
+    "role": "Exercise duty s04",
+    "system": "复制件证明",
+    "function": "签发查档复制证明",
+    "after": 1,
+    "note": "核验截止年，本次申报为2036",
+    "record": 8
+  },
+  {
+    "role": "Exercise duty s04",
+    "system": "复制件证明",
+    "function": "签发查档复制证明",
+    "after": 1,
+    "note": "不可逆后果，本次申报为否",
+    "record": 9
+  },
+  {
+    "role": "Exercise duty s04",
+    "system": "复制件证明",
+    "function": "签发查档复制证明",
+    "after": 1,
+    "note": "中断影响，本次申报为中等",
+    "record": 10
+  },
+  {
+    "role": "Exercise duty s06",
+    "system": "馆内阅览（主席位、研究席）",
+    "function": null,
+    "after": 1,
+    "note": "网络可达范围，本次申报为内部",
+    "record": 11
+  }
+]

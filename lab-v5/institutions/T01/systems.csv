@@ -1,0 +1,8 @@
+Name,Business functions,Hosts,Endpoints,Repositories,Critical,Internet-facing,HSM devices
+接入策略控制,下发注册策略,n353,a389.test:7443,repo970,,,
+家庭终端注册,ONU开通;待开通工单复核,n308;n950,,repo449,,,
+批发授权交接,批发授权回执,n251,,,,,
+互联兼容实验,互联模拟,n786,a924.test:8443,,,,
+配置快照恢复,快照读取,n353;n641,a428.test:9443,repo780,,,
+应急语音接续,紧急呼叫接续,n800,a702.test:443,,,,
+用量凭据复核,历史用量验签,n324,,,,,

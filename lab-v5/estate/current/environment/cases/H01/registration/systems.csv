@@ -1,0 +1,7 @@
+Name,Business functions,Hosts,Endpoints,Repositories,Critical,Internet-facing,HSM devices
+预约申请入口,院区班次申领,n180,a421.test:443,repo729,,,
+班次容量登记,锁定班次容量;退号释放核对,n422;n266,a322.test:7443;a926.test:7443,repo138,,,
+电子票签发,出具班次凭条,n988,,,,,
+现场核票（固定、流动）,核对到场凭条,n242;n198,,,,,
+排班培训,模拟班次登记,n273,,,,,
+空位看板,发布剩余名额,n400,,,,,

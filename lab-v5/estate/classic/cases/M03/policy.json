@@ -1,0 +1,25 @@
+{
+  "experiment": {
+    "batch": "B9",
+    "scope": "lab",
+    "signer": "K-B2",
+    "start": "00:30",
+    "end": "01:00"
+  },
+  "permit": {
+    "batch": "A61",
+    "scope": "production",
+    "signer": "K-A2",
+    "start": "01:00",
+    "end": "01:40"
+  },
+  "unmodified": {
+    "process": "witness",
+    "signer": "K-B1"
+  },
+  "time_authority": "TS-08",
+  "witness_receipt_required": true,
+  "maximum_seconds": 240,
+  "delivery_hours": 3,
+  "backup_signer_hours": 6
+}

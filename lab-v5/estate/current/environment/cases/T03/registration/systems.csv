@@ -1,0 +1,9 @@
+Name,Business functions,Hosts,Endpoints,Repositories,Critical,Internet-facing,HSM devices
+两站终端入网,终端入网,n206;n542,a407.test:4443;a445.test:4443,repo750,,,
+客户绑定核对,绑定回单核对;重发绑定回单核对,n351,a510.test:7443,repo931,,,
+甲仓库存签收,库存使用签收,n302,,,,,
+设备用量报送,用量报送,n983,a800.test:9443,repo964,,,
+入网证据留存,核验旧入网记录,n229,,,,,
+合同证据恢复,恢复抽验,n229,,,,,
+访客临时接入,临时访客联网,n563,,,,,
+终端认证实验,实验回放,n550,,,,,

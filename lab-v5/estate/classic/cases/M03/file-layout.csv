@@ -1,0 +1,12 @@
+source,round,node,label,algorithm
+d03,1,n858,K-A2,ML-DSA-65
+d03,1,n858,K-B1,EC
+d04,1,n713,TS-08,EC
+d05,1,n412,K-A2,ML-DSA-65
+d05,1,n412,K-B1,EC
+d05,1,n412,TS-08,EC
+d06,1,n779,K-B2,ML-DSA-65
+d07,2,n773,K-A1,RSA
+d07,2,n773,TS-08,EC
+d08,2,n744,K-A1,RSA
+d08,2,n744,TS-08,EC

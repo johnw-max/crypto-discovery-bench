@@ -1,0 +1,98 @@
+[
+  {
+    "system": "读数与补传受理",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "读数与补传受理 · 接入维护",
+      "answers": {
+        "reach": "partners"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "读数与补传受理",
+    "function": "按周期与凭据验收补传",
+    "body": {
+      "subject": "function",
+      "answered_by": "读数与补传受理 · 连续性管理",
+      "answers": {
+        "critical": "yes"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "争议原件保全",
+    "function": "客户争议凭据回查",
+    "body": {
+      "subject": "function",
+      "answered_by": "争议原件保全 · 档案岗",
+      "answers": {
+        "sensitive": ">5"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "读数与补传受理",
+    "function": "按周期与凭据验收补传",
+    "body": {
+      "subject": "function",
+      "answered_by": "读数与补传受理 · 连续性管理",
+      "answers": {
+        "irreversible": "no"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "读数与补传受理",
+    "function": "按周期与凭据验收补传",
+    "body": {
+      "subject": "function",
+      "answered_by": "读数与补传受理 · 连续性管理",
+      "answers": {
+        "consequence": "high"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "争议原件保全",
+    "function": "客户争议凭据回查",
+    "body": {
+      "subject": "function",
+      "answered_by": "争议原件保全 · 档案岗",
+      "answers": {
+        "sensitive": ""
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "读数与补传受理",
+    "function": "按周期与凭据验收补传",
+    "body": {
+      "subject": "function",
+      "answered_by": "读数与补传受理 · 档案岗",
+      "answers": {
+        "sensitive": "1-5"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "停供消息网站",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "停供消息网站 · 接入维护",
+      "answers": {
+        "reach": "yes"
+      }
+    },
+    "after_collection": 2
+  }
+]

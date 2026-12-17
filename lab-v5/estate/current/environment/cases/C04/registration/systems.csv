@@ -1,0 +1,5 @@
+Name,Business functions,Hosts,Endpoints,Repositories,Critical,Internet-facing,HSM devices
+岸区接入,岸区监管件提交,n975,a800.test:443;a800.test:8443,repo210,,,
+岸区投递桥,岸区待投递件处理;退件复核,n398,,repo674,,,
+租户接收面,岸区监管件入库签收,n797,a763.test:9443,,,,
+岛区接入,岛区连接受理,n721,a400.test:443,,,,

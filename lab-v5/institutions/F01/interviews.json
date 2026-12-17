@@ -1,0 +1,134 @@
+[
+  {
+    "system": "乙社企业渠道",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "乙社企业渠道 · 接入维护",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "乙社企业渠道",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "乙社企业渠道 · 接入维护",
+      "answers": {
+        "reach": "partners"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "乙社企业渠道",
+    "function": "Acquired-bank merchant statement push",
+    "body": {
+      "subject": "function",
+      "answered_by": "乙社企业渠道 · 档案岗",
+      "answers": {
+        "sensitive": "1-5"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "甲行企业渠道",
+    "function": "Corporate payment files",
+    "body": {
+      "subject": "function",
+      "answered_by": "甲行企业渠道 · 档案岗",
+      "answers": {
+        "sensitive": ">5"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "甲行企业渠道",
+    "function": "Corporate payment files",
+    "body": {
+      "subject": "function",
+      "answered_by": "甲行企业渠道 · 连续性管理",
+      "answers": {
+        "irreversible": "no"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "甲行企业渠道",
+    "function": "Corporate payment files",
+    "body": {
+      "subject": "function",
+      "answered_by": "甲行企业渠道 · 连续性管理",
+      "answers": {
+        "consequence": "high"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "利率公示",
+    "function": "Anonymous rate sheets",
+    "body": {
+      "subject": "function",
+      "answered_by": "利率公示 · 连续性管理",
+      "answers": {
+        "consequence": "minor"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "利率公示",
+    "function": "Anonymous rate sheets",
+    "body": {
+      "subject": "function",
+      "answered_by": "利率公示 · 连续性管理",
+      "answers": {
+        "irreversible": "no"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "契据保管",
+    "function": "Retained loan evidence and historical verification",
+    "body": {
+      "subject": "function",
+      "answered_by": "契据保管 · 档案岗",
+      "answers": {
+        "sensitive": ">5"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "日结控制",
+    "function": "End-of-day reconciliation and acceptance",
+    "body": {
+      "subject": "function",
+      "answered_by": "日结控制 · 连续性管理",
+      "answers": {
+        "consequence": "medium"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "网点利息调整",
+    "function": "Regional funding adjustment exports",
+    "body": {
+      "subject": "function",
+      "answered_by": "网点利息调整 · 连续性管理",
+      "answers": {
+        "critical": "yes"
+      }
+    },
+    "after_collection": 1
+  }
+]

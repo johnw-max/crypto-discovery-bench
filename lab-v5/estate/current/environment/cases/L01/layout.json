@@ -1,0 +1,318 @@
+{
+  "identities": {
+    "c800": {
+      "algorithm": "RSA",
+      "subject": "a937",
+      "ca": false,
+      "own": false,
+      "ref": "k832",
+      "issuer": "issuer357",
+      "dns": [
+        "a937.test"
+      ]
+    },
+    "c162": {
+      "algorithm": "RSA",
+      "subject": "a454",
+      "ca": false,
+      "own": false,
+      "ref": "k902",
+      "issuer": "issuer357",
+      "dns": [
+        "a454.test"
+      ]
+    },
+    "c645": {
+      "algorithm": "EC",
+      "subject": "a679",
+      "ca": false,
+      "own": false,
+      "ref": "k138",
+      "issuer": "issuer357",
+      "dns": [
+        "a679.test"
+      ]
+    },
+    "c683": {
+      "algorithm": "EC",
+      "subject": "a667",
+      "ca": false,
+      "own": false,
+      "ref": "k335",
+      "issuer": "issuer357",
+      "dns": [
+        "a667.test"
+      ]
+    },
+    "c876": {
+      "algorithm": "EC",
+      "subject": "river",
+      "ca": false,
+      "own": false,
+      "ref": "k901",
+      "issuer": "issuer357",
+      "dns": []
+    },
+    "c291": {
+      "algorithm": "RSA",
+      "subject": "coast",
+      "ca": false,
+      "own": false,
+      "ref": "k661",
+      "issuer": "issuer357",
+      "dns": []
+    },
+    "c963": {
+      "algorithm": "RSA",
+      "subject": "doc-7",
+      "ca": false,
+      "own": false,
+      "ref": "k296",
+      "issuer": "issuer357",
+      "dns": []
+    },
+    "c980": {
+      "algorithm": "ML-DSA-65",
+      "subject": "trial-key",
+      "ca": false,
+      "own": false,
+      "ref": "k308",
+      "issuer": "issuer357",
+      "dns": []
+    },
+    "c472": {
+      "algorithm": "EC",
+      "subject": "a800",
+      "ca": false,
+      "own": false,
+      "ref": "k986",
+      "issuer": "issuer357",
+      "dns": [
+        "a800.test"
+      ]
+    }
+  },
+  "rounds": [
+    {
+      "files": [
+        {
+          "node": "n919",
+          "directory": "d04",
+          "volume": "area281",
+          "slot": "tree1",
+          "items": [
+            {
+              "file": "f147",
+              "cert": "c162"
+            },
+            {
+              "file": "f512",
+              "bind": [
+                {
+                  "port": 443,
+                  "local_only": false,
+                  "tls": true
+                }
+              ],
+              "names": [
+                "a454"
+              ],
+              "leaves": [
+                "f147"
+              ],
+              "routes": [
+                {
+                  "route": "route860",
+                  "transport": "https",
+                  "destination": {
+                    "alias": "a679",
+                    "port": 9443,
+                    "local_only": false
+                  }
+                }
+              ]
+            },
+            {
+              "file": "f512",
+              "proxy": "a679.test:9443",
+              "transport": "https"
+            }
+          ]
+        },
+        {
+          "node": "n355",
+          "directory": "d05",
+          "volume": "area281",
+          "slot": "tree1",
+          "items": [
+            {
+              "file": "f869",
+              "cert": "c876"
+            },
+            {
+              "file": "f293",
+              "cert": "c291"
+            }
+          ]
+        },
+        {
+          "node": "n572",
+          "directory": "d06",
+          "volume": "area281",
+          "slot": "tree1",
+          "items": [
+            {
+              "file": "f831",
+              "cert": "c963"
+            }
+          ]
+        },
+        {
+          "node": "n485",
+          "directory": "d07",
+          "volume": "area281",
+          "slot": "tree1",
+          "items": [
+            {
+              "file": "f859",
+              "cert": "c980"
+            }
+          ]
+        }
+      ],
+      "services": [
+        {
+          "address": "a937.test:8443",
+          "node": "n572",
+          "version": "1.3",
+          "group": "X25519",
+          "cert": "c800"
+        },
+        {
+          "address": "a454.test:443",
+          "node": "n919",
+          "version": "1.3",
+          "group": "secp256r1",
+          "cert": "c162"
+        },
+        {
+          "address": "a679.test:9443",
+          "node": "n355",
+          "version": "1.3",
+          "group": "X25519",
+          "cert": "c645"
+        },
+        {
+          "address": "a667.test:8443",
+          "node": "n485",
+          "version": "1.3",
+          "group": "X25519MLKEM768",
+          "cert": "c683"
+        }
+      ]
+    },
+    {
+      "files": [
+        {
+          "node": "n675",
+          "directory": "d09",
+          "volume": "area281",
+          "slot": "tree1",
+          "items": [
+            {
+              "file": "f831",
+              "cert": "c963"
+            }
+          ]
+        },
+        {
+          "node": "n355",
+          "directory": "d10",
+          "volume": "area281",
+          "slot": "tree1",
+          "items": [
+            {
+              "file": "f869",
+              "cert": "c876"
+            },
+            {
+              "file": "f293",
+              "cert": "c291"
+            },
+            {
+              "file": "f831",
+              "cert": "c963"
+            }
+          ]
+        },
+        {
+          "node": "n919",
+          "directory": "d11",
+          "volume": "area281",
+          "slot": "tree1",
+          "items": [
+            {
+              "file": "f147",
+              "cert": "c162"
+            },
+            {
+              "file": "f512",
+              "bind": [
+                {
+                  "port": 443,
+                  "local_only": false,
+                  "tls": true
+                }
+              ],
+              "names": [
+                "a454"
+              ],
+              "leaves": [
+                "f147"
+              ],
+              "routes": [
+                {
+                  "route": "route860",
+                  "transport": "https",
+                  "destination": {
+                    "alias": "a679",
+                    "port": 9443,
+                    "local_only": false
+                  }
+                }
+              ]
+            },
+            {
+              "file": "f512",
+              "proxy": "a679.test:9443",
+              "transport": "https"
+            }
+          ]
+        }
+      ],
+      "services": [
+        {
+          "address": "a454.test:443",
+          "node": "n919",
+          "version": "1.3",
+          "group": "secp256r1",
+          "cert": "c162"
+        },
+        {
+          "address": "a679.test:9443",
+          "node": "n355",
+          "version": "1.3",
+          "group": "X25519",
+          "cert": "c645"
+        },
+        {
+          "address": "a800.test:7443",
+          "node": "n572",
+          "version": "1.3",
+          "group": "X25519",
+          "cert": "c472"
+        }
+      ]
+    }
+  ]
+}

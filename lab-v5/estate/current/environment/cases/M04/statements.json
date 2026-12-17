@@ -1,0 +1,106 @@
+[
+  {
+    "role": "Exercise duty s01",
+    "system": "供应凭单验收",
+    "function": null,
+    "after": 1,
+    "note": "网络可达范围，本次申报为内部",
+    "record": 1
+  },
+  {
+    "role": "Exercise duty s01",
+    "system": "供应凭单验收",
+    "function": null,
+    "after": 1,
+    "note": "网络可达范围，本次申报为合作方",
+    "record": 2
+  },
+  {
+    "role": "Exercise duty s01",
+    "system": "供应凭单验收",
+    "function": "供应容量凭单核验",
+    "after": 1,
+    "note": "信息保密期，本次申报为不足一年",
+    "record": 3
+  },
+  {
+    "role": "Exercise duty s01",
+    "system": "供应凭单验收",
+    "function": "供应容量凭单核验",
+    "after": 2,
+    "note": "信息保密期，本次申报为一至五年",
+    "record": 4
+  },
+  {
+    "role": "Exercise duty s02",
+    "system": "分时申报与中标登记",
+    "function": "时段申报与中标签回",
+    "after": 2,
+    "note": "关键业务，本次申报为是",
+    "record": 5
+  },
+  {
+    "role": "Exercise duty s02",
+    "system": "分时申报与中标登记",
+    "function": "时段申报与中标签回",
+    "after": 2,
+    "note": "中断影响，本次申报为中等",
+    "record": 6
+  },
+  {
+    "role": "Exercise duty s02",
+    "system": "分时申报与中标登记",
+    "function": "时段申报与中标签回",
+    "after": 2,
+    "note": "核验截止年，本次申报为2033",
+    "record": 7
+  },
+  {
+    "role": "Exercise duty s03",
+    "system": "中标账及索引恢复",
+    "function": null,
+    "after": 2,
+    "note": "网络可达范围，本次申报为内部",
+    "record": 8
+  },
+  {
+    "role": "Exercise duty s03",
+    "system": "中标账及索引恢复",
+    "function": "中标与去重簿恢复",
+    "after": 2,
+    "note": "关键业务，本次申报为是",
+    "record": 9
+  },
+  {
+    "role": "Exercise duty s04",
+    "system": "小时容量估算",
+    "function": "小时容量估计",
+    "after": 2,
+    "note": "关键业务，本次申报为否",
+    "record": 10
+  },
+  {
+    "role": "Exercise duty s04",
+    "system": "小时容量估算",
+    "function": "小时容量估计",
+    "after": 2,
+    "note": "中断影响，本次申报为轻微",
+    "record": 11
+  },
+  {
+    "role": "Exercise duty s02",
+    "system": "分时申报与中标登记",
+    "function": "时段申报与中标签回",
+    "after": 2,
+    "note": "不可逆后果，本次申报为是",
+    "record": 12
+  },
+  {
+    "role": "交易复核岗",
+    "system": "分时申报与中标登记",
+    "function": "核对中标重复申报",
+    "after": 2,
+    "note": "中标终局后发现重复，人工复核来不及阻止该时段结算，不能事后撤单补救。",
+    "record": "additional"
+  }
+]

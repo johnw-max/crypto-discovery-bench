@@ -2,6 +2,18 @@
 
 主卷有八个行业，每行业四家模拟机构。每家六问，分别考察资产盘点与归属、依赖、资产风险、系统风险、工程建议和迁移计划。题面、证据和公开判读说明都用中文。
 
+## 从现场材料开始
+
+[机构实验室 v5](lab-v5/README.md) 提供同一批 32 家机构的可运行材料。先按实验室说明准备 Windows x64 本机工具，在仓库根目录运行下面的命令。输出目录请使用新路径。
+
+~~~powershell
+python -I -B -X utf8 lab-v5/launch.py list
+python -I -B -X utf8 lab-v5/launch.py accept C02 --out ../lab-run
+python -I -B -X utf8 lab-v5/launch.py verify C02 --out ../lab-run
+~~~
+
+自己采集时另开一次 start，用新目录。只给采集工具当轮指定的材料和本机端点，按说明推进与停止。[编号对应表](ORIGIN.md#institution-lab-v5)可用来找同一家机构。现场生成的数据与预制题面分别验证，下面的评分器只接收原离线题的编码表。
+
 ## 从一份题开始
 
 在本目录使用 Python 3.10 或更高版本，无需安装第三方库。命令只读本地文件，输出到标准输出。不要把整份仓库交给答题端。

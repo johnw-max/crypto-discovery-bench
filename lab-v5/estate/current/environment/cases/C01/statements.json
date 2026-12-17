@@ -1,0 +1,50 @@
+[
+  {
+    "role": "Exercise duty s04",
+    "system": "制品分发",
+    "function": null,
+    "after": 1,
+    "note": "网络可达范围，本次申报为合作方",
+    "record": 1
+  },
+  {
+    "role": "Exercise duty s02",
+    "system": "在线制品签发",
+    "function": null,
+    "after": 1,
+    "note": "网络可达范围，本次申报为内部",
+    "record": 2
+  },
+  {
+    "role": "Exercise duty s02",
+    "system": "在线制品签发",
+    "function": "online release signing",
+    "after": 1,
+    "note": "中断影响，本次申报为严重",
+    "record": 3
+  },
+  {
+    "role": "Exercise duty s02",
+    "system": "在线制品签发",
+    "function": "online release signing",
+    "after": 1,
+    "note": "信息保密期，本次申报为不足一年",
+    "record": 4
+  },
+  {
+    "role": "Exercise duty s09",
+    "system": "冷备安装与回退",
+    "function": "cold install and rollback",
+    "after": 2,
+    "note": "中断影响，本次申报为严重",
+    "record": 5
+  },
+  {
+    "role": "Exercise duty s06",
+    "system": "托管更新",
+    "function": "managed cloud updater",
+    "after": 2,
+    "note": "不可逆后果，本次申报为否",
+    "record": 6
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "utility": "reports",
+  "service": "witness",
+  "history": [
+    {
+      "via": false,
+      "credentials": {
+        "index": {
+          "leaf": "1",
+          "kid": "material1",
+          "issuer": "A",
+          "alg": "EC"
+        }
+      }
+    },
+    {
+      "via": false,
+      "credentials": {
+        "index": {
+          "leaf": "2",
+          "kid": "material1",
+          "issuer": "B",
+          "alg": "EC"
+        }
+      }
+    }
+  ],
+  "backend": "endpoint",
+  "distribution": [],
+  "journal": true,
+  "archive": "hold"
+}

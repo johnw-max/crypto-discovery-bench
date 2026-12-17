@@ -1,0 +1,32 @@
+{
+  "utility": "vouchers",
+  "service": "outlet",
+  "history": [
+    {
+      "via": false,
+      "credentials": {
+        "index": {
+          "leaf": "1",
+          "kid": "material1",
+          "issuer": "A",
+          "alg": "EC"
+        }
+      }
+    },
+    {
+      "via": false,
+      "credentials": {
+        "index": {
+          "leaf": "2",
+          "kid": "material2",
+          "issuer": "A",
+          "alg": "RSA"
+        }
+      }
+    }
+  ],
+  "backend": "named",
+  "distribution": [],
+  "journal": true,
+  "archive": "refresh"
+}

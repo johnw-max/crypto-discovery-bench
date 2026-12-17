@@ -1,0 +1,82 @@
+[
+  {
+    "role": "Exercise duty s04",
+    "system": "预约占位",
+    "function": null,
+    "after": 1,
+    "note": "网络可达范围，本次申报为内部",
+    "record": 1
+  },
+  {
+    "role": "Exercise duty s01",
+    "system": "公共书目检索",
+    "function": null,
+    "after": 1,
+    "note": "网络可达范围，本次申报为是",
+    "record": 2
+  },
+  {
+    "role": "Exercise duty s03",
+    "system": "调拨凭条签发",
+    "function": "签发指定馆借调凭条",
+    "after": 1,
+    "note": "关键业务，本次申报为是",
+    "record": 3
+  },
+  {
+    "role": "Exercise duty s04",
+    "system": "预约占位",
+    "function": null,
+    "after": 1,
+    "note": "网络可达范围，本次申报为合作方",
+    "record": 4
+  },
+  {
+    "role": "Exercise duty s03",
+    "system": "调拨凭条签发",
+    "function": "签发指定馆借调凭条",
+    "after": 1,
+    "note": "信息保密期，本次申报为超过五年",
+    "record": 5
+  },
+  {
+    "role": "Exercise duty s03",
+    "system": "调拨凭条签发",
+    "function": "签发指定馆借调凭条",
+    "after": 1,
+    "note": "核验截止年，本次申报为2032",
+    "record": 6
+  },
+  {
+    "role": "Exercise duty s03",
+    "system": "调拨凭条签发",
+    "function": "签发指定馆借调凭条",
+    "after": 1,
+    "note": "不可逆后果，本次申报为否",
+    "record": 7
+  },
+  {
+    "role": "Exercise duty s03",
+    "system": "调拨凭条签发",
+    "function": "签发指定馆借调凭条",
+    "after": 1,
+    "note": "中断影响，本次申报为严重",
+    "record": 8
+  },
+  {
+    "role": "Exercise duty s01",
+    "system": "公共书目检索",
+    "function": "查询可借馆藏",
+    "after": 1,
+    "note": "中断影响，本次申报为轻微",
+    "record": 9
+  },
+  {
+    "role": "Exercise duty s04",
+    "system": "预约占位",
+    "function": "预约占位与到期释放",
+    "after": 1,
+    "note": "中断影响，本次申报为中等",
+    "record": 10
+  }
+]

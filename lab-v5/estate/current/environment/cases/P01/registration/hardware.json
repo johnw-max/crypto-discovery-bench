@@ -1,0 +1,28 @@
+[
+  {
+    "equipment": "unit131",
+    "slot": "ISS5",
+    "algorithm": "EC",
+    "bits": 256,
+    "purpose": "Signature",
+    "callers": [
+      {
+        "node": "n729"
+      }
+    ],
+    "key_ref": "k575"
+  },
+  {
+    "equipment": "unit853",
+    "slot": "REV3",
+    "algorithm": "RSA",
+    "bits": 3072,
+    "purpose": "Signature",
+    "callers": [
+      {
+        "node": "n320"
+      }
+    ],
+    "key_ref": "k372"
+  }
+]

@@ -1,0 +1,69 @@
+{
+  "sender": "n239",
+  "receiver": "n156",
+  "from": "集中签章",
+  "to": "理赔审定",
+  "relation": "签章平台送回按业务调用归档的签章完成流水，理赔岗核销本岗证明请求",
+  "origin": [
+    "business/inputs.json",
+    "notes-1.json"
+  ],
+  "steps": [
+    {
+      "at": "23:29",
+      "input": {
+        "rows": [
+          [
+            "418",
+            "s01",
+            "保单二代",
+            "RSA-PSS-SHA256"
+          ]
+        ]
+      },
+      "context": {
+        "caller": "s02",
+        "pending": []
+      }
+    },
+    {
+      "at": "23:35",
+      "input": {
+        "rows": [
+          [
+            "097",
+            "s03",
+            "支付二代",
+            "ECDSA-P256"
+          ],
+          [
+            "418",
+            "s01",
+            "保单二代",
+            "RSA-PSS-SHA256"
+          ],
+          [
+            "112",
+            "s02",
+            "理赔一代",
+            "RSA-PSS-SHA256"
+          ]
+        ]
+      },
+      "context": {
+        "caller": "s02",
+        "pending": [
+          {
+            "document": "112",
+            "profile": "理赔一代"
+          }
+        ]
+      }
+    }
+  ],
+  "repositories": {
+    "publish": "outgoing",
+    "receive": "inbound"
+  },
+  "mode": "tls"
+}

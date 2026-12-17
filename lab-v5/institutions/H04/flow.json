@@ -1,0 +1,65 @@
+{
+  "sender": "n929",
+  "receiver": "n351",
+  "from": "东区电子收件",
+  "to": "回单比对",
+  "relation": "东区签收岗送交正式回单原文和登记序号，比对岗从本地同区域同版回单账核对状态",
+  "origin": [
+    "business/input.json",
+    "notes-1.json",
+    "notes-2.json",
+    "registration/systems.csv"
+  ],
+  "steps": [
+    {
+      "at": "2026-12-16T08:03:00Z",
+      "input": {
+        "area": "east",
+        "number": "N17",
+        "revision": 1,
+        "action": "accept",
+        "registerSequence": 4
+      },
+      "context": {
+        "verified": true,
+        "journal": []
+      }
+    },
+    {
+      "at": "2026-12-16T08:16:00Z",
+      "input": {
+        "area": "east",
+        "number": "N17",
+        "revision": 1,
+        "action": "accept",
+        "registerSequence": 4
+      },
+      "context": {
+        "verified": true,
+        "journal": [
+          [
+            "east",
+            "N17",
+            1,
+            "accept",
+            4,
+            true
+          ],
+          [
+            "east",
+            "N17",
+            1,
+            "withdraw",
+            5,
+            true
+          ]
+        ]
+      }
+    }
+  ],
+  "repositories": {
+    "publish": "outgoing",
+    "receive": "repo330"
+  },
+  "mode": "tls"
+}

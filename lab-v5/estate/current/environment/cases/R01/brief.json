@@ -1,0 +1,42 @@
+{
+  "systems": [
+    {
+      "id": "s01",
+      "name": "商户工作台"
+    },
+    {
+      "id": "s02",
+      "name": "分成日账"
+    },
+    {
+      "id": "s03",
+      "name": "批次签批"
+    },
+    {
+      "id": "s04",
+      "name": "渠道送件"
+    },
+    {
+      "id": "s05",
+      "name": "签单保管"
+    },
+    {
+      "id": "s06",
+      "name": "联调工位"
+    },
+    {
+      "id": "s07",
+      "name": "报表读取"
+    }
+  ],
+  "context": "分账日切碰上报表证书轮换和一项签批试验。需要厘清哪一步已经完成，哪些仍需渠道确认。",
+  "functions": {
+    "s01": "merchant statement display",
+    "s02": "book merchant shares",
+    "s03": "release payout batch",
+    "s04": "deliver settlement files",
+    "s05": "verify signed releases",
+    "s06": "format rehearsal",
+    "s07": "statement read model"
+  }
+}

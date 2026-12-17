@@ -4,7 +4,24 @@ Can a tool distinguish a shared certificate from a shared signing authority? Can
 
 **32 fictional institutions · 8 sectors · 254 systems · 192 open questions.** Start with simulated discovery results. Add business records for a second set of decisions. The cases and review guides are in Chinese. The command line and data contract use English.
 
-This is a portable, offline evaluation of evidence use. It includes no scanner, service, model client, user interface test or live target.
+Choose one of two entry points for the same institutions.
+
+| Goal | Start here | Requirements |
+| --- | --- | --- |
+| Generate source files, binaries, certificates and local services for your own collector | [Institution Lab v5](lab-v5/README.md) · [Case IDs and scope](ORIGIN.md#institution-lab-v5) | Windows x64 and the local tools below |
+| Evaluate decisions against prepared evidence and public scoring guides | [Offline benchmark, edition 2](#try-one-case) | Python 3.10+ |
+
+## Run the local lab
+
+Use Python 3.14, Node 24.19, OpenSSL 3.5.7 and the pinned Windows Go 1.26.8 build. Some institutions also need Zig 0.14.1. See the [toolchain checks](lab-v5/build_local.py). From the repository root, try the document platform in a new output directory.
+
+~~~powershell
+python -I -B -X utf8 lab-v5/launch.py list
+python -I -B -X utf8 lab-v5/launch.py accept C02 --out ../lab-run
+python -I -B -X utf8 lab-v5/launch.py verify C02 --out ../lab-run
+~~~
+
+Each run builds synthetic programs locally, generates temporary test credentials and records two rounds. For interactive collection, use the [start and reset instructions](lab-v5/README.md) and only the declared loopback endpoints and fixture directories. Keep runtime files outside this repository. The lab verifies its own evidence. Bring your own collector. The offline score below applies to the prepared case packets only.
 
 ## Try one case
 

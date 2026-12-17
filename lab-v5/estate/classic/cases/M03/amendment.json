@@ -1,0 +1,11 @@
+{
+  "after_round": 1,
+  "replace_only_listed_fields": [
+    {
+      "system": "s06",
+      "nodes": [
+        "n773"
+      ]
+    }
+  ]
+}

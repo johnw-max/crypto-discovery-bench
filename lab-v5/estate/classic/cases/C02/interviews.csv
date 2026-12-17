@@ -1,0 +1,9 @@
+seq,system,scope,field,event,value
+1,s01,function,confidential_years,state,<1
+2,s01,function,confidential_years,state,>5
+3,s01,system,access,state,partners
+4,s01,function,impact,state,high
+5,s07,function,confidential_years,state,1-5
+6,s07,function,impact,state,medium
+7,s07,function,unrecoverable,state,no
+8,s09,function,impact,state,high

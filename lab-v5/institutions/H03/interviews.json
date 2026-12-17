@@ -1,0 +1,122 @@
+[
+  {
+    "system": "机构申报入口",
+    "function": "合作单位资格查询",
+    "body": {
+      "subject": "function",
+      "answered_by": "机构申报入口 · 档案岗",
+      "answers": {
+        "sensitive": "<1"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "机构申报入口",
+    "function": "合作单位资格查询",
+    "body": {
+      "subject": "function",
+      "answered_by": "机构申报入口 · 档案岗",
+      "answers": {
+        "sensitive": ""
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "机构申报入口",
+    "function": "合作单位资格查询",
+    "body": {
+      "subject": "function",
+      "answered_by": "机构申报入口 · 档案岗",
+      "answers": {
+        "sensitive": ">5"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "机构申报入口",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "机构申报入口 · 接入维护",
+      "answers": {
+        "reach": "partners"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "机构申报入口",
+    "function": "合作单位资格查询",
+    "body": {
+      "subject": "function",
+      "answered_by": "机构申报入口 · 连续性管理",
+      "answers": {
+        "critical": "yes"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "机构申报入口",
+    "function": "合作单位资格查询",
+    "body": {
+      "subject": "function",
+      "answered_by": "机构申报入口 · 连续性管理",
+      "answers": {
+        "irreversible": "yes"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "机构申报入口",
+    "function": "合作单位资格查询",
+    "body": {
+      "subject": "function",
+      "answered_by": "机构申报入口 · 连续性管理",
+      "answers": {
+        "consequence": "high"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "本地参保月表",
+    "function": "按月发布参保快照",
+    "body": {
+      "subject": "function",
+      "answered_by": "本地参保月表 · 档案岗",
+      "answers": {
+        "verify_until": "2032"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "本地参保月表",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "本地参保月表 · 接入维护",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "离线查册",
+    "function": "离线名册比对",
+    "body": {
+      "subject": "function",
+      "answered_by": "离线查册 · 连续性管理",
+      "answers": {
+        "consequence": "medium"
+      }
+    },
+    "after_collection": 1
+  }
+]

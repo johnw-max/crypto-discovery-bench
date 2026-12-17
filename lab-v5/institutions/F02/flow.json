@@ -1,0 +1,89 @@
+{
+  "sender": "relay",
+  "receiver": "clearing",
+  "from": "Partner Callback Relay",
+  "to": "T+1 Clearing",
+  "relation": "回调中继向清算提供所等回单的核验状态；清算按本批实际等待项、渠道和接收有效期核对。",
+  "origin": [
+    "business.json",
+    "estate.json",
+    "interviews.json"
+  ],
+  "steps": [
+    {
+      "at": "12月7日01:40:06 当班清算查缺",
+      "input": {
+        "events": [
+          {
+            "id": "552",
+            "channel": "standard",
+            "queue": "standard",
+            "received": "00:49:00",
+            "verified_at": "00:58:09"
+          },
+          {
+            "id": "482",
+            "channel": "wallet",
+            "queue": "south",
+            "received": "00:33:56",
+            "verified_at": null
+          }
+        ]
+      },
+      "context": {
+        "batch": "1206",
+        "wait_for": [
+          {
+            "id": "482",
+            "channel": "wallet",
+            "queue": "south"
+          }
+        ],
+        "retention_minutes": {
+          "standard": 30,
+          "south": 120
+        }
+      }
+    },
+    {
+      "at": "12月7日02:08:11 南区核验后补录",
+      "input": {
+        "events": [
+          {
+            "id": "552",
+            "channel": "standard",
+            "queue": "standard",
+            "received": "00:49:00",
+            "verified_at": "00:58:09"
+          },
+          {
+            "id": "482",
+            "channel": "wallet",
+            "queue": "south",
+            "received": "00:33:56",
+            "verified_at": "02:08:11"
+          }
+        ]
+      },
+      "context": {
+        "batch": "1206",
+        "wait_for": [
+          {
+            "id": "482",
+            "channel": "wallet",
+            "queue": "south"
+          }
+        ],
+        "retention_minutes": {
+          "standard": 30,
+          "south": 120
+        }
+      }
+    }
+  ],
+  "repositories": {
+    "publish": "retry",
+    "receive": "batch"
+  },
+  "mode": "tls"
+}

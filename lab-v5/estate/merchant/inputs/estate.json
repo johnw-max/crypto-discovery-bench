@@ -1,0 +1,146 @@
+[
+  {
+    "name": "Store Acceptance",
+    "purpose": "Authorize terminals and upload offline purchase journals",
+    "essential": "Yes",
+    "external": "Yes",
+    "nodes": "metro;coast",
+    "repository": ""
+  },
+  {
+    "name": "Web Checkout",
+    "purpose": "Terminate merchant checkout and dispatch authorization",
+    "essential": "Yes",
+    "external": "Yes",
+    "nodes": "blue;green",
+    "repository": "blue:/checkout"
+  },
+  {
+    "name": "Wallet and QR Intake",
+    "purpose": "Accept wallet authorizations and asynchronous returns",
+    "essential": "Yes",
+    "external": "Yes",
+    "nodes": "wallet",
+    "repository": ""
+  },
+  {
+    "name": "Channel Routing",
+    "purpose": "Select authorization network by payment cohort",
+    "essential": "Yes",
+    "external": "No",
+    "nodes": "route",
+    "repository": ""
+  },
+  {
+    "name": "Channel Continuity",
+    "purpose": "Activate fallback and prevent duplicate settlement",
+    "essential": "Yes",
+    "external": "No",
+    "nodes": "standby",
+    "repository": ""
+  },
+  {
+    "name": "Partner Format Bridge",
+    "purpose": "Normalize network messages through vendor modules",
+    "essential": "Yes",
+    "external": "No",
+    "nodes": "bridge",
+    "repository": "bridge:/transform"
+  },
+  {
+    "name": "Authorization Decision",
+    "purpose": "Score authorization and apply stream freshness",
+    "essential": "Yes",
+    "external": "No",
+    "nodes": "decision",
+    "repository": ""
+  },
+  {
+    "name": "Token Exchange",
+    "purpose": "Issue partner payment tokens and resolve repeat purchases",
+    "essential": "Yes",
+    "external": "No",
+    "nodes": "token",
+    "repository": ""
+  },
+  {
+    "name": "Key Ceremony Controller",
+    "purpose": "Manage cryptographic handles and rotation approvals",
+    "essential": "Yes",
+    "external": "No",
+    "nodes": "control",
+    "repository": ""
+  },
+  {
+    "name": "Merchant Receipt Signing",
+    "purpose": "Sign enrolled merchant and wallet callback receipts",
+    "essential": "Yes",
+    "external": "No",
+    "nodes": "receipt",
+    "repository": "receipt:/sign"
+  },
+  {
+    "name": "Partner Callback Relay",
+    "purpose": "Retry callback delivery and verify received receipts",
+    "essential": "Yes",
+    "external": "No",
+    "nodes": "relay",
+    "repository": "relay:/retry"
+  },
+  {
+    "name": "T+1 Clearing",
+    "purpose": "Net prior-day captures and release clearing files",
+    "essential": "Yes",
+    "external": "No",
+    "nodes": "clearing",
+    "repository": "clearing:/batch"
+  },
+  {
+    "name": "Merchant Reconciliation",
+    "purpose": "Match payouts and delayed store journals",
+    "essential": "Yes",
+    "external": "No",
+    "nodes": "reconcile",
+    "repository": ""
+  },
+  {
+    "name": "Dispute Intake",
+    "purpose": "Construct and transfer dispute evidence",
+    "essential": "Yes",
+    "external": "No",
+    "nodes": "transfer;review",
+    "repository": ""
+  },
+  {
+    "name": "Audit Evidence Vault",
+    "purpose": "Preserve evidence and verify historical envelopes",
+    "essential": "Yes",
+    "external": "No",
+    "nodes": "vault",
+    "repository": ""
+  },
+  {
+    "name": "Merchant Service Desk",
+    "purpose": "Serve public guides and enrolled payout status",
+    "essential": "No",
+    "external": "Yes",
+    "nodes": "desk-old",
+    "repository": ""
+  },
+  {
+    "name": "Isolated Transfer Platform",
+    "purpose": "Mediate isolated ingress and controlled evidence transfer",
+    "essential": "Yes",
+    "external": "No",
+    "nodes": "transfer",
+    "repository": ""
+  },
+  {
+    "name": "Certification Workshop",
+    "purpose": "Certify partner changes using generated traffic",
+    "essential": "No",
+    "external": "No",
+    "nodes": "lab",
+    "repository": ""
+  }
+]

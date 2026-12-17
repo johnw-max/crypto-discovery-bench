@@ -1,0 +1,58 @@
+{
+  "utility": "session",
+  "service": "handover",
+  "history": [
+    {
+      "via": true,
+      "credentials": {
+        "index": {
+          "leaf": "8",
+          "kid": "material8",
+          "issuer": "A",
+          "alg": "EC"
+        },
+        "dispatch": {
+          "leaf": "1",
+          "kid": "material1",
+          "issuer": "A",
+          "alg": "EC"
+        },
+        "handoff": {
+          "leaf": "1",
+          "kid": "material1",
+          "issuer": "A",
+          "alg": "EC"
+        }
+      }
+    },
+    {
+      "via": true,
+      "credentials": {
+        "index": {
+          "leaf": "8",
+          "kid": "material8",
+          "issuer": "A",
+          "alg": "EC"
+        },
+        "dispatch": {
+          "leaf": "2",
+          "kid": "material1",
+          "issuer": "A",
+          "alg": "EC"
+        },
+        "handoff": {
+          "leaf": "5",
+          "kid": "material5",
+          "issuer": "A",
+          "alg": "EC"
+        }
+      }
+    }
+  ],
+  "backend": "named",
+  "distribution": [
+    2
+  ],
+  "journal": true,
+  "archive": "refresh"
+}

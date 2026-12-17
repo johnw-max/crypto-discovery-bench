@@ -1,0 +1,7 @@
+Name,Business functions,Hosts,Endpoints,Repositories,Critical,Internet-facing,HSM devices
+机构转介发件,转介预约单投递,n985,a460.test:443,repo324,,,
+待签收队列,保管未签收预约单,n535,,,,,
+东区电子收件,东城电子签收,n929,a570.test:9443,,,,
+西区预约登记,西城预约登记,n970,,,,,
+回单比对,核对撤回与签收;撤回冲突移交,n351,,repo330,,,
+状态通知,预约状态提示,n342,a914.test:8443,,,,

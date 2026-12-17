@@ -1,0 +1,148 @@
+{
+  "sender": "n493",
+  "receiver": "n779",
+  "from": "开放审核",
+  "to": "复制件证明",
+  "relation": "开放审核岗移交按原次保留的决定，制证岗在当前查询时点合并本地复制登记",
+  "origin": [
+    "business/input.json",
+    "notes-1.json",
+    "notes-2.json",
+    "registration/systems.csv"
+  ],
+  "steps": [
+    {
+      "at": "2026-12-16T12:22:00Z",
+      "input": {
+        "decisions": [
+          [
+            "11:30",
+            "R21",
+            "014",
+            1,
+            "40",
+            "open",
+            "a,b",
+            "true",
+            "false"
+          ],
+          [
+            "12:18",
+            "R21",
+            "014",
+            1,
+            "41",
+            "hold",
+            "a,b",
+            "true",
+            "false"
+          ],
+          [
+            "12:20",
+            "R21",
+            "014",
+            1,
+            "40",
+            "open",
+            "a,b",
+            "true",
+            "false"
+          ]
+        ]
+      },
+      "context": {
+        "query": [
+          "12:22",
+          "R21",
+          "014",
+          1
+        ],
+        "registrations": []
+      }
+    },
+    {
+      "at": "2026-12-16T14:30:00Z",
+      "input": {
+        "decisions": [
+          [
+            "11:30",
+            "R21",
+            "014",
+            1,
+            "40",
+            "open",
+            "a,b",
+            "true",
+            "false"
+          ],
+          [
+            "12:18",
+            "R21",
+            "014",
+            1,
+            "41",
+            "hold",
+            "a,b",
+            "true",
+            "false"
+          ],
+          [
+            "12:20",
+            "R21",
+            "014",
+            1,
+            "40",
+            "open",
+            "a,b",
+            "true",
+            "false"
+          ],
+          [
+            "13:02",
+            "R21",
+            "014",
+            2,
+            "42",
+            "open",
+            "a",
+            "true",
+            "false"
+          ],
+          [
+            "14:10",
+            "R21",
+            "014",
+            2,
+            "43",
+            "open",
+            "a,b",
+            "true",
+            "true"
+          ]
+        ]
+      },
+      "context": {
+        "query": [
+          "14:30",
+          "R21",
+          "014",
+          2
+        ],
+        "registrations": [
+          [
+            "14:20",
+            "R21",
+            "014",
+            2,
+            "K88"
+          ]
+        ]
+      }
+    }
+  ],
+  "repositories": {
+    "publish": "repo771",
+    "receive": "repo891"
+  },
+  "mode": "tls"
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "system": "岸区接入",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "岸区接入 · 接入维护",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "岸区接入",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "岸区接入 · 接入维护",
+      "answers": {
+        "reach": "partners"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "岸区接入",
+    "function": "岸区监管件提交",
+    "body": {
+      "subject": "function",
+      "answered_by": "岸区接入 · 档案岗",
+      "answers": {
+        "sensitive": ">5"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "岸区投递桥",
+    "function": "岸区待投递件处理",
+    "body": {
+      "subject": "function",
+      "answered_by": "岸区投递桥 · 档案岗",
+      "answers": {
+        "sensitive": ">5"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "岸区投递桥",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "岸区投递桥 · 接入维护",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "岸区接入",
+    "function": "岸区监管件提交",
+    "body": {
+      "subject": "function",
+      "answered_by": "岸区接入 · 连续性管理",
+      "answers": {
+        "critical": "yes"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "岛区接入",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "岛区接入 · 接入维护",
+      "answers": {
+        "reach": "partners"
+      }
+    },
+    "after_collection": 2
+  }
+]

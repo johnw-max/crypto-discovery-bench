@@ -1,0 +1,188 @@
+{
+  "identities": {
+    "c749": {
+      "algorithm": "RSA",
+      "subject": "Violet",
+      "ca": false,
+      "own": true,
+      "ref": "k663",
+      "issuer": "Violet",
+      "dns": []
+    },
+    "c902": {
+      "algorithm": "EC",
+      "subject": "a353",
+      "ca": false,
+      "own": true,
+      "ref": "k733",
+      "issuer": "a353",
+      "dns": [
+        "a353.test"
+      ]
+    },
+    "c288": {
+      "algorithm": "RSA",
+      "subject": "a629",
+      "ca": false,
+      "own": true,
+      "ref": "k385",
+      "issuer": "a629",
+      "dns": [
+        "a629.test"
+      ]
+    },
+    "c275": {
+      "algorithm": "RSA",
+      "subject": "a344",
+      "ca": false,
+      "own": true,
+      "ref": "k207",
+      "issuer": "a344",
+      "dns": [
+        "a344.test"
+      ]
+    },
+    "c349": {
+      "algorithm": "EC",
+      "subject": "Juniper",
+      "ca": false,
+      "own": true,
+      "ref": "k197",
+      "issuer": "Juniper",
+      "dns": []
+    },
+    "c770": {
+      "algorithm": "EC",
+      "subject": "a629",
+      "ca": false,
+      "own": true,
+      "ref": "k505",
+      "issuer": "a629",
+      "dns": [
+        "a629.test"
+      ]
+    }
+  },
+  "rounds": [
+    {
+      "files": [
+        {
+          "node": "n251",
+          "directory": "d03",
+          "volume": "area932",
+          "slot": "tree1",
+          "items": [
+            {
+              "file": "f801",
+              "proxy": "a629.test:9443",
+              "transport": "https"
+            }
+          ]
+        },
+        {
+          "node": "n260",
+          "directory": "d04",
+          "volume": "area501",
+          "slot": "tree1",
+          "items": [
+            {
+              "file": "f799",
+              "cert": "c749"
+            }
+          ]
+        },
+        {
+          "node": "n700",
+          "directory": "d05",
+          "volume": "area764",
+          "slot": "tree1",
+          "items": [
+            {
+              "file": "f253",
+              "cert": "c749"
+            }
+          ]
+        }
+      ],
+      "services": [
+        {
+          "address": "a353.test:443",
+          "node": "n251",
+          "version": "1.3",
+          "group": "X25519",
+          "cert": "c902"
+        },
+        {
+          "address": "a629.test:9443",
+          "node": "n353",
+          "version": "1.3",
+          "group": "X25519",
+          "cert": "c288"
+        },
+        {
+          "address": "a344.test:8443",
+          "node": "n725",
+          "version": "1.3",
+          "group": "X25519",
+          "cert": "c275"
+        }
+      ]
+    },
+    {
+      "files": [
+        {
+          "node": "n260",
+          "directory": "d07",
+          "volume": "area501",
+          "slot": "tree1",
+          "items": [
+            {
+              "file": "f799",
+              "cert": "c749"
+            }
+          ]
+        },
+        {
+          "node": "n355",
+          "directory": "d08",
+          "volume": "area486",
+          "slot": "tree1",
+          "items": [
+            {
+              "file": "f977",
+              "cert": "c349"
+            }
+          ]
+        },
+        {
+          "node": "n700",
+          "directory": "d09",
+          "volume": "area764",
+          "slot": "tree1",
+          "items": [
+            {
+              "file": "f253",
+              "cert": "c749"
+            }
+          ]
+        }
+      ],
+      "services": [
+        {
+          "address": "a629.test:9443",
+          "node": "n353",
+          "version": "1.3",
+          "group": "X25519",
+          "cert": "c770"
+        },
+        {
+          "address": "a353.test:443",
+          "node": "n251",
+          "version": "1.3",
+          "group": "X25519",
+          "cert": "c902"
+        }
+      ]
+    }
+  ]
+}

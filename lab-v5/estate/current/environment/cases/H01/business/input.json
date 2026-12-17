@@ -1,0 +1,50 @@
+{
+  "ticket": [
+    "west",
+    "2026-12-16",
+    "AM1",
+    "Q44",
+    7
+  ],
+  "schedule": [
+    [
+      "west",
+      "2026-12-16",
+      "AM1",
+      7
+    ]
+  ],
+  "reads": [
+    [
+      "06:02",
+      "fixed",
+      "live",
+      false
+    ],
+    [
+      "06:22",
+      "fixed",
+      "live",
+      true
+    ],
+    [
+      "06:23",
+      "mobile",
+      "live",
+      true
+    ],
+    [
+      "06:29",
+      "training",
+      "drill",
+      true
+    ],
+    [
+      "06:35",
+      "east",
+      "checkpoint",
+      true
+    ]
+  ],
+  "schedule_updates": []
+}

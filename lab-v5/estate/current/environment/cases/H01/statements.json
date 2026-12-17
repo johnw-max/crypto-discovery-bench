@@ -1,0 +1,90 @@
+[
+  {
+    "role": "Exercise duty s01",
+    "system": "预约申请入口",
+    "function": null,
+    "after": 1,
+    "note": "网络可达范围，本次申报为是",
+    "record": 1
+  },
+  {
+    "role": "Exercise duty s01",
+    "system": "预约申请入口",
+    "function": "院区班次申领",
+    "after": 1,
+    "note": "关键业务，本次申报为是",
+    "record": 2
+  },
+  {
+    "role": "Exercise duty s01",
+    "system": "预约申请入口",
+    "function": "院区班次申领",
+    "after": 1,
+    "note": "信息保密期，本次申报为不足一年",
+    "record": 3
+  },
+  {
+    "role": "Exercise duty s01",
+    "system": "预约申请入口",
+    "function": "院区班次申领",
+    "after": 1,
+    "note": "撤回上次关于信息保密期的申报",
+    "record": 4
+  },
+  {
+    "role": "Exercise duty s01",
+    "system": "预约申请入口",
+    "function": "院区班次申领",
+    "after": 1,
+    "note": "信息保密期，本次申报为超过五年",
+    "record": 5
+  },
+  {
+    "role": "Exercise duty s01",
+    "system": "预约申请入口",
+    "function": "院区班次申领",
+    "after": 1,
+    "note": "中断影响，本次申报为严重",
+    "record": 6
+  },
+  {
+    "role": "Exercise duty s01",
+    "system": "预约申请入口",
+    "function": "院区班次申领",
+    "after": 1,
+    "note": "不可逆后果，本次申报为是",
+    "record": 7
+  },
+  {
+    "role": "Exercise duty s03",
+    "system": "电子票签发",
+    "function": "出具班次凭条",
+    "after": 1,
+    "note": "核验截止年，本次申报为2030",
+    "record": 8
+  },
+  {
+    "role": "Exercise duty s03",
+    "system": "电子票签发",
+    "function": null,
+    "after": 1,
+    "note": "网络可达范围，本次申报为内部",
+    "record": 9
+  },
+  {
+    "role": "Exercise duty s06",
+    "system": "空位看板",
+    "function": "发布剩余名额",
+    "after": 1,
+    "note": "中断影响，本次申报为轻微",
+    "record": 10
+  },
+  {
+    "role": "退号值班员",
+    "system": "班次容量登记",
+    "function": "退号释放核对",
+    "after": 2,
+    "note": "退号失败先冻结余量，护士站复核后当班释放。现在的人工时限够用。",
+    "record": "additional"
+  }
+]

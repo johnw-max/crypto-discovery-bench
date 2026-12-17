@@ -1,0 +1,44 @@
+{
+  "utility": "valuation",
+  "service": "claims",
+  "history": [
+    {
+      "via": false,
+      "credentials": {
+        "index": {
+          "leaf": "8",
+          "kid": "material8",
+          "issuer": "A",
+          "alg": "EC"
+        },
+        "dispatch": {
+          "leaf": "1",
+          "kid": "material1",
+          "issuer": "A",
+          "alg": "RSA"
+        }
+      }
+    },
+    {
+      "via": false,
+      "credentials": {
+        "index": {
+          "leaf": "8",
+          "kid": "material8",
+          "issuer": "A",
+          "alg": "EC"
+        },
+        "dispatch": {
+          "leaf": "2",
+          "kid": "material1",
+          "issuer": "A",
+          "alg": "RSA"
+        }
+      }
+    }
+  ],
+  "backend": "named",
+  "distribution": [],
+  "journal": true,
+  "archive": "refresh"
+}

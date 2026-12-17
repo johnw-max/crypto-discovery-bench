@@ -1,0 +1,82 @@
+[
+  {
+    "role": "Exercise duty s02",
+    "system": "员工工作台",
+    "function": "员工桌面登录",
+    "after": 2,
+    "note": "中断影响，本次申报为中等",
+    "record": 1
+  },
+  {
+    "role": "Exercise duty s02",
+    "system": "员工工作台",
+    "function": "员工桌面登录",
+    "after": 2,
+    "note": "中断影响，本次申报为严重",
+    "record": 2
+  },
+  {
+    "role": "Exercise duty s02",
+    "system": "员工工作台",
+    "function": "员工桌面登录",
+    "after": 2,
+    "note": "不可逆后果，本次申报为否",
+    "record": 3
+  },
+  {
+    "role": "Exercise duty s02",
+    "system": "员工工作台",
+    "function": "员工桌面登录",
+    "after": 2,
+    "note": "信息保密期，本次申报为一至五年",
+    "record": 4
+  },
+  {
+    "role": "Exercise duty s01",
+    "system": "本地身份签发",
+    "function": null,
+    "after": 2,
+    "note": "网络可达范围，本次申报为合作方",
+    "record": 5
+  },
+  {
+    "role": "Exercise duty s02",
+    "system": "员工工作台",
+    "function": null,
+    "after": 2,
+    "note": "网络可达范围，本次申报为内部",
+    "record": 6
+  },
+  {
+    "role": "Exercise duty s06",
+    "system": "报表保管",
+    "function": "旧报表原件核验",
+    "after": 2,
+    "note": "信息保密期，本次申报为超过五年",
+    "record": 7
+  },
+  {
+    "role": "Exercise duty s03",
+    "system": "合作代理",
+    "function": "合作方登录交接",
+    "after": 2,
+    "note": "中断影响，本次申报为严重",
+    "record": 8
+  },
+  {
+    "role": "Exercise duty s01",
+    "system": "本地身份签发",
+    "function": "人员断言签发",
+    "after": 2,
+    "note": "中断影响，本次申报为严重",
+    "record": 9
+  },
+  {
+    "role": "身份撤销岗",
+    "system": "本地身份签发",
+    "function": "撤销原断言",
+    "after": 2,
+    "note": "撤销错了会让离职账号保留客户访问权限，合同争议按严重事故处理。",
+    "record": "additional"
+  }
+]

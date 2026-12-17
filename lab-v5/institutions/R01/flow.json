@@ -1,0 +1,92 @@
+{
+  "sender": "n951",
+  "receiver": "n260",
+  "from": "分成日账",
+  "to": "批次签批",
+  "relation": "日账把商户分成和负项送签批台，值守员另在签批台登记复核人和变更指令。",
+  "origin": [
+    "business/postings.csv",
+    "business/desk.json",
+    "notes-1.json",
+    "notes-2.json",
+    "registration/amendment.csv",
+    "layout.json"
+  ],
+  "steps": [
+    {
+      "at": "14日02:00 核日切账",
+      "input": {
+        "batch": "B71",
+        "lines": [
+          [
+            "M1",
+            7300
+          ],
+          [
+            "M2",
+            1900
+          ],
+          [
+            "M3",
+            -80
+          ]
+        ]
+      },
+      "context": {
+        "desk": {
+          "batch": "B71",
+          "book": "live",
+          "format": "Violet",
+          "production_format": "Violet",
+          "reviewers": [
+            "desk1",
+            "desk2"
+          ],
+          "declared": 9200
+        }
+      }
+    },
+    {
+      "at": "15日03:07 补录暂停指令",
+      "input": {
+        "batch": "B72",
+        "lines": [
+          [
+            "M1",
+            4600
+          ],
+          [
+            "M1",
+            -300
+          ],
+          [
+            "M2",
+            1750
+          ],
+          [
+            "M3",
+            -80
+          ]
+        ]
+      },
+      "context": {
+        "desk": {
+          "batch": "B72",
+          "book": "live",
+          "format": "Violet",
+          "production_format": "Violet",
+          "reviewers": [
+            "desk1"
+          ],
+          "declared": 6050,
+          "instruction": "suspend"
+        }
+      }
+    }
+  ],
+  "repositories": {
+    "publish": "outgoing",
+    "receive": "repo295"
+  },
+  "mode": "tls"
+}

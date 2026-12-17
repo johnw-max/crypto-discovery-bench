@@ -1,0 +1,96 @@
+{
+  "sender": "n135",
+  "receiver": "n762",
+  "from": "话单批次递送",
+  "to": "清算总额对账",
+  "relation": "话单岗送各伙伴清算封套索引和总额，对账岗按合同币种与回报对平",
+  "origin": [
+    "business/inputs.json",
+    "notes-1.json",
+    "notes-2.json"
+  ],
+  "steps": [
+    {
+      "at": "03:09",
+      "input": {
+        "batches": [
+          [
+            "H-122",
+            "H01",
+            "CRD",
+            2980
+          ],
+          [
+            "T-122",
+            "T01",
+            "CRD",
+            501
+          ]
+        ]
+      },
+      "context": {
+        "counterpartyReplies": [
+          [
+            "H-121",
+            "H01",
+            "CRD",
+            "approved",
+            null
+          ]
+        ]
+      }
+    },
+    {
+      "at": "03:14",
+      "input": {
+        "batches": [
+          [
+            "H-122",
+            "H01",
+            "CRD",
+            2980
+          ],
+          [
+            "T-122",
+            "T01",
+            "CRD",
+            501
+          ]
+        ]
+      },
+      "context": {
+        "counterpartyReplies": [
+          [
+            "H-121",
+            "H01",
+            "CRD",
+            "approved",
+            null
+          ],
+          [
+            "H-122",
+            "H01",
+            "CRD",
+            "received",
+            null
+          ],
+          [
+            "T-122",
+            "T01",
+            "CRD",
+            "approved",
+            501
+          ]
+        ]
+      }
+    }
+  ],
+  "repositories": {
+    "publish": "repo942",
+    "receive": "repo279"
+  },
+  "declared": {
+    "receiver": "n368"
+  },
+  "mode": "tls"
+}

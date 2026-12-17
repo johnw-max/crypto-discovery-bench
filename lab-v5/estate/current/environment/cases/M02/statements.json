@@ -1,0 +1,66 @@
+[
+  {
+    "role": "Exercise duty s02",
+    "system": "读数与补传受理",
+    "function": null,
+    "after": 1,
+    "note": "网络可达范围，本次申报为合作方",
+    "record": 1
+  },
+  {
+    "role": "Exercise duty s02",
+    "system": "读数与补传受理",
+    "function": "按周期与凭据验收补传",
+    "after": 1,
+    "note": "关键业务，本次申报为是",
+    "record": 2
+  },
+  {
+    "role": "Exercise duty s04",
+    "system": "争议原件保全",
+    "function": "客户争议凭据回查",
+    "after": 1,
+    "note": "信息保密期，本次申报为超过五年",
+    "record": 3
+  },
+  {
+    "role": "Exercise duty s02",
+    "system": "读数与补传受理",
+    "function": "按周期与凭据验收补传",
+    "after": 1,
+    "note": "不可逆后果，本次申报为否",
+    "record": 4
+  },
+  {
+    "role": "Exercise duty s02",
+    "system": "读数与补传受理",
+    "function": "按周期与凭据验收补传",
+    "after": 1,
+    "note": "中断影响，本次申报为严重",
+    "record": 5
+  },
+  {
+    "role": "Exercise duty s04",
+    "system": "争议原件保全",
+    "function": "客户争议凭据回查",
+    "after": 2,
+    "note": "撤回上次关于信息保密期的申报",
+    "record": 6
+  },
+  {
+    "role": "Exercise duty s02",
+    "system": "读数与补传受理",
+    "function": "按周期与凭据验收补传",
+    "after": 2,
+    "note": "信息保密期，本次申报为一至五年",
+    "record": 7
+  },
+  {
+    "role": "Exercise duty s06",
+    "system": "停供消息网站",
+    "function": null,
+    "after": 2,
+    "note": "网络可达范围，本次申报为是",
+    "record": 8
+  }
+]

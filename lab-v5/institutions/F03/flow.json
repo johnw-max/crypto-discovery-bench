@@ -1,0 +1,245 @@
+{
+  "sender": "n573",
+  "receiver": "n772",
+  "from": "资金回单接入",
+  "to": "双腿放行",
+  "relation": "资金岗送现金腿回单，双腿岗与独立托管交付簿按交割日和截点逐项勾对",
+  "origin": [
+    "business/inputs.json",
+    "notes-1.json"
+  ],
+  "steps": [
+    {
+      "at": "14:30:00",
+      "input": {
+        "cashEntries": [
+          {
+            "order": 401,
+            "units": 1200,
+            "amount": 78500000,
+            "account": "101",
+            "environment": "prod",
+            "currency": "XTS",
+            "day": "12-07",
+            "time": "14:23:31",
+            "state": "final"
+          }
+        ]
+      },
+      "context": {
+        "cutoff": "15:00:00",
+        "asof": "14:30:00",
+        "custodyDesk": [
+          {
+            "order": 401,
+            "units": 1200,
+            "amount": 78500000,
+            "account": "101",
+            "environment": "prod",
+            "currency": "XTS",
+            "day": "12-07",
+            "time": "14:20:05"
+          },
+          {
+            "order": 402,
+            "units": 25,
+            "amount": 105000,
+            "account": "试01",
+            "environment": "test",
+            "currency": "XTS",
+            "day": "12-07",
+            "time": "14:28:04"
+          }
+        ]
+      }
+    },
+    {
+      "at": "15:03:00",
+      "input": {
+        "cashEntries": [
+          {
+            "order": 401,
+            "units": 1200,
+            "amount": 78500000,
+            "account": "101",
+            "environment": "prod",
+            "currency": "XTS",
+            "day": "12-07",
+            "time": "14:23:31",
+            "state": "final"
+          },
+          {
+            "order": 402,
+            "units": 25,
+            "amount": 105000,
+            "account": "试01",
+            "environment": "test",
+            "currency": "XTS",
+            "day": "12-07",
+            "time": "14:31:40",
+            "state": "final"
+          },
+          {
+            "order": 404,
+            "units": 110,
+            "amount": 9375000,
+            "account": "103",
+            "environment": "prod",
+            "currency": "XTS",
+            "day": "12-07",
+            "time": "14:48:06",
+            "state": "accepted"
+          },
+          {
+            "order": 405,
+            "units": 80,
+            "amount": 675000,
+            "account": "104",
+            "environment": "prod",
+            "currency": "XTS",
+            "day": "12-04",
+            "ref": 76,
+            "time": "14:43:03",
+            "state": "final"
+          },
+          {
+            "order": 405,
+            "units": 80,
+            "amount": 675000,
+            "account": "104",
+            "environment": "prod",
+            "currency": "XTS",
+            "day": "12-04",
+            "ref": 76,
+            "time": "14:43:29",
+            "state": "final"
+          },
+          {
+            "order": 406,
+            "units": 970,
+            "amount": 30451500,
+            "account": "105",
+            "environment": "prod",
+            "currency": "XTS",
+            "day": "12-07",
+            "time": "15:02:11",
+            "state": "final"
+          },
+          {
+            "order": 407,
+            "units": 20,
+            "amount": 445400,
+            "account": "备用户",
+            "environment": "prod",
+            "currency": "XTS",
+            "day": "12-07",
+            "time": "14:47:01",
+            "state": "final"
+          },
+          {
+            "order": 408,
+            "units": 347,
+            "amount": 76001300,
+            "account": "107",
+            "environment": "prod",
+            "currency": "XTS",
+            "day": "12-07",
+            "time": "14:49:05",
+            "state": "final"
+          }
+        ]
+      },
+      "context": {
+        "cutoff": "15:00:00",
+        "asof": "15:03:00",
+        "custodyDesk": [
+          {
+            "order": 401,
+            "units": 1200,
+            "amount": 78500000,
+            "account": "101",
+            "environment": "prod",
+            "currency": "XTS",
+            "day": "12-07",
+            "time": "14:20:05"
+          },
+          {
+            "order": 402,
+            "units": 25,
+            "amount": 105000,
+            "account": "试01",
+            "environment": "test",
+            "currency": "XTS",
+            "day": "12-07",
+            "time": "14:28:04"
+          },
+          {
+            "order": 403,
+            "units": 600,
+            "amount": 42001800,
+            "account": "102",
+            "environment": "prod",
+            "currency": "XTS",
+            "day": "12-07",
+            "time": "14:35:00"
+          },
+          {
+            "order": 404,
+            "units": 110,
+            "amount": 9375000,
+            "account": "103",
+            "environment": "prod",
+            "currency": "XTS",
+            "day": "12-07",
+            "time": "14:39:00"
+          },
+          {
+            "order": 405,
+            "units": 80,
+            "amount": 675000,
+            "account": "104",
+            "environment": "prod",
+            "currency": "XTS",
+            "day": "12-07",
+            "time": "14:41:19"
+          },
+          {
+            "order": 406,
+            "units": 970,
+            "amount": 30451500,
+            "account": "105",
+            "environment": "prod",
+            "currency": "XTS",
+            "day": "12-07",
+            "time": "14:56:00"
+          },
+          {
+            "order": 407,
+            "units": 20,
+            "amount": 445100,
+            "account": "106",
+            "environment": "prod",
+            "currency": "XTS",
+            "day": "12-07",
+            "time": "14:46:00"
+          },
+          {
+            "order": 408,
+            "units": 347,
+            "amount": 76001300,
+            "account": "107",
+            "environment": "prod",
+            "currency": "XTS",
+            "day": "12-07",
+            "time": "14:48:15"
+          }
+        ]
+      }
+    }
+  ],
+  "repositories": {
+    "publish": "outgoing",
+    "receive": "inbound"
+  },
+  "mode": "tls"
+}

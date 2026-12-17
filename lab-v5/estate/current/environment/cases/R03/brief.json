@@ -1,0 +1,47 @@
+{
+  "systems": [
+    {
+      "id": "s01",
+      "name": "生鲜下单"
+    },
+    {
+      "id": "s02",
+      "name": "库存路由"
+    },
+    {
+      "id": "s03",
+      "name": "北区仓"
+    },
+    {
+      "id": "s04",
+      "name": "南区仓"
+    },
+    {
+      "id": "s05",
+      "name": "拣货队列"
+    },
+    {
+      "id": "s06",
+      "name": "补位运力池"
+    },
+    {
+      "id": "s07",
+      "name": "取货柜组"
+    },
+    {
+      "id": "s08",
+      "name": "区域试验台"
+    }
+  ],
+  "context": "仓区调拨、订单拣货和取货柜回条各有自己的变更窗口。",
+  "functions": {
+    "s01": "accept cart",
+    "s02": "reserve by fulfillment zone",
+    "s03": "allocate northern slots",
+    "s04": "allocate southern slots",
+    "s05": "issue chilled pick tickets",
+    "s06": "late capacity exchange",
+    "s07": "check collection notes",
+    "s08": "simulate overflow"
+  }
+}

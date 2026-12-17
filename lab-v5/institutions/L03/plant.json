@@ -1,0 +1,59 @@
+{
+  "utility": "rides",
+  "service": "journey",
+  "history": [
+    {
+      "via": false,
+      "credentials": {
+        "index": {
+          "leaf": "8",
+          "kid": "material8",
+          "issuer": "A",
+          "alg": "EC"
+        },
+        "dispatch": {
+          "leaf": "1",
+          "kid": "material1",
+          "issuer": "A",
+          "alg": "EC"
+        },
+        "handoff": {
+          "leaf": "5",
+          "kid": "material5",
+          "issuer": "A",
+          "alg": "EC"
+        }
+      }
+    },
+    {
+      "via": true,
+      "credentials": {
+        "index": {
+          "leaf": "8",
+          "kid": "material8",
+          "issuer": "A",
+          "alg": "EC"
+        },
+        "dispatch": {
+          "leaf": "2",
+          "kid": "material1",
+          "issuer": "A",
+          "alg": "EC"
+        },
+        "handoff": {
+          "leaf": "5",
+          "kid": "material5",
+          "issuer": "A",
+          "alg": "EC"
+        }
+      }
+    }
+  ],
+  "backend": "endpoint",
+  "distribution": [
+    1,
+    2
+  ],
+  "journal": false,
+  "archive": "hold"
+}

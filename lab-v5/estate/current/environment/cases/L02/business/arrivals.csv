@@ -1,0 +1,10 @@
+phase,arrival,lot,seq,temp,signature
+1,05:36,north/X3/N6,10,5,unknown
+1,05:41,south/X3/S7,1,5,unknown
+1,05:46,south/X3/S7,2,10,unknown
+1,05:53,north/X3/N6,12,6,unknown
+1,06:01,north/X3/N5,,,unknown
+1,06:10,south/X3/S7,,,unknown
+2,06:32,north/X3/N6,11,5,unknown
+2,06:39,north/X3/N6,11,5,unknown
+2,06:44,north/X3/N6,,,unknown

@@ -1,0 +1,5 @@
+at,domain,contract,context,id,state,action
+01:12,live,D9,D19,BP19,effective,posted
+01:16,live,D9,D19,BQ19,effective,posted
+01:17,exercise,D9,D19,BT19,effective,posted
+02:03,live,D9,D19,BQ19,effective,reversal requested

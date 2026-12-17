@@ -1,0 +1,73 @@
+{
+  "sender": "n198",
+  "receiver": "n422",
+  "from": "现场核票（固定、流动）",
+  "to": "班次容量登记",
+  "relation": "现场核票岗汇交固定与流动读头的验件回报及票面字段，容量岗据本地班次表与签到簿做占位前核对",
+  "origin": [
+    "business/input.json",
+    "notes-1.json",
+    "notes-2.json",
+    "registration/systems.csv"
+  ],
+  "steps": [
+    {
+      "at": "2026-12-16T06:02:00Z",
+      "input": {
+        "campus": "west",
+        "date": "2026-12-16",
+        "session": "AM1",
+        "ticket": "Q44",
+        "revision": 7,
+        "reader": "fixed",
+        "trustsIssuer": false
+      },
+      "context": {
+        "schedule": [
+          [
+            "west",
+            "2026-12-16",
+            "AM1",
+            7
+          ]
+        ],
+        "entered": []
+      }
+    },
+    {
+      "at": "2026-12-16T06:23:00Z",
+      "input": {
+        "campus": "west",
+        "date": "2026-12-16",
+        "session": "AM1",
+        "ticket": "Q44",
+        "revision": 7,
+        "reader": "mobile",
+        "trustsIssuer": true
+      },
+      "context": {
+        "schedule": [
+          [
+            "west",
+            "2026-12-16",
+            "AM1",
+            7
+          ]
+        ],
+        "entered": [
+          [
+            "west",
+            "2026-12-16",
+            "AM1",
+            "Q44"
+          ]
+        ]
+      }
+    }
+  ],
+  "repositories": {
+    "publish": "outgoing",
+    "receive": "repo138"
+  },
+  "mode": "tls"
+}

@@ -1,0 +1,4 @@
+day,line,train,ticket,edition,station,id,book,arrival
+D,R8,P14,804,1,shore,demo-1,lab,09:31
+D,R7,P14,804,2,island,I88,desk,10:04
+D,R7,P14,804,2,island,I88,desk,10:11

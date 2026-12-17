@@ -1,0 +1,3 @@
+at,domain,lane,transaction,context,offered,local,target,retained
+01:15,live,PQ,X99,D19,3,4,q2,yes
+01:16,exercise,PQD,X99,D19,3,3,sim-q,no

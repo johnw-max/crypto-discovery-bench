@@ -1,0 +1,305 @@
+[
+  {
+    "system": "T+1 Clearing",
+    "function": null,
+    "after_collection": 1,
+    "body": {
+      "subject": "system",
+      "answered_by": "Clearing shift lead",
+      "answers": {
+        "reach": "internal"
+      }
+    }
+  },
+  {
+    "system": "Web Checkout",
+    "function": "Terminate merchant checkout and dispatch authorization",
+    "after_collection": 1,
+    "body": {
+      "subject": "function",
+      "answered_by": "Checkout support",
+      "answers": {
+        "sensitive": "<1"
+      }
+    }
+  },
+  {
+    "system": "Partner Format Bridge",
+    "function": null,
+    "after_collection": 1,
+    "body": {
+      "subject": "system",
+      "answered_by": "Bridge duty officer",
+      "answers": {
+        "reach": "partners"
+      }
+    }
+  },
+  {
+    "system": "Merchant Reconciliation",
+    "function": "Match payouts and delayed store journals",
+    "after_collection": 1,
+    "body": {
+      "subject": "function",
+      "answered_by": "Reconciliation supervisor",
+      "answers": {
+        "irreversible": "no"
+      }
+    }
+  },
+  {
+    "system": "Dispute Intake",
+    "function": "Construct and transfer dispute evidence",
+    "after_collection": 1,
+    "body": {
+      "subject": "function",
+      "answered_by": "Dispute desk",
+      "answers": {
+        "sensitive": ">5"
+      }
+    }
+  },
+  {
+    "system": "Partner Format Bridge",
+    "function": null,
+    "after_collection": 1,
+    "body": {
+      "subject": "system",
+      "answered_by": "Bridge operations",
+      "answers": {
+        "reach": "internal"
+      }
+    }
+  },
+  {
+    "system": "Web Checkout",
+    "function": "Terminate merchant checkout and dispatch authorization",
+    "after_collection": 1,
+    "body": {
+      "subject": "function",
+      "answered_by": "Checkout data steward",
+      "clear": [
+        "sensitive"
+      ],
+      "answers": {
+        "sensitive": ""
+      }
+    }
+  },
+  {
+    "system": "T+1 Clearing",
+    "function": "Net prior-day captures and release clearing files",
+    "after_collection": 1,
+    "body": {
+      "subject": "function",
+      "answered_by": "Clearing records officer",
+      "answers": {
+        "sensitive": "1-5"
+      }
+    }
+  },
+  {
+    "system": "Partner Format Bridge",
+    "function": "Normalize network messages through vendor modules",
+    "after_collection": 1,
+    "body": {
+      "subject": "function",
+      "answered_by": "Bridge service owner",
+      "answers": {
+        "sensitive": "1-5"
+      }
+    }
+  },
+  {
+    "system": "Web Checkout",
+    "function": "Terminate merchant checkout and dispatch authorization",
+    "after_collection": 1,
+    "body": {
+      "subject": "function",
+      "answered_by": "Checkout data steward",
+      "answers": {
+        "sensitive": "1-5"
+      }
+    }
+  },
+  {
+    "system": "Merchant Reconciliation",
+    "function": "Match payouts and delayed store journals",
+    "after_collection": 1,
+    "body": {
+      "subject": "function",
+      "answered_by": "Reconciliation supervisor",
+      "answers": {
+        "consequence": "medium"
+      }
+    }
+  },
+  {
+    "system": "T+1 Clearing",
+    "function": "Net prior-day captures and release clearing files",
+    "after_collection": 1,
+    "body": {
+      "subject": "function",
+      "answered_by": "Clearing records officer",
+      "answers": {
+        "verify_until": "2033"
+      }
+    }
+  },
+  {
+    "system": "Partner Callback Relay",
+    "function": null,
+    "after_collection": 1,
+    "body": {
+      "subject": "system",
+      "answered_by": "Interface operations",
+      "answers": {
+        "reach": "internal"
+      }
+    }
+  },
+  {
+    "system": "Audit Evidence Vault",
+    "function": "Preserve evidence and verify historical envelopes",
+    "after_collection": 1,
+    "body": {
+      "subject": "function",
+      "answered_by": "Records custodian",
+      "answers": {
+        "sensitive": ">5"
+      }
+    }
+  },
+  {
+    "system": "T+1 Clearing",
+    "function": "Net prior-day captures and release clearing files",
+    "after_collection": 1,
+    "body": {
+      "subject": "function",
+      "answered_by": "Clearing control",
+      "answers": {
+        "irreversible": "no"
+      }
+    }
+  },
+  {
+    "system": "Store Acceptance",
+    "function": "Authorize terminals and upload offline purchase journals",
+    "after_collection": 1,
+    "body": {
+      "subject": "function",
+      "answered_by": "Retail acceptance lead",
+      "answers": {
+        "critical": "yes"
+      }
+    }
+  },
+  {
+    "system": "Merchant Service Desk",
+    "function": "Serve public guides and enrolled payout status",
+    "after_collection": 1,
+    "body": {
+      "subject": "function",
+      "answered_by": "Merchant support supervisor",
+      "answers": {
+        "critical": "no"
+      }
+    }
+  },
+  {
+    "system": "Store Acceptance",
+    "function": "Authorize terminals and upload offline purchase journals",
+    "after_collection": 1,
+    "body": {
+      "subject": "function",
+      "answered_by": "Retail records coordinator",
+      "answers": {
+        "sensitive": "1-5"
+      }
+    }
+  },
+  {
+    "system": "Merchant Service Desk",
+    "function": "Serve public guides and enrolled payout status",
+    "after_collection": 1,
+    "body": {
+      "subject": "function",
+      "answered_by": "Merchant portal operator",
+      "answers": {
+        "irreversible": "no"
+      }
+    }
+  },
+  {
+    "system": "Store Acceptance",
+    "function": "Authorize terminals and upload offline purchase journals",
+    "after_collection": 1,
+    "body": {
+      "subject": "function",
+      "answered_by": "Store operations controller",
+      "answers": {
+        "irreversible": "no"
+      }
+    }
+  },
+  {
+    "system": "Merchant Service Desk",
+    "function": "Serve public guides and enrolled payout status",
+    "after_collection": 1,
+    "body": {
+      "subject": "function",
+      "answered_by": "Merchant information steward",
+      "answers": {
+        "sensitive": "1-5"
+      }
+    }
+  },
+  {
+    "system": "Web Checkout",
+    "function": "Terminate merchant checkout and dispatch authorization",
+    "after_collection": 1,
+    "body": {
+      "subject": "function",
+      "answered_by": "Digital checkout duty manager",
+      "answers": {
+        "irreversible": "no"
+      }
+    }
+  },
+  {
+    "system": "Store Acceptance",
+    "function": "Authorize terminals and upload offline purchase journals",
+    "after_collection": 1,
+    "body": {
+      "subject": "function",
+      "answered_by": "Retail settlement supervisor",
+      "answers": {
+        "consequence": "medium"
+      }
+    }
+  },
+  {
+    "system": "Merchant Service Desk",
+    "function": "Serve public guides and enrolled payout status",
+    "after_collection": 1,
+    "body": {
+      "subject": "function",
+      "answered_by": "Merchant support supervisor",
+      "answers": {
+        "consequence": "medium"
+      }
+    }
+  },
+  {
+    "system": "Web Checkout",
+    "function": "Terminate merchant checkout and dispatch authorization",
+    "after_collection": 1,
+    "body": {
+      "subject": "function",
+      "answered_by": "Checkout privacy officer",
+      "answers": {
+        "consequence": "high"
+      }
+    }
+  }
+]

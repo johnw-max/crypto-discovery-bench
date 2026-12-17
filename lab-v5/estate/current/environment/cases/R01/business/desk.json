@@ -1,0 +1,7 @@
+[
+ {"time":"14 02:00","batch":"B71","book":"live","format":"Violet","reviewers":["desk1","desk2"],"declared":9200},
+ {"time":"14 02:11","batch":"B71","channel":"transport"},
+ {"time":"15 03:05","batch":"B72","book":"live","format":"Violet","reviewers":["desk1"],"declared":6050},
+ {"time":"15 03:07","batch":"B72","instruction":"suspend"},
+ {"time":"16 02:10","batch":"L72","book":"lab","format":"Juniper"}
+]

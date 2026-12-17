@@ -1,0 +1,66 @@
+[
+  {
+    "role": "Exercise duty s04",
+    "system": "二线联签复核",
+    "function": null,
+    "after": 1,
+    "note": "网络可达范围，本次申报为内部",
+    "record": 1
+  },
+  {
+    "role": "Exercise duty s06",
+    "system": "批次放行追溯",
+    "function": "批号与签字齐套检查",
+    "after": 1,
+    "note": "关键业务，本次申报为是",
+    "record": 2
+  },
+  {
+    "role": "Exercise duty s06",
+    "system": "批次放行追溯",
+    "function": null,
+    "after": 1,
+    "note": "网络可达范围，本次申报为合作方",
+    "record": 3
+  },
+  {
+    "role": "Exercise duty s06",
+    "system": "批次放行追溯",
+    "function": null,
+    "after": 2,
+    "note": "网络可达范围，本次申报为内部",
+    "record": 4
+  },
+  {
+    "role": "Exercise duty s06",
+    "system": "批次放行追溯",
+    "function": "批号与签字齐套检查",
+    "after": 2,
+    "note": "中断影响，本次申报为中等",
+    "record": 5
+  },
+  {
+    "role": "Exercise duty s06",
+    "system": "批次放行追溯",
+    "function": "批号与签字齐套检查",
+    "after": 2,
+    "note": "不可逆后果，本次申报为否",
+    "record": 6
+  },
+  {
+    "role": "Exercise duty s06",
+    "system": "批次放行追溯",
+    "function": "批号与签字齐套检查",
+    "after": 2,
+    "note": "信息保密期，本次申报为一至五年",
+    "record": 7
+  },
+  {
+    "role": "Initial report s08",
+    "system": "备用参考工位",
+    "function": null,
+    "after": 2,
+    "note": "网络可达范围，本次申报为内部",
+    "record": 8
+  }
+]

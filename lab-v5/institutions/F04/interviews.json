@@ -1,0 +1,134 @@
+[
+  {
+    "system": "客户自助",
+    "function": "在线保单自助",
+    "body": {
+      "subject": "function",
+      "answered_by": "客户自助 · 连续性管理",
+      "answers": {
+        "critical": "no"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "客户自助",
+    "function": "在线保单自助",
+    "body": {
+      "subject": "function",
+      "answered_by": "客户自助 · 档案岗",
+      "answers": {
+        "sensitive": ">5"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "客户自助",
+    "function": "在线保单自助",
+    "body": {
+      "subject": "function",
+      "answered_by": "客户自助 · 连续性管理",
+      "answers": {
+        "irreversible": "no"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "客户自助",
+    "function": "在线保单自助",
+    "body": {
+      "subject": "function",
+      "answered_by": "客户自助 · 连续性管理",
+      "answers": {
+        "consequence": "high"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "经纪交件",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "经纪交件 · 接入维护",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "经纪交件",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "经纪交件 · 接入维护",
+      "answers": {
+        "reach": "partners"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "经纪交件",
+    "function": "经纪文件递交",
+    "body": {
+      "subject": "function",
+      "answered_by": "经纪交件 · 连续性管理",
+      "answers": {
+        "critical": "yes"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "经纪交件",
+    "function": "经纪文件递交",
+    "body": {
+      "subject": "function",
+      "answered_by": "经纪交件 · 档案岗",
+      "answers": {
+        "sensitive": "1-5"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "保单签发",
+    "function": "新保单签发",
+    "body": {
+      "subject": "function",
+      "answered_by": "保单签发 · 连续性管理",
+      "answers": {
+        "irreversible": "no"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "赔付指令",
+    "function": "赔款指令出具",
+    "body": {
+      "subject": "function",
+      "answered_by": "赔付指令 · 连续性管理",
+      "answers": {
+        "consequence": "medium"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "赔付指令",
+    "function": "赔款指令出具",
+    "body": {
+      "subject": "function",
+      "answered_by": "赔付指令 · 连续性管理",
+      "answers": {
+        "irreversible": "no"
+      }
+    },
+    "after_collection": 2
+  }
+]

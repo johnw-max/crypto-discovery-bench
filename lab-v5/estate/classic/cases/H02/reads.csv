@@ -1,0 +1,7 @@
+time,volume,copy,revision,part,digest_ok,operation
+03:02,V19,north,2,chunk-A,true,read
+03:04,V19,north,1,chunk-B,true,read
+03:08,V19,south,2,chunk-B,true,read
+08:55,V19,north,2,chunk-B,true,read
+09:02,V19,north,2,,,review
+09:05,V26,south,1,chunk-C,true,seal

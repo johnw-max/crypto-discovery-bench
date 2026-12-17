@@ -1,0 +1,142 @@
+{
+  "identities": {
+    "c923": {
+      "algorithm": "ML-DSA-65",
+      "subject": "A7",
+      "ca": false,
+      "own": false,
+      "ref": "k992",
+      "issuer": "issuer195",
+      "dns": []
+    },
+    "c631": {
+      "algorithm": "EC",
+      "subject": "M2",
+      "ca": false,
+      "own": false,
+      "ref": "k798",
+      "issuer": "issuer195",
+      "dns": []
+    },
+    "c569": {
+      "algorithm": "RSA",
+      "subject": "B8",
+      "ca": false,
+      "own": false,
+      "ref": "k220",
+      "issuer": "issuer195",
+      "dns": []
+    },
+    "c657": {
+      "algorithm": "EC",
+      "subject": "BAY",
+      "ca": false,
+      "own": false,
+      "ref": "k777",
+      "issuer": "issuer195",
+      "dns": []
+    },
+    "c318": {
+      "algorithm": "RSA",
+      "subject": "A6",
+      "ca": false,
+      "own": false,
+      "ref": "k838",
+      "issuer": "issuer195",
+      "dns": []
+    },
+    "c834": {
+      "algorithm": "ML-DSA-65",
+      "subject": "M3",
+      "ca": false,
+      "own": false,
+      "ref": "k584",
+      "issuer": "issuer195",
+      "dns": []
+    }
+  },
+  "rounds": [
+    {
+      "files": [
+        {
+          "node": "n514",
+          "directory": "d03",
+          "volume": "area910",
+          "slot": "tree1",
+          "items": [
+            {
+              "file": "f751",
+              "cert": "c923"
+            },
+            {
+              "file": "f338",
+              "cert": "c631"
+            }
+          ]
+        },
+        {
+          "node": "n262",
+          "directory": "d04",
+          "volume": "area910",
+          "slot": "tree1",
+          "items": [
+            {
+              "file": "f868",
+              "cert": "c569"
+            },
+            {
+              "file": "f163",
+              "cert": "c657"
+            }
+          ]
+        }
+      ],
+      "services": []
+    },
+    {
+      "files": [
+        {
+          "node": "n531",
+          "directory": "d05",
+          "volume": "area910",
+          "slot": "tree1",
+          "items": [
+            {
+              "file": "f800",
+              "cert": "c318"
+            },
+            {
+              "file": "f338",
+              "cert": "c631"
+            },
+            {
+              "file": "f751",
+              "cert": "c923"
+            },
+            {
+              "file": "f868",
+              "cert": "c569"
+            },
+            {
+              "file": "f163",
+              "cert": "c657"
+            }
+          ]
+        },
+        {
+          "node": "n514",
+          "directory": "d06",
+          "volume": "area774",
+          "slot": "tree1",
+          "items": [
+            {
+              "file": "f988",
+              "cert": "c834"
+            }
+          ]
+        }
+      ],
+      "services": []
+    }
+  ]
+}

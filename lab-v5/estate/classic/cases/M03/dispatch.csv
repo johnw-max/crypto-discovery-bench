@@ -1,0 +1,5 @@
+source,at,batch,entry,customer_receipt
+b06,00:48,B9,lab_finished,
+b06,01:15,A61,released,
+b06,01:18,A62,waiting,
+b06,02:20,B72,waiting,missing

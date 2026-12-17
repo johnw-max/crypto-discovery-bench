@@ -1,0 +1,252 @@
+[
+  {
+    "sequence": 1,
+    "after_collection": 1,
+    "role": "Clearing shift lead",
+    "system": "T+1 Clearing",
+    "function": null,
+    "field": "access",
+    "operation": "state",
+    "value": "internal"
+  },
+  {
+    "sequence": 2,
+    "after_collection": 1,
+    "role": "Checkout support",
+    "system": "Web Checkout",
+    "function": "Terminate merchant checkout and dispatch authorization",
+    "field": "confidential_years",
+    "operation": "state",
+    "value": "<1"
+  },
+  {
+    "sequence": 3,
+    "after_collection": 1,
+    "role": "Bridge duty officer",
+    "system": "Partner Format Bridge",
+    "function": null,
+    "field": "access",
+    "operation": "state",
+    "value": "partners"
+  },
+  {
+    "sequence": 4,
+    "after_collection": 1,
+    "role": "Reconciliation supervisor",
+    "system": "Merchant Reconciliation",
+    "function": "Match payouts and delayed store journals",
+    "field": "unrecoverable",
+    "operation": "state",
+    "value": "no"
+  },
+  {
+    "sequence": 5,
+    "after_collection": 1,
+    "role": "Dispute desk",
+    "system": "Dispute Intake",
+    "function": "Construct and transfer dispute evidence",
+    "field": "confidential_years",
+    "operation": "state",
+    "value": ">5"
+  },
+  {
+    "sequence": 6,
+    "after_collection": 1,
+    "role": "Bridge operations",
+    "system": "Partner Format Bridge",
+    "function": null,
+    "field": "access",
+    "operation": "state",
+    "value": "internal"
+  },
+  {
+    "sequence": 7,
+    "after_collection": 1,
+    "role": "Checkout data steward",
+    "system": "Web Checkout",
+    "function": "Terminate merchant checkout and dispatch authorization",
+    "field": "confidential_years",
+    "operation": "withdraw",
+    "value": null
+  },
+  {
+    "sequence": 8,
+    "after_collection": 1,
+    "role": "Clearing records officer",
+    "system": "T+1 Clearing",
+    "function": "Net prior-day captures and release clearing files",
+    "field": "confidential_years",
+    "operation": "state",
+    "value": "1-5"
+  },
+  {
+    "sequence": 9,
+    "after_collection": 1,
+    "role": "Bridge service owner",
+    "system": "Partner Format Bridge",
+    "function": "Normalize network messages through vendor modules",
+    "field": "confidential_years",
+    "operation": "state",
+    "value": "1-5"
+  },
+  {
+    "sequence": 10,
+    "after_collection": 1,
+    "role": "Checkout data steward",
+    "system": "Web Checkout",
+    "function": "Terminate merchant checkout and dispatch authorization",
+    "field": "confidential_years",
+    "operation": "state",
+    "value": "1-5"
+  },
+  {
+    "sequence": 11,
+    "after_collection": 1,
+    "role": "Reconciliation supervisor",
+    "system": "Merchant Reconciliation",
+    "function": "Match payouts and delayed store journals",
+    "field": "impact",
+    "operation": "state",
+    "value": "medium"
+  },
+  {
+    "sequence": 12,
+    "after_collection": 1,
+    "role": "Clearing records officer",
+    "system": "T+1 Clearing",
+    "function": "Net prior-day captures and release clearing files",
+    "field": "verify_until",
+    "operation": "state",
+    "value": "2033"
+  },
+  {
+    "sequence": 13,
+    "after_collection": 1,
+    "role": "Interface operations",
+    "system": "Partner Callback Relay",
+    "function": null,
+    "field": "access",
+    "operation": "state",
+    "value": "internal"
+  },
+  {
+    "sequence": 14,
+    "after_collection": 1,
+    "role": "Records custodian",
+    "system": "Audit Evidence Vault",
+    "function": "Preserve evidence and verify historical envelopes",
+    "field": "confidential_years",
+    "operation": "state",
+    "value": ">5"
+  },
+  {
+    "sequence": 15,
+    "after_collection": 1,
+    "role": "Clearing control",
+    "system": "T+1 Clearing",
+    "function": "Net prior-day captures and release clearing files",
+    "field": "unrecoverable",
+    "operation": "state",
+    "value": "no"
+  },
+  {
+    "sequence": 16,
+    "after_collection": 1,
+    "role": "Retail acceptance lead",
+    "system": "Store Acceptance",
+    "function": "Authorize terminals and upload offline purchase journals",
+    "field": "essential",
+    "operation": "state",
+    "value": "yes"
+  },
+  {
+    "sequence": 17,
+    "after_collection": 1,
+    "role": "Merchant support supervisor",
+    "system": "Merchant Service Desk",
+    "function": "Serve public guides and enrolled payout status",
+    "field": "essential",
+    "operation": "state",
+    "value": "no"
+  },
+  {
+    "sequence": 18,
+    "after_collection": 1,
+    "role": "Retail records coordinator",
+    "system": "Store Acceptance",
+    "function": "Authorize terminals and upload offline purchase journals",
+    "field": "confidential_years",
+    "operation": "state",
+    "value": "1-5"
+  },
+  {
+    "sequence": 19,
+    "after_collection": 1,
+    "role": "Merchant portal operator",
+    "system": "Merchant Service Desk",
+    "function": "Serve public guides and enrolled payout status",
+    "field": "unrecoverable",
+    "operation": "state",
+    "value": "no"
+  },
+  {
+    "sequence": 20,
+    "after_collection": 1,
+    "role": "Store operations controller",
+    "system": "Store Acceptance",
+    "function": "Authorize terminals and upload offline purchase journals",
+    "field": "unrecoverable",
+    "operation": "state",
+    "value": "no"
+  },
+  {
+    "sequence": 21,
+    "after_collection": 1,
+    "role": "Merchant information steward",
+    "system": "Merchant Service Desk",
+    "function": "Serve public guides and enrolled payout status",
+    "field": "confidential_years",
+    "operation": "state",
+    "value": "1-5"
+  },
+  {
+    "sequence": 22,
+    "after_collection": 1,
+    "role": "Digital checkout duty manager",
+    "system": "Web Checkout",
+    "function": "Terminate merchant checkout and dispatch authorization",
+    "field": "unrecoverable",
+    "operation": "state",
+    "value": "no"
+  },
+  {
+    "sequence": 23,
+    "after_collection": 1,
+    "role": "Retail settlement supervisor",
+    "system": "Store Acceptance",
+    "function": "Authorize terminals and upload offline purchase journals",
+    "field": "impact",
+    "operation": "state",
+    "value": "medium"
+  },
+  {
+    "sequence": 24,
+    "after_collection": 1,
+    "role": "Merchant support supervisor",
+    "system": "Merchant Service Desk",
+    "function": "Serve public guides and enrolled payout status",
+    "field": "impact",
+    "operation": "state",
+    "value": "medium"
+  },
+  {
+    "sequence": 25,
+    "after_collection": 1,
+    "role": "Checkout privacy officer",
+    "system": "Web Checkout",
+    "function": "Terminate merchant checkout and dispatch authorization",
+    "field": "impact",
+    "operation": "state",
+    "value": "high"
+  }
+]

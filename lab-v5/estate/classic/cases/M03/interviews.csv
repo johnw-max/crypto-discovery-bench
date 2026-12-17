@@ -1,0 +1,14 @@
+seq,system,scope,field,event,value
+1,s03,system,access,state,internal
+2,s03,function,business_critical,state,yes
+3,s03,function,confidential_years,state,1-5
+4,s03,function,confidential_years,withdraw,
+5,s03,function,confidential_years,state,>5
+6,s03,function,verify_through,state,2038
+7,s04,function,impact,state,medium
+8,s08,system,access,state,internal
+9,s08,function,business_critical,state,yes
+10,s06,function,business_critical,state,no
+11,s06,function,unrecoverable,state,no
+12,s03,function,impact,state,high
+13,s03,function,unrecoverable,state,yes

@@ -1,0 +1,134 @@
+[
+  {
+    "system": "预约申请入口",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "预约申请入口 · 接入维护",
+      "answers": {
+        "reach": "yes"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "预约申请入口",
+    "function": "院区班次申领",
+    "body": {
+      "subject": "function",
+      "answered_by": "预约申请入口 · 连续性管理",
+      "answers": {
+        "critical": "yes"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "预约申请入口",
+    "function": "院区班次申领",
+    "body": {
+      "subject": "function",
+      "answered_by": "预约申请入口 · 档案岗",
+      "answers": {
+        "sensitive": "<1"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "预约申请入口",
+    "function": "院区班次申领",
+    "body": {
+      "subject": "function",
+      "answered_by": "预约申请入口 · 档案岗",
+      "answers": {
+        "sensitive": ""
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "预约申请入口",
+    "function": "院区班次申领",
+    "body": {
+      "subject": "function",
+      "answered_by": "预约申请入口 · 档案岗",
+      "answers": {
+        "sensitive": ">5"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "预约申请入口",
+    "function": "院区班次申领",
+    "body": {
+      "subject": "function",
+      "answered_by": "预约申请入口 · 连续性管理",
+      "answers": {
+        "consequence": "high"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "预约申请入口",
+    "function": "院区班次申领",
+    "body": {
+      "subject": "function",
+      "answered_by": "预约申请入口 · 连续性管理",
+      "answers": {
+        "irreversible": "yes"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "电子票签发",
+    "function": "出具班次凭条",
+    "body": {
+      "subject": "function",
+      "answered_by": "电子票签发 · 档案岗",
+      "answers": {
+        "verify_until": "2030"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "电子票签发",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "电子票签发 · 接入维护",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "空位看板",
+    "function": "发布剩余名额",
+    "body": {
+      "subject": "function",
+      "answered_by": "空位看板 · 连续性管理",
+      "answers": {
+        "consequence": "minor"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "班次容量登记",
+    "function": "退号释放核对",
+    "body": {
+      "subject": "function",
+      "answered_by": "退号值班员",
+      "answers": {
+        "irreversible": "no"
+      }
+    },
+    "after_collection": 2
+  }
+]

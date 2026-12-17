@@ -1,0 +1,179 @@
+{
+  "sender": "n290",
+  "receiver": "n800",
+  "from": "西区受理",
+  "to": "分件合票",
+  "relation": "西区交本区分件，合票岗用本地东区账和登记中心回单两边对照。",
+  "origin": [
+    "business/units.csv",
+    "business/receipts.csv",
+    "business/manifest.json",
+    "notes-1.json",
+    "notes-2.json",
+    "registration/systems.csv"
+  ],
+  "steps": [
+    {
+      "at": "12:19 两票首轮日结核对",
+      "input": {
+        "zone": "west",
+        "pieces": [
+          [
+            "044",
+            "D/D50/3",
+            "W5",
+            6
+          ]
+        ]
+      },
+      "context": {
+        "local_units": [
+          [
+            "east",
+            "044",
+            "D/D50/3",
+            "E8",
+            4
+          ],
+          [
+            "east",
+            "044",
+            "D/D50/3",
+            "E8",
+            4
+          ],
+          [
+            "east",
+            "045",
+            "D/D51/3",
+            "E4",
+            11
+          ]
+        ],
+        "manifest": {
+          "D/D50/3": {
+            "W5": 6,
+            "E8": 4
+          },
+          "D/D51/3": {
+            "E4": 11
+          }
+        },
+        "receipts": [
+          [
+            "12:12",
+            "desk",
+            "D/D50/2",
+            [
+              "W5",
+              "E8"
+            ],
+            10
+          ],
+          [
+            "12:19",
+            "exercise",
+            "D/D51/3",
+            [
+              "E4"
+            ],
+            11
+          ]
+        ]
+      }
+    },
+    {
+      "at": "13:14 正式回单续到",
+      "input": {
+        "zone": "west",
+        "pieces": [
+          [
+            "044",
+            "D/D50/3",
+            "W5",
+            6
+          ]
+        ]
+      },
+      "context": {
+        "local_units": [
+          [
+            "east",
+            "044",
+            "D/D50/3",
+            "E8",
+            4
+          ],
+          [
+            "east",
+            "044",
+            "D/D50/3",
+            "E8",
+            4
+          ],
+          [
+            "east",
+            "045",
+            "D/D51/3",
+            "E4",
+            11
+          ]
+        ],
+        "manifest": {
+          "D/D50/3": {
+            "W5": 6,
+            "E8": 4
+          },
+          "D/D51/3": {
+            "E4": 11
+          }
+        },
+        "receipts": [
+          [
+            "12:12",
+            "desk",
+            "D/D50/2",
+            [
+              "W5",
+              "E8"
+            ],
+            10
+          ],
+          [
+            "12:19",
+            "exercise",
+            "D/D51/3",
+            [
+              "E4"
+            ],
+            11
+          ],
+          [
+            "12:53",
+            "desk",
+            "D/D51/3",
+            [
+              "E9"
+            ],
+            11
+          ],
+          [
+            "13:14",
+            "desk",
+            "D/D50/3",
+            [
+              "E8",
+              "W5"
+            ],
+            10
+          ]
+        ]
+      }
+    }
+  ],
+  "repositories": {
+    "publish": "outgoing",
+    "receive": "repo713"
+  },
+  "mode": "tls"
+}

@@ -1,0 +1,8 @@
+Name,Business functions,Hosts,Endpoints,Repositories,Critical,Internet-facing,HSM devices
+商户工作台,merchant statement display,n251,a353.test:443,,,,
+分成日账,book merchant shares,n951,,,,,
+批次签批,release payout batch;Reconcile merchant release holds,n861,,repo295,,,
+渠道送件,deliver settlement files,n725,a344.test:8443,,,,
+签单保管,verify signed releases,n700,,,,,
+联调工位,format rehearsal,n355,,,,,
+报表读取,statement read model,n353,a629.test:9443,,,,

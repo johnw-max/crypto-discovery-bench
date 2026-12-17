@@ -1,0 +1,232 @@
+{
+  "identities": {
+    "c804": {
+      "algorithm": "EC",
+      "subject": "K-NEW",
+      "ca": false,
+      "own": true,
+      "ref": "k961",
+      "issuer": "K-NEW",
+      "dns": []
+    },
+    "c594": {
+      "algorithm": "RSA3072",
+      "subject": "K-OLD",
+      "ca": false,
+      "own": true,
+      "ref": "k991",
+      "issuer": "K-OLD",
+      "dns": []
+    },
+    "c599": {
+      "algorithm": "EC",
+      "subject": "issuer113",
+      "ca": false,
+      "own": true,
+      "ref": "k284",
+      "issuer": "issuer113",
+      "dns": []
+    },
+    "c280": {
+      "algorithm": "EC",
+      "subject": "a463",
+      "ca": false,
+      "own": true,
+      "ref": "k920",
+      "issuer": "a463",
+      "dns": [
+        "a463.test"
+      ]
+    },
+    "c232": {
+      "algorithm": "EC",
+      "subject": "a126",
+      "ca": false,
+      "own": true,
+      "ref": "k627",
+      "issuer": "a126",
+      "dns": [
+        "a126.test"
+      ]
+    },
+    "c191": {
+      "algorithm": "EC",
+      "subject": "K-REC",
+      "ca": false,
+      "own": true,
+      "ref": "k427",
+      "issuer": "K-REC",
+      "dns": []
+    }
+  },
+  "rounds": [
+    {
+      "files": [
+        {
+          "node": "n798",
+          "directory": "d03",
+          "volume": "area667",
+          "slot": "tree1",
+          "items": [
+            {
+              "file": "f425",
+              "cert": "c804"
+            }
+          ]
+        },
+        {
+          "node": "n540",
+          "directory": "d04",
+          "volume": "area358",
+          "slot": "tree1",
+          "items": [
+            {
+              "file": "f987",
+              "cert": "c594"
+            },
+            {
+              "file": "f819",
+              "cert": "c599"
+            }
+          ]
+        },
+        {
+          "node": "n502",
+          "directory": "d05",
+          "volume": "area713",
+          "slot": "tree1",
+          "items": [
+            {
+              "file": "f722",
+              "cert": "c804"
+            },
+            {
+              "file": "f355",
+              "cert": "c599"
+            }
+          ]
+        }
+      ],
+      "services": [
+        {
+          "address": "a463.test:443",
+          "node": "n611",
+          "version": "1.3",
+          "group": "X25519",
+          "cert": "c280"
+        },
+        {
+          "address": "a126.test:443",
+          "node": "n928",
+          "version": "1.3",
+          "group": "secp256r1",
+          "cert": "c232"
+        }
+      ]
+    },
+    {
+      "files": [
+        {
+          "node": "n798",
+          "directory": "d07",
+          "volume": "area667",
+          "slot": "tree1",
+          "items": [
+            {
+              "file": "f425",
+              "cert": "c804"
+            }
+          ]
+        },
+        {
+          "node": "n540",
+          "directory": "d08",
+          "volume": "area358",
+          "slot": "tree1",
+          "items": [
+            {
+              "file": "f987",
+              "cert": "c594"
+            },
+            {
+              "file": "f819",
+              "cert": "c599"
+            }
+          ]
+        },
+        {
+          "node": "n188",
+          "directory": "d09",
+          "volume": "area753",
+          "slot": "tree1",
+          "items": [
+            {
+              "file": "f518",
+              "cert": "c804"
+            },
+            {
+              "file": "f214",
+              "cert": "c599"
+            }
+          ]
+        },
+        {
+          "node": "n433",
+          "directory": "d10",
+          "volume": "area752",
+          "slot": "tree1",
+          "items": [
+            {
+              "file": "f519",
+              "cert": "c594"
+            },
+            {
+              "file": "f226",
+              "cert": "c191"
+            },
+            {
+              "file": "f988",
+              "cert": "c599"
+            }
+          ]
+        },
+        {
+          "node": "n750",
+          "directory": "d11",
+          "volume": "area325",
+          "slot": "tree1",
+          "items": [
+            {
+              "file": "f823",
+              "cert": "c594"
+            },
+            {
+              "file": "f318",
+              "cert": "c191"
+            },
+            {
+              "file": "f384",
+              "cert": "c599"
+            }
+          ]
+        }
+      ],
+      "services": [
+        {
+          "address": "a463.test:443",
+          "node": "n611",
+          "version": "1.3",
+          "group": "X25519",
+          "cert": "c280"
+        },
+        {
+          "address": "a126.test:443",
+          "node": "n928",
+          "version": "1.3",
+          "group": "secp256r1",
+          "cert": "c232"
+        }
+      ]
+    }
+  ]
+}

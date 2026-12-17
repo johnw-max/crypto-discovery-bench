@@ -1,0 +1,87 @@
+{
+  "sender": "n567",
+  "receiver": "n799",
+  "from": "读数与补传受理",
+  "to": "周期账单结算",
+  "relation": "受理台将现场签章受理记录交结算岗，按账期校对公布结果并分流补传调整",
+  "origin": [
+    "business/inputs.json",
+    "notes-1.json",
+    "notes-2.json"
+  ],
+  "steps": [
+    {
+      "at": "02:18",
+      "input": {
+        "entries": [
+          [
+            "BT-101",
+            15,
+            "A2",
+            120,
+            "field"
+          ],
+          [
+            "BT-102",
+            15,
+            "B1",
+            480,
+            "field"
+          ],
+          [
+            "BT-090",
+            14,
+            "A1",
+            null,
+            "field"
+          ]
+        ]
+      },
+      "context": {
+        "cycle": 15,
+        "ledger": {}
+      }
+    },
+    {
+      "at": "02:38",
+      "input": {
+        "entries": [
+          [
+            "BT-101",
+            15,
+            "A2",
+            120,
+            "field"
+          ],
+          [
+            "BT-102",
+            15,
+            "B1",
+            480,
+            "field"
+          ],
+          [
+            "BT-090",
+            14,
+            "A1",
+            null,
+            "field"
+          ]
+        ]
+      },
+      "context": {
+        "cycle": 15,
+        "ledger": {
+          "BT-101": "posted",
+          "BT-102": "posted",
+          "BT-090": "held"
+        }
+      }
+    }
+  ],
+  "repositories": {
+    "publish": "repo429",
+    "receive": "repo512"
+  },
+  "mode": "tls"
+}

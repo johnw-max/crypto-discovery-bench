@@ -1,0 +1,9 @@
+{
+  "volume": "V19",
+  "revision": 2,
+  "copy": "north",
+  "members": [
+    "chunk-A",
+    "chunk-B"
+  ]
+}

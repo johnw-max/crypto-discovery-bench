@@ -1,0 +1,9 @@
+Name,Business functions,Hosts,Endpoints,Repositories,Critical,Internet-facing,HSM devices
+计量签章导出,独立客户组的读数签章,n765;n760,,repo654,,,
+读数与补传受理,按周期与凭据验收补传,n567,a372.test:8443,repo429,,,
+周期账单结算,同周期对账及异常调整;补传冲正,n799,,repo512,,,
+争议原件保全,客户争议凭据回查,,,repo537,,,
+隔离恢复核对,隔离重放计量信封,n872,,repo115,,,
+停供消息网站,通知网站认证,n729,a487.test:443,repo775,,,
+分组材料发布,按客户组发布验证材料,n544,,repo407,,,
+计量格式实验,仅实验批验收,n732,,repo565,,,

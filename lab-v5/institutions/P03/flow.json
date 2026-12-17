@@ -1,0 +1,93 @@
+{
+  "sender": "n925",
+  "receiver": "n210",
+  "from": "调拨凭条签发",
+  "to": "预约占位",
+  "relation": "调拨岗移交目的馆凭条，占位岗对现有同册占位和本次已收到的撤销回执核对换位条件",
+  "origin": [
+    "business/input.json",
+    "notes-1.json",
+    "notes-2.json",
+    "registration/systems.csv",
+    "registration/amendment.csv"
+  ],
+  "steps": [
+    {
+      "at": "2026-12-11T01:01:00Z",
+      "input": {
+        "item": "T7",
+        "pass": "J17",
+        "serial": 2,
+        "library": "B",
+        "expires": "2026-12-13T13:00:00Z"
+      },
+      "context": {
+        "asOf": "2026-12-11T01:01:00Z",
+        "library": "B",
+        "verified": true,
+        "active": [
+          "T7",
+          "J17",
+          1,
+          "A"
+        ],
+        "receipts": []
+      }
+    },
+    {
+      "at": "2026-12-12T05:02:00Z",
+      "input": {
+        "item": "T7",
+        "pass": "J17",
+        "serial": 2,
+        "library": "B",
+        "expires": "2026-12-13T13:00:00Z"
+      },
+      "context": {
+        "asOf": "2026-12-12T05:02:00Z",
+        "library": "B",
+        "verified": true,
+        "active": [
+          "T7",
+          "J17",
+          1,
+          "A"
+        ],
+        "receipts": [
+          {
+            "id": "TR1",
+            "book": [
+              "T7",
+              "J17",
+              1,
+              "A"
+            ],
+            "channel": "training"
+          },
+          {
+            "id": "V1",
+            "book": [
+              "T7",
+              "J17",
+              1,
+              "A"
+            ],
+            "channel": "official"
+          }
+        ],
+        "reservationRegistration": {
+          "previous": "n590",
+          "current": "n210"
+        }
+      }
+    }
+  ],
+  "repositories": {
+    "publish": "repo793",
+    "receive": "repo859"
+  },
+  "declared": {
+    "receiver": "n590"
+  },
+  "mode": "tls"
+}

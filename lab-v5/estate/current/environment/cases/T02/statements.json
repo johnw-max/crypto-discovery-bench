@@ -1,0 +1,74 @@
+[
+  {
+    "role": "Exercise duty s01",
+    "system": "入境消息校验",
+    "function": null,
+    "after": 1,
+    "note": "网络可达范围，本次申报为合作方",
+    "record": 1
+  },
+  {
+    "role": "Exercise duty s01",
+    "system": "入境消息校验",
+    "function": "伙伴消息验证",
+    "after": 1,
+    "note": "关键业务，本次申报为是",
+    "record": 2
+  },
+  {
+    "role": "Exercise duty s01",
+    "system": "入境消息校验",
+    "function": "伙伴消息验证",
+    "after": 1,
+    "note": "中断影响，本次申报为严重",
+    "record": 3
+  },
+  {
+    "role": "Exercise duty s03",
+    "system": "清算总额对账",
+    "function": null,
+    "after": 2,
+    "note": "网络可达范围，本次申报为内部",
+    "record": 4
+  },
+  {
+    "role": "Exercise duty s03",
+    "system": "清算总额对账",
+    "function": "总额核销",
+    "after": 2,
+    "note": "中断影响，本次申报为中等",
+    "record": 5
+  },
+  {
+    "role": "Exercise duty s03",
+    "system": "清算总额对账",
+    "function": "总额核销",
+    "after": 2,
+    "note": "信息保密期，本次申报为超过五年",
+    "record": 6
+  },
+  {
+    "role": "Exercise duty s01",
+    "system": "入境消息校验",
+    "function": "伙伴消息验证",
+    "after": 2,
+    "note": "不可逆后果，本次申报为是",
+    "record": 7
+  },
+  {
+    "role": "Exercise duty s03",
+    "system": "清算总额对账",
+    "function": "总额核销",
+    "after": 2,
+    "note": "不可逆后果，本次申报为否",
+    "record": 8
+  },
+  {
+    "role": "争议核销岗",
+    "system": "清算总额对账",
+    "function": "原批金额差异复核",
+    "after": 2,
+    "note": "差额复核可以挂至次班处理，不随总额核销一起列为关键业务。",
+    "record": "additional"
+  }
+]

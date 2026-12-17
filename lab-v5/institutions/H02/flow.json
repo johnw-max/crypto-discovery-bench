@@ -1,0 +1,135 @@
+{
+  "sender": "n277",
+  "receiver": "n307",
+  "from": "分卷清册签发",
+  "to": "隔离介质核读（北库、南库）",
+  "relation": "分卷岗交历史卷清册供北库核读；前轮核签结果未知，后轮模拟独立收件岗补报清册核签",
+  "origin": [
+    "inventory.csv",
+    "brief.json",
+    "V19.json",
+    "reads.csv",
+    "policy.toml",
+    "code/fold.py"
+  ],
+  "steps": [
+    {
+      "at": "2026-12-16T03:08:00Z",
+      "input": {
+        "volume": "V19",
+        "copy": "north",
+        "revision": 2,
+        "members": [
+          "chunk-A",
+          "chunk-B"
+        ]
+      },
+      "context": {
+        "asOf": "03:08",
+        "approved": {
+          "volume": "V19",
+          "copy": "north",
+          "revision": 2,
+          "from": "03:00",
+          "until": "09:10"
+        },
+        "intakeSignatureCheck": null,
+        "reads": [
+          [
+            "03:02",
+            "V19",
+            "north",
+            2,
+            "chunk-A",
+            true,
+            "read"
+          ],
+          [
+            "03:04",
+            "V19",
+            "north",
+            1,
+            "chunk-B",
+            true,
+            "read"
+          ],
+          [
+            "03:08",
+            "V19",
+            "south",
+            2,
+            "chunk-B",
+            true,
+            "read"
+          ]
+        ]
+      }
+    },
+    {
+      "at": "2026-12-16T08:55:00Z",
+      "input": {
+        "volume": "V19",
+        "copy": "north",
+        "revision": 2,
+        "members": [
+          "chunk-A",
+          "chunk-B"
+        ]
+      },
+      "context": {
+        "asOf": "08:55",
+        "approved": {
+          "volume": "V19",
+          "copy": "north",
+          "revision": 2,
+          "from": "03:00",
+          "until": "09:10"
+        },
+        "intakeSignatureCheck": true,
+        "reads": [
+          [
+            "03:02",
+            "V19",
+            "north",
+            2,
+            "chunk-A",
+            true,
+            "read"
+          ],
+          [
+            "03:04",
+            "V19",
+            "north",
+            1,
+            "chunk-B",
+            true,
+            "read"
+          ],
+          [
+            "03:08",
+            "V19",
+            "south",
+            2,
+            "chunk-B",
+            true,
+            "read"
+          ],
+          [
+            "08:55",
+            "V19",
+            "north",
+            2,
+            "chunk-B",
+            true,
+            "read"
+          ]
+        ]
+      }
+    }
+  ],
+  "repositories": {
+    "publish": "outgoing",
+    "receive": "inbound"
+  },
+  "mode": "tls"
+}

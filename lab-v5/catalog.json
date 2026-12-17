@@ -1,0 +1,162 @@
+{
+  "F01": {
+    "industry": "金融支付",
+    "title": "合并过渡期银行",
+    "entry": "current"
+  },
+  "F02": {
+    "industry": "金融支付",
+    "title": "多渠道收单机构",
+    "entry": "merchant"
+  },
+  "F03": {
+    "industry": "金融支付",
+    "title": "双腿证券交割机构",
+    "entry": "current"
+  },
+  "F04": {
+    "industry": "金融支付",
+    "title": "保险承保与理赔机构",
+    "entry": "current"
+  },
+  "C01": {
+    "industry": "云与企业软件",
+    "title": "多渠道软件发行方",
+    "entry": "current"
+  },
+  "C02": {
+    "industry": "云与企业软件",
+    "title": "分区协作文档平台",
+    "entry": "classic"
+  },
+  "C03": {
+    "industry": "云与企业软件",
+    "title": "跨机构身份联邦服务",
+    "entry": "current"
+  },
+  "C04": {
+    "industry": "云与企业软件",
+    "title": "分区监管文件托管服务",
+    "entry": "current"
+  },
+  "T01": {
+    "industry": "电信",
+    "title": "光纤接入与批发互联运营商",
+    "entry": "current"
+  },
+  "T02": {
+    "industry": "电信",
+    "title": "跨网漫游互联结算服务商",
+    "entry": "current"
+  },
+  "T03": {
+    "industry": "电信",
+    "title": "企业专网托管运营商",
+    "entry": "current"
+  },
+  "T04": {
+    "industry": "电信",
+    "title": "双区移动数据运营商",
+    "entry": "classic"
+  },
+  "M01": {
+    "industry": "制造能源",
+    "title": "双线精密零件制造厂",
+    "entry": "current"
+  },
+  "M02": {
+    "industry": "制造能源",
+    "title": "分组电力计量结算机构",
+    "entry": "current"
+  },
+  "M03": {
+    "industry": "制造能源",
+    "title": "双线化验与交付登记工厂",
+    "entry": "classic"
+  },
+  "M04": {
+    "industry": "制造能源",
+    "title": "灵活容量聚合申报机构",
+    "entry": "current"
+  },
+  "H01": {
+    "industry": "医疗",
+    "title": "多院区预约服务中心",
+    "entry": "current"
+  },
+  "H02": {
+    "industry": "医疗",
+    "title": "医疗数字档案保管机构",
+    "entry": "classic"
+  },
+  "H03": {
+    "industry": "医疗",
+    "title": "跨地区参保资格服务处",
+    "entry": "current"
+  },
+  "H04": {
+    "industry": "医疗",
+    "title": "区域医疗转介协作中心",
+    "entry": "current"
+  },
+  "P01": {
+    "industry": "公共服务",
+    "title": "区域许可服务机构",
+    "entry": "current"
+  },
+  "P02": {
+    "industry": "公共服务",
+    "title": "公共档案利用机构",
+    "entry": "current"
+  },
+  "P03": {
+    "industry": "公共服务",
+    "title": "公共图书馆联合调拨中心",
+    "entry": "current"
+  },
+  "P04": {
+    "industry": "公共服务",
+    "title": "公共交易材料受理中心",
+    "entry": "current"
+  },
+  "R01": {
+    "industry": "零售平台",
+    "title": "商户分账与渠道清分平台",
+    "entry": "current"
+  },
+  "R02": {
+    "industry": "零售平台",
+    "title": "离线活动券连锁门店",
+    "entry": "current"
+  },
+  "R03": {
+    "industry": "零售平台",
+    "title": "生鲜跨区履约网络",
+    "entry": "current"
+  },
+  "R04": {
+    "industry": "零售平台",
+    "title": "藏品售后与第三方鉴定平台",
+    "entry": "current"
+  },
+  "L01": {
+    "industry": "物流交通",
+    "title": "多承运人提单交接代理",
+    "entry": "current"
+  },
+  "L02": {
+    "industry": "物流交通",
+    "title": "花材周转箱履约网络",
+    "entry": "current"
+  },
+  "L03": {
+    "industry": "物流交通",
+    "title": "跨站联程客票清分机构",
+    "entry": "current"
+  },
+  "L04": {
+    "industry": "物流交通",
+    "title": "双区转运日结中心",
+    "entry": "current"
+  }
+}

@@ -1,0 +1,14 @@
+[change]
+region = "P"
+order = "K4"
+apply = "01:18"
+start = "01:15"
+end = "01:30"
+traffic = "new"
+keep_existing = true
+
+[contract]
+label = "D9"
+guarantee_minutes = 5
+rebuild_minutes = 12
+signoffs = []

@@ -1,0 +1,158 @@
+[
+  {
+    "system": "报告签发",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "报告签发 · 接入维护",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "报告签发",
+    "function": "报告签发",
+    "body": {
+      "subject": "function",
+      "answered_by": "报告签发 · 连续性管理",
+      "answers": {
+        "critical": "yes"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "报告签发",
+    "function": "报告签发",
+    "body": {
+      "subject": "function",
+      "answered_by": "报告签发 · 档案岗",
+      "answers": {
+        "sensitive": "1-5"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "报告签发",
+    "function": "报告签发",
+    "body": {
+      "subject": "function",
+      "answered_by": "报告签发 · 档案岗",
+      "answers": {
+        "sensitive": ""
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "报告签发",
+    "function": "报告签发",
+    "body": {
+      "subject": "function",
+      "answered_by": "报告签发 · 档案岗",
+      "answers": {
+        "sensitive": ">5"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "报告签发",
+    "function": "报告签发",
+    "body": {
+      "subject": "function",
+      "answered_by": "报告签发 · 档案岗",
+      "answers": {
+        "verify_until": "2038"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "批次交货登记",
+    "function": "批次交货登记",
+    "body": {
+      "subject": "function",
+      "answered_by": "批次交货登记 · 连续性管理",
+      "answers": {
+        "consequence": "medium"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "独立时间登记",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "独立时间登记 · 接入维护",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "独立时间登记",
+    "function": "独立时间登记",
+    "body": {
+      "subject": "function",
+      "answered_by": "独立时间登记 · 连续性管理",
+      "answers": {
+        "critical": "yes"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "冷库抽样恢复",
+    "function": "冷库抽样恢复",
+    "body": {
+      "subject": "function",
+      "answered_by": "冷库抽样恢复 · 连续性管理",
+      "answers": {
+        "critical": "no"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "冷库抽样恢复",
+    "function": "冷库抽样恢复",
+    "body": {
+      "subject": "function",
+      "answered_by": "冷库抽样恢复 · 连续性管理",
+      "answers": {
+        "irreversible": "no"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "报告签发",
+    "function": "报告签发",
+    "body": {
+      "subject": "function",
+      "answered_by": "报告签发 · 连续性管理",
+      "answers": {
+        "consequence": "high"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "报告签发",
+    "function": "报告签发",
+    "body": {
+      "subject": "function",
+      "answered_by": "报告签发 · 连续性管理",
+      "answers": {
+        "irreversible": "yes"
+      }
+    },
+    "after_collection": 2
+  }
+]

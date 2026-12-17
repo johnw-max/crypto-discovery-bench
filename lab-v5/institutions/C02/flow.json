@@ -1,0 +1,103 @@
+{
+  "sender": "n626",
+  "receiver": "n156",
+  "from": "北区托管包装",
+  "to": "北区正文事务",
+  "relation": "北区正文岗先调用北区托管包装；本交接记录托管包装向正文岗回传的暂存进展，正文岗再核本地授权、原指针、隔离读回和租户收讫",
+  "origin": [
+    "inventory.csv",
+    "brief.json",
+    "objects.json",
+    "events.csv",
+    "grants.csv",
+    "routes.csv",
+    "code/north.mjs"
+  ],
+  "steps": [
+    {
+      "at": "2026-12-16T06:05:00Z",
+      "input": {
+        "tenant": "31",
+        "object": "10",
+        "fromLabel": "N2",
+        "fromVersion": "70",
+        "toLabel": "N3",
+        "toVersion": "71",
+        "at": "06:05"
+      },
+      "context": {
+        "at": "06:05",
+        "grant": {
+          "tenant": "31",
+          "scope": "production",
+          "action": "commit",
+          "target": "N3",
+          "from": "06:00",
+          "until": "06:30"
+        },
+        "pointer": {
+          "tenant": "31",
+          "object": "10",
+          "label": "N2",
+          "version": "70"
+        },
+        "readbacks": [],
+        "acceptances": []
+      }
+    },
+    {
+      "at": "2026-12-16T06:10:00Z",
+      "input": {
+        "tenant": "31",
+        "object": "10",
+        "fromLabel": "N2",
+        "fromVersion": "70",
+        "toLabel": "N3",
+        "toVersion": "71",
+        "at": "06:05"
+      },
+      "context": {
+        "at": "06:10",
+        "grant": {
+          "tenant": "31",
+          "scope": "production",
+          "action": "commit",
+          "target": "N3",
+          "from": "06:00",
+          "until": "06:30"
+        },
+        "pointer": {
+          "tenant": "31",
+          "object": "10",
+          "label": "N2",
+          "version": "70"
+        },
+        "readbacks": [
+          {
+            "tenant": "31",
+            "object": "10",
+            "label": "N3",
+            "version": "71",
+            "time": "06:09",
+            "ok": true
+          }
+        ],
+        "acceptances": [
+          {
+            "tenant": "31",
+            "object": "10",
+            "label": "N3",
+            "version": "71",
+            "time": "06:10",
+            "ok": true
+          }
+        ]
+      }
+    }
+  ],
+  "repositories": {
+    "publish": "outgoing",
+    "receive": "inbound"
+  },
+  "mode": "tls"
+}

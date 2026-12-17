@@ -1,0 +1,158 @@
+[
+  {
+    "system": "联程自助",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "联程自助 · 接入维护",
+      "answers": {
+        "reach": "yes"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "联程自助",
+    "function": "网上改签",
+    "body": {
+      "subject": "function",
+      "answered_by": "联程自助 · 连续性管理",
+      "answers": {
+        "critical": "yes"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "联程自助",
+    "function": "网上改签",
+    "body": {
+      "subject": "function",
+      "answered_by": "联程自助 · 档案岗",
+      "answers": {
+        "sensitive": "1-5"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "联程自助",
+    "function": "网上改签",
+    "body": {
+      "subject": "function",
+      "answered_by": "联程自助 · 连续性管理",
+      "answers": {
+        "consequence": "high"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "电子出票",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "电子出票 · 接入维护",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "电子出票",
+    "function": "签发当日电子凭证",
+    "body": {
+      "subject": "function",
+      "answered_by": "Initial report s02",
+      "answers": {
+        "verify_until": "2027"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "电子出票",
+    "function": "签发当日电子凭证",
+    "body": {
+      "subject": "function",
+      "answered_by": "电子出票 · 档案岗",
+      "answers": {
+        "verify_until": ""
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "电子出票",
+    "function": "签发当日电子凭证",
+    "body": {
+      "subject": "function",
+      "answered_by": "电子出票 · 档案岗",
+      "answers": {
+        "verify_until": "2032"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "电子出票",
+    "function": "签发当日电子凭证",
+    "body": {
+      "subject": "function",
+      "answered_by": "电子出票 · 连续性管理",
+      "answers": {
+        "irreversible": "yes"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "退票初核",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "退票初核 · 接入维护",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "退票初核",
+    "function": "核查可退资格",
+    "body": {
+      "subject": "function",
+      "answered_by": "退票初核 · 连续性管理",
+      "answers": {
+        "irreversible": "no"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "退票初核",
+    "function": "核查可退资格",
+    "body": {
+      "subject": "function",
+      "answered_by": "退票初核 · 连续性管理",
+      "answers": {
+        "consequence": "medium"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "乘次账簿",
+    "function": "合并晚到乘次",
+    "body": {
+      "subject": "function",
+      "answered_by": "乘次账簿 · 档案岗",
+      "answers": {
+        "sensitive": ">5"
+      }
+    },
+    "after_collection": 1
+  }
+]

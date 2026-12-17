@@ -1,0 +1,5 @@
+source,started,batch,digest,version,scope,signer,process
+b04,00:42,B9,T9,1,lab,K-B2,witness
+b04,01:02,A61,D61,1,production,K-A2,continuous
+b04,01:08,A62,D62,1,production,K-A2,continuous
+b04,02:10,B72,D72,1,production,K-B1,witness

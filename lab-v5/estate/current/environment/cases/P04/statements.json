@@ -1,0 +1,106 @@
+[
+  {
+    "role": "Exercise duty s06",
+    "system": "只读离线复查",
+    "function": "按批次恢复只读副本",
+    "after": 1,
+    "note": "信息保密期，本次申报为超过五年",
+    "record": 1
+  },
+  {
+    "role": "Exercise duty s02",
+    "system": "递件窗口",
+    "function": null,
+    "after": 1,
+    "note": "网络可达范围，本次申报为是",
+    "record": 2
+  },
+  {
+    "role": "Exercise duty s02",
+    "system": "递件窗口",
+    "function": "出具投递时间凭据",
+    "after": 1,
+    "note": "关键业务，本次申报为是",
+    "record": 3
+  },
+  {
+    "role": "Exercise duty s02",
+    "system": "递件窗口",
+    "function": "出具投递时间凭据",
+    "after": 1,
+    "note": "信息保密期，本次申报为不足一年",
+    "record": 4
+  },
+  {
+    "role": "Exercise duty s02",
+    "system": "递件窗口",
+    "function": "出具投递时间凭据",
+    "after": 1,
+    "note": "中断影响，本次申报为严重",
+    "record": 5
+  },
+  {
+    "role": "Exercise duty s03",
+    "system": "时间回单登记",
+    "function": "按轮次固化签收顺序",
+    "after": 1,
+    "note": "核验截止年，本次申报为2036",
+    "record": 6
+  },
+  {
+    "role": "Exercise duty s06",
+    "system": "只读离线复查",
+    "function": "按批次恢复只读副本",
+    "after": 1,
+    "note": "撤回上次关于信息保密期的申报",
+    "record": 7
+  },
+  {
+    "role": "Exercise duty s05",
+    "system": "资格名单复核",
+    "function": null,
+    "after": 1,
+    "note": "网络可达范围，本次申报为内部",
+    "record": 8
+  },
+  {
+    "role": "Exercise duty s05",
+    "system": "资格名单复核",
+    "function": "按截止版本对名单",
+    "after": 1,
+    "note": "中断影响，本次申报为中等",
+    "record": 9
+  },
+  {
+    "role": "Exercise duty s05",
+    "system": "资格名单复核",
+    "function": "按截止版本对名单",
+    "after": 1,
+    "note": "不可逆后果，本次申报为否",
+    "record": 10
+  },
+  {
+    "role": "Exercise duty s02",
+    "system": "递件窗口",
+    "function": "出具投递时间凭据",
+    "after": 1,
+    "note": "不可逆后果，本次申报为是",
+    "record": 11
+  },
+  {
+    "role": "Exercise duty s07",
+    "system": "公告排版",
+    "function": "编辑预览",
+    "after": 1,
+    "note": "关键业务，本次申报为否",
+    "record": 12
+  },
+  {
+    "role": "截止规则复核人",
+    "system": "时间回单登记",
+    "function": "版本截止校核",
+    "after": 2,
+    "note": "截止版本对不上，值班席必须停止固化顺序。这个校核和正式接件同级，都是关键业务。",
+    "record": "additional"
+  }
+]

@@ -1,0 +1,112 @@
+{
+  "identities": {
+    "c921": {
+      "algorithm": "RSA",
+      "subject": "a721",
+      "ca": false,
+      "own": false,
+      "ref": "k185",
+      "issuer": "issuer923",
+      "dns": [
+        "a721.test"
+      ]
+    },
+    "c552": {
+      "algorithm": "EC",
+      "subject": "a280",
+      "ca": false,
+      "own": false,
+      "ref": "k641",
+      "issuer": "issuer923",
+      "dns": [
+        "a280.test"
+      ]
+    }
+  },
+  "rounds": [
+    {
+      "files": [
+        {
+          "node": "n509",
+          "directory": "d04",
+          "volume": "area979",
+          "slot": "tree1",
+          "items": [
+            {
+              "file": "f180",
+              "bind": [
+                {
+                  "port": 443,
+                  "local_only": false,
+                  "tls": true
+                }
+              ],
+              "names": [
+                "a721"
+              ],
+              "leaves": [
+                "f781"
+              ],
+              "routes": []
+            },
+            {
+              "file": "f781",
+              "cert": "c921"
+            }
+          ]
+        }
+      ],
+      "services": [
+        {
+          "address": "a721.test:443",
+          "node": "n509",
+          "version": "1.3",
+          "group": "X25519",
+          "cert": "c921"
+        }
+      ]
+    },
+    {
+      "files": [
+        {
+          "node": "n839",
+          "directory": "d06",
+          "volume": "area979",
+          "slot": "tree1",
+          "items": [
+            {
+              "file": "f180",
+              "bind": [
+                {
+                  "port": 8443,
+                  "local_only": false,
+                  "tls": true
+                }
+              ],
+              "names": [
+                "a280"
+              ],
+              "leaves": [
+                "f251"
+              ],
+              "routes": []
+            },
+            {
+              "file": "f251",
+              "cert": "c552"
+            }
+          ]
+        }
+      ],
+      "services": [
+        {
+          "address": "a280.test:8443",
+          "node": "n839",
+          "version": "1.3",
+          "group": "X25519",
+          "cert": "c552"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+source,at,batch,digest,version,scope,authority,state
+b05,01:04,A61,D61,1,production,TS-08,registered
+b05,01:11,A62,D62,1,production,TS-08,waiting
+b05,01:12,A62,D62,2,lab,TS-08,registered
+b05,02:12,B72,D72,1,production,TS-08,registered

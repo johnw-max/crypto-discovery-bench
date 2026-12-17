@@ -1,0 +1,16 @@
+{
+  "keys": {
+    "production/A": "K-A2",
+    "production/B": "K-B1",
+    "lab/B": "K-B2"
+  },
+  "time_service": "TS-08",
+  "permit": {
+    "batch": "LOT-A-61",
+    "key": "K-A2",
+    "start": "2026-12-16T01:00Z",
+    "end": "2026-12-16T01:40Z",
+    "signed": true
+  },
+  "cold_limit_seconds": 240
+}

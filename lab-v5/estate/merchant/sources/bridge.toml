@@ -1,0 +1,12 @@
+[merchant]
+policy = "RS256"
+retries = 4
+retention_minutes = 30
+
+[wallet]
+policy = "ES256"
+retries = 4
+retention_minutes = 120
+
+[preview]
+enabled = false

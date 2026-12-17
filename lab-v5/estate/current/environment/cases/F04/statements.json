@@ -1,0 +1,90 @@
+[
+  {
+    "role": "Exercise duty s06",
+    "system": "客户自助",
+    "function": "在线保单自助",
+    "after": 1,
+    "note": "关键业务，本次申报为否",
+    "record": 1
+  },
+  {
+    "role": "Exercise duty s06",
+    "system": "客户自助",
+    "function": "在线保单自助",
+    "after": 1,
+    "note": "信息保密期，本次申报为超过五年",
+    "record": 2
+  },
+  {
+    "role": "Exercise duty s06",
+    "system": "客户自助",
+    "function": "在线保单自助",
+    "after": 1,
+    "note": "不可逆后果，本次申报为否",
+    "record": 3
+  },
+  {
+    "role": "Exercise duty s06",
+    "system": "客户自助",
+    "function": "在线保单自助",
+    "after": 1,
+    "note": "中断影响，本次申报为严重",
+    "record": 4
+  },
+  {
+    "role": "Exercise duty s07",
+    "system": "经纪交件",
+    "function": null,
+    "after": 2,
+    "note": "网络可达范围，本次申报为内部",
+    "record": 5
+  },
+  {
+    "role": "Exercise duty s07",
+    "system": "经纪交件",
+    "function": null,
+    "after": 2,
+    "note": "网络可达范围，本次申报为合作方",
+    "record": 6
+  },
+  {
+    "role": "Exercise duty s07",
+    "system": "经纪交件",
+    "function": "经纪文件递交",
+    "after": 2,
+    "note": "关键业务，本次申报为是",
+    "record": 7
+  },
+  {
+    "role": "Exercise duty s07",
+    "system": "经纪交件",
+    "function": "经纪文件递交",
+    "after": 2,
+    "note": "信息保密期，本次申报为一至五年",
+    "record": 8
+  },
+  {
+    "role": "Exercise duty s01",
+    "system": "保单签发",
+    "function": "新保单签发",
+    "after": 2,
+    "note": "不可逆后果，本次申报为否",
+    "record": 9
+  },
+  {
+    "role": "Exercise duty s03",
+    "system": "赔付指令",
+    "function": "赔款指令出具",
+    "after": 2,
+    "note": "中断影响，本次申报为中等",
+    "record": 10
+  },
+  {
+    "role": "Exercise duty s03",
+    "system": "赔付指令",
+    "function": "赔款指令出具",
+    "after": 2,
+    "note": "不可逆后果，本次申报为否",
+    "record": 12
+  }
+]

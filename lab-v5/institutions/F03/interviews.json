@@ -1,0 +1,134 @@
+[
+  {
+    "system": "资金回单接入",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "资金回单接入 · 接入维护",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "资金回单接入",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "资金回单接入 · 接入维护",
+      "answers": {
+        "reach": "partners"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "资金回单接入",
+    "function": "现金腿回执接入",
+    "body": {
+      "subject": "function",
+      "answered_by": "资金回单接入 · 档案岗",
+      "answers": {
+        "sensitive": ">5"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "资金回单接入",
+    "function": "现金腿回执接入",
+    "body": {
+      "subject": "function",
+      "answered_by": "资金回单接入 · 连续性管理",
+      "answers": {
+        "consequence": "high"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "成员查询认证",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "成员查询认证 · 接入维护",
+      "answers": {
+        "reach": "partners"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "成员查询认证",
+    "function": "参与人门户身份认证",
+    "body": {
+      "subject": "function",
+      "answered_by": "成员查询认证 · 连续性管理",
+      "answers": {
+        "irreversible": "no"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "成员查询认证",
+    "function": "参与人门户身份认证",
+    "body": {
+      "subject": "function",
+      "answered_by": "成员查询认证 · 连续性管理",
+      "answers": {
+        "consequence": "medium"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "成员查询认证",
+    "function": "参与人门户身份认证",
+    "body": {
+      "subject": "function",
+      "answered_by": "成员查询认证 · 档案岗",
+      "answers": {
+        "sensitive": "1-5"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "试点最终出凭",
+    "function": "限额试点最终回执签发",
+    "body": {
+      "subject": "function",
+      "answered_by": "试点最终出凭 · 档案岗",
+      "answers": {
+        "verify_until": "2034"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "双腿放行",
+    "function": "双腿确认与最终放行",
+    "body": {
+      "subject": "function",
+      "answered_by": "双腿放行 · 连续性管理",
+      "answers": {
+        "critical": "yes"
+      }
+    },
+    "after_collection": 2
+  },
+  {
+    "system": "双腿放行",
+    "function": "两腿异常挂起",
+    "body": {
+      "subject": "function",
+      "answered_by": "结算异常岗",
+      "answers": {
+        "sensitive": ">5"
+      }
+    },
+    "after_collection": 2
+  }
+]

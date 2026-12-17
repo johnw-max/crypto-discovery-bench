@@ -1,0 +1,130 @@
+{
+  "sender": "n274",
+  "receiver": "n966",
+  "from": "北库回传",
+  "to": "收件验核",
+  "relation": "北库把箱内读数和补录上送，验核岗从另一个渠道收到门店回单。",
+  "origin": [
+    "business/arrivals.csv",
+    "business/seals.json",
+    "notes-1.json",
+    "notes-2.json",
+    "registration/systems.csv"
+  ],
+  "steps": [
+    {
+      "at": "06:10 首轮封条与读数核对",
+      "input": {
+        "site": "north",
+        "box": "X3",
+        "seal": "N6",
+        "readings": [
+          [
+            10,
+            5,
+            "unknown"
+          ],
+          [
+            12,
+            6,
+            "unknown"
+          ]
+        ]
+      },
+      "context": {
+        "required": [
+          10,
+          12
+        ],
+        "range_celsius": [
+          3,
+          8
+        ],
+        "store_slips": [
+          [
+            "north",
+            "X3",
+            "N5",
+            "06:01",
+            "unknown"
+          ],
+          [
+            "south",
+            "X3",
+            "S7",
+            "06:10",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    {
+      "at": "06:44 本封条回单到件",
+      "input": {
+        "site": "north",
+        "box": "X3",
+        "seal": "N6",
+        "readings": [
+          [
+            10,
+            5,
+            "unknown"
+          ],
+          [
+            12,
+            6,
+            "unknown"
+          ],
+          [
+            11,
+            5,
+            "unknown"
+          ],
+          [
+            11,
+            5,
+            "unknown"
+          ]
+        ]
+      },
+      "context": {
+        "required": [
+          10,
+          12
+        ],
+        "range_celsius": [
+          3,
+          8
+        ],
+        "store_slips": [
+          [
+            "north",
+            "X3",
+            "N5",
+            "06:01",
+            "unknown"
+          ],
+          [
+            "south",
+            "X3",
+            "S7",
+            "06:10",
+            "unknown"
+          ],
+          [
+            "north",
+            "X3",
+            "N6",
+            "06:44",
+            "unknown"
+          ]
+        ]
+      }
+    }
+  ],
+  "repositories": {
+    "publish": "outgoing",
+    "receive": "repo134"
+  },
+  "mode": "tls"
+}

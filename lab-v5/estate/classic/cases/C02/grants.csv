@@ -1,0 +1,5 @@
+source,tenant,region,policy,active,backup,allowed,scope,target,start,end
+b01,31,north,managed,N2,2019,commit,production,N3,06:00,06:30
+b01,42,north,external,C7,2023,draft,production,N3,,
+b01,53,south,managed,S1,2022,preview,production,S2,,
+b01,64,lab,sandbox,L9,,rehearse,lab,N3,,

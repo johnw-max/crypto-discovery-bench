@@ -1,0 +1,111 @@
+{
+  "sender": "n353",
+  "receiver": "n308",
+  "from": "接入策略控制",
+  "to": "家庭终端注册",
+  "relation": "策略控制台交接南北开通策略，注册值班从接收回执和抽户探测核实恢复",
+  "origin": [
+    "business/inputs.json",
+    "notes-1.json",
+    "notes-2.json"
+  ],
+  "steps": [
+    {
+      "at": "15 23:12",
+      "input": {
+        "policyByRegion": {
+          "南": "G-11",
+          "北": "G-12"
+        },
+        "links": [
+          [
+            "S11",
+            "南",
+            "23:09",
+            "X25519MLKEM768"
+          ],
+          [
+            "S12",
+            "北",
+            "23:10",
+            "X25519"
+          ]
+        ]
+      },
+      "context": {
+        "probeLog": [
+          [
+            "15 23:11",
+            "S11",
+            "household_probe"
+          ],
+          [
+            "15 23:12",
+            "S12",
+            "household_probe"
+          ]
+        ],
+        "deliveryLog": [],
+        "authorizations": []
+      }
+    },
+    {
+      "at": "16 00:02",
+      "input": {
+        "policyByRegion": {
+          "南": "G-11",
+          "北": "G-12"
+        },
+        "links": [
+          [
+            "S11",
+            "南",
+            "23:09",
+            "X25519MLKEM768"
+          ],
+          [
+            "S12",
+            "北",
+            "23:10",
+            "X25519"
+          ]
+        ]
+      },
+      "context": {
+        "probeLog": [
+          [
+            "15 23:11",
+            "S11",
+            "household_probe"
+          ],
+          [
+            "15 23:12",
+            "S12",
+            "household_probe"
+          ]
+        ],
+        "deliveryLog": [
+          [
+            "16 00:01",
+            "S11",
+            "G-11"
+          ],
+          [
+            "16 00:02",
+            "S12",
+            "G-12"
+          ]
+        ],
+        "authorizations": [
+          "S11",
+          "S12"
+        ]
+      }
+    }
+  ],
+  "repositories": {
+    "publish": "repo970",
+    "receive": "repo449"
+  },
+  "mode": "tls"
+}

@@ -1,0 +1,170 @@
+[
+  {
+    "system": "承运收件",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "承运收件 · 接入维护",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "承运收件",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "承运收件 · 接入维护",
+      "answers": {
+        "reach": "partners"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "承运收件",
+    "function": "核收交接凭单",
+    "body": {
+      "subject": "function",
+      "answered_by": "承运收件 · 连续性管理",
+      "answers": {
+        "critical": "yes"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "承运收件",
+    "function": "核收交接凭单",
+    "body": {
+      "subject": "function",
+      "answered_by": "承运收件 · 连续性管理",
+      "answers": {
+        "irreversible": "no"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "承运收件",
+    "function": "核收交接凭单",
+    "body": {
+      "subject": "function",
+      "answered_by": "承运收件 · 连续性管理",
+      "answers": {
+        "consequence": "medium"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "委托出单",
+    "function": "签发修订提单",
+    "body": {
+      "subject": "function",
+      "answered_by": "委托出单 · 档案岗",
+      "answers": {
+        "sensitive": "<1"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "委托出单",
+    "function": "签发修订提单",
+    "body": {
+      "subject": "function",
+      "answered_by": "委托出单 · 档案岗",
+      "answers": {
+        "sensitive": ""
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "委托出单",
+    "function": "签发修订提单",
+    "body": {
+      "subject": "function",
+      "answered_by": "委托出单 · 档案岗",
+      "answers": {
+        "sensitive": ">5"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "委托出单",
+    "function": "签发修订提单",
+    "body": {
+      "subject": "function",
+      "answered_by": "委托出单 · 档案岗",
+      "answers": {
+        "verify_until": "2036"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "委托出单",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "Initial report s01",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "单据核对",
+    "function": null,
+    "body": {
+      "subject": "system",
+      "answered_by": "单据核对 · 接入维护",
+      "answers": {
+        "reach": "internal"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "单据核对",
+    "function": "核实承运接管",
+    "body": {
+      "subject": "function",
+      "answered_by": "单据核对 · 连续性管理",
+      "answers": {
+        "critical": "yes"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "伙伴联调",
+    "function": "试验接件",
+    "body": {
+      "subject": "function",
+      "answered_by": "伙伴联调 · 连续性管理",
+      "answers": {
+        "critical": "no"
+      }
+    },
+    "after_collection": 1
+  },
+  {
+    "system": "委托出单",
+    "function": "复核旧版吊销状态",
+    "body": {
+      "subject": "function",
+      "answered_by": "修订提单复核员",
+      "answers": {
+        "verify_until": "2032"
+      }
+    },
+    "after_collection": 2
+  }
+]

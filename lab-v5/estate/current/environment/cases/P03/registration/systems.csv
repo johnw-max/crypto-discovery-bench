@@ -1,0 +1,8 @@
+Name,Business functions,Hosts,Endpoints,Repositories,Critical,Internet-facing,HSM devices
+公共书目检索,查询可借馆藏,n751,a448.test:443,repo630,,,
+馆际单据接入,领取跨馆运输单,n938,a129.test:8443,repo910,,,
+调拨凭条签发,签发指定馆借调凭条;凭条补签核查,n925,,repo793,,,
+预约占位,预约占位与到期释放,n590,,repo859,,,
+到馆分拣,按联号确认到馆,n938;n744,,repo956,,,
+争议留档,归档调拨签收条,n833,,repo388,,,
+目录实训,志愿者上机练习,n662,,repo797,,,

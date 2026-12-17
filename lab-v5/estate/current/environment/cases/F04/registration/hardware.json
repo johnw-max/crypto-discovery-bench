@@ -1,0 +1,41 @@
+[
+  {
+    "equipment": "unit223",
+    "slot": "policy-sign-v2",
+    "algorithm": "RSA",
+    "bits": 2048,
+    "purpose": "Signature",
+    "callers": [
+      {
+        "alias": "a802"
+      }
+    ],
+    "key_ref": null
+  },
+  {
+    "equipment": "unit223",
+    "slot": "claims-proof-v1",
+    "algorithm": "RSA",
+    "bits": 2048,
+    "purpose": "Signature",
+    "callers": [
+      {
+        "alias": "a498"
+      }
+    ],
+    "key_ref": null
+  },
+  {
+    "equipment": "unit223",
+    "slot": "pay-sign-v2",
+    "algorithm": "EC",
+    "bits": 256,
+    "purpose": "Signature",
+    "callers": [
+      {
+        "alias": "a604"
+      }
+    ],
+    "key_ref": null
+  }
+]

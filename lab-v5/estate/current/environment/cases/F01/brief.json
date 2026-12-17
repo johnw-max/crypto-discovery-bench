@@ -1,0 +1,97 @@
+{
+  "systems": [
+    {
+      "id": "s01",
+      "name": "甲行企业渠道"
+    },
+    {
+      "id": "s02",
+      "name": "乙社企业渠道"
+    },
+    {
+      "id": "s03",
+      "name": "个人银行"
+    },
+    {
+      "id": "s04",
+      "name": "利率公示"
+    },
+    {
+      "id": "s05",
+      "name": "甲行存款账"
+    },
+    {
+      "id": "s06",
+      "name": "乙社存款账"
+    },
+    {
+      "id": "s07",
+      "name": "日结控制"
+    },
+    {
+      "id": "s08",
+      "name": "清算交接"
+    },
+    {
+      "id": "s09",
+      "name": "信贷作业"
+    },
+    {
+      "id": "s10",
+      "name": "契据保管"
+    },
+    {
+      "id": "s11",
+      "name": "档案索引"
+    },
+    {
+      "id": "s12",
+      "name": "员工认证"
+    },
+    {
+      "id": "s13",
+      "name": "证书管理"
+    },
+    {
+      "id": "s14",
+      "name": "密码设备管理"
+    },
+    {
+      "id": "s15",
+      "name": "报表发送"
+    },
+    {
+      "id": "s16",
+      "name": "容灾中继"
+    },
+    {
+      "id": "s17",
+      "name": "整合演练"
+    },
+    {
+      "id": "s18",
+      "name": "网点利息调整"
+    }
+  ],
+  "context": "两套账务和客户渠道同时保留。请复核月末结算、对外报送与旧件读取的切换依据。",
+  "functions": {
+    "s01": "Corporate payment files",
+    "s02": "Acquired-bank merchant statement push",
+    "s03": "Customer transfer initiation",
+    "s04": "Anonymous rate sheets",
+    "s05": "甲行 bookings and balances",
+    "s06": "乙社 balance inquiry and retained booking route",
+    "s07": "End-of-day reconciliation and acceptance",
+    "s08": "Outbound settlement and receipt matching",
+    "s09": "Loan origination and amendment",
+    "s10": "Retained loan evidence and historical verification",
+    "s11": "Search retained application metadata",
+    "s12": "Staff identity and token issuance",
+    "s13": "Issuance and trust-store operations for two entities",
+    "s14": "Managed signing, wrapping, and timestamp queue",
+    "s15": "Regulatory file dispatch and acknowledgments",
+    "s16": "Cross-site replication and recovery fanout",
+    "s17": "Nonproduction integration rehearsal",
+    "s18": "Regional funding adjustment exports"
+  }
+}
