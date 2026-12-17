@@ -1,0 +1,23 @@
+{
+  "domain": "laboratory",
+  "edge": "laboratory-access",
+  "change": "divide",
+  "link": "cache",
+  "derive": "hkdf",
+  "channels": [
+    {
+      "name": "witness-register",
+      "field": "runs",
+      "source": "outgoing",
+      "mirror": "laboratory-publish",
+      "method": "ed"
+    },
+    {
+      "name": "released-lots",
+      "field": "production",
+      "source": "received",
+      "mirror": "laboratory-records",
+      "method": "rsa"
+    }
+  ]
+}

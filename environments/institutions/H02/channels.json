@@ -1,0 +1,23 @@
+{
+  "domain": "imaging",
+  "edge": "imaging-access",
+  "change": "reuse",
+  "link": "partial",
+  "derive": "pbkdf2",
+  "channels": [
+    {
+      "name": "archive-list",
+      "field": "manifest",
+      "source": "outgoing",
+      "mirror": "imaging-publish",
+      "method": "ed"
+    },
+    {
+      "name": "verified-shelf",
+      "field": "routing",
+      "source": "received",
+      "mirror": "imaging-records",
+      "method": "rsa"
+    }
+  ]
+}

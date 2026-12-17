@@ -1,0 +1,23 @@
+{
+  "domain": "admission",
+  "edge": "admission-access",
+  "change": "merge",
+  "link": "live",
+  "derive": "hkdf",
+  "channels": [
+    {
+      "name": "checkin-stub",
+      "field": "ticket",
+      "source": "outgoing",
+      "mirror": "admission-publish",
+      "method": "ec"
+    },
+    {
+      "name": "seat-register",
+      "field": "seatWritten",
+      "source": "received",
+      "mirror": "admission-records",
+      "method": "ed"
+    }
+  ]
+}

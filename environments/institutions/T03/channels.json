@@ -1,0 +1,23 @@
+{
+  "domain": "campus",
+  "edge": "campus-access",
+  "change": "share",
+  "link": "partial",
+  "derive": "hkdf",
+  "channels": [
+    {
+      "name": "device-record",
+      "field": "entryJournal",
+      "source": "outgoing",
+      "mirror": "campus-publish",
+      "method": "ec"
+    },
+    {
+      "name": "usage-record",
+      "field": "activity",
+      "source": "received",
+      "mirror": "campus-records",
+      "method": "ed"
+    }
+  ]
+}

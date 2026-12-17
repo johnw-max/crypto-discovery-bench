@@ -1,0 +1,23 @@
+{
+  "domain": "referral",
+  "edge": "referral-access",
+  "change": "share",
+  "link": "join",
+  "derive": "pbkdf2",
+  "channels": [
+    {
+      "name": "case-transfer",
+      "field": "payload",
+      "source": "outgoing",
+      "mirror": "referral-publish",
+      "method": "ec"
+    },
+    {
+      "name": "latest-receipt",
+      "field": "latestSequence",
+      "source": "received",
+      "mirror": "referral-records",
+      "method": "ed"
+    }
+  ]
+}

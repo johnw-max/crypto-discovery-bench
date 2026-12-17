@@ -1,0 +1,23 @@
+{
+  "domain": "exchange",
+  "edge": "exchange-access",
+  "change": "share",
+  "link": "cache",
+  "derive": "pbkdf2",
+  "channels": [
+    {
+      "name": "supplier-ticket",
+      "field": "items",
+      "source": "outgoing",
+      "mirror": "exchange-publish",
+      "method": "rsa"
+    },
+    {
+      "name": "interval-total",
+      "field": "net",
+      "source": "received",
+      "mirror": "exchange-records",
+      "method": "ec"
+    }
+  ]
+}

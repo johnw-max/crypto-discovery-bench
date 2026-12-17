@@ -1,0 +1,23 @@
+{
+  "domain": "federation",
+  "edge": "federation-access",
+  "change": "roll",
+  "link": "private",
+  "derive": "pbkdf2",
+  "channels": [
+    {
+      "name": "key-catalog",
+      "field": "published",
+      "source": "outgoing",
+      "mirror": "federation-publish",
+      "method": "ec"
+    },
+    {
+      "name": "session-record",
+      "field": "appConfirmed",
+      "source": "received",
+      "mirror": "federation-records",
+      "method": "ed"
+    }
+  ]
+}

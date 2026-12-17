@@ -1,0 +1,23 @@
+{
+  "domain": "permit",
+  "edge": "permit-access",
+  "change": "roll",
+  "link": "partial",
+  "derive": "hkdf",
+  "channels": [
+    {
+      "name": "withdrawn-list",
+      "field": "revocations",
+      "source": "outgoing",
+      "mirror": "permit-publish",
+      "method": "ed"
+    },
+    {
+      "name": "counter-edition",
+      "field": "editionChecked",
+      "source": "received",
+      "mirror": "permit-records",
+      "method": "rsa"
+    }
+  ]
+}

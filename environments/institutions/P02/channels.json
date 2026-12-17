@@ -1,0 +1,23 @@
+{
+  "domain": "records",
+  "edge": "records-access",
+  "change": "replace",
+  "link": "cache",
+  "derive": "pbkdf2",
+  "channels": [
+    {
+      "name": "open-decision",
+      "field": "envelopes",
+      "source": "outgoing",
+      "mirror": "records-publish",
+      "method": "rsa"
+    },
+    {
+      "name": "copy-register",
+      "field": "registration",
+      "source": "received",
+      "mirror": "records-records",
+      "method": "ec"
+    }
+  ]
+}

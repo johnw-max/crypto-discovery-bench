@@ -1,0 +1,23 @@
+{
+  "domain": "treasury",
+  "edge": "treasury-access",
+  "change": "divide",
+  "link": "partial",
+  "derive": "pbkdf2",
+  "channels": [
+    {
+      "name": "clearing-notice",
+      "field": "notices",
+      "source": "outgoing",
+      "mirror": "treasury-publish",
+      "method": "rsa"
+    },
+    {
+      "name": "report-status",
+      "field": "dispatch",
+      "source": "received",
+      "mirror": "treasury-records",
+      "method": "ec"
+    }
+  ]
+}

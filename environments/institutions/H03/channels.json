@@ -1,0 +1,23 @@
+{
+  "domain": "district",
+  "edge": "district-access",
+  "change": "replace",
+  "link": "private",
+  "derive": "hkdf",
+  "channels": [
+    {
+      "name": "month-edition",
+      "field": "edition",
+      "source": "outgoing",
+      "mirror": "district-publish",
+      "method": "rsa"
+    },
+    {
+      "name": "county-review",
+      "field": "progress",
+      "source": "received",
+      "mirror": "district-records",
+      "method": "ec"
+    }
+  ]
+}

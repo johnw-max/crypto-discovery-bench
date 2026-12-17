@@ -1,0 +1,23 @@
+{
+  "domain": "offshore",
+  "edge": "offshore-access",
+  "change": "reuse",
+  "link": "cache",
+  "derive": "hkdf",
+  "channels": [
+    {
+      "name": "shore-bundle",
+      "field": "packages",
+      "source": "outgoing",
+      "mirror": "offshore-publish",
+      "method": "ed"
+    },
+    {
+      "name": "transfer-jobs",
+      "field": "jobs",
+      "source": "received",
+      "mirror": "offshore-records",
+      "method": "rsa"
+    }
+  ]
+}

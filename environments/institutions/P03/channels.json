@@ -1,0 +1,23 @@
+{
+  "domain": "reservation",
+  "edge": "reservation-access",
+  "change": "merge",
+  "link": "live",
+  "derive": "hkdf",
+  "channels": [
+    {
+      "name": "loan-ticket",
+      "field": "handoff",
+      "source": "outgoing",
+      "mirror": "reservation-publish",
+      "method": "ec"
+    },
+    {
+      "name": "booking-result",
+      "field": "transaction",
+      "source": "received",
+      "mirror": "reservation-records",
+      "method": "ed"
+    }
+  ]
+}

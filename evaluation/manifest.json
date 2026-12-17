@@ -1,0 +1,617 @@
+{
+  "edition": 2,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sha256": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9",
+      "origin": "Original offline utility or code terms",
+      "license": "MIT"
+    },
+    {
+      "path": "answers/civic01.json",
+      "sha256": "22d13cc003f566ee29af0ee58b5bacb11c89ba6eb9096c31894a2c4aadd9c4f5",
+      "origin": "Original public grading guide for this case",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "answers/civic02.json",
+      "sha256": "1a9477cabac83625bd1f537dacd58bb03ad8112cc893ef55c4ce42c9cd8360fe",
+      "origin": "Original public grading guide for this case",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "answers/civic03.json",
+      "sha256": "b8eb7b6ac6da2903703be1a9dd8f0a58b76ca8a3476187db4d2ba395b173e57f",
+      "origin": "Original public grading guide for this case",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "answers/civic04.json",
+      "sha256": "5b67def5d6622779fe02dd570fe72f6c4e79fff027d4a558baed5e7971bdfee2",
+      "origin": "Original public grading guide for this case",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "answers/finance01.json",
+      "sha256": "37bd5b991ccc7c372b94b5b2f751691fe7027266eaa48cef04c95bbb97ce2950",
+      "origin": "Original public grading guide for this case",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "answers/finance02.json",
+      "sha256": "8fcf657a5b29340d00051f40af079c9096b626a323b39a641abd06d8da337e0d",
+      "origin": "Original public grading guide for this case",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "answers/finance03.json",
+      "sha256": "4d0fa141e321662c9370ae78a28fc90d46cbfdf3a9f48d5573b661640f95e878",
+      "origin": "Original public grading guide for this case",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "answers/finance04.json",
+      "sha256": "99e6884a9def6776260a326640aa7d0a157da838fc105eee9afec7ebf6d0d576",
+      "origin": "Original public grading guide for this case",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "answers/health01.json",
+      "sha256": "97752559bd79f21b67b75791e0cc6736fd52dcfc8943b1b5f5c37f0773856477",
+      "origin": "Original public grading guide for this case",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "answers/health02.json",
+      "sha256": "cdc182970cb8d746f9065287285d06dd73b2f457b08f7cc08515f03dfc3a7dd6",
+      "origin": "Original public grading guide for this case",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "answers/health03.json",
+      "sha256": "5c340339056c0dd7a87b7616c4b152afd74f82ff0db057c0cf93af09bac5c8d8",
+      "origin": "Original public grading guide for this case",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "answers/health04.json",
+      "sha256": "d9a534cc4aa67ecb1e32b6bf86726b517bed2ee9ca91ba9f1b16a4a8cfc61327",
+      "origin": "Original public grading guide for this case",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "answers/industry01.json",
+      "sha256": "fad386922d45e14d6617272d47bb9bd018548805f1a9f8c86452363bde304913",
+      "origin": "Original public grading guide for this case",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "answers/industry02.json",
+      "sha256": "cd7b48fecfb691212e157dc7ccc2b75164e74f2af3ce85657013bfede2ce9502",
+      "origin": "Original public grading guide for this case",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "answers/industry03.json",
+      "sha256": "c08fb457e7ca72dec406329a72498c9dd6417b21c88ac39e430efd070cc953bb",
+      "origin": "Original public grading guide for this case",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "answers/industry04.json",
+      "sha256": "8ff6c9188db15c22393c4690094479f60b725749c919b491369d4919de8289c8",
+      "origin": "Original public grading guide for this case",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "answers/retail01.json",
+      "sha256": "71dd7a18383937af6ce0b4df041b61456d8beb257ebb9ed31da830ef4ac9f6f8",
+      "origin": "Original public grading guide for this case",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "answers/retail02.json",
+      "sha256": "edba3452479eb3a17497cd2b0747ad0f2ae2a1e92d881b8824b21a75955de50c",
+      "origin": "Original public grading guide for this case",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "answers/retail03.json",
+      "sha256": "20877a484bf431debcf925d45ca4583549d9b92cfe7a74694b05b5990861341a",
+      "origin": "Original public grading guide for this case",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "answers/retail04.json",
+      "sha256": "04496c6c286d2b053296fe9a4a7ad77acd23b0c681198108c99b99a920a13f29",
+      "origin": "Original public grading guide for this case",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "answers/software01.json",
+      "sha256": "46bcfcede06935689243a4173c053429db9690658f9b3b78e0004013fe02cfa2",
+      "origin": "Original public grading guide for this case",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "answers/software02.json",
+      "sha256": "2f236960b8f399348c6af9f3f12a811514cbf6928359a0d3c072fed04d48724e",
+      "origin": "Original public grading guide for this case",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "answers/software03.json",
+      "sha256": "b60c5fa8b8837086283d807785e2e1e5bc5d8d19194e4fe1f13ba7fbe4e1dbf0",
+      "origin": "Original public grading guide for this case",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "answers/software04.json",
+      "sha256": "65bfcadb0e3d2ce47b5000d7bc1d3eabe36985623fb78bd22b570a091ec6b482",
+      "origin": "Original public grading guide for this case",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "answers/telecom01.json",
+      "sha256": "e06ac389053222984b916010403666494a6f32d44d30c6b578d54752cb92b5a4",
+      "origin": "Original public grading guide for this case",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "answers/telecom02.json",
+      "sha256": "9daa7af03f1a45578b7e7507ed6afc51dda11f553ece8ba5284852289428548e",
+      "origin": "Original public grading guide for this case",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "answers/telecom03.json",
+      "sha256": "c38e04429ee4786445ce8c291fb0ce16c36993a17f3cfc518f007ea1c654bfd5",
+      "origin": "Original public grading guide for this case",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "answers/telecom04.json",
+      "sha256": "5e99e439701a705621479b122893b84582e5095d245bf12e4e0965343c9a0a7c",
+      "origin": "Original public grading guide for this case",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "answers/transit01.json",
+      "sha256": "b9240d334ab921c47b70420026c1d49adafe7713f012a14bec874624690224ab",
+      "origin": "Original public grading guide for this case",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "answers/transit02.json",
+      "sha256": "56acba547fef936263456b102a585bfaebf15b830bcd467ef2aecbe05957ab47",
+      "origin": "Original public grading guide for this case",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "answers/transit03.json",
+      "sha256": "56b9c728108ccc5add94d6b6da0a927dae147f4bf589bae6ee01af293dce8f60",
+      "origin": "Original public grading guide for this case",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "answers/transit04.json",
+      "sha256": "e3b3ee05ae1a1497a4be603fb2da88aeeefcf522f3a5ec3c14ed8e247fa95a93",
+      "origin": "Original public grading guide for this case",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "bench.py",
+      "sha256": "c1e8b06971e0c08ef2c4fec28818a7c155cc7b153c9efe19099364eb86e81509",
+      "origin": "Original offline utility or code terms",
+      "license": "MIT"
+    },
+    {
+      "path": "cases/civic01.json",
+      "sha256": "c70f96b4fee3ed3f96f9cfa5797daa171400436ca360cbce392da478566b1125",
+      "origin": "Original synthetic institution and neutral observation records",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "cases/civic02.json",
+      "sha256": "b765a03c4d2f58ea7b2200e326dd08135dc734718b97ded2e72e0672fe7eca43",
+      "origin": "Original synthetic institution and neutral observation records",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "cases/civic03.json",
+      "sha256": "7d2512611a62b066a00f7528d7c583a7187b356b37a0c572d7ca9cfe2faa321a",
+      "origin": "Original synthetic institution and neutral observation records",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "cases/civic04.json",
+      "sha256": "f9da92006f9dcade4e268d344ed68e1fd00b94b26d6cca3a801d227a6be9153f",
+      "origin": "Original synthetic institution and neutral observation records",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "cases/finance01.json",
+      "sha256": "a745becfdffe2071e0e05513255b58323a2e274556211e4726516093227cb53c",
+      "origin": "Original synthetic institution and neutral observation records",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "cases/finance02.json",
+      "sha256": "8160d3724331f5e100eb9e879909f4893623d2ce2d70b8af35143519caf14ede",
+      "origin": "Original synthetic institution and neutral observation records",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "cases/finance03.json",
+      "sha256": "34a98100a6c2c786ecfbb63eaab6c4e52db4e7b81b9f156d648e7f5742a5b34a",
+      "origin": "Original synthetic institution and neutral observation records",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "cases/finance04.json",
+      "sha256": "e3fdc027bcb3a94121a4eb3aa47b945e73d97ec919b96f20e70fd39bb09fc5a3",
+      "origin": "Original synthetic institution and neutral observation records",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "cases/health01.json",
+      "sha256": "23155e6ac12d1063d89934d4f81f800acad4b6b421bc3142233ccc8a752cf4ac",
+      "origin": "Original synthetic institution and neutral observation records",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "cases/health02.json",
+      "sha256": "eb469ac6e976c23f7d705321f2614f3ddd2b5fe6415fffd4a7986f90f7ccae21",
+      "origin": "Original synthetic institution and neutral observation records",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "cases/health03.json",
+      "sha256": "27d48a00658c2297e6c3753884bfa568e7f9f59dd46567e2aef1651ab32ab7a0",
+      "origin": "Original synthetic institution and neutral observation records",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "cases/health04.json",
+      "sha256": "5070db66cdfa861f3d2b136b6111345257dfe975e378788e99b822283a0a4a87",
+      "origin": "Original synthetic institution and neutral observation records",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "cases/industry01.json",
+      "sha256": "59faf5634da16f500453520966a56b10a0fdf190c7d49532cdd0ba8e2493b28b",
+      "origin": "Original synthetic institution and neutral observation records",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "cases/industry02.json",
+      "sha256": "52f2c1e40951654535e8eec5fa86721df4ab6ef0d2403c5bea706ed25f7fd7b8",
+      "origin": "Original synthetic institution and neutral observation records",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "cases/industry03.json",
+      "sha256": "f493166759d011168d0a5c06972589cdbc82a1c0cae438dbffc888b240355d59",
+      "origin": "Original synthetic institution and neutral observation records",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "cases/industry04.json",
+      "sha256": "04147e3c8abb3985f39905e777a528ec3069a4af79176410e5154fa9fe3c75c4",
+      "origin": "Original synthetic institution and neutral observation records",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "cases/retail01.json",
+      "sha256": "6dd546964fe367acced302242af0f2bd23f75a4c83296808c0f1c0b246f87890",
+      "origin": "Original synthetic institution and neutral observation records",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "cases/retail02.json",
+      "sha256": "4e4513bee80c25b12ef61dff016599376e86035ad0585f59822ff169db762960",
+      "origin": "Original synthetic institution and neutral observation records",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "cases/retail03.json",
+      "sha256": "ad166dd4aea5a8473ffafe9a97e25ac0ef5844d65417af870d566d754a77e39e",
+      "origin": "Original synthetic institution and neutral observation records",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "cases/retail04.json",
+      "sha256": "c2713858dd992565aba78ce8cd6461ec5be2f2af01b09332aa9a09796d6659a1",
+      "origin": "Original synthetic institution and neutral observation records",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "cases/software01.json",
+      "sha256": "691b7c063f894bf3fa2457a3585bb49653a24108b63e5f9eba4ee7b05dd86556",
+      "origin": "Original synthetic institution and neutral observation records",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "cases/software02.json",
+      "sha256": "ef932c951321a8c1393185a040b98b190d8b4d75e55788135c03f49af8f772e7",
+      "origin": "Original synthetic institution and neutral observation records",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "cases/software03.json",
+      "sha256": "dcbea8c04409651687cd2fd4f785a79b60fe91479f4c258ccabe702f794f4eca",
+      "origin": "Original synthetic institution and neutral observation records",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "cases/software04.json",
+      "sha256": "c4b3bdfd34a6d8cfdd11c87eea9ce1f9f4aa18b3c6adca77fc72eb7e11a56efb",
+      "origin": "Original synthetic institution and neutral observation records",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "cases/telecom01.json",
+      "sha256": "be9cf1be591931c27e7c6c70a8a876a93f708e487437f4b52c02b9692a935247",
+      "origin": "Original synthetic institution and neutral observation records",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "cases/telecom02.json",
+      "sha256": "5eac36fdbd9a79f2ee783c940b3f5aa87b5161d9f328e9d3a85f64f94018e61c",
+      "origin": "Original synthetic institution and neutral observation records",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "cases/telecom03.json",
+      "sha256": "91d284a570059ddf643df3970bd2237c7fb2d4d07cd9d1df8781b1ccaee6311a",
+      "origin": "Original synthetic institution and neutral observation records",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "cases/telecom04.json",
+      "sha256": "243cb5440d4a23faed1ad3213af696838169e340ad976d72a8761a18db0919e7",
+      "origin": "Original synthetic institution and neutral observation records",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "cases/transit01.json",
+      "sha256": "a3a95962135243c9a94c04ce6f6ec7e6a8c8a63ffe6e3de5053f01236ea5464d",
+      "origin": "Original synthetic institution and neutral observation records",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "cases/transit02.json",
+      "sha256": "3e7848c6d325efdfa843c5ab42e2f0815232a247b30baa0ee957b26cf4c998d1",
+      "origin": "Original synthetic institution and neutral observation records",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "cases/transit03.json",
+      "sha256": "5811cb4dcd712d84e8a51ad77a793858f1fb8a2b384d8d33c035c746d8e22d03",
+      "origin": "Original synthetic institution and neutral observation records",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "cases/transit04.json",
+      "sha256": "75d1c6faa17ab39e0c9bea2e2baa8d16db59e49a34abef6a966a1b6bf56cd4d7",
+      "origin": "Original synthetic institution and neutral observation records",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "catalog.csv",
+      "sha256": "7c096ae4f34dcef867e00872f1d2f0b1bce8af67daa4b7c0e500019d48b98fb2",
+      "origin": "Original project documentation, licensing and index",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "examples/coding.csv",
+      "sha256": "340e9f480cf38c607aea258292eef2d9d236eef67c841b50953d87b914c08fef",
+      "origin": "Illustrative reviewer worksheet",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "FORMAT.md",
+      "sha256": "89deb6155f14f67f2c562b9a02798fb5a477dc7b0846e8b6acfa88a6b69a92b3",
+      "origin": "Original project documentation, licensing and index",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "GUIDE.zh.md",
+      "sha256": "d1f7a9e77c7bdf936b174c205290024cfad3e2bfd10655f72a1819a68b57cdde",
+      "origin": "Original project documentation, licensing and index",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "LICENSE-CODE",
+      "sha256": "46aa534c45226ab136b4cdd9585f466a10f4240266046c2a7317fe440bbcfa9f",
+      "origin": "Original offline utility or code terms",
+      "license": "MIT"
+    },
+    {
+      "path": "LICENSE-DATA.md",
+      "sha256": "28d14ea2a000cdd6588b9b2b1ee31089bb08bcf49e74ae2a2c447ac90ae3a159",
+      "origin": "Original project documentation, licensing and index",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "ORIGIN.md",
+      "sha256": "29db6ab03390d9b08aebb2d363a9f41f0711c2159e0179a43498b219caadf608",
+      "origin": "Original project documentation, licensing and index",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "README.md",
+      "sha256": "d0bff7f3800863932ff4b301c0f9d51d364d66bda7f1736594d841cc2933d586",
+      "origin": "Original project documentation, licensing and index",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "sources.csv",
+      "sha256": "7413d03409f9ec9a82b092c241e967aff8401cea3d30101a4bd741dc577eb4d5",
+      "origin": "Original project documentation, licensing and index",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "starter/.gitattributes",
+      "sha256": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9",
+      "origin": "Introductory edition 1, unchanged",
+      "license": "MIT"
+    },
+    {
+      "path": "starter/answers/case01.json",
+      "sha256": "93d7d5002f7a1de3f6b6f7904bc4e92bb7a109bce9c7f1440b238c1b07bc0f4f",
+      "origin": "Introductory edition 1, unchanged",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "starter/answers/case02.json",
+      "sha256": "fa213c2130c115c99db573350361fb1662ee8127d58f6de06483b6c36f0110b5",
+      "origin": "Introductory edition 1, unchanged",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "starter/answers/case03.json",
+      "sha256": "06c039ede78f5cba0e68854c061c570fa9f68a5443c01a3ed6835fe45b323eed",
+      "origin": "Introductory edition 1, unchanged",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "starter/answers/case04.json",
+      "sha256": "bf619bdf3dff74bfea3e34a4bccb0f52cd0d71a1ae825d67dbb7f363c866e60f",
+      "origin": "Introductory edition 1, unchanged",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "starter/answers/case05.json",
+      "sha256": "14676fb2fcb52ffe74d2637c3982d7bd48c0e8a642cc14a0e1be8987c1dd6088",
+      "origin": "Introductory edition 1, unchanged",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "starter/answers/case06.json",
+      "sha256": "7cb4ee9a0096142049e7093fa54b7f268e1f2a6894a9ade85c3488603c6e215a",
+      "origin": "Introductory edition 1, unchanged",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "starter/answers/case07.json",
+      "sha256": "0c58ec5503249eeb63ba224109a87dc7bffdf60c393d1a313cd508087e229ddf",
+      "origin": "Introductory edition 1, unchanged",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "starter/answers/case08.json",
+      "sha256": "c74071773571fc5a44056904001dd370eee90ff6d4e488554895dd946fa0bd1d",
+      "origin": "Introductory edition 1, unchanged",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "starter/bench.py",
+      "sha256": "6cc593eb7d5919d2ffa7d424079ace312a256c90b3d65f99161815e1a9d978a8",
+      "origin": "Introductory edition 1, unchanged",
+      "license": "MIT"
+    },
+    {
+      "path": "starter/cases/case01.json",
+      "sha256": "3f48b8cf192801d9734183b5aec69259bc216280be513612aa7bf9a24193738a",
+      "origin": "Introductory edition 1, unchanged",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "starter/cases/case02.json",
+      "sha256": "4c6a22e052f63a50773aeeed38e9aa44c72e68a39b193a2db240ea492822acaa",
+      "origin": "Introductory edition 1, unchanged",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "starter/cases/case03.json",
+      "sha256": "8bad232ea755e020c61332fede5ea212f282ee5742257008d4fbb2ad54cb23d6",
+      "origin": "Introductory edition 1, unchanged",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "starter/cases/case04.json",
+      "sha256": "cac8d23837a8dd9d5e61a35f5a45e99ab9c2b8e322556140785a21440172ed71",
+      "origin": "Introductory edition 1, unchanged",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "starter/cases/case05.json",
+      "sha256": "2406436db8dd9feb12e670be492630e949eea8597f1ed7226aebb9d772552a94",
+      "origin": "Introductory edition 1, unchanged",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "starter/cases/case06.json",
+      "sha256": "5fe1d9f430b9c5082d5049720265c2c2cdd06799baecec1d726de36f7837fce8",
+      "origin": "Introductory edition 1, unchanged",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "starter/cases/case07.json",
+      "sha256": "47d3f2a6e2883d6b0c0df21706261d57896d874057183e53386d804cf30c9ad1",
+      "origin": "Introductory edition 1, unchanged",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "starter/cases/case08.json",
+      "sha256": "6d5fc55a53a214036937a0aa052e08189cd068b0e693352f2c4cc8d76f7a4e01",
+      "origin": "Introductory edition 1, unchanged",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "starter/examples/attempt.csv",
+      "sha256": "4c85815c201a69c295be71040f90faa2f0b784da52f4d684b8a8cae7899bb0b0",
+      "origin": "Introductory edition 1, unchanged",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "starter/FORMAT.md",
+      "sha256": "516839012b6e8aeadfc97284ec9eec74f5aac3a4c7f363f48401f50764b4c1d6",
+      "origin": "Introductory edition 1, unchanged",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "starter/LICENSE-CODE",
+      "sha256": "46aa534c45226ab136b4cdd9585f466a10f4240266046c2a7317fe440bbcfa9f",
+      "origin": "Introductory edition 1, unchanged",
+      "license": "MIT"
+    },
+    {
+      "path": "starter/LICENSE-DATA.md",
+      "sha256": "fe0bf45383c5e4767ea7a6b446616b40e275a614ef453325abfa0d03fff41bbb",
+      "origin": "Introductory edition 1, unchanged",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "starter/manifest.json",
+      "sha256": "9288a90cd9cba5a6e2902771d963bc3428acf153ebaec11eb930f89fe7656711",
+      "origin": "Introductory edition 1, unchanged",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "starter/ORIGIN.md",
+      "sha256": "8a4242e362a4b38618fc7fc2e7e235f72a33ef074527742caef0d2c7fadd563d",
+      "origin": "Introductory edition 1, unchanged",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "starter/README.md",
+      "sha256": "96fba66c4a7312e5d2de3a71d2d9938faee6e5dece3220aa27bc74856a80843c",
+      "origin": "Introductory edition 1, unchanged",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "starter/test_bench.py",
+      "sha256": "a73596bea51cdbb08bd11eb73226cacc05a0327abf78137b58914e08718b1e10",
+      "origin": "Introductory edition 1, unchanged",
+      "license": "MIT"
+    },
+    {
+      "path": "test_bench.py",
+      "sha256": "347aed3e8fb234e0270cfed4b52a0fe00c22f00b3c60e862c9fa469eb2394c12",
+      "origin": "Original offline utility or code terms",
+      "license": "MIT"
+    }
+  ]
+}

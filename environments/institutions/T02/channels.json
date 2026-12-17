@@ -1,0 +1,23 @@
+{
+  "domain": "settlement",
+  "edge": "settlement-access",
+  "change": "divide",
+  "link": "join",
+  "derive": "hkdf",
+  "channels": [
+    {
+      "name": "roaming-file",
+      "field": "notices",
+      "source": "outgoing",
+      "mirror": "settlement-publish",
+      "method": "ed"
+    },
+    {
+      "name": "cleared-batches",
+      "field": "batches",
+      "source": "received",
+      "mirror": "settlement-records",
+      "method": "rsa"
+    }
+  ]
+}

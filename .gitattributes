@@ -1,2 +1,3 @@
 * text eol=lf
-/lab-v5/** -text !eol
+/environments/** -text !eol
+/containers/** -text !eol

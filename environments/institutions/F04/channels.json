@@ -1,0 +1,23 @@
+{
+  "domain": "indemnity",
+  "edge": "indemnity-access",
+  "change": "merge",
+  "link": "partial",
+  "derive": "pbkdf2",
+  "channels": [
+    {
+      "name": "signature-list",
+      "field": "completionFeed",
+      "source": "outgoing",
+      "mirror": "indemnity-publish",
+      "method": "ec"
+    },
+    {
+      "name": "claims-review",
+      "field": "otherCallerCount",
+      "source": "received",
+      "mirror": "indemnity-records",
+      "method": "ed"
+    }
+  ]
+}

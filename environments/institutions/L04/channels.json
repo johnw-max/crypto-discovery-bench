@@ -1,0 +1,23 @@
+{
+  "domain": "sortation",
+  "edge": "sortation-access",
+  "change": "share",
+  "link": "live",
+  "derive": "pbkdf2",
+  "channels": [
+    {
+      "name": "split-folio",
+      "field": "folio",
+      "source": "outgoing",
+      "mirror": "sortation-publish",
+      "method": "ec"
+    },
+    {
+      "name": "sort-reconciliation",
+      "field": "bills",
+      "source": "received",
+      "mirror": "sortation-records",
+      "method": "ed"
+    }
+  ]
+}

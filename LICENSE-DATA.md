@@ -1,5 +1,7 @@
 # Data and documentation
 
-Original scenarios, simulated observations, business records, questions, answer guides, worksheet examples, catalogs, manifest and documentation are offered under the [Creative Commons Attribution 4.0 International license](https://creativecommons.org/licenses/by/4.0/). See the [legal code](https://creativecommons.org/licenses/by/4.0/legalcode).
+The original synthetic scenarios, inventories, configuration examples, business records, documentation, questions, public review guides, example worksheets and manifests are offered under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). See the [legal code](https://creativecommons.org/licenses/by/4.0/legalcode).
 
-Attribute Crypto Discovery Benchmark contributors, edition 2, link to the license and indicate changes. The introductory materials in `starter` retain their edition 1 notices. For the lab materials, credit Crypto Discovery Benchmark contributors, Institution Lab v5. Source code in all languages and the line-ending policy are covered separately by [LICENSE-CODE](LICENSE-CODE).
+Credit Crypto Discovery Benchmark contributors, identify the revision you used, link to the license and note any changes. Refer to the notices for [offline exercises](evaluation/LICENSE-DATA.md) and [introductory exercises](evaluation/starter/LICENSE-DATA.md) when reusing them.
+
+Source code and the line-ending policy are covered by the [MIT License](LICENSE-CODE).

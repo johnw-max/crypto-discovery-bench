@@ -1,0 +1,23 @@
+{
+  "domain": "continuity",
+  "edge": "continuity-access",
+  "change": "merge",
+  "link": "private",
+  "derive": "pbkdf2",
+  "channels": [
+    {
+      "name": "retention-token",
+      "field": "offer",
+      "source": "outgoing",
+      "mirror": "continuity-publish",
+      "method": "ed"
+    },
+    {
+      "name": "takeover-log",
+      "field": "control",
+      "source": "received",
+      "mirror": "continuity-records",
+      "method": "rsa"
+    }
+  ]
+}

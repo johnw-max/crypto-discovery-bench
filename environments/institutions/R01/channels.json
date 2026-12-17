@@ -1,0 +1,23 @@
+{
+  "domain": "revenue",
+  "edge": "revenue-access",
+  "change": "reuse",
+  "link": "join",
+  "derive": "hkdf",
+  "channels": [
+    {
+      "name": "payout-lines",
+      "field": "postings",
+      "source": "outgoing",
+      "mirror": "revenue-publish",
+      "method": "rsa"
+    },
+    {
+      "name": "approval-queue",
+      "field": "queue",
+      "source": "received",
+      "mirror": "revenue-records",
+      "method": "ec"
+    }
+  ]
+}

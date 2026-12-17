@@ -1,0 +1,23 @@
+{
+  "domain": "workspace",
+  "edge": "workspace-access",
+  "change": "divide",
+  "link": "live",
+  "derive": "hkdf",
+  "channels": [
+    {
+      "name": "wrapped-object",
+      "field": "staged",
+      "source": "outgoing",
+      "mirror": "workspace-publish",
+      "method": "rsa"
+    },
+    {
+      "name": "current-copy",
+      "field": "current",
+      "source": "received",
+      "mirror": "workspace-records",
+      "method": "ec"
+    }
+  ]
+}

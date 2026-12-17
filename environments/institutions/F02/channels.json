@@ -1,0 +1,23 @@
+{
+  "domain": "merchant",
+  "edge": "merchant-access",
+  "change": "roll",
+  "link": "cache",
+  "derive": "hkdf",
+  "channels": [
+    {
+      "name": "callback-book",
+      "field": "receipts",
+      "source": "outgoing",
+      "mirror": "merchant-publish",
+      "method": "ec"
+    },
+    {
+      "name": "clearing-desk",
+      "field": "desk_state",
+      "source": "received",
+      "mirror": "merchant-records",
+      "method": "ed"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "domain": "release",
+  "edge": "release-access",
+  "change": "replace",
+  "link": "join",
+  "derive": "hkdf",
+  "channels": [
+    {
+      "name": "export-list",
+      "field": "archiveTransfers",
+      "source": "outgoing",
+      "mirror": "release-publish",
+      "method": "ed"
+    },
+    {
+      "name": "restore-gaps",
+      "field": "missing",
+      "source": "received",
+      "mirror": "release-records",
+      "method": "rsa"
+    }
+  ]
+}

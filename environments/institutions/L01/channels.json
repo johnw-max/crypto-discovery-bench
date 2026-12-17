@@ -1,0 +1,23 @@
+{
+  "domain": "freight",
+  "edge": "freight-access",
+  "change": "merge",
+  "link": "private",
+  "derive": "hkdf",
+  "channels": [
+    {
+      "name": "manifest",
+      "field": "bills",
+      "source": "outgoing",
+      "mirror": "freight-publish",
+      "method": "ec"
+    },
+    {
+      "name": "cargo-report",
+      "field": "shipments",
+      "source": "received",
+      "mirror": "freight-records",
+      "method": "ed"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "domain": "disputes",
+  "edge": "disputes-access",
+  "change": "roll",
+  "link": "partial",
+  "derive": "pbkdf2",
+  "channels": [
+    {
+      "name": "review-item",
+      "field": "attachment",
+      "source": "outgoing",
+      "mirror": "disputes-publish",
+      "method": "rsa"
+    },
+    {
+      "name": "decision-desk",
+      "field": "queue",
+      "source": "received",
+      "mirror": "disputes-records",
+      "method": "ec"
+    }
+  ]
+}

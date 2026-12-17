@@ -1,0 +1,23 @@
+{
+  "domain": "coldroom",
+  "edge": "coldroom-access",
+  "change": "divide",
+  "link": "join",
+  "derive": "pbkdf2",
+  "channels": [
+    {
+      "name": "probe-sequence",
+      "field": "measurements",
+      "source": "outgoing",
+      "mirror": "coldroom-publish",
+      "method": "ed"
+    },
+    {
+      "name": "missing-ranges",
+      "field": "missing_sequences",
+      "source": "received",
+      "mirror": "coldroom-records",
+      "method": "rsa"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "domain": "access",
+  "edge": "access-access",
+  "change": "replace",
+  "link": "live",
+  "derive": "pbkdf2",
+  "channels": [
+    {
+      "name": "profile-plan",
+      "field": "policyNotice",
+      "source": "outgoing",
+      "mirror": "access-publish",
+      "method": "rsa"
+    },
+    {
+      "name": "terminal-result",
+      "field": "regions",
+      "source": "received",
+      "mirror": "access-records",
+      "method": "ec"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "domain": "voucher",
+  "edge": "voucher-access",
+  "change": "share",
+  "link": "cache",
+  "derive": "pbkdf2",
+  "channels": [
+    {
+      "name": "import-bundle",
+      "field": "rows",
+      "source": "outgoing",
+      "mirror": "voucher-publish",
+      "method": "ec"
+    },
+    {
+      "name": "counter-variance",
+      "field": "differences",
+      "source": "received",
+      "mirror": "voucher-records",
+      "method": "ed"
+    }
+  ]
+}

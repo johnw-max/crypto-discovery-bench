@@ -1,0 +1,23 @@
+{
+  "domain": "metering",
+  "edge": "metering-access",
+  "change": "roll",
+  "link": "join",
+  "derive": "pbkdf2",
+  "channels": [
+    {
+      "name": "late-readings",
+      "field": "intake",
+      "source": "outgoing",
+      "mirror": "metering-publish",
+      "method": "ec"
+    },
+    {
+      "name": "billing-period",
+      "field": "batches",
+      "source": "received",
+      "mirror": "metering-records",
+      "method": "ed"
+    }
+  ]
+}

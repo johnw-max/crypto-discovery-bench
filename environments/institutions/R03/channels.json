@@ -1,0 +1,23 @@
+{
+  "domain": "fulfilment",
+  "edge": "fulfilment-access",
+  "change": "replace",
+  "link": "live",
+  "derive": "hkdf",
+  "channels": [
+    {
+      "name": "warehouse-move",
+      "field": "move",
+      "source": "outgoing",
+      "mirror": "fulfilment-publish",
+      "method": "ed"
+    },
+    {
+      "name": "warehouse-state",
+      "field": "inventory_state",
+      "source": "received",
+      "mirror": "fulfilment-records",
+      "method": "rsa"
+    }
+  ]
+}

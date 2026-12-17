@@ -1,0 +1,23 @@
+{
+  "domain": "tickets",
+  "edge": "tickets-access",
+  "change": "reuse",
+  "link": "partial",
+  "derive": "hkdf",
+  "channels": [
+    {
+      "name": "rail-register",
+      "field": "entries",
+      "source": "outgoing",
+      "mirror": "tickets-publish",
+      "method": "rsa"
+    },
+    {
+      "name": "refund-order",
+      "field": "decisions",
+      "source": "received",
+      "mirror": "tickets-records",
+      "method": "ec"
+    }
+  ]
+}

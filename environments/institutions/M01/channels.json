@@ -1,0 +1,23 @@
+{
+  "domain": "inspection",
+  "edge": "inspection-access",
+  "change": "reuse",
+  "link": "cache",
+  "derive": "hkdf",
+  "channels": [
+    {
+      "name": "gauge-record",
+      "field": "recordText",
+      "source": "outgoing",
+      "mirror": "inspection-publish",
+      "method": "rsa"
+    },
+    {
+      "name": "first-review",
+      "field": "qualityState",
+      "source": "received",
+      "mirror": "inspection-records",
+      "method": "ec"
+    }
+  ]
+}

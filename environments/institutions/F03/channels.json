@@ -1,0 +1,23 @@
+{
+  "domain": "delivery",
+  "edge": "delivery-access",
+  "change": "share",
+  "link": "join",
+  "derive": "hkdf",
+  "channels": [
+    {
+      "name": "cash-leg",
+      "field": "receipts",
+      "source": "outgoing",
+      "mirror": "delivery-publish",
+      "method": "ed"
+    },
+    {
+      "name": "settlement-pair",
+      "field": "paired",
+      "source": "received",
+      "mirror": "delivery-records",
+      "method": "rsa"
+    }
+  ]
+}
