@@ -1,0 +1,12 @@
+{
+  "roles": {
+    "till": "n793",
+    "merge": "n205",
+    "inquiry": "n171"
+  },
+  "publicFiles": {},
+  "scopeDigests": {
+    "1": "2cf09cc524deb2d261a782426a0c8d82cc9089a27565a14cccb1cd01b48f0ba1",
+    "2": "40b781efcc0e26b2a9e6d05b0c4c03c9edb85e23efb717b6b648117fd27e4d13"
+  }
+}

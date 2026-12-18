@@ -1,0 +1,12 @@
+{
+  "roles": {
+    "binding": "n206",
+    "warehouse": "n302",
+    "monthly": "n983"
+  },
+  "publicFiles": {},
+  "scopeDigests": {
+    "1": "8effcc9abd1f23fc94f74659011599b126323b7cea9a80282f239a2372056956",
+    "2": "bc94ce6f3f05273e26fd7ef059e5dc080f111ca07be37b686035f0d0f78b7b09"
+  }
+}

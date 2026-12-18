@@ -1,0 +1,19 @@
+{
+  "cache": {
+    "desktop": "甲"
+  },
+  "desk": {
+    "desktop": "甲",
+    "from": "01:00",
+    "until": "01:30"
+  },
+  "application": {
+    "desktop": "甲",
+    "from": "01:00",
+    "until": "01:30"
+  },
+  "times": [
+    "00:50",
+    "01:10"
+  ]
+}

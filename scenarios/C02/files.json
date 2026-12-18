@@ -1,0 +1,15 @@
+{
+  "bridge/timed.mjs": "7e218f26e8b343bcd599791d7bee577ce87d3fd56844567fec089933877bc673",
+  "integration/ready.mjs": "fa6d1e77920eb14aaa5af1c3080cd2aa6ce7861aeab500db3c179d8daaa477fa",
+  "integration/source-map.json": "c3555e1cf6f1ffaa7f60e86327057ff9cd72a8152a1fec2b7d664e143a466829",
+  "session.mjs": "8d336fcf7e1052c6030522ae1e9e6f6e2f8a139cc1eaf065f6034beb55c44e49",
+  "src/adapter.mjs": "cee67f6dad5319bd8c30cc02b6572abc9ac9efa3118568118a1d0469ef5207a9",
+  "src/gateway.mjs": "50e7a0f7c18043ab117d0fa10b7cd1389e34e19adf29fff28cc9fa01303d5a73",
+  "src/protocol.mjs": "1e45962c426e6c54898538d53913a70ae5ebb5a33db0811c915f9bddd12b222a",
+  "src/role.mjs": "a32210f72b3a47c60822dcea4120558352b6d6801a2a00696f39743fe66c738a",
+  "src/roles/authority.mjs": "f6830cbf6a13d1b87d5786752863dd4f2ca35f108de4e69b03682a01d289f63d",
+  "src/roles/docket.mjs": "a4de35f5b363334c652b249a6e8dfa8769bf77d41836f653ae7fffdf2bce5d20",
+  "src/roles/reader.mjs": "bc0ec1d39b1da764c2ca44c916267901048a61359c87513b67b19823b80cc766",
+  "src/roles/tenant.mjs": "3b6121dfae0e67436a382fbf5d09dc4c3a141cafeedea37799fc641513ae57e2",
+  "src/roles/wrap.mjs": "f12f2bed0dff83a0ee7d13aed4648bbe44cf385495c986b8016b454775fff6c2"
+}

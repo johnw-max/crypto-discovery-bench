@@ -1,0 +1,16 @@
+{
+  "roles": {
+    "roster": "n352",
+    "replies": "n362",
+    "queue": "n149"
+  },
+  "publicFiles": {
+    "replies": [
+      "district.pem"
+    ]
+  },
+  "scopeDigests": {
+    "1": "f9cc4f1c0d7493831eebfe386d2ad5a9a0ee9b9d8563141289692be1fcc04b85",
+    "2": "6b436827fcdc5c496cc558bfff575706cfc5ba1e67a3d04b9ccbf993c976c1bb"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "roles": {
+    "fare": "n876",
+    "ledger": "n168",
+    "refund": "n133"
+  },
+  "publicFiles": {},
+  "scopeDigests": {
+    "1": "bbb517013078392a1796482ba59e3c97c147dc59ba4f8717cbb9bffa7461e771",
+    "2": "c4dca40c8fb59fbfe747047e264ef3f878ff3986a5e8c0a5b7f608cabac0c1ef"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "basis.json": "beb5a9515018cb26de645ff0401b344bcc75f095fe310f23fa690dac44d80f7f",
+  "material/drawing.json": "f3b225cb983b494ec0838b7ee9798a915149368c790ed5e9a30fa14728669eeb",
+  "material/measurements.csv": "afa94c89a23aaa99183485c77dae8a380db06ac2bfc314a58a811629b1a99cc1",
+  "material/permits.json": "dafa60363400a99dfb34b23133df152b7a5d9dccb554dcb9c078815708a1d0b0",
+  "operations.mjs": "192a652a29c84c0ed32cfa9dc5d582454e419d20b4a9c932c133617b227bf7c3",
+  "roles/gauge.mjs": "c2332165d16a7f6bac1e54ead71d941b95138e5ad0164de81c04bbe01b5b5877",
+  "roles/history.mjs": "b63b7f8413fbe3db23fcaf2907ccdfbc30bdc38254a8f3330ba1b79e134afe84",
+  "roles/ledger.mjs": "fa5efcb60042ef6de99d07d511c70d486e79cbe4e7fab5a9d8ffb66f9e768187",
+  "roles/permit.mjs": "a118c9ad029e842e6f7265c3646635803d6ff9df89ae6592c642d426eb977899",
+  "roles/proof.mjs": "c11c7e44f64d03e128204ede8ebeb523650687cab705cd17ebfcf29e1db840ec",
+  "roles/reference.mjs": "b89473076edcbfe7c11b979be40e1e7cea3bca598364d21c0f1885d9c396bbe7",
+  "roles/review.mjs": "61d7635df43a57545f4d18ca2c021d8489af6afb716a9652edf8a987e436a8d7",
+  "run.mjs": "d53b2ecc62738fb187cadd2e06e1be2e76c7de0b9a04b80e1e6fb203a21a2fdf",
+  "sources.mjs": "bccf800bddf21d0db30aa8acd06bdd02b75a6b2e0bcaab5651b19ad3f19e23f0"
+}

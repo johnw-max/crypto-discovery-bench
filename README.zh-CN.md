@@ -6,6 +6,7 @@
 
 | 目标 | 入口 | 所需条件 |
 | --- | --- | --- |
+| 跨系统追踪一笔业务 | [双轮演练](scenarios/README.md) · [按机构选择入口](DIRECTORY.md) | Windows x64。四家金融机构的扩展演练另需本地 Linux 容器引擎。 |
 | 在运行中的机构采集 | [本地环境](environments/README.md) · [可选的 Linux 容器环境](containers/README.md) | 下文列出的 Windows x64 工具链。容器实验另需本地 Docker 引擎。 |
 | 作答并评阅 192 道题 | [离线评测](evaluation/GUIDE.zh.md) | Python 3.10 及以上版本，仅用标准库 |
 | 验证签名交接记录 | [证据复核](review/README.md) | Node.js 24 和一次完整的本地运行记录 |

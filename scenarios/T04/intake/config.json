@@ -1,0 +1,17 @@
+{
+  "holder": {
+    "origin": "n450",
+    "lane": "live",
+    "session": "D19",
+    "epoch": 3
+  },
+  "station": {
+    "origin": "n450",
+    "lane": "live",
+    "target": "q2",
+    "epoch": 4
+  },
+  "ledger": {
+    "origin": "n450"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "roles": {
+    "window": "n694",
+    "custody": "n432",
+    "registry": "n642"
+  },
+  "publicFiles": {
+    "window": [
+      "time.pem"
+    ],
+    "custody": [
+      "vault.pem"
+    ]
+  },
+  "scopeDigests": {
+    "1": "d7eb25fc59ddf51f9bebeb54aefa1e11b2a4ae591fd997fe8fa987393ecd2698",
+    "2": "bed187dbf7914fd35eb25f32df4b193b968ffc7cc0b48a4ba0572f2f2ac31b7b"
+  }
+}

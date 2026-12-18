@@ -6,6 +6,7 @@ Explore **32 fictional institutions in eight sectors**. Trace a certificate from
 
 | Task | Start here | Requirements |
 | --- | --- | --- |
+| Trace a transaction across systems | [Two-round scenarios](scenarios/README.md) · [Choose an institution](DIRECTORY.md) | Windows x64. The four finance scenarios also use a local Linux engine. |
 | Collect from a running institution | [Local environments](environments/README.md) · [Optional Linux topology](containers/README.md) | Windows x64 toolchain below. The Linux exercise also needs a local Docker engine. |
 | Answer and score 192 questions | [Offline evaluation](evaluation/README.md) | Python 3.10+ with the standard library |
 | Verify a signed handoff | [Evidence review](review/README.md) | Node.js 24 and a completed local run |

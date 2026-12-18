@@ -1,0 +1,12 @@
+{
+  "roles": {
+    "catalog": "n277",
+    "media": "n307",
+    "audit": "n262"
+  },
+  "publicFiles": {},
+  "scopeDigests": {
+    "1": "78672688e04085fe18a6723b6949681b1a5dd0ad4e6719300d813bddc667504b",
+    "2": "1a2d7d9fbf66c4f36bdc88f34be698fcff6582910bcc318405986bec8a473a02"
+  }
+}

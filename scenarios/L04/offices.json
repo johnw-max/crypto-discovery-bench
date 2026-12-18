@@ -1,0 +1,12 @@
+{
+  "roles": {
+    "counter": "n395",
+    "register": "n554",
+    "joiner": "n800"
+  },
+  "publicFiles": {},
+  "scopeDigests": {
+    "1": "742160673e0270d633c15f7497e0f55accd993286762088125cc2837764a5c90",
+    "2": "52b8c6b1e230e347ff687096299a46a633db198b07253a757bb71b6461007a96"
+  }
+}

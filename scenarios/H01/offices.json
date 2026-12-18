@@ -1,0 +1,12 @@
+{
+  "roles": {
+    "reader": "n198",
+    "admission": "n422",
+    "capacity": "n266"
+  },
+  "publicFiles": {},
+  "scopeDigests": {
+    "1": "0af0c83a88ba6a94f0b4467e14df4384cfe3d9cfcb05c5eabee1cc0cca095f12",
+    "2": "f4d49ea7cee1e6da238c78baf60f64aeb6a26350a0dee4d04b51010629553544"
+  }
+}

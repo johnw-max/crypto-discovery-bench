@@ -1,0 +1,12 @@
+{
+  "roles": {
+    "return": "n929",
+    "sequence": "n351",
+    "outbox": "n342"
+  },
+  "publicFiles": {},
+  "scopeDigests": {
+    "1": "0b326cf01cd01d6bdad7de29630df123b1fe30f6725bee25a4fce8ff4171f106",
+    "2": "f2f28a96e00c12757060ab3d3c80c762db25e082c9c88991471bc2e4eb61749e"
+  }
+}

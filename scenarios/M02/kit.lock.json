@@ -1,0 +1,15 @@
+{
+  "apps/accept.mjs": "574774dffe1a0d983e6d168f3a446537757e330766bcc7d0608ac0f74963f27c",
+  "apps/catalog.mjs": "8a0a57f983e8b47baa9999ae704653238d558d23c491ac66d8fe2f720485eea0",
+  "apps/export.mjs": "b3d38b3b588184c84a454e39054413bf30d264ee156498308389788b42ff6b4b",
+  "apps/post.mjs": "d6256947ecae7953bb4485b4ecfc6eb4b1f219d8fc1e1acf0a5cb818e0b2c3ad",
+  "apps/preserve.mjs": "8d68f7590ade2b4c2f725eb04a4b46e7927ea8251e8aa6f7bd64a1cf5f4d593a",
+  "apps/restore.mjs": "b3d416fb3db0207b312dc39af6d931ea5c1cfe53b66371b23fa9a51799dd796b",
+  "apps/seal.mjs": "9dffdc19e99d7ff128f5775ffdd7eeb2226c966fbd41652f7fbefc0e82e95777",
+  "basis.json": "3f84a433307d7cd8e988f598c0fd7947ad1efa6ea53601c75c71745a8347ce75",
+  "input.mjs": "56a0a22e6748eb569d2fa3d82135bfb5a7b1b0ccdd2c88897f40463c216dbe67",
+  "office.mjs": "fffb03965e32672ee1eb0b4caf4fdb0dcc2d61a918694bf22bf77471dfe383e8",
+  "policy.json": "96afe5b1ef72438b5fcb612e7fbccdffc3ee33da7df7eee6ee212a246dfbbe58",
+  "recovery-register.json": "9421f2580d4db65e395ed729438c4e5a7c7c640f5301934265e1fe4738c1667d",
+  "run.mjs": "beefc16d24a4399364b317804d84c29fd725fc7a74aa1800cad075506bf9a423"
+}

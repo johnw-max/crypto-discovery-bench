@@ -1,0 +1,15 @@
+{
+  "authority.json": "3507416da0faa3ce3ef05b4face840f485c75ffec9e35f5393e9ade107d685d9",
+  "integration/ready.mjs": "12b8ae497ab402eaad922144bc7a2b840f08b62fdc3e1ad76ff682c0adfbe9cc",
+  "integration/source-map.json": "4493926968672e6e351b452e2d760f9d92a1519c7d8129728d92c694732c93a2",
+  "integration/window-1.json": "f43bf5b579f9826f85156462db70c1f0562616e408cbc5af00cad0a1e0c305d9",
+  "integration/window-2.json": "1e2f1f8686cd77f61268de87ba85948a406e96c5ed7efc6ef6aafa7b84767b44",
+  "processes.mjs": "46533a6f985f3050288454bc8f2f8328366dbd1a7a9905815f7155bcfcae281f",
+  "session.mjs": "20679528841bcf11c9ceb057453aa7d923902efda5dfe5b05060b84a3204766b",
+  "src/issuer.mjs": "4428a212de11ab71cbeb541af88d3df67426657eb573a08aa8ce5fd147baaa7a",
+  "src/protocol.mjs": "d156afb79b71d5f6393682e1a9e556a011879174db01dba36fb507cf3677c6af",
+  "src/publisher.mjs": "3ebe7e16b4b202cbe4ae55edea8551941a687a474dac95cccf60ae154a6b5365",
+  "src/reader.mjs": "68eb72cef5c7af57df4f534b75ff277904133ac50bf4d0eb561ad8042f827e89",
+  "src/records.mjs": "c9593abf4bb1b9b097e09333ddf0c1b0a4e562cf728a72753320b15fbaef325e",
+  "src/role.mjs": "acd5bf6edd506f6023d4db45d3f050980e9cae1509339eb73220e19088864594"
+}

@@ -1,0 +1,13 @@
+{
+  "apps/check.mjs": "aec4039c9caa06aa8cdf8bb41ee1f5eebd2c263a147ba9ee638d8bc2eb5e771f",
+  "apps/intake.py": "03d1575b9ec8cdc383bbdd76be6d4949ae2cce25ee1c5ef28a85db04037f746d",
+  "apps/permission.mjs": "48c5c71688f4c8c445faf2b303b6be3e2f1dca82db239ac495b7403caa5ce226",
+  "apps/preserve.py": "530d47be022226a96010add705a31353173f23318872f64b557106d2ce17bde4",
+  "apps/reader.mjs": "8530b7ea115615d13c412451001dd65d1673b3415f7587af60b5ce5e83e67166",
+  "apps/recall.mjs": "5330768c720db7ecdd1167fb7886fdc15579cc87de0d4fc6fe5295fb55e71ae4",
+  "apps/register.py": "6e492a73542a46c557ab76c097b74346915163e282aaa490442c69b649436821",
+  "basis.json": "81d47d4288bbef3a6cd69a02c9d35d48d21bd45ed9bbf331f5ec65c0ff191804",
+  "desks.mjs": "cfb666168ffebdbe3bfefb7f614682b23308b49e8999b4d707dc6f1607182cdd",
+  "evidence.mjs": "e359fa6711d49629a320626233320b4d159d8f17d866f86afbc8ff9b84b9095a",
+  "run.mjs": "39e1f44f054b49a4d537591054495d163d1dfb54cf71434ab5edcc73b9abed26"
+}

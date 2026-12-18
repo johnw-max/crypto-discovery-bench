@@ -1,0 +1,24 @@
+import {worker,check,authenticate,hash} from './proof.mjs';
+worker(({gauge,permit,drawing,ticket,register},ctx,id)=>{
+ check(id===drawing.reviewer,'reviewer');
+ const m=authenticate(gauge,drawing.sender,ctx);
+ const p=authenticate(permit,'n746',ctx).licenses[m.report.line];
+ check(hash(drawing)===hash(p.drawing) && m.permitHash===hash(permit) && m.revision===drawing.revision,'foreign plan');
+ const {line,inspection,package:active}=m.report;
+ const {lot,article,reconnected}=ticket;
+ const match=!!m.report.reconnectAt && reconnected && active===p.active;
+ check(inspection===article,'inspection pairing');
+ const absent=p.required.filter(role=>!register.includes(role));
+ check(hash(absent)===hash(ticket.missing),'QA book inconsistent');
+ const deviations=m.marks.map(v=>v-drawing.nominalUm);
+ const within=deviations.length===drawing.count && deviations.every(x=>Math.abs(x)<=drawing.toleranceUm);
+ const obstacles=[];
+ if(!match) obstacles.push('link');
+ if(!inspection) obstacles.push('first article');
+ if(!within) obstacles.push('drawing');
+ if(absent.length) obstacles.push('endorsements');
+ if(!lot) obstacles.push('lot');
+ if(!p.current || p.scope!=='production') obstacles.push('permit');
+ if(ticket.state!=='quality-complete') obstacles.push('incomplete ticket');
+ return {line,active,lot,article,deviations,within,absent,obstacles,permitHash:hash(permit),gaugeHash:hash(gauge),ticketHash:hash(ticket)};
+});

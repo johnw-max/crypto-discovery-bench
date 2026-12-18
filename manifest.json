@@ -2,9 +2,45 @@
   "files": [
     {
       "path": ".gitattributes",
-      "sha256": "f4664c0c08671ed9e32e166071e09339cf102a3ae67ba91158bd2ce6f41cfe4e",
+      "sha256": "f0d26cc9ed19047142871381a6474cb6fe70b4e099b9e38f831322182c5f536d",
       "license": "MIT",
       "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "DIRECTORY.md",
+      "sha256": "c1e304cbfbcaf9678a4c58afd69b428faac103f555ad0b8736b4c6e9504653f2",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "LICENSE-CODE",
+      "sha256": "46aa534c45226ab136b4cdd9585f466a10f4240266046c2a7317fe440bbcfa9f",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "LICENSE-DATA.md",
+      "sha256": "f3669367fdeba718b31a96a3248f29c9c3de98ad97856c9cd7262e08e06e3203",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "README.md",
+      "sha256": "3606910c18dd8a8fad4e86327c2e7a84b5a04394c9ea396f4ea149a4ff5768f0",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "233f11ee28369ed98e9b5a35a13d86a23ea126a13e098aaa70c7713a9126cc18",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "containers/README.md",
+      "sha256": "52f72ad9011e5e1d5e3c47e0f7572e2743451eaef4034675e756ef5cca12d94f",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "containers/channels.py",
@@ -55,12 +91,6 @@
       "origin": "Original simulation or validation code"
     },
     {
-      "path": "containers/README.md",
-      "sha256": "52f72ad9011e5e1d5e3c47e0f7572e2743451eaef4034675e756ef5cca12d94f",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation"
-    },
-    {
       "path": "containers/role.go",
       "sha256": "9773e2d37909cfd4ac8eecf8a1c5df530b4fa8707363ec07fb62c34cd116e27f",
       "license": "MIT",
@@ -85,8 +115,8 @@
       "origin": "Original simulation or validation code"
     },
     {
-      "path": "DIRECTORY.md",
-      "sha256": "1542cd457439d8edcff69a3f33dd776528fce172c7c3303065c54ebe0d1c499c",
+      "path": "environments/README.md",
+      "sha256": "4af27c889252eeeeba2c3b7097d606fbdf2d35930507c6c8d737a2f610c3f897",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -241,6 +271,18 @@
       "origin": "Original fictional scenario or documentation"
     },
     {
+      "path": "environments/estate/classic/cases/H02/V19.json",
+      "sha256": "e6c0551d777430f8b1bfb6566ca656ed62e5aadcd865a00e25e08092fa81aa91",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "environments/estate/classic/cases/H02/V26.json",
+      "sha256": "23e4ff3029dfe02bf7426d8449c7015f538fbcb5969fdb253df6311ca2d7635e",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
       "path": "environments/estate/classic/cases/H02/amendment.json",
       "sha256": "c010a7e0f1eca34337eda15a479d09e124a9f1c0e648c9ecc6b5bd00ea1910f9",
       "license": "CC-BY-4.0",
@@ -303,18 +345,6 @@
     {
       "path": "environments/estate/classic/cases/H02/timing.json",
       "sha256": "d7082ae6479c9c201b6b6e1aa2588c9477661d7c36b27c65e40e437f6842cd8a",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation"
-    },
-    {
-      "path": "environments/estate/classic/cases/H02/V19.json",
-      "sha256": "e6c0551d777430f8b1bfb6566ca656ed62e5aadcd865a00e25e08092fa81aa91",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation"
-    },
-    {
-      "path": "environments/estate/classic/cases/H02/V26.json",
-      "sha256": "23e4ff3029dfe02bf7426d8449c7015f538fbcb5969fdb253df6311ca2d7635e",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -6643,12 +6673,6 @@
       "origin": "Original simulation or validation code"
     },
     {
-      "path": "environments/README.md",
-      "sha256": "4af27c889252eeeeba2c3b7097d606fbdf2d35930507c6c8d737a2f610c3f897",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation"
-    },
-    {
       "path": "environments/routes.py",
       "sha256": "8f480cd8d72f5da5351cf07b21fa69cfa4e544f5d1764277801496abcb9c59f3",
       "license": "MIT",
@@ -6713,6 +6737,42 @@
       "sha256": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9",
       "license": "MIT",
       "origin": "Original offline utility or code terms"
+    },
+    {
+      "path": "evaluation/FORMAT.md",
+      "sha256": "353ba03d8d1bcf757bf1d0277c5f45542d19bf09c2a25db43ec8ace8d48e8593",
+      "license": "CC-BY-4.0",
+      "origin": "Original project documentation, licensing and index"
+    },
+    {
+      "path": "evaluation/GUIDE.zh.md",
+      "sha256": "2f4b8fd5025527e6d464dfd03f000bc4a8100808c209c0f1510d7e62beaa3afc",
+      "license": "CC-BY-4.0",
+      "origin": "Original project documentation, licensing and index"
+    },
+    {
+      "path": "evaluation/LICENSE-CODE",
+      "sha256": "46aa534c45226ab136b4cdd9585f466a10f4240266046c2a7317fe440bbcfa9f",
+      "license": "MIT",
+      "origin": "Original offline utility or code terms"
+    },
+    {
+      "path": "evaluation/LICENSE-DATA.md",
+      "sha256": "28d14ea2a000cdd6588b9b2b1ee31089bb08bcf49e74ae2a2c447ac90ae3a159",
+      "license": "CC-BY-4.0",
+      "origin": "Original project documentation, licensing and index"
+    },
+    {
+      "path": "evaluation/ORIGIN.md",
+      "sha256": "29db6ab03390d9b08aebb2d363a9f41f0711c2159e0179a43498b219caadf608",
+      "license": "CC-BY-4.0",
+      "origin": "Original project documentation, licensing and index"
+    },
+    {
+      "path": "evaluation/README.md",
+      "sha256": "db80b017a10be95f6b2aa2daf78bfec14ebd57cb19e68b9755c5f60dd2961f60",
+      "license": "CC-BY-4.0",
+      "origin": "Original project documentation, licensing and index"
     },
     {
       "path": "evaluation/answers/civic01.json",
@@ -7117,46 +7177,10 @@
       "origin": "Illustrative reviewer worksheet"
     },
     {
-      "path": "evaluation/FORMAT.md",
-      "sha256": "353ba03d8d1bcf757bf1d0277c5f45542d19bf09c2a25db43ec8ace8d48e8593",
-      "license": "CC-BY-4.0",
-      "origin": "Original project documentation, licensing and index"
-    },
-    {
-      "path": "evaluation/GUIDE.zh.md",
-      "sha256": "2f4b8fd5025527e6d464dfd03f000bc4a8100808c209c0f1510d7e62beaa3afc",
-      "license": "CC-BY-4.0",
-      "origin": "Original project documentation, licensing and index"
-    },
-    {
-      "path": "evaluation/LICENSE-CODE",
-      "sha256": "46aa534c45226ab136b4cdd9585f466a10f4240266046c2a7317fe440bbcfa9f",
-      "license": "MIT",
-      "origin": "Original offline utility or code terms"
-    },
-    {
-      "path": "evaluation/LICENSE-DATA.md",
-      "sha256": "28d14ea2a000cdd6588b9b2b1ee31089bb08bcf49e74ae2a2c447ac90ae3a159",
-      "license": "CC-BY-4.0",
-      "origin": "Original project documentation, licensing and index"
-    },
-    {
       "path": "evaluation/manifest.json",
       "sha256": "d2a4641d3b060318a98ad9e7c92dd5a9efbf852b72d45980d210276065458fcf",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
-    },
-    {
-      "path": "evaluation/ORIGIN.md",
-      "sha256": "29db6ab03390d9b08aebb2d363a9f41f0711c2159e0179a43498b219caadf608",
-      "license": "CC-BY-4.0",
-      "origin": "Original project documentation, licensing and index"
-    },
-    {
-      "path": "evaluation/README.md",
-      "sha256": "db80b017a10be95f6b2aa2daf78bfec14ebd57cb19e68b9755c5f60dd2961f60",
-      "license": "CC-BY-4.0",
-      "origin": "Original project documentation, licensing and index"
     },
     {
       "path": "evaluation/sources.csv",
@@ -7168,6 +7192,36 @@
       "path": "evaluation/starter/.gitattributes",
       "sha256": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9",
       "license": "MIT",
+      "origin": "Introductory edition 1, unchanged"
+    },
+    {
+      "path": "evaluation/starter/FORMAT.md",
+      "sha256": "516839012b6e8aeadfc97284ec9eec74f5aac3a4c7f363f48401f50764b4c1d6",
+      "license": "CC-BY-4.0",
+      "origin": "Introductory edition 1, unchanged"
+    },
+    {
+      "path": "evaluation/starter/LICENSE-CODE",
+      "sha256": "46aa534c45226ab136b4cdd9585f466a10f4240266046c2a7317fe440bbcfa9f",
+      "license": "MIT",
+      "origin": "Introductory edition 1, unchanged"
+    },
+    {
+      "path": "evaluation/starter/LICENSE-DATA.md",
+      "sha256": "fe0bf45383c5e4767ea7a6b446616b40e275a614ef453325abfa0d03fff41bbb",
+      "license": "CC-BY-4.0",
+      "origin": "Introductory edition 1, unchanged"
+    },
+    {
+      "path": "evaluation/starter/ORIGIN.md",
+      "sha256": "8a4242e362a4b38618fc7fc2e7e235f72a33ef074527742caef0d2c7fadd563d",
+      "license": "CC-BY-4.0",
+      "origin": "Introductory edition 1, unchanged"
+    },
+    {
+      "path": "evaluation/starter/README.md",
+      "sha256": "96fba66c4a7312e5d2de3a71d2d9938faee6e5dece3220aa27bc74856a80843c",
+      "license": "CC-BY-4.0",
       "origin": "Introductory edition 1, unchanged"
     },
     {
@@ -7279,38 +7333,8 @@
       "origin": "Introductory edition 1, unchanged"
     },
     {
-      "path": "evaluation/starter/FORMAT.md",
-      "sha256": "516839012b6e8aeadfc97284ec9eec74f5aac3a4c7f363f48401f50764b4c1d6",
-      "license": "CC-BY-4.0",
-      "origin": "Introductory edition 1, unchanged"
-    },
-    {
-      "path": "evaluation/starter/LICENSE-CODE",
-      "sha256": "46aa534c45226ab136b4cdd9585f466a10f4240266046c2a7317fe440bbcfa9f",
-      "license": "MIT",
-      "origin": "Introductory edition 1, unchanged"
-    },
-    {
-      "path": "evaluation/starter/LICENSE-DATA.md",
-      "sha256": "fe0bf45383c5e4767ea7a6b446616b40e275a614ef453325abfa0d03fff41bbb",
-      "license": "CC-BY-4.0",
-      "origin": "Introductory edition 1, unchanged"
-    },
-    {
       "path": "evaluation/starter/manifest.json",
       "sha256": "9288a90cd9cba5a6e2902771d963bc3428acf153ebaec11eb930f89fe7656711",
-      "license": "CC-BY-4.0",
-      "origin": "Introductory edition 1, unchanged"
-    },
-    {
-      "path": "evaluation/starter/ORIGIN.md",
-      "sha256": "8a4242e362a4b38618fc7fc2e7e235f72a33ef074527742caef0d2c7fadd563d",
-      "license": "CC-BY-4.0",
-      "origin": "Introductory edition 1, unchanged"
-    },
-    {
-      "path": "evaluation/starter/README.md",
-      "sha256": "96fba66c4a7312e5d2de3a71d2d9938faee6e5dece3220aa27bc74856a80843c",
       "license": "CC-BY-4.0",
       "origin": "Introductory edition 1, unchanged"
     },
@@ -7327,26 +7351,8 @@
       "origin": "Original offline utility or code terms"
     },
     {
-      "path": "LICENSE-CODE",
-      "sha256": "46aa534c45226ab136b4cdd9585f466a10f4240266046c2a7317fe440bbcfa9f",
-      "license": "MIT",
-      "origin": "Original simulation or validation code"
-    },
-    {
-      "path": "LICENSE-DATA.md",
-      "sha256": "f3669367fdeba718b31a96a3248f29c9c3de98ad97856c9cd7262e08e06e3203",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation"
-    },
-    {
-      "path": "README.md",
-      "sha256": "699b973e02a094479b53db62b1dd4b5c76d841f2f361349115dc50db6c80cac1",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation"
-    },
-    {
-      "path": "README.zh-CN.md",
-      "sha256": "6d0586cda04b2875164748c0f30b5086f1054eafe479aa2f0a2182d9d08963bf",
+      "path": "review/README.md",
+      "sha256": "41d94e1b241b4d90a5cda85a0691a07b7b7052cd346ee0787ae49636d9a19815",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -7357,16 +7363,3322 @@
       "origin": "Original simulation or validation code"
     },
     {
-      "path": "review/README.md",
-      "sha256": "41d94e1b241b4d90a5cda85a0691a07b7b7052cd346ee0787ae49636d9a19815",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation"
-    },
-    {
       "path": "review/recompute.mjs",
       "sha256": "a25a91962e4b06aba208f4872806e4c20635e1ec11215e74079fbaf7774dae7f",
       "license": "MIT",
       "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "scenarios/C01/application/binaries/kit/native_binary.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "d4a3ac1b2c6b3193ec44594d0e628c6f57c331ffa3f90c54e9abfeabb6bab1b7"
+    },
+    {
+      "path": "scenarios/C01/application/binaries/kit/profiles.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "ece2ebe07cf5b91690b152605a3ae152b8cb4f25aaa09d47539c0683f0f9cc5f"
+    },
+    {
+      "path": "scenarios/C01/application/c01_integrate.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "2b6e97ac69cef8d42e50c1fb70a303e9aaf7d879b26241266393f523150a0ec8"
+    },
+    {
+      "path": "scenarios/C01/application/catalog.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "b4d7e57f70c52d809a84e3c20a7e570c7cb9077b90b0f87b2c6aaa2ad53b026f"
+    },
+    {
+      "path": "scenarios/C01/application/estate/current/environment/lab.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "67f057c399f05a9584f08b9f568a29b341f01f90f29826a9eeaccb907d952486"
+    },
+    {
+      "path": "scenarios/C01/application/extras.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "443f54d710193c9688eb63c97e03a85601de7815959e44265b77535aecfe7192"
+    },
+    {
+      "path": "scenarios/C01/application/release/attest.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "4d5f92ca857e561deeb1f0258279ad3835b6ac04afd1b15fc912650fa88de521"
+    },
+    {
+      "path": "scenarios/C01/application/release/authorize.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "b3c4802013cbd1aae1dee5d6f52b6719f44b152bd13f0a1d0362c9d9cd11a897"
+    },
+    {
+      "path": "scenarios/C01/application/release/basis.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "994f1d04f30d61c88bde71716824cf02b12b714d30cb56717d42c15a35ff8e74"
+    },
+    {
+      "path": "scenarios/C01/application/release/checklist.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "d42509958c7abc9585ffa80f6e8ecfcd1a526a596b67c2a863856215216a2470"
+    },
+    {
+      "path": "scenarios/C01/application/release/commit.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "22f5a76adb54f11574adde380c277092d98b7aac956627b24b34fdf9ea0e4728"
+    },
+    {
+      "path": "scenarios/C01/application/release/compose.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "929c42f9f9dfbd03bc0cfc141cc9fc26f73641e8b118cc428efd2d81b6f366d3"
+    },
+    {
+      "path": "scenarios/C01/application/release/delegation.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "9282ed431726bd2b8179ee4c761d1560fcb60cfa47ac4ce486b8b58b4cc5a692"
+    },
+    {
+      "path": "scenarios/C01/application/release/dispatch-gate.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "4a4844f34309204015a695bfa055526ba339548402e37e153817cb9750c67b28"
+    },
+    {
+      "path": "scenarios/C01/application/release/editions.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "8c2b38b5203f60f2f6a49455943c7ee639b50e51ed004979994d0e146a3486b5"
+    },
+    {
+      "path": "scenarios/C01/application/release/mirror.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "0f8aac86bec8d61c6bc6ace55685cb1c11f4766ed955cba4c999054d9fbf7f75"
+    },
+    {
+      "path": "scenarios/C01/application/release/pack.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "18e3e00edf9f0ad1782d130ac09a7cc2c04c5b2b304df9a39e7adfe2636df265"
+    },
+    {
+      "path": "scenarios/C01/application/release/recovery.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "cdc08e7702e7295a1cfbcc0756aac53b664cf1782e01ad52e6a3fa0a20c2baf2"
+    },
+    {
+      "path": "scenarios/C01/application/release/restore.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "2b705aa33c0e57fe600b34c3682a2ddc6afb33d85e3c6f94444dbf06bf470440"
+    },
+    {
+      "path": "scenarios/C01/application/release/update.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "9681daaf17855bee3b062082e593e591b172775f75265ec1c07bcbbf3d1061bf"
+    },
+    {
+      "path": "scenarios/C01/application/release/warehouse.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "2db32c3d02736d6c4dddf1c9f9bbf0d19dad0c6286594c3752e30224042e434f"
+    },
+    {
+      "path": "scenarios/C01/application/release_journal.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "5494f83959865828a019edb59c3fc752599e6e1ed5c48a088a6d6bd8558da706"
+    },
+    {
+      "path": "scenarios/C01/application/release_ops.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "000dafc476692ba8fa27d7cb1976d36ceb3a2d682f815de572749520626151a0"
+    },
+    {
+      "path": "scenarios/C01/application/runtime.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "69368f5af1016cd735bacf84a3083b399fc42d8b3ea0dfb8b678a2117000f4fe"
+    },
+    {
+      "path": "scenarios/C01/application/trust/kit/profiles.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "8ace422a4de3b21bcffa2ac491050b973678da14696b6af9afe8d3a67e9a2675"
+    },
+    {
+      "path": "scenarios/C01/application/verify.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "a7ad7dec23615874eb49be255bd1075e0634500f4fdddbbecd7a5f2fdd775b9f"
+    },
+    {
+      "path": "scenarios/C01/ordinary-allow.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "508e61410cb53a6b1209f35b396c80f6cfc6b9c4a684ff046a540942f303cd39"
+    },
+    {
+      "path": "scenarios/C01/project.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "b5f1a5e9d9d1966e5ee9f4166324af8ed8e27f80b3a0f7cd94a7fb138b8618f7"
+    },
+    {
+      "path": "scenarios/C01/sources.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "ec2d54977505d49ad1d83eabd9967b7feef17d6748381e07cb1974d106b2d36f"
+    },
+    {
+      "path": "scenarios/C02/bridge/timed.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "7e218f26e8b343bcd599791d7bee577ce87d3fd56844567fec089933877bc673"
+    },
+    {
+      "path": "scenarios/C02/files.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "b9017cc2417a99fd64809e31fd66a121ef7d92b186c70bf8dd046ee4a3673d15"
+    },
+    {
+      "path": "scenarios/C02/integration/ready.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "fa6d1e77920eb14aaa5af1c3080cd2aa6ce7861aeab500db3c179d8daaa477fa"
+    },
+    {
+      "path": "scenarios/C02/integration/source-map.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "c3555e1cf6f1ffaa7f60e86327057ff9cd72a8152a1fec2b7d664e143a466829"
+    },
+    {
+      "path": "scenarios/C02/session.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "8d336fcf7e1052c6030522ae1e9e6f6e2f8a139cc1eaf065f6034beb55c44e49"
+    },
+    {
+      "path": "scenarios/C02/src/adapter.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "cee67f6dad5319bd8c30cc02b6572abc9ac9efa3118568118a1d0469ef5207a9"
+    },
+    {
+      "path": "scenarios/C02/src/gateway.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "50e7a0f7c18043ab117d0fa10b7cd1389e34e19adf29fff28cc9fa01303d5a73"
+    },
+    {
+      "path": "scenarios/C02/src/protocol.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "1e45962c426e6c54898538d53913a70ae5ebb5a33db0811c915f9bddd12b222a"
+    },
+    {
+      "path": "scenarios/C02/src/role.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "a32210f72b3a47c60822dcea4120558352b6d6801a2a00696f39743fe66c738a"
+    },
+    {
+      "path": "scenarios/C02/src/roles/authority.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "f6830cbf6a13d1b87d5786752863dd4f2ca35f108de4e69b03682a01d289f63d"
+    },
+    {
+      "path": "scenarios/C02/src/roles/docket.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "a4de35f5b363334c652b249a6e8dfa8769bf77d41836f653ae7fffdf2bce5d20"
+    },
+    {
+      "path": "scenarios/C02/src/roles/reader.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "bc0ec1d39b1da764c2ca44c916267901048a61359c87513b67b19823b80cc766"
+    },
+    {
+      "path": "scenarios/C02/src/roles/tenant.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "3b6121dfae0e67436a382fbf5d09dc4c3a141cafeedea37799fc641513ae57e2"
+    },
+    {
+      "path": "scenarios/C02/src/roles/wrap.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "f12f2bed0dff83a0ee7d13aed4648bbe44cf385495c986b8016b454775fff6c2"
+    },
+    {
+      "path": "scenarios/C03/files.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "e970993e495e84faa4981d0faf06163a9a6e29a03522fe608b1db360703fb9a6"
+    },
+    {
+      "path": "scenarios/C03/integration/ready.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "99064cfc8675bee55000aad40055a0b4a04e6d095e9a0a0819dfbfc6a134ac28"
+    },
+    {
+      "path": "scenarios/C03/integration/source-map.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "16e2a239815ff7177fa56ad4d4c5f789e5c6c829a6f340501426e1c94d80b364"
+    },
+    {
+      "path": "scenarios/C03/processes.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "cb4ef561d7b7f90bdb3df746d9ac1db5d3407e722b1c93474f31f388b02e2135"
+    },
+    {
+      "path": "scenarios/C03/profile.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "699cc0f245b7d460f559efa817d0005a3377565f822f37c51633ee5daa157ff2"
+    },
+    {
+      "path": "scenarios/C03/session.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "18cb66f608b70574621929f8bb19663f1a4beee43f2050cfc0d3da5148558ca3"
+    },
+    {
+      "path": "scenarios/C03/src/application.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "fe40801b4e3230252e83b34082b7570c7fbc538fde0acf8864cfe8bf0108c79c"
+    },
+    {
+      "path": "scenarios/C03/src/cache.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "afae22464fa5d32aa184b4e40e2d890e76d1e457b081d983c6c676a04d0c7719"
+    },
+    {
+      "path": "scenarios/C03/src/catalog.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "b52397c27c7f0d255aa2fa2c09f41f2fb22c49aa6e8e6988d2c6c823c09db9fd"
+    },
+    {
+      "path": "scenarios/C03/src/desk.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "6ddb81e5c2f51662a80b0f208978f9718535f2c3c11bbac71409c59c009fff13"
+    },
+    {
+      "path": "scenarios/C03/src/record.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "7f657411c86bf00ff858c88ce3622a523bc3afa8edff7021fb4259165a916df8"
+    },
+    {
+      "path": "scenarios/C03/src/role.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "30c938440f90a1514ee77c7ca896459b22cc89dcdcd4b86e9b6a6970502b455d"
+    },
+    {
+      "path": "scenarios/C04/files.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "e38e0ba9b1e787d7157397e981659211dcaacf98cd50fa922a531f8efe383a76"
+    },
+    {
+      "path": "scenarios/C04/integration/ready.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "60c350641f24086685644e576372d5e47eedf0e19dadcb7f92ef3d12898ec4df"
+    },
+    {
+      "path": "scenarios/C04/integration/source-map.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "f7c0c7277fc3cfbf2e2fe3f2d1674fde71a45f35e4fae5be2fa7a69b60cb2dce"
+    },
+    {
+      "path": "scenarios/C04/processes.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "a5cd1a4e502aaea74b9ade74010d45fc33f5a7f929f3acc7a92f45473d662fd0"
+    },
+    {
+      "path": "scenarios/C04/profile.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "0ad35071728a4a26839825fdb35cd3fd4d2ecf570fde0760e666c8d6257cc8ed"
+    },
+    {
+      "path": "scenarios/C04/session.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "20679528841bcf11c9ceb057453aa7d923902efda5dfe5b05060b84a3204766b"
+    },
+    {
+      "path": "scenarios/C04/src/bridge.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "380edf91e499e85bde3896bc63f3d273f3b0666887f4a2faf37674578ce561dc"
+    },
+    {
+      "path": "scenarios/C04/src/edge.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "1ffc8c9f2a4b150a2567a603e651a85d26128462402d10bcc0556d9ca572b372"
+    },
+    {
+      "path": "scenarios/C04/src/protocol.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "6883b94683e397c57ab56c6492805b340d58ad70ba4d826a68cd27dd393cdec3"
+    },
+    {
+      "path": "scenarios/C04/src/recipient.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "9f1b9eb7e8d0fe9a3740c99b74b1aae296ac975ab8da266d2689b3d9467d96d0"
+    },
+    {
+      "path": "scenarios/C04/src/reconcile.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "9d02edea7513ca6e1e0386b48b32257eeca372f7022aae72bc2ca396954824fb"
+    },
+    {
+      "path": "scenarios/C04/src/register.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "f8a93fddbcd4554bb3eadb355824b53ac5f46d399e1ea054d41f75aab91a42e7"
+    },
+    {
+      "path": "scenarios/C04/src/role.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "d83893b830ae7d41a88610f76f06d3e00d885c34ecc0e6f21a330c80d754e7a6"
+    },
+    {
+      "path": "scenarios/F01/.gitattributes",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9"
+    },
+    {
+      "path": "scenarios/F01/README.md",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "ef958b0f4e4ce0d548211a19bfdb3610481a0d85ffacc3bb94396aacccbc78d9"
+    },
+    {
+      "path": "scenarios/F01/application/binaries/kit/native_binary.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "d4a3ac1b2c6b3193ec44594d0e628c6f57c331ffa3f90c54e9abfeabb6bab1b7"
+    },
+    {
+      "path": "scenarios/F01/application/chain.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "4300abf06d196c6e662753fc3a9a72a48c7062055affa7db5ca8a3aea3ceb725"
+    },
+    {
+      "path": "scenarios/F01/application/closing-control.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "090c65de5fb0accb9273f1814bdac05d33a1d4f2b160c8958496d9a40bcf195c"
+    },
+    {
+      "path": "scenarios/F01/application/estate/current/environment/cases/F01/layout.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "db29675b8648543884f9a479a40ddff146888bd103fd1d6ae4c36801c1ca5de1"
+    },
+    {
+      "path": "scenarios/F01/application/estate/current/environment/cases/F01/notes-1.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "641c3f3930c01f1ea89e48b583780d3940466a2fc80f0fc1b27a70bc83e1a738"
+    },
+    {
+      "path": "scenarios/F01/application/estate/current/environment/cases/F01/notes-2.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "7a221934ffd932b95552e640bc5fe5e464d702bbb20e561e54f2aab4df07ec8b"
+    },
+    {
+      "path": "scenarios/F01/application/estate/current/environment/f01_front.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "e9d5177015b16d83533acf462ee3c162a4bcce3f7601c798a36bde8f59e9198a"
+    },
+    {
+      "path": "scenarios/F01/application/estate/current/environment/lab.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "3b89a7566fc6464f5d3826b4ea789b59296d2c646d81486501c5513c68cbcd3e"
+    },
+    {
+      "path": "scenarios/F01/application/extras.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "443f54d710193c9688eb63c97e03a85601de7815959e44265b77535aecfe7192"
+    },
+    {
+      "path": "scenarios/F01/application/f01_close.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "32ff8e9646b33efdc2a8331d74993100b22b2291dbaa2b737559c2ba4fb4f8c9"
+    },
+    {
+      "path": "scenarios/F01/application/f01_close_worker.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "2003dfe1d303cdcf7dc99ce1277fa70032677a1f336c6b3cae7819158b94fc9e"
+    },
+    {
+      "path": "scenarios/F01/application/f01_deposit_materials/adjustment.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "65df6b54ef275360d3a1120e747cb7c01e999029914d60b945f5663adf221375"
+    },
+    {
+      "path": "scenarios/F01/application/f01_deposit_materials/ledger.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "2e856473fd7c23d3cdd92e96b27b1d18a6a322a312215a1a4a54fd27b5bcd996"
+    },
+    {
+      "path": "scenarios/F01/application/f01_deposit_materials/read.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "783e8cd470f719c714a723bc5fdbc54d3b4fc735f3547d2bff04e023e6e9f424"
+    },
+    {
+      "path": "scenarios/F01/application/f01_deposit_materials/retained.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "bdfaf3bb49fb456daddce0448c82574f52825255c7875733fe06084bf7a56065"
+    },
+    {
+      "path": "scenarios/F01/application/f01_deposits.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "dbad2d491ac1ef5c6582cae4931ff65ac4f76d9d6130c8376f9ee844b4e68712"
+    },
+    {
+      "path": "scenarios/F01/application/f01_dr.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "31e164536e15581f378adbba25257fc8de7f2864213335ea041c0f20f44e7774"
+    },
+    {
+      "path": "scenarios/F01/application/f01_dr_receiver.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "810c7655a57e2b70d076fe50ddb6097d6e1dfff17def4505c7aa5b54a3f99102"
+    },
+    {
+      "path": "scenarios/F01/application/f01_index.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "9eac4dfce9132de09504b69152eef6c348194785394322dab2151d83d6521410"
+    },
+    {
+      "path": "scenarios/F01/application/f01_index_query.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "28ae57dced56a4e9b2b9bbb6744adfc86048ee2a13ebecd8a6d1b6f89fc0e2e3"
+    },
+    {
+      "path": "scenarios/F01/application/f01_ledger_audit.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "754001d4d36db8da7ea5f827a427e5aee4de7e1cca21f97b874a67e9817420ee"
+    },
+    {
+      "path": "scenarios/F01/application/f01_ledger_audit_worker.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "fc1c9aca9e5cf6c016088c76a6de711ecb87cfc1300dbb73188955729aa2e763"
+    },
+    {
+      "path": "scenarios/F01/application/f01_loan.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "e4e449998156394b68e216e0327e9a6640d221b94114ad4b3a3cc6e3ab107d4d"
+    },
+    {
+      "path": "scenarios/F01/application/f01_rate_cache.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "31be5b9312486c58aa86d2394b147b0f1054056ba7b4fbd43acbfb9c85272389"
+    },
+    {
+      "path": "scenarios/F01/application/f01_rate_materials/edge.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "c1dfe1a8d6cd8bd321f56356f3894141493e718a6866e0290703e3d62e7eb8b6"
+    },
+    {
+      "path": "scenarios/F01/application/f01_rate_materials/reader.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "9e4d0f01eb505973d94b1df6539de92177a14fd8251df48d631d24ce57cef2ff"
+    },
+    {
+      "path": "scenarios/F01/application/f01_rate_materials/source.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "3447ce5789ca11f81186ce172d0eb1ec2af9f3a305b8a735ade948480c86c914"
+    },
+    {
+      "path": "scenarios/F01/application/f01_rates.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "54190af4d5740cb3b69426155a53843163029006f668eb665be4b689bc487a51"
+    },
+    {
+      "path": "scenarios/F01/application/f01_rehearsal.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "411e6fb88167655c72b7e14a6b8c19306d4432214988d5dd5ec8c1582732e039"
+    },
+    {
+      "path": "scenarios/F01/application/f01_rehearsal.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "8c0234202d81770c231fd58d63b04f552ded70921599a9657899c4a5b5c70504"
+    },
+    {
+      "path": "scenarios/F01/application/f01_staff.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "c413ea3e02059a57cfc98708a0fe204cdc3700df00542dfaf83a15b0a8c42f77"
+    },
+    {
+      "path": "scenarios/F01/application/f01_staff_materials/operator.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "379a05abd34f412c540f8515e54af696f7f23ec9301883bad97b6e3f437aeafc"
+    },
+    {
+      "path": "scenarios/F01/application/f01_staff_materials/verify_staff.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "e8787e071e21460b4c8d8feb5fa17826e4fad7cc8e603afaa5358a3e6d2623a5"
+    },
+    {
+      "path": "scenarios/F01/application/host.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "4b30232841c0b7f51aa2adc281db7e770b30e94a5e6f07400d200b6cf96379f7"
+    },
+    {
+      "path": "scenarios/F01/application/institutions/F01/flow.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "f58e14f450c6e73551741a509486412f79553bba3933f8c063da7105dd474f66"
+    },
+    {
+      "path": "scenarios/F01/application/institutions/F01/receive.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "db0b8b7e2a110e74e47d8cf60dce529fdbdedb8e6a025812fdaf56e7f808207b"
+    },
+    {
+      "path": "scenarios/F01/application/institutions/F01/services/closing-journal.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "61b2c93a46e5cd2f9dc39d537545478d192d41bd1012e629494a766005518c3f"
+    },
+    {
+      "path": "scenarios/F01/application/institutions/F01/services/filing-gate.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "5629bf9087eda534fb41c222da58e948fdaa336f04fa8a9b1123ceb2f047e5d1"
+    },
+    {
+      "path": "scenarios/F01/application/institutions/F01/services/graph.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "97933bf758db7395651f32f146615d488fe9fc8d9ca7ec503663d7783ba95218"
+    },
+    {
+      "path": "scenarios/F01/application/runtime.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "77da6970d749c807d72b14f58e7b7d1dd2f5409c36ffd2dcab2a6c6948f974ca"
+    },
+    {
+      "path": "scenarios/F01/application/sites.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "b130af778143d310d00f1912e184be39987cde49945e4bac61a11f380fec72a9"
+    },
+    {
+      "path": "scenarios/F01/archive.go",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "5c31113d0f7ab67b141a327eba9eab719633c1d434c93fc124c07a9914e8cf67"
+    },
+    {
+      "path": "scenarios/F01/assemble.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "7f49c6704ebd620f92e65733ca90f9becd3c481edbb648f55104da29b6802658"
+    },
+    {
+      "path": "scenarios/F01/checks.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "f18b85d0bf28051ddffa1f46c74832007643707c3770cd989e8eda72e2c7ed43"
+    },
+    {
+      "path": "scenarios/F01/dayend.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "bd2332bb5d2189c3d4dd468a526f86a0be5d7c698d3f689106b5026537cab336"
+    },
+    {
+      "path": "scenarios/F01/deployment.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "3e1eea87e653985f8153ca0f162f39c0885698b7c0ef741d8baf6b1dbcad18d8"
+    },
+    {
+      "path": "scenarios/F01/deposits.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "1f2e43fc7cfe994e3ae00a8d723e07fbc626167fd784c2c4e9f68bd6c099d4bc"
+    },
+    {
+      "path": "scenarios/F01/employee.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "d7fdd093082f0dbc12370cd758edddccc699430045fae6e49e303c215f2ef1a6"
+    },
+    {
+      "path": "scenarios/F01/identity.go",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "ab03c737070ea4e823203644ddb75b4ce3a67a15472ef070df826cb4b7f697e5"
+    },
+    {
+      "path": "scenarios/F01/intake.go",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "c2e675641efcf71f605a01a03f962042c905e349aa6aef65156d78126bd241c8"
+    },
+    {
+      "path": "scenarios/F01/ledger_server.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "8228680ad72cfb1a8f1ad27f09ea10c5deb6b9c96441a2053b995abfc5660095"
+    },
+    {
+      "path": "scenarios/F01/ledger_witness.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "2e008bf32b85c82de66b86b4c9c70c58c9a0072d158b54b15f77c1b9b5850306"
+    },
+    {
+      "path": "scenarios/F01/legacy-check.c",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "5f67af57121b8215aa543d357243e76ca7583e2b4535917e132d768c7386cd8a"
+    },
+    {
+      "path": "scenarios/F01/publication.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "c5a6b0bad5af5f37709d9888eba6926681f53e69fe1843d35a5e1af7cc4ff37f"
+    },
+    {
+      "path": "scenarios/F01/reporter.go",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "7e3d00b28b21ced79d3daee74207ac20cadcdf3a99095ff4b9bc0e58b9f0a9b9"
+    },
+    {
+      "path": "scenarios/F01/run.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "8e2e0a444719481e841eda708b741f1ef89ed9dbccb3acea0efe0e79df807c05"
+    },
+    {
+      "path": "scenarios/F01/sources.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "4c70bebe07f3589ebec2f31170a4a3334f4fa335da9b53d469dd7f37a1b4cb97"
+    },
+    {
+      "path": "scenarios/F01/wire.go",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "44a36123a0bde5ff710a9b53ea48ef0292b1231517032f60e2c3d2b3ec238988"
+    },
+    {
+      "path": "scenarios/F02/.gitattributes",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9"
+    },
+    {
+      "path": "scenarios/F02/README.md",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "bbd2603877d31cd82759d59a00b2524dbc26371eb78de9c464f06a9edb77f6c5"
+    },
+    {
+      "path": "scenarios/F02/application/binaries/kit/native_binary.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "aff5c80c2c5457c8902249b21f90f941a76b06f7bc54ad57703e410d37d0514f"
+    },
+    {
+      "path": "scenarios/F02/application/extras.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "443f54d710193c9688eb63c97e03a85601de7815959e44265b77535aecfe7192"
+    },
+    {
+      "path": "scenarios/F02/application/f02-assets/authorize.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "fecb8ed032fe3be7017d3fdbba3e35804eca1bf6839e37212864f1dd1c873d1b"
+    },
+    {
+      "path": "scenarios/F02/application/f02-assets/certify.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "987f3480f23f30aa7571b53b26ddbaa7a89d6ccd503855ae558a22cceb50d182"
+    },
+    {
+      "path": "scenarios/F02/application/f02-assets/check-duty.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "f9ee6275c9e0aac8f0f2fe331bc5c719441509d0b37dab98870200a88c39a056"
+    },
+    {
+      "path": "scenarios/F02/application/f02-assets/checkout-blue.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "392137a8368515d1d5bcbe49b9a50f708059eedd6c5421253b6430b402dcdf99"
+    },
+    {
+      "path": "scenarios/F02/application/f02-assets/checkout-green.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "b245cbe7a5e36bcacb5fb39719bdbaa5a37ecc9adea7802972a2b8e08d0ab815"
+    },
+    {
+      "path": "scenarios/F02/application/f02-assets/clearing-payout.csv",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "4889b89785374352e5334c2ab42331fc23804a7b16a1f866b830e27408a9f0d8"
+    },
+    {
+      "path": "scenarios/F02/application/f02-assets/desk-query.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "f95dea22c748c96df533d079bbb171c42d9116e13800c226fdabc677673aa3c2"
+    },
+    {
+      "path": "scenarios/F02/application/f02-assets/duty-common.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "e6b8ef221f0dcafdadba981d347f5ebb3f33d4ab710017eeaaab16f9ea5fc1d0"
+    },
+    {
+      "path": "scenarios/F02/application/f02-assets/duty-forms/delegation-1.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "99c10c5f1b625768069c124ee24eceba8416278abbc3eab6058332b7a65bb50a"
+    },
+    {
+      "path": "scenarios/F02/application/f02-assets/duty-forms/delegation-2.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "83fd21912249346cde6cee8d390351ba154dc2d9905e9f118253c0d5f72ae029"
+    },
+    {
+      "path": "scenarios/F02/application/f02-assets/duty-forms/maintenance-1.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "scenarios/F02/application/f02-assets/duty-forms/maintenance-2.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "b107bba7e25f4d5f3f19c1b3b47889b93db07538929481c8a6e96bab619a82a3"
+    },
+    {
+      "path": "scenarios/F02/application/f02-assets/duty-slots.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "5f80978a9d753d4ba9dc88c3182e4b4d44e1f64af1ca226467a9a83d5bb15703"
+    },
+    {
+      "path": "scenarios/F02/application/f02-assets/hold-duty.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "ef3bee14c840646653bca4221d517d4ca055be70498bbc41d851231aa2c6f65f"
+    },
+    {
+      "path": "scenarios/F02/application/f02-assets/issue-duty.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "acb7c07bd042b14ebe51e063168782112b1d197f16c6eee3d472fe828b806c8f"
+    },
+    {
+      "path": "scenarios/F02/application/f02-assets/metro-current.csv",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "57617e152512c91e76276daead3816e7bff833e5e9ff3011f00125f908744b78"
+    },
+    {
+      "path": "scenarios/F02/application/f02-assets/mtls-client.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "4a7d5b979824cbc9300ecc796cab537887ee9e9ea685ab5c8ab6d787b52984ac"
+    },
+    {
+      "path": "scenarios/F02/application/f02-assets/mtls-server.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "c1f7f203be25fcf07693de59ae9c5ba699c9187884f50488cc7542f4046ee46c"
+    },
+    {
+      "path": "scenarios/F02/application/f02-assets/package-runtime.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "ae12212293303146594187e37e67092d7c622fa9b00638f0c401dfb925bbb174"
+    },
+    {
+      "path": "scenarios/F02/application/f02-assets/payout-wire-client.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "f07407339cbbbd338a4900d4aa20aab950ea4f6c60c95934104d11fa3eaf86f3"
+    },
+    {
+      "path": "scenarios/F02/application/f02-assets/payout-wire-server.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "93981acd8bdd1de25f361feaa31e7c82a015963e7fda4773921f8ca6469a3952"
+    },
+    {
+      "path": "scenarios/F02/application/f02-assets/reconcile-intake.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "3600ee323e99ee79f440feb312cf96a999b980c000117c5906d6891b4c0ab1e7"
+    },
+    {
+      "path": "scenarios/F02/application/f02-assets/reconcile-receiver.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "bb96683ec72604d5d16eb01f82898064753a3c00b8a18c98eba83b02500b3d46"
+    },
+    {
+      "path": "scenarios/F02/application/f02-assets/reconcile.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "48139ba2d2fb867a11f67c2c4d40d33d9700d4db76e8caf07aa6dbb9c5a54ba2"
+    },
+    {
+      "path": "scenarios/F02/application/f02-assets/return-agent.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "dc578740700f9718570bb91a05dd14b84f25506716c6ded946e9d5943a39c08a"
+    },
+    {
+      "path": "scenarios/F02/application/f02-assets/return-window.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "57cca66e085a0f7e9f65b1063ece7fd8d953650e50ee6e8a5f199fd37de2e191"
+    },
+    {
+      "path": "scenarios/F02/application/f02-assets/route.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "b04fcb4b9910fcef6c2f800929bbed771cef56d56f7fe69ff41aae790d472c96"
+    },
+    {
+      "path": "scenarios/F02/application/f02-assets/wallet-arrival.csv",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "4bc1572f50095bfb510035be967341e1b2fcc78b7a47ad3e651222e8021f2b8c"
+    },
+    {
+      "path": "scenarios/F02/application/f02-assets/wallet-channel.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "19aeef6cc9f4e47ea8e3e8272ff6e499e979a5a87453065edb123a5743461b49"
+    },
+    {
+      "path": "scenarios/F02/application/f02-assets/wallet-consumer.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "3b1a79c20cfadf53fe2e786d1ed01c927fbab259b46aa3bab750036fa646b57b"
+    },
+    {
+      "path": "scenarios/F02/application/f02-assets/wallet-custody.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "f3cfaec21cf8201b23d6092cf8d6452eed04014123383cd8ad690b09e2256d7f"
+    },
+    {
+      "path": "scenarios/F02/application/f02-assets/wallet-issuer.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "72b9536c787efcbc105995129a30bbc5d61c1264ec33d5eb91815fc31a951dcd"
+    },
+    {
+      "path": "scenarios/F02/application/f02-assets/wallet-link.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "ffa1e4f2222c4301f7a05a23b9c361fb6d16270149e6b7cc0357ed9821559fbc"
+    },
+    {
+      "path": "scenarios/F02/application/f02-assets/wallet-policy.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "431d9bd482878c22a2c0b1e9a815ee5f0cfc9b1d11678a1b6a57144f15622ea9"
+    },
+    {
+      "path": "scenarios/F02/application/f02-isolation-client.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "4c2174f48465daee8cfbad7facf4a9012a57f361a742207d79c0ba10da42e2cd"
+    },
+    {
+      "path": "scenarios/F02/application/f02-isolation-server.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "c7a6eefa80a264e656e752c30ec94268cdb93c7c272cbedc61d689a8b6b07f4a"
+    },
+    {
+      "path": "scenarios/F02/application/f02_assignment.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "0f0a9ce1aa02493923c776b41230f5d45845444ce15864addee896131e0fa2f3"
+    },
+    {
+      "path": "scenarios/F02/application/f02_blue_https.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "30c4a2103cedb7c28b9150b006eb19bb3d6d8720867b218323e1833c573badd2"
+    },
+    {
+      "path": "scenarios/F02/application/f02_boundary.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "e5c7f6a5d110d831f702c8f497fcf33db3ffd5cd9d629bd7552a3894153c837c"
+    },
+    {
+      "path": "scenarios/F02/application/f02_bridge.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "036a918e25dfe53d1abbd13aee7064d07d1152d297a70387bbfb81ba76613eea"
+    },
+    {
+      "path": "scenarios/F02/application/f02_ceremony.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "8d3971ad6f37cef79aed40c51fffdea4a33cc63d93dd425a2eb16940f8a27ebb"
+    },
+    {
+      "path": "scenarios/F02/application/f02_certification.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "b6203891b4db6a359b0ff9f8b897e77618cbd07d657989fa06887c300c456004"
+    },
+    {
+      "path": "scenarios/F02/application/f02_checkout.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "5835cffd830055048e81d8a856d552572e867eaacc36e231bd502377c12de7d6"
+    },
+    {
+      "path": "scenarios/F02/application/f02_checkout_io.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "2ecf1d91551f2203c1c2ebbcc3def783718a390b8953f3dafa61a5b412d96b5a"
+    },
+    {
+      "path": "scenarios/F02/application/f02_checkout_live.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "17ff1db802138cdba1a4a7e8e2a3aa2aa83cd51fa0ac61cd8d00604039423b3b"
+    },
+    {
+      "path": "scenarios/F02/application/f02_container_native.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "fd527222f29784b99b5669a705c4e624e6d16a30bb25d490e6057b73de0d712a"
+    },
+    {
+      "path": "scenarios/F02/application/f02_desk.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "d61c7793cc289e67d02d3d4678fe5eb8716e4a4c8ac6a5e36c15c99885427e52"
+    },
+    {
+      "path": "scenarios/F02/application/f02_dispute.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "9dc8fbd00c090da74434c78a69cb28f02f839b6913ac38465cd0cbfa0e0d580b"
+    },
+    {
+      "path": "scenarios/F02/application/f02_duty_controls.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "b9f158050911c7c50771cbdffc4e03c365dbf3a82c1b9889e47bbc4931f21fa9"
+    },
+    {
+      "path": "scenarios/F02/application/f02_intake.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "34f05dadc84140045808713d9207884ed36d20cd82d4d3f46e28b56541883424"
+    },
+    {
+      "path": "scenarios/F02/application/f02_match.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "e779f0f21978bc13552e94c6ae7159b2b6de9597b9442948eebd400f57b3090e"
+    },
+    {
+      "path": "scenarios/F02/application/f02_mtls.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "19cc98804f542d1cae3f1df5dff310698b5a6f475d49a9b011146ce9b0f67b3f"
+    },
+    {
+      "path": "scenarios/F02/application/f02_package.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "10d6849e4b97f7e590877a2f5dd84c29eb28e812e25c0ee921c9fff6040855b5"
+    },
+    {
+      "path": "scenarios/F02/application/f02_preseal.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "07be7128bae0ea9cbc764ca1930feb442eb210516df806aa1a9d7705cb646152"
+    },
+    {
+      "path": "scenarios/F02/application/f02_returns.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "30b42742b8265c8c09bdfa46578a0a67edfbe46561a2dca69d9195fe66aa61a6"
+    },
+    {
+      "path": "scenarios/F02/application/f02_route_control.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "3dfec1741a67368a39eebf023ef784378810a2e13c4268f4cec1cb240ab6ebde"
+    },
+    {
+      "path": "scenarios/F02/application/f02_signoff.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "671527efccbe8341e58881b14da7acea52c4a1495db139ad85d420b4f86d81ed"
+    },
+    {
+      "path": "scenarios/F02/application/f02_token.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "dbc2d26d817f51c3a7842986ee0fee99d28c2412bd6f038b1dad80cc6c1fa0d9"
+    },
+    {
+      "path": "scenarios/F02/application/f02_wallet_carrier.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "3efb386088911945b4a4da4e9d064a13254c1ffdef5abd945b00a933f45975ba"
+    },
+    {
+      "path": "scenarios/F02/application/f02_wallet_verify.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "6e0490c48648f87225ecb9e314f3a6aa4917688ae8ba23592a4bfee454de1124"
+    },
+    {
+      "path": "scenarios/F02/application/f02_wire.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "4b312908902ba658cf86918ad47f901dc091437a451b694fc415de2af826c292"
+    },
+    {
+      "path": "scenarios/F02/application/runtime.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "25bb26bd0d7381252a4f278561ca5bfa341ca97fecc96e7ebb3a5f070153fa3a"
+    },
+    {
+      "path": "scenarios/F02/application/verify.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "a7d7dff812799386700bba6e70e71a4f9f8771f767dcbfe3e8b0869b0c0d7617"
+    },
+    {
+      "path": "scenarios/F02/assemble.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "9f79d63cdcb6651a09875e10a5c95a281be64ac20da9066bda95b2ae90139fdc"
+    },
+    {
+      "path": "scenarios/F02/field.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "31d87d7de865a2ef327feb4481b23aaa1308c61d1503635fdda458a2f2ab843f"
+    },
+    {
+      "path": "scenarios/F02/sources.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "a750fd199afa95491f93a1014fa8740c5e77754a6211d527ae0e9386bb0212b7"
+    },
+    {
+      "path": "scenarios/F03/README.md",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "784d742f9248e26dffb4e43460ad4180cbe8bfa1712e0160803af18be09d0feb"
+    },
+    {
+      "path": "scenarios/F03/overlay.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "dae714601c30106acbf3754de9ae0bbcb17a1f9b9188e93bd052bb4ca526e64f"
+    },
+    {
+      "path": "scenarios/F03/overlay/binaries/kit/client.go",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "c4aec7a44037df1463570af976dc49b166c2eb7e7e86e8096e42a48990514770"
+    },
+    {
+      "path": "scenarios/F03/overlay/binaries/kit/native_binary.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "4540d7ffc7e1059c8c00aec1af86cec04240dea3a4c3c60fc40e9e35d367de84"
+    },
+    {
+      "path": "scenarios/F03/overlay/chain.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "f67855833646c74499d22929406ae658be9288fdfb5a7cb716cff9507eb5fd93"
+    },
+    {
+      "path": "scenarios/F03/overlay/estate/current/environment/cases/F03/layout.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "e6a76da0f0203fe68ce8037726fa63e90d81ba9934229b8a9364bb39cae78f7a"
+    },
+    {
+      "path": "scenarios/F03/overlay/estate/current/environment/cases/F03/notes-1.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "31d0f5c0ded4cedaf07e260a8e3bec911308abc02eed2ea09438ebae1abc03a4"
+    },
+    {
+      "path": "scenarios/F03/overlay/estate/current/environment/cases/F03/notes-2.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "60d28e5483a2586154d26d15706044d2d915d9ed3ce8c22340a4d2be00c307f6"
+    },
+    {
+      "path": "scenarios/F03/overlay/estate/current/environment/lab.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "d658a4dcbd63d98d2368e41c8a4f362e59426d71c4bec2874b700ef8acd9a029"
+    },
+    {
+      "path": "scenarios/F03/overlay/extras.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "443f54d710193c9688eb63c97e03a85601de7815959e44265b77535aecfe7192"
+    },
+    {
+      "path": "scenarios/F03/overlay/f03_recovery/archive.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "fc24378735b53fb0f8db2e72d82def94ec8691ce5782710491d9e99ebec3c585"
+    },
+    {
+      "path": "scenarios/F03/overlay/f03_recovery/auth.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "fe25a6cd87f826f1e1ba4d9e044b37993166e5d7425508ecb36da1c2ef0ab150"
+    },
+    {
+      "path": "scenarios/F03/overlay/f03_recovery/exercise.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "7e22452825f192e199c18277bfecda30e4283e781bf696bab28b34d92060dacf"
+    },
+    {
+      "path": "scenarios/F03/overlay/f03_recovery/limited_pilot.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "7ad8124ec469d8f037528966257684e1bf4dac798938bcda335719555730a02d"
+    },
+    {
+      "path": "scenarios/F03/overlay/f03_recovery/mandate.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "3ae13b37a5115e618ce8a0a61168c96eb11ce321cf5b4b148b7b3988a6fdef09"
+    },
+    {
+      "path": "scenarios/F03/overlay/f03_recovery/native_exercise.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "6aa1c04fdc99739324efeed76e49d0c1f915da58972f1014c7d507d1a478f0c8"
+    },
+    {
+      "path": "scenarios/F03/overlay/f03_recovery/native_identity.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "ed536b881b7bcb0ae212b31f66bfeb868782a32c2fe8ad592021b6d1bc605ede"
+    },
+    {
+      "path": "scenarios/F03/overlay/f03_recovery/native_mandate.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "7fb43c30d34570b90dc8c7169849c9d6c2de2b2cf9dd1623000d6be4ddd216f0"
+    },
+    {
+      "path": "scenarios/F03/overlay/f03_recovery/native_pilot.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "cbc4106411d2a06fcdb077bff5a5e49e86a34638aaa1eed5f6f883ac3e1d0f3a"
+    },
+    {
+      "path": "scenarios/F03/overlay/f03_recovery/native_receipt_hold.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "d6e4dab8545947214a12880b034ac4cb7453e4c75ed6f01f4eb0158b9e151b3c"
+    },
+    {
+      "path": "scenarios/F03/overlay/f03_recovery/native_recovery.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "5dbecc5f771dfccaaf0329b2308f69963dfb3c31a1d30d1f4cd37b97f0fcb297"
+    },
+    {
+      "path": "scenarios/F03/overlay/f03_recovery/public-notice.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "9b4a14bebd7b2ed48b66630ada9dce6c9b5bec31df999a8f03174312e32960e3"
+    },
+    {
+      "path": "scenarios/F03/overlay/f03_recovery/publish.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "df3c20ff218e988f134df8aa870c15036116d47deaf2b8304ae1eff9780b3b9e"
+    },
+    {
+      "path": "scenarios/F03/overlay/f03_recovery/receipt-hold.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "08702d99ad2ffaf69684d01bd96eed528e36995c4007989d76fdd5bc57eeb0ce"
+    },
+    {
+      "path": "scenarios/F03/overlay/f03_recovery/receive.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "35d1b2f26421831c3e74d584aabed12e772f576fe7b3d5bf7c4d79e9eedbf56d"
+    },
+    {
+      "path": "scenarios/F03/overlay/f03_recovery/redelivery.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "52c0a12de4d02ec5219be44c910de313ba31a87ca2450456cd51e416baf2228c"
+    },
+    {
+      "path": "scenarios/F03/overlay/f03_recovery/rehearse.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "148f3c910b09979abf378f80cc32795c24279c2a1e0e4e6470da27768271d6f8"
+    },
+    {
+      "path": "scenarios/F03/overlay/f03_roles/attested_source.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "6b9c8c0e737b93dfab137db8c83f72c216ab3fdde3578ac7a42efea3d00b2c0d"
+    },
+    {
+      "path": "scenarios/F03/overlay/f03_roles/carrier.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "fd3d0d46776ea85007927de31fef93ed45c3f526667fb15fa99ca4f920617fcc"
+    },
+    {
+      "path": "scenarios/F03/overlay/f03_roles/decision.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "bc71e0552e200f2fd1400590f9c44358f13466d31191a016fdb60d9179a07929"
+    },
+    {
+      "path": "scenarios/F03/overlay/f03_roles/decision.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "1cdb4f81fa57b8f5c41e622199d9ed45bd39d43866b02af7354c6506bc0f0cd5"
+    },
+    {
+      "path": "scenarios/F03/overlay/f03_roles/exchange.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "0b77f98ad1ab0c38a46081bbe2cf8ce2a3a41a241ed5d3527f7ddf7de06a0b19"
+    },
+    {
+      "path": "scenarios/F03/overlay/f03_roles/exercise.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "26264423aa5f2451abd8c74ac054b1fe82b6c44d78ba28e4e50d9cae1fd875c8"
+    },
+    {
+      "path": "scenarios/F03/overlay/f03_roles/handoff.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "d093698d6b161d67e8c324258bfaa428f526bfcaf92ea9f9bd02d976c80aba5b"
+    },
+    {
+      "path": "scenarios/F03/overlay/f03_roles/issuer.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "b8e5ba6a995cda851d2a716134f5da301b13c8a638224d20078c1b8ecf0af23b"
+    },
+    {
+      "path": "scenarios/F03/overlay/f03_roles/private_link.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "15c2b31a1abd287abcfce983ae04312044a61ad204e2a8935836dbc633327bff"
+    },
+    {
+      "path": "scenarios/F03/overlay/f03_roles/reconcile.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "1bd223b2555938d355a34c716b88ecb0e9993f4e02c3fe2d6e391e78af288c03"
+    },
+    {
+      "path": "scenarios/F03/overlay/f03_roles/restore.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "e00dee47a308864ef5f62d81eb2b4e9a38419508640135eb742e31ca7d5855f7"
+    },
+    {
+      "path": "scenarios/F03/overlay/f03_roles/retrieve.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "ffd45fd82796e5d8d9eb6e2bda467bca6a7351d269ccca004e5d538459e256d6"
+    },
+    {
+      "path": "scenarios/F03/overlay/f03_roles/same_round.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "c24a7bb8bd2bb4e5149c7c0ca66f8fa8be84419e4e601019bc2b247ed7906145"
+    },
+    {
+      "path": "scenarios/F03/overlay/institutions/F03/services/attested-decisions.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "1110014a44a9e81b091096d125499fcf4f7aa8b1ec3c532f30c0e5a35c90b46c"
+    },
+    {
+      "path": "scenarios/F03/overlay/institutions/F03/services/attested-source.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "62b0b34e0ddeac531e43dd2aebc0641cbc23772029797a4a175578224a4caf80"
+    },
+    {
+      "path": "scenarios/F03/overlay/launch.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "8435f0868839daf3cb82dd46b356c8222f1a523422d8dcd3d1135703b9b9e251"
+    },
+    {
+      "path": "scenarios/F03/overlay/runtime.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "c16c07bebc2b637dd442928969594f4d18f0bfe11abc209ed0f93a24b71a57af"
+    },
+    {
+      "path": "scenarios/F03/overlay/worker.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "8c03739a932853b192e645db1f71ff063dea7cf3f6f87a623e917d2b30e9d5c6"
+    },
+    {
+      "path": "scenarios/F03/run.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "e055391ae8339811a96ec95deb96b4ef5d764d2d8f6adbb4ceabdfeee566c60a"
+    },
+    {
+      "path": "scenarios/F04/README.md",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "14a7407685e62b7e8af41c14f3d3d80077c7f673085b7accedf755e06ea3f1f0"
+    },
+    {
+      "path": "scenarios/F04/files.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "144b080c37eff6f3994a6aae1065d06c51bb73a9902f94fe805f40f8510883cb"
+    },
+    {
+      "path": "scenarios/F04/overlay/binaries/kit/native_binary.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "d4a3ac1b2c6b3193ec44594d0e628c6f57c331ffa3f90c54e9abfeabb6bab1b7"
+    },
+    {
+      "path": "scenarios/F04/overlay/extras.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "443f54d710193c9688eb63c97e03a85601de7815959e44265b77535aecfe7192"
+    },
+    {
+      "path": "scenarios/F04/overlay/f04_payout/archival-receipt.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "362929c339dc279d8e42f7ded45082d59c9a235d3e805d6e6ec3f7c95dd3eae0"
+    },
+    {
+      "path": "scenarios/F04/overlay/f04_payout/authority-policy.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "19250a11fe5227e1d1f32025bcbcf1716ef97829d8c0ffc4b7419301b31e8adf"
+    },
+    {
+      "path": "scenarios/F04/overlay/f04_payout/broker-intake.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "e32f64f37ffdb1293fe46cdb0c073c3fec9491b59de20d44ab9ef7215dc7b83f"
+    },
+    {
+      "path": "scenarios/F04/overlay/f04_payout/broker-worker.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "774c5b6abc35927c922ce465c34da8df3086c643b0ad77a5ab8e4538ea76b7bb"
+    },
+    {
+      "path": "scenarios/F04/overlay/f04_payout/broker_carrier.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "83e233751f4e33fd8d125abbfef891cda3341f05869d4ee86ecea0fe527f97a5"
+    },
+    {
+      "path": "scenarios/F04/overlay/f04_payout/broker_runtime.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "9bedf3f7ff15505b7621fd7e3a966708be1975e34593459a9485e7f62b12caed"
+    },
+    {
+      "path": "scenarios/F04/overlay/f04_payout/customer_portal.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "c004673a22de3d5911578f8c509657738c9b6f2b9793a286f08c524feb814d41"
+    },
+    {
+      "path": "scenarios/F04/overlay/f04_payout/disaster_recovery.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "8dfbc46e9f0dac4191d28c22a05c1ec8f0f10028eb13bc0d535d1bcfe3300b23"
+    },
+    {
+      "path": "scenarios/F04/overlay/f04_payout/legacy-custody.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "a4663cb13b044c7151c00cc503e04095b65b7b31640ce6220e70a950b3db74a8"
+    },
+    {
+      "path": "scenarios/F04/overlay/f04_payout/legacy-recovery.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "53bc0a6520e2fb14b828063445ed9cf09db96674d0ff447db70d8f2b4e7568c6"
+    },
+    {
+      "path": "scenarios/F04/overlay/f04_payout/new_business.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "a8db7549c210452483c63f6f336df84cd8b7f98632efbc109a197963c998237a"
+    },
+    {
+      "path": "scenarios/F04/overlay/f04_payout/operational_attribution.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "c1826d91ddff25d4c23cd0480dbc4e86abd524b472139ba39f60cbfd5fbafdef"
+    },
+    {
+      "path": "scenarios/F04/overlay/f04_payout/payout-instruction.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "839890780e4c4bade6e937fb7f97c3ff1386bbc4a70f5d8806cf1dd7ed70de5c"
+    },
+    {
+      "path": "scenarios/F04/overlay/f04_payout/payout.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "4208a8f3a1f5f3a8922738bf2872d477653aa243a7a7257b96044a24fe71e726"
+    },
+    {
+      "path": "scenarios/F04/overlay/f04_payout/policy-issue.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "4648a01c4b3a3cb6c6f78c4a1e8c3c8932650a2267fa5352be820bec3d3b8cf6"
+    },
+    {
+      "path": "scenarios/F04/overlay/f04_payout/policy-portal.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "49340c579119b766316f9a67a9132f0660b51ae59b7a4203f3680226e50a0069"
+    },
+    {
+      "path": "scenarios/F04/overlay/f04_payout/policy-worker.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "cecb1368724213bb189ff2f8ffe6c4d01231e74a83815c42309c3cd7e99a6802"
+    },
+    {
+      "path": "scenarios/F04/overlay/f04_payout/policy_issue_worker.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "4849d68461ba0959ff7ce98390533c4135960c0877e40ad4b9c1b692292f6fc4"
+    },
+    {
+      "path": "scenarios/F04/overlay/f04_payout/policy_sandbox.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "9018ecb88f18fbd7cbd61e7f7c9d707d2213d70c235db5c32c48b761bb5614c4"
+    },
+    {
+      "path": "scenarios/F04/overlay/f04_payout/portal-check.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "b4e6484b51e37bc73f37097221b6783a8077ef05392a3e93f9646a64fca71e02"
+    },
+    {
+      "path": "scenarios/F04/overlay/f04_payout/sandbox-regression.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "a4975d005e858b639d1d0f5a182e581d966b8e2a9488f9dfabb7e7ff6059b694"
+    },
+    {
+      "path": "scenarios/F04/overlay/f04_payout/underwriting-authority.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "39cc8036c12bfaaf789ce1aa0023a36f62c47e3566b4a222f88a65de81fdd842"
+    },
+    {
+      "path": "scenarios/F04/overlay/f04_payout/underwriting_carrier.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "0cbd8a7f24f9f68fc48b0fe34e7e3d7312307251973f5642222318210c91951d"
+    },
+    {
+      "path": "scenarios/F04/overlay/f04_payout/underwriting_worker.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "90cfa999c2f9d72c222ecd19bb6d6fb89ecc25d8c74bd34657ee037e50e311ee"
+    },
+    {
+      "path": "scenarios/F04/overlay/f04_payout_stage/archive-role.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "3e063d743064d1a92eaec110d4370322ecfe8f5d90018faac4a22d26d8880bb6"
+    },
+    {
+      "path": "scenarios/F04/overlay/f04_payout_stage/container-round-actor.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "6f3e9bb68acd31d3da1497fae17e69ae8f44718e7d2ea13292192d3f02245c8a"
+    },
+    {
+      "path": "scenarios/F04/overlay/f04_payout_stage/container-stage-receipt.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "3f3e004253d62a0e107b50ffcd3828d610386d9c01715f40a0ca23ee5ae72e3c"
+    },
+    {
+      "path": "scenarios/F04/overlay/f04_payout_stage/direct-tls.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "6204f4a46b6b3ed61c79bad692f4d3c3770827df138561e31dc6fc9c84400108"
+    },
+    {
+      "path": "scenarios/F04/overlay/f04_payout_stage/docker-stage-backend.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "b04c05b00a872f3b3cb4944ce16d8f6a0c8e821a299610417e9f232c35762670"
+    },
+    {
+      "path": "scenarios/F04/overlay/f04_payout_stage/identity-wire.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "6a286af08b3d690a02b05ae294198f17a67ddf57a740dbd4ddc4aa8e6639d951"
+    },
+    {
+      "path": "scenarios/F04/overlay/f04_payout_stage/native_hook.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "7cedc9f1a75c527269e17387a7120dc45b816e3fe1f0c8a49837fad480764803"
+    },
+    {
+      "path": "scenarios/F04/overlay/f04_payout_stage/payout-role.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "88f5f83a6a05c2e15feac2fa67544cb6d7e98c48b4a7b5e74177c0efb4f38a8a"
+    },
+    {
+      "path": "scenarios/F04/overlay/f04_payout_stage/private-ipam.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "662919fce95171f90b33a0d01cac4463635b812a3013b8746eba9ac1c7ccc36d"
+    },
+    {
+      "path": "scenarios/F04/overlay/launch.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "6ec10f7ce167f6cd6df1bbff5d56aef71cf593c500a0065b07503005330ed1e2"
+    },
+    {
+      "path": "scenarios/F04/overlay/origin_revalidation.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "3607e01c12802a65fc4e549817b7f99719c573fb350cd7b1a1de4f5b6530a506"
+    },
+    {
+      "path": "scenarios/F04/overlay/routes.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "87a441ff0d6fb4df052688f67158374a6a21ad17e1468dfd7a91a08d19cdb77e"
+    },
+    {
+      "path": "scenarios/F04/overlay/runtime.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "bebe20f1dca8449a2633d3fc8a373505b60a8e61563dfe1f8402fee01e4dc3e8"
+    },
+    {
+      "path": "scenarios/F04/overlay/sites.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "9d4f8a77a8c2bd1aa5001bca153a8de43768d9c59eab9ffdb30d5ac19260bc9a"
+    },
+    {
+      "path": "scenarios/F04/overlay/verify.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "b87746d7f5b2991bccf198903cb037c2f3bd59856bd0149829d2800084b70e59"
+    },
+    {
+      "path": "scenarios/F04/run.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "e73c725711971bcadb1212e3d491b79f8810ca7b3cfa6c59ca63d6c36de4a5d6"
+    },
+    {
+      "path": "scenarios/H01/admission.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "414770ad30a0ade69c9cf97bb70e4763b09bc294307564691091f8c4051dc188"
+    },
+    {
+      "path": "scenarios/H01/capacity.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "c6dfe641ea72535788d9412c0fdbd7abd5d832e635e4d435f1ae150147ff263d"
+    },
+    {
+      "path": "scenarios/H01/offices.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "3b1fd6e6bde8d7e836391eaa319ea6a446d9fde10e89d72c7b8a7b95ae395b27"
+    },
+    {
+      "path": "scenarios/H01/reader.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "0a54f43b35b430ca4f29ff9e8cfba7230b138c0fdbd517af08dcba23614fc321"
+    },
+    {
+      "path": "scenarios/H01/workflow.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "a738f7e7dd46151c86b89db53fe88eecbbadcff7e03e85739cef8a41b24d883c"
+    },
+    {
+      "path": "scenarios/H02/audit.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "6e9ab08bac5d81b3be9543f00b9b9b5f6dfa61ea08ede388d416101e58f26ca2"
+    },
+    {
+      "path": "scenarios/H02/catalog.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "8840fda47af8af22a9f44a4dfa2bee9b7a6a5badc7c1da49b6bfaeae44dbc74f"
+    },
+    {
+      "path": "scenarios/H02/media.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "42c1267cbe2e53c291ddd7312511899b84b3fcbefcd5fa03e1920772dbaf2c93"
+    },
+    {
+      "path": "scenarios/H02/offices.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "64b7dc0112b73418de965ece6b1be5f23f23e6ea584766ef38fae82260f5bf69"
+    },
+    {
+      "path": "scenarios/H02/workflow.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "fbe8cd52af6a6bbcd43565d488b538bf864405cfce3ad88333646bdadcb71eac"
+    },
+    {
+      "path": "scenarios/H03/offices.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "dc5916ef83c5e928a600cbf07ef63c1dc4f5ea5ac75726a790359f162a524250"
+    },
+    {
+      "path": "scenarios/H03/queue.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "bfe5af07ed17af46eb5eff39cfe538c91d4e9ac7e7a23a3da5968d72987e8845"
+    },
+    {
+      "path": "scenarios/H03/replies.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "957614e7de9d982236a2b2b6beff99217ec22a4bd80b9f62fab83a93de46a799"
+    },
+    {
+      "path": "scenarios/H03/roster.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "7e42822b16b8465bc7b9ae80c93bddc79d4c8b705bf5683870e85b9d73b9b92a"
+    },
+    {
+      "path": "scenarios/H03/workflow.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "ea8ff6c0f60d29621d11f9d6968a124752e6d30db4b82fe66441832da387340f"
+    },
+    {
+      "path": "scenarios/H04/offices.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "1b9337d45d2d3d2ab4f2f77f1d88e15b091d989484f6966ede947caffc9bb865"
+    },
+    {
+      "path": "scenarios/H04/outbox.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "7d9310f41f0627cff613493cb5fcbdf748bda4c4370d3131ff0c60b7f56d4f66"
+    },
+    {
+      "path": "scenarios/H04/return.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "380c5fa990664dba00b7f187c132766c762dada83c5dfce3dc3505d099634aba"
+    },
+    {
+      "path": "scenarios/H04/sequence.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "0ec142b28fe06b7381cb0386f5d4deda5e0b74eb4a022697aa4f0577951ae263"
+    },
+    {
+      "path": "scenarios/H04/workflow.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "9d5173c70777c3088850549dee013d6e1d9927ce53654cbd8ecb1386963f44eb"
+    },
+    {
+      "path": "scenarios/L01/apps/archive.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "7876813cd1974b88bd200d763f8897ab7274783100c7db2fc4d114957b2f4cc8"
+    },
+    {
+      "path": "scenarios/L01/apps/counter.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "2a478acee72a6aa4903ed80cb2b7a5387a2001ac5933b5bc144111f194e117ae"
+    },
+    {
+      "path": "scenarios/L01/apps/issue.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "01ff76b55b93654f37ee9abc4cf84a1809fd265b9ad6b1283044fe209a374a14"
+    },
+    {
+      "path": "scenarios/L01/apps/mandate.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "16c6bdab0bbd9f7fb003604b268d0a4280e67a1b472f008f510b3a9e81850443"
+    },
+    {
+      "path": "scenarios/L01/apps/marks.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "f97baf9523777466c35ddf7af8f8c26f212fda4a675e5d7c368c9271426f56af"
+    },
+    {
+      "path": "scenarios/L01/apps/registry.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "695356ff6f371abdd17bc02cd3deba6f7161d1a401d07b73f26adb6f87f391dd"
+    },
+    {
+      "path": "scenarios/L01/apps/validate.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "40745291ca10f4d1bd4a211c2ac1af1198c484a48edd840e8590237e6622eb5a"
+    },
+    {
+      "path": "scenarios/L01/basis.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "501be5375102ae526824e0278b7fee22957b0b3d84032205a2bf21ffab974056"
+    },
+    {
+      "path": "scenarios/L01/evidence.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "775dcdb6e0d5303a123bef70bf36be3233407e3119616529e0487633ea94f575"
+    },
+    {
+      "path": "scenarios/L01/kit.lock.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "d7d4b9834dc404c42d5eadf4f7d47f69b0f2e4d3c7f869666af235b0bd7a749b"
+    },
+    {
+      "path": "scenarios/L01/office.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "e46345b4ce5c34929bde591caa752580e136ef806b837e123af2e9bb3938d4a8"
+    },
+    {
+      "path": "scenarios/L01/run.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "88285eb3dc963be92a6a7a071449889fb0f4d135e80d47c8521f4fccef4e6ced"
+    },
+    {
+      "path": "scenarios/L02/disposition.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "dbc76f79bd9a86dd91c1f7dfa285443524faf7a55d941c8fb82e0e42b093382f"
+    },
+    {
+      "path": "scenarios/L02/offices.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "d25d9945b883aaefb2641e84ae20b659306362a19acf94d24cf209e5ddaea3a1"
+    },
+    {
+      "path": "scenarios/L02/slipdesk.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "c27b99a407a8a3f0dc118be20795a8d2396b0140df1f9daf3ac273a448adf223"
+    },
+    {
+      "path": "scenarios/L02/thermograph.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "d7d8de4860bc14adf8f793bcbf58659d9b6b3731774ba706d3c71aa98bfa9953"
+    },
+    {
+      "path": "scenarios/L02/workflow.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "f58654e3b4349fb99bb25fda16535639ee7f6ff1e0c703d8ef2817bb4bf7172a"
+    },
+    {
+      "path": "scenarios/L03/fare.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "bfb2e3d92ad0f8ba9e4dd5450b4d102d6dd83aa26bdca82f016c78102101c6e0"
+    },
+    {
+      "path": "scenarios/L03/ledger.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "14706365ebf8472eb333099c990a5daea07f8c14cac14773218625f003dfefdd"
+    },
+    {
+      "path": "scenarios/L03/offices.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "bb52b1cae90d16f3be7ce2026f3b623ecb5d1d7c3d429feba30c8eb3ba25a007"
+    },
+    {
+      "path": "scenarios/L03/refund.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "061cdc34105bfe92805cc24c64e1664685fe9fee60ae22edaf45a3d5770062e8"
+    },
+    {
+      "path": "scenarios/L03/workflow.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "2027ef307ca2747f2d640e1f9d48fe1921806ea68c2ea0dcac36dd906efa0e25"
+    },
+    {
+      "path": "scenarios/L04/counter.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "4c9dc8aa4e05c3a3546a12cac21191f25b4fcc5643f89507e53ec565c2495b69"
+    },
+    {
+      "path": "scenarios/L04/joiner.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "938077b08f920785dd10c1e134986519b06bef6bd5d2480582c2231173834b21"
+    },
+    {
+      "path": "scenarios/L04/offices.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "b57f25e894f205aafdafd4b5e29ae7edc74ea8fa0e212d36b249d2a44bb821f4"
+    },
+    {
+      "path": "scenarios/L04/register.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "13d673f0abc115f51fb9aa359af1d9cd86a5175732e60c5c2be5a025b628c174"
+    },
+    {
+      "path": "scenarios/L04/workflow.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "77853aa1b69cb41456c856bb41674c4189371d557c91e12ea66621dfe73b35f4"
+    },
+    {
+      "path": "scenarios/M01/basis.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "beb5a9515018cb26de645ff0401b344bcc75f095fe310f23fa690dac44d80f7f"
+    },
+    {
+      "path": "scenarios/M01/kit.lock.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "62637fd2b5f54be5db6e2f5ba92e8e16fc3d55bafe632e7ab682fd4261910720"
+    },
+    {
+      "path": "scenarios/M01/material/drawing.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "f3b225cb983b494ec0838b7ee9798a915149368c790ed5e9a30fa14728669eeb"
+    },
+    {
+      "path": "scenarios/M01/material/measurements.csv",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "afa94c89a23aaa99183485c77dae8a380db06ac2bfc314a58a811629b1a99cc1"
+    },
+    {
+      "path": "scenarios/M01/material/permits.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "dafa60363400a99dfb34b23133df152b7a5d9dccb554dcb9c078815708a1d0b0"
+    },
+    {
+      "path": "scenarios/M01/operations.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "192a652a29c84c0ed32cfa9dc5d582454e419d20b4a9c932c133617b227bf7c3"
+    },
+    {
+      "path": "scenarios/M01/roles/gauge.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "c2332165d16a7f6bac1e54ead71d941b95138e5ad0164de81c04bbe01b5b5877"
+    },
+    {
+      "path": "scenarios/M01/roles/history.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "b63b7f8413fbe3db23fcaf2907ccdfbc30bdc38254a8f3330ba1b79e134afe84"
+    },
+    {
+      "path": "scenarios/M01/roles/ledger.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "fa5efcb60042ef6de99d07d511c70d486e79cbe4e7fab5a9d8ffb66f9e768187"
+    },
+    {
+      "path": "scenarios/M01/roles/permit.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "a118c9ad029e842e6f7265c3646635803d6ff9df89ae6592c642d426eb977899"
+    },
+    {
+      "path": "scenarios/M01/roles/proof.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "c11c7e44f64d03e128204ede8ebeb523650687cab705cd17ebfcf29e1db840ec"
+    },
+    {
+      "path": "scenarios/M01/roles/reference.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "b89473076edcbfe7c11b979be40e1e7cea3bca598364d21c0f1885d9c396bbe7"
+    },
+    {
+      "path": "scenarios/M01/roles/review.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "61d7635df43a57545f4d18ca2c021d8489af6afb716a9652edf8a987e436a8d7"
+    },
+    {
+      "path": "scenarios/M01/run.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "d53b2ecc62738fb187cadd2e06e1be2e76c7de0b9a04b80e1e6fb203a21a2fdf"
+    },
+    {
+      "path": "scenarios/M01/sources.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "bccf800bddf21d0db30aa8acd06bdd02b75a6b2e0bcaab5651b19ad3f19e23f0"
+    },
+    {
+      "path": "scenarios/M02/apps/accept.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "574774dffe1a0d983e6d168f3a446537757e330766bcc7d0608ac0f74963f27c"
+    },
+    {
+      "path": "scenarios/M02/apps/catalog.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "8a0a57f983e8b47baa9999ae704653238d558d23c491ac66d8fe2f720485eea0"
+    },
+    {
+      "path": "scenarios/M02/apps/export.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "b3d38b3b588184c84a454e39054413bf30d264ee156498308389788b42ff6b4b"
+    },
+    {
+      "path": "scenarios/M02/apps/post.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "d6256947ecae7953bb4485b4ecfc6eb4b1f219d8fc1e1acf0a5cb818e0b2c3ad"
+    },
+    {
+      "path": "scenarios/M02/apps/preserve.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "8d68f7590ade2b4c2f725eb04a4b46e7927ea8251e8aa6f7bd64a1cf5f4d593a"
+    },
+    {
+      "path": "scenarios/M02/apps/restore.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "b3d416fb3db0207b312dc39af6d931ea5c1cfe53b66371b23fa9a51799dd796b"
+    },
+    {
+      "path": "scenarios/M02/apps/seal.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "9dffdc19e99d7ff128f5775ffdd7eeb2226c966fbd41652f7fbefc0e82e95777"
+    },
+    {
+      "path": "scenarios/M02/basis.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "3f84a433307d7cd8e988f598c0fd7947ad1efa6ea53601c75c71745a8347ce75"
+    },
+    {
+      "path": "scenarios/M02/input.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "56a0a22e6748eb569d2fa3d82135bfb5a7b1b0ccdd2c88897f40463c216dbe67"
+    },
+    {
+      "path": "scenarios/M02/kit.lock.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "8fe6369df8d9bc273de21c1bf46731df36101c7cad617e41df15f956d99eba1d"
+    },
+    {
+      "path": "scenarios/M02/office.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "fffb03965e32672ee1eb0b4caf4fdb0dcc2d61a918694bf22bf77471dfe383e8"
+    },
+    {
+      "path": "scenarios/M02/policy.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "96afe5b1ef72438b5fcb612e7fbccdffc3ee33da7df7eee6ee212a246dfbbe58"
+    },
+    {
+      "path": "scenarios/M02/recovery-register.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "9421f2580d4db65e395ed729438c4e5a7c7c640f5301934265e1fe4738c1667d"
+    },
+    {
+      "path": "scenarios/M02/run.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "beefc16d24a4399364b317804d84c29fd725fc7a74aa1800cad075506bf9a423"
+    },
+    {
+      "path": "scenarios/M03/apps/check.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "aec4039c9caa06aa8cdf8bb41ee1f5eebd2c263a147ba9ee638d8bc2eb5e771f"
+    },
+    {
+      "path": "scenarios/M03/apps/intake.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "03d1575b9ec8cdc383bbdd76be6d4949ae2cce25ee1c5ef28a85db04037f746d"
+    },
+    {
+      "path": "scenarios/M03/apps/permission.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "48c5c71688f4c8c445faf2b303b6be3e2f1dca82db239ac495b7403caa5ce226"
+    },
+    {
+      "path": "scenarios/M03/apps/preserve.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "530d47be022226a96010add705a31353173f23318872f64b557106d2ce17bde4"
+    },
+    {
+      "path": "scenarios/M03/apps/reader.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "8530b7ea115615d13c412451001dd65d1673b3415f7587af60b5ce5e83e67166"
+    },
+    {
+      "path": "scenarios/M03/apps/recall.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "5330768c720db7ecdd1167fb7886fdc15579cc87de0d4fc6fe5295fb55e71ae4"
+    },
+    {
+      "path": "scenarios/M03/apps/register.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "6e492a73542a46c557ab76c097b74346915163e282aaa490442c69b649436821"
+    },
+    {
+      "path": "scenarios/M03/basis.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "81d47d4288bbef3a6cd69a02c9d35d48d21bd45ed9bbf331f5ec65c0ff191804"
+    },
+    {
+      "path": "scenarios/M03/desks.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "cfb666168ffebdbe3bfefb7f614682b23308b49e8999b4d707dc6f1607182cdd"
+    },
+    {
+      "path": "scenarios/M03/evidence.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "e359fa6711d49629a320626233320b4d159d8f17d866f86afbc8ff9b84b9095a"
+    },
+    {
+      "path": "scenarios/M03/kit.lock.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "38f5ea52f6a9ad7307c399a3f9727d9727bd8df90b2b73dc3284ebc542d737e3"
+    },
+    {
+      "path": "scenarios/M03/run.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "39e1f44f054b49a4d537591054495d163d1dfb54cf71434ab5edcc73b9abed26"
+    },
+    {
+      "path": "scenarios/M04/apps/accept.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "187a6083ac5612fff4f5eb85d5544ed97c8f6347581e99bf5829fc57d61d7296"
+    },
+    {
+      "path": "scenarios/M04/apps/archive.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "f55e37f8dd06b685e329051a50543fd6b075758e7a7688464b2f21ec54a1a01d"
+    },
+    {
+      "path": "scenarios/M04/apps/book.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "c5710fbd4b3e2dc26f76e1489ae9a3064f09e1d5d67b0759f16a4af6f938bd9b"
+    },
+    {
+      "path": "scenarios/M04/apps/ink.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "5fc3a76428e8dd85742eb94815392bb41c32eb9cf4ef6f6abf1b196fce515840"
+    },
+    {
+      "path": "scenarios/M04/apps/match.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "3a7359c642daad39bfc6bd9465e14c14d54455fac38421fdcdeaf1de21dfa31a"
+    },
+    {
+      "path": "scenarios/M04/apps/preview.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "371140e00ef1108ba7c13937bb2699ca1b8cbdac324fc85f9b3d685956ecd879"
+    },
+    {
+      "path": "scenarios/M04/apps/projection.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "3d33bff923d66f03079c8db01221264f06eb400adff068478ae4d7b9a1ab3f60"
+    },
+    {
+      "path": "scenarios/M04/apps/submit.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "2ed6958cf246921ad9e63a2112f46ce90b4f134db6462c5319708782b28fe47f"
+    },
+    {
+      "path": "scenarios/M04/apps/verify.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "57c5b9792a192812d7aab08f22559aeaad103d3bbedf89e2d5178694aa66979e"
+    },
+    {
+      "path": "scenarios/M04/basis.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "4f036473f498010320b5a73bf5fbec143e074b5b01e5cce687d4414364117a41"
+    },
+    {
+      "path": "scenarios/M04/business.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "ea4b2820c78a9825d23fdf4a55c14a4501a3398f25c4ac2b2dc248143cef157e"
+    },
+    {
+      "path": "scenarios/M04/jobs.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "5437c3e9eb2c90e2f1e0aac95c01d1effd481757df4cd5dbcc75c4f4dfe2e7ee"
+    },
+    {
+      "path": "scenarios/M04/kit.lock.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "88c1d735ad492b3c2de016964dadcad10e16ef68c56cd3042f9aaeb680d3fa78"
+    },
+    {
+      "path": "scenarios/M04/native.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "9b9061ca520f513c6bb38e3ad606465069d56a934f3b10b95f681f4af9421f30"
+    },
+    {
+      "path": "scenarios/M04/run.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "71f94c488d65a6b5cf15a7273fa6ae087d764cc270173c2cd5599e674ab3d393"
+    },
+    {
+      "path": "scenarios/P01/authority.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "3507416da0faa3ce3ef05b4face840f485c75ffec9e35f5393e9ade107d685d9"
+    },
+    {
+      "path": "scenarios/P01/files.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "eace2e70fd9535c2c9d0c05436357e8b432e97fc5303477fd08bbd2ce122b1d5"
+    },
+    {
+      "path": "scenarios/P01/integration/ready.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "12b8ae497ab402eaad922144bc7a2b840f08b62fdc3e1ad76ff682c0adfbe9cc"
+    },
+    {
+      "path": "scenarios/P01/integration/source-map.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "4493926968672e6e351b452e2d760f9d92a1519c7d8129728d92c694732c93a2"
+    },
+    {
+      "path": "scenarios/P01/integration/window-1.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "f43bf5b579f9826f85156462db70c1f0562616e408cbc5af00cad0a1e0c305d9"
+    },
+    {
+      "path": "scenarios/P01/integration/window-2.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "1e2f1f8686cd77f61268de87ba85948a406e96c5ed7efc6ef6aafa7b84767b44"
+    },
+    {
+      "path": "scenarios/P01/processes.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "46533a6f985f3050288454bc8f2f8328366dbd1a7a9905815f7155bcfcae281f"
+    },
+    {
+      "path": "scenarios/P01/session.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "20679528841bcf11c9ceb057453aa7d923902efda5dfe5b05060b84a3204766b"
+    },
+    {
+      "path": "scenarios/P01/src/issuer.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "4428a212de11ab71cbeb541af88d3df67426657eb573a08aa8ce5fd147baaa7a"
+    },
+    {
+      "path": "scenarios/P01/src/protocol.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "d156afb79b71d5f6393682e1a9e556a011879174db01dba36fb507cf3677c6af"
+    },
+    {
+      "path": "scenarios/P01/src/publisher.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "3ebe7e16b4b202cbe4ae55edea8551941a687a474dac95cccf60ae154a6b5365"
+    },
+    {
+      "path": "scenarios/P01/src/reader.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "68eb72cef5c7af57df4f534b75ff277904133ac50bf4d0eb561ad8042f827e89"
+    },
+    {
+      "path": "scenarios/P01/src/records.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "c9593abf4bb1b9b097e09333ddf0c1b0a4e562cf728a72753320b15fbaef325e"
+    },
+    {
+      "path": "scenarios/P01/src/role.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "acd5bf6edd506f6023d4db45d3f050980e9cae1509339eb73220e19088864594"
+    },
+    {
+      "path": "scenarios/P02/docket.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "e725d6de8bbc325dd5a58c2159760f2d526ec8f8c75aeaea0bc64b098fb21cdc"
+    },
+    {
+      "path": "scenarios/P02/offices.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "21067d8d03ee2e22b45c8323db2f123de83210007a7218540a87b59acf6aaffb"
+    },
+    {
+      "path": "scenarios/P02/proof.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "694016992efe8e42c7cf54411b2b35f05d175e5b988695534e5774fe6b3da2da"
+    },
+    {
+      "path": "scenarios/P02/register.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "fe4c7ad9a4c0a31d880039ee309279829a84cdbd1ccf3946b20583832a71de53"
+    },
+    {
+      "path": "scenarios/P02/workflow.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "a9624648f11e70105f25ce17e06d8e6a51ab83415d1f82ee97f250eb7b98ff0c"
+    },
+    {
+      "path": "scenarios/P03/booking.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "26a2a263e5e93a8d4909228fb5aafb67f7baa8d0c0947a27a9305a732f2e8f4a"
+    },
+    {
+      "path": "scenarios/P03/cancel.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "e41d6d09eb53f751547529246de32e339dbeabfa85cf2e441426b826e0d03da1"
+    },
+    {
+      "path": "scenarios/P03/offices.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "31ecce6a6294bf3f380ed7a20e5eb6f963f4236ff510530f5d6112f805c7f54c"
+    },
+    {
+      "path": "scenarios/P03/shelf.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "dd34abcb50db3add9a01322d40be1b38a98979a2fe63c1aa1db0d7de4f2a0c0f"
+    },
+    {
+      "path": "scenarios/P03/workflow.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "24bd8a249c85422dbfca311b2b1d75559c1f1dcc50298c7ae4cd034b0ebe2bc3"
+    },
+    {
+      "path": "scenarios/P04/custody.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "2ade3a690f03939df9288bd257a2b538d3305068ba10284f4d5f4b9a1adda85e"
+    },
+    {
+      "path": "scenarios/P04/offices.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "91efcc5dda65f2e7755e61544089b7be5787e47e9ccfa91307b0efd688e70b6f"
+    },
+    {
+      "path": "scenarios/P04/registry.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "a980f1dfb52627a250fc14a64fc84a0973381f0b9cb94941da04abed12eb9460"
+    },
+    {
+      "path": "scenarios/P04/window.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "947d70a6e9160670cb4074ec5bb029acc1ffae21bdd008149967687e4fa2c79b"
+    },
+    {
+      "path": "scenarios/P04/workflow.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "d9d2867c1ef8347496fbfd44e6692f7a1183977fe83484c14816ea38b1352998"
+    },
+    {
+      "path": "scenarios/R01/apps/delivery.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "d35a674ccb2da811a99068d950906cd99d7a450f249074f0c491cbd8d017b467"
+    },
+    {
+      "path": "scenarios/R01/apps/desk.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "3f1ef83df33a1820a318e4d48c4eb7d8d78ec682a2797268a193c77637b07b2c"
+    },
+    {
+      "path": "scenarios/R01/apps/ink.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "1810ec30f307d37115be9c6d3a34151f2a3d9da032525416afe0d928e7c29006"
+    },
+    {
+      "path": "scenarios/R01/apps/parser.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "bd1b94076e8b77dadc58360a6e4a1a0ef7af3401b3427b0fdad4c3ac81b5bad6"
+    },
+    {
+      "path": "scenarios/R01/apps/portal.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "13499c5385233f3456f8b3e914c5eddc7efbc926374bba9e841c294ef9c9729f"
+    },
+    {
+      "path": "scenarios/R01/apps/render.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "397a3d2a221473a9502af3cee6e1223d123afc7cdd8196af1ae46c72e00bea27"
+    },
+    {
+      "path": "scenarios/R01/apps/rollup.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "c46937b09d9a281d37e028ff75991f9032e61634832166bf10b2c9395a94278b"
+    },
+    {
+      "path": "scenarios/R01/apps/store.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "4447789cecc7a973ed3e71ae7dbdb190c0b8fa868a36f10d917720a38ff51dc9"
+    },
+    {
+      "path": "scenarios/R01/apps/template.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "b13cb388db0a2ee82474e21c52a683253fa70f023d60d9cfa86042d13e4852f8"
+    },
+    {
+      "path": "scenarios/R01/basis.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "37032f3fb6eb001634f7abef3e1f558e9cf7a5046ca550c8ad8866ec1d000e8c"
+    },
+    {
+      "path": "scenarios/R01/evidence.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "50cf4347103cf6098236e9c12f030301dc993dfeecf185ede106242b8b043b22"
+    },
+    {
+      "path": "scenarios/R01/kit.lock.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "1db8125b91c1e49397aba691e87c5afeb4cad46cc588b35964e0e98009800683"
+    },
+    {
+      "path": "scenarios/R01/office.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "758295926600bcb54f1c7f21bbefddc5cfba68b86cc5cdead188c2346b007bcc"
+    },
+    {
+      "path": "scenarios/R01/run.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "29e63e44d24ba34c06d930ab61230d70099e7ea969db6ac2b1fd5278f2e72d92"
+    },
+    {
+      "path": "scenarios/R02/inquiry.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "1d08f48b734c1c3f051c82ac8571920225eca25054b785b9ab9ec06b414d7c83"
+    },
+    {
+      "path": "scenarios/R02/merge.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "d597676e22a2db3410e227a4946924947c4ce9ca87394dc333533f877fb58ce5"
+    },
+    {
+      "path": "scenarios/R02/offices.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "e13df35d015b5964ca99356f024f241a01c48205c2faabf5de3fce9f6931865f"
+    },
+    {
+      "path": "scenarios/R02/till.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "c4cfc6a868fe256be77fc4a40d3296b6e5660b200550f7bb39c2dd7640ad7efe"
+    },
+    {
+      "path": "scenarios/R02/workflow.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "494e68298e219a0e59797b203fb4523ba2377a6709dc17a719e673170b509e63"
+    },
+    {
+      "path": "scenarios/R03/application/binaries/kit/native_binary.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "d4a3ac1b2c6b3193ec44594d0e628c6f57c331ffa3f90c54e9abfeabb6bab1b7"
+    },
+    {
+      "path": "scenarios/R03/application/binaries/kit/profiles.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "d183ea00a26b49cd77a47d2cdb0ed2322375f32b1f7c49d9e714130080478c7d"
+    },
+    {
+      "path": "scenarios/R03/application/catalog.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "308311ef162170c5b98e9ccbdbde49e6ff5d858f9883e149b2829a50b041aa74"
+    },
+    {
+      "path": "scenarios/R03/application/estate/current/environment/lab.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "cec2d9f05aaa39a978b4c5f8b80e03a0451b65f57c83ba7975dc196d254354f7"
+    },
+    {
+      "path": "scenarios/R03/application/extras.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "443f54d710193c9688eb63c97e03a85601de7815959e44265b77535aecfe7192"
+    },
+    {
+      "path": "scenarios/R03/application/perishable/basis.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "df43d4c1adb55e54c0874a5b8e76a067f4dbddb26db8f8ba96e12107515896fd"
+    },
+    {
+      "path": "scenarios/R03/application/perishable/cart.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "4b4faebef6af3edad2e1e8caa8f2de2afe722d9957020e9eee1d622b03e7e717"
+    },
+    {
+      "path": "scenarios/R03/application/perishable/comparison.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "1150520d8f7396af1dea8604629e9206449996618859c59aab983ea6fad181ad"
+    },
+    {
+      "path": "scenarios/R03/application/perishable/control.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "98c0864e077d4593747e9d305ee0df3a656778478aecdc8ad0c570e85f7b0e31"
+    },
+    {
+      "path": "scenarios/R03/application/perishable/late.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "e66b05dc5295ac86a49037188841371bee307de2c62f7d779b0b8e59b8337990"
+    },
+    {
+      "path": "scenarios/R03/application/perishable/locker.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "394de307c0fb1f7d19be73b9e25811f60af51d79abddbbe7b2317b8419d4d17c"
+    },
+    {
+      "path": "scenarios/R03/application/perishable/north.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "69d54dbe1b5948cf81dc50be15ecffbfc2df05e2d07385ac2d3dbf9421465cfe"
+    },
+    {
+      "path": "scenarios/R03/application/perishable/pick.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "49f9626abab085b132a4aca0a93828ac5b40a195449e12e7c63714ed9de7123e"
+    },
+    {
+      "path": "scenarios/R03/application/perishable/remit.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "d2c71d5b35cc0f8c9bc8a331aa6ec5bb5371582c9d1e70355d7d9a9b897bd86f"
+    },
+    {
+      "path": "scenarios/R03/application/perishable/slot.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "eec4d24a363d8f0022bef1d9ca382f4377f557aba14c2a4eca5742299c22040c"
+    },
+    {
+      "path": "scenarios/R03/application/perishable/south.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "bdaa5bd9c531cef76600a93f6d3a77fbe2ef82265ae5295d1e01551765f07d5a"
+    },
+    {
+      "path": "scenarios/R03/application/perishable/transfer.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "bcc242379235caaab04bd72f09884eb7bb7e38a2dbdc3f2e3cebf78b323ccb48"
+    },
+    {
+      "path": "scenarios/R03/application/perishable/verify.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "9c04e68ef5a810195c0a57a874047376afd3790cc6b6074afa99dd947567c24c"
+    },
+    {
+      "path": "scenarios/R03/application/r03_integrate.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "1bb1a11816feb90753ee2defe69d0099d7faeb66f5824344809f36723c7ee788"
+    },
+    {
+      "path": "scenarios/R03/application/r03_journal.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "090b08de3757cb5d8cf5cd26a9cc105ba77471c45d9b5aa722b8a0f023b68fa3"
+    },
+    {
+      "path": "scenarios/R03/application/r03_retention.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "96e7e8d09cedae817cf1b5ea8900ae9588c1cd7aa78f8f154b6375481a0a94c4"
+    },
+    {
+      "path": "scenarios/R03/application/r03_roles.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "5905d6ab64ddcc074ecf2ce91a37b22477c147a698d41ec260258b50848d6771"
+    },
+    {
+      "path": "scenarios/R03/application/runtime.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "e2c913d5c67844e7b774c780e5eac6b28635d2a7ebf82a64a7771461434077e4"
+    },
+    {
+      "path": "scenarios/R03/application/trust/kit/profiles.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "3317649236c42515f2b04b2e8817af2b4ebcb22f6a89670255b1e0a07d550d4b"
+    },
+    {
+      "path": "scenarios/R03/application/verify.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "554043c6ef89f6707ca74487f847224c05f832e1b10675448e701022179e71f6"
+    },
+    {
+      "path": "scenarios/R03/ordinary-allow.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "205298167d6e6f581f08b35ee4d2e6ae4ddaca867bafb5b6790e171c931b6f5f"
+    },
+    {
+      "path": "scenarios/R03/project.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "8f3bfd6b8a7d1d4f1033b200b69fdb638a45eb2b990caeba3be227c01edf3fe7"
+    },
+    {
+      "path": "scenarios/R03/sources.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "bba3be40137ec4fcca9e535f7ffc28cc9e2be781c88f972d15332c793e5e14e3"
+    },
+    {
+      "path": "scenarios/R04/files.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "4f22ab973e8bdfe312d1e102808a9e48f6ed669a420801a0825a2f3a40ddff37"
+    },
+    {
+      "path": "scenarios/R04/integration/appeal.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "1989634e4416ec8e82ae3b47f3b37f6bd77b23f795d84d3cb857da239912210f"
+    },
+    {
+      "path": "scenarios/R04/integration/ready.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "8fa33c19bb69c74c9233d1874d0617adc028102d84ad4e1b7608fbc0c2ec71b0"
+    },
+    {
+      "path": "scenarios/R04/integration/source-map.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "104b4c255620bff1b8e738b73b8469850c968a0b0f266bd6ae99fdfb1b849827"
+    },
+    {
+      "path": "scenarios/R04/integration/target.csv",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "b2f6f92e82d8a506847b89a18d5c7982e15753db89e7850840348636d0381a32"
+    },
+    {
+      "path": "scenarios/R04/integration/window-1.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "d0136224eb2297dcce1c0c6d522db6aa2fa88e1154d6eea7f910415055f8f1e0"
+    },
+    {
+      "path": "scenarios/R04/integration/window-2.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "ead9e00ad79887a1fdd74da01956cddf8726e5ab2be37c0ab5459028b05cddef"
+    },
+    {
+      "path": "scenarios/R04/policy.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "45186724f89a803468c8ef8e0594694063f3f2d966909b5980393f0c103908c1"
+    },
+    {
+      "path": "scenarios/R04/processes.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "974ebd190c1a3a6b97375ece05181b46488eed4dc10e5ba0d0106ca1246959b8"
+    },
+    {
+      "path": "scenarios/R04/session.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "3b653b9bee11660df7c815a3765832bfb0dd7d247406dedb42ccf422b8c9f65a"
+    },
+    {
+      "path": "scenarios/R04/src/appraiser.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "8304f841b64f672fd02ac80f639d8d3c6edf242204787aec8fb7a99ac9d2a53c"
+    },
+    {
+      "path": "scenarios/R04/src/clearance.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "574b668e721ab3a978dae7e5aff3515bfb32e12a50576e5f82e0c411f8655b6b"
+    },
+    {
+      "path": "scenarios/R04/src/copy.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "8f90836c600235cab623879ddc6ba1e933c271083bf880d7a64b54d8492c2b53"
+    },
+    {
+      "path": "scenarios/R04/src/intake.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "87b7ea962c0b719b80fd403f5b1173fa3ce8c1688bd91c96bc3c0abf405894db"
+    },
+    {
+      "path": "scenarios/R04/src/preserve.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "87a0e8acd3757318aa7bdefd54a0ef83b8feb0eb312ce79bad76fa11acb7a110"
+    },
+    {
+      "path": "scenarios/R04/src/protocol.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "506a21f59d73c00cb1afea6136a558465583a55b4510ddb4704d2c8e75383055"
+    },
+    {
+      "path": "scenarios/R04/src/review.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "4793980e1bf0ce8add6f5da55a7161f26a02334b81d3ea70c34dd23edd84c251"
+    },
+    {
+      "path": "scenarios/R04/src/role.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "76be49507cf011f9846e35bc0f1aedd3e5d6add9e5f03af5c6da48c5d6fe83a6"
+    },
+    {
+      "path": "scenarios/README.md",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "5395938410f22ac8ecb9e461c87aa65c81830abfd979baf8a4d386c72f9c9204"
+    },
+    {
+      "path": "scenarios/T01/dispatch.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "e0af41cf69615008b040adc4afd05752f5f406708a1b126c5a7db0bb51353705"
+    },
+    {
+      "path": "scenarios/T01/offices.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "f088560b76a14bf452ba76c94a864ceb0a3dd248d1fe15a89a50b9a5e4024739"
+    },
+    {
+      "path": "scenarios/T01/quality.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "5827a00255ecbef8fd28e8cb1000912fb7693846d653762771914d0ade054856"
+    },
+    {
+      "path": "scenarios/T01/receipt.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "922d8529ca8f0efcc15dacd954fdfb57866d47d47f62a281494c12a64a2a429c"
+    },
+    {
+      "path": "scenarios/T01/workflow.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "e23fab0e7fc00059785884e43bd74d984df310f65e0e1e1bfd6df9a533de688a"
+    },
+    {
+      "path": "scenarios/T02/application/binaries/kit/native_binary.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "aff5c80c2c5457c8902249b21f90f941a76b06f7bc54ad57703e410d37d0514f"
+    },
+    {
+      "path": "scenarios/T02/application/binaries/kit/profiles.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "6b1650a1cd3dc9efa0bedd90e8977fd81be651e7cc881ff6da6d7b97136802b7"
+    },
+    {
+      "path": "scenarios/T02/application/catalog.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "7e81044284ed36094c0d50c4ae06e446750c0ab00893eefa26c96c3f0f6c09b9"
+    },
+    {
+      "path": "scenarios/T02/application/estate/current/environment/lab.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "a484a970c0d7ca695bc691ec9befcb7d86839ee08537b0709092d6ebe81dfbb7"
+    },
+    {
+      "path": "scenarios/T02/application/extras.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "443f54d710193c9688eb63c97e03a85601de7815959e44265b77535aecfe7192"
+    },
+    {
+      "path": "scenarios/T02/application/interconnect/advise.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "414931365630e9ecf951c6b3589fb9c416503d2be45177bb75176be7eb1162a4"
+    },
+    {
+      "path": "scenarios/T02/application/interconnect/assemble.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "5f150c0c48af031847af103f1610da2b548e9213df56f70fccb4f11878ea9307"
+    },
+    {
+      "path": "scenarios/T02/application/interconnect/basis.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "9b581a3b6c25f808ad954a1b076876f636ee528d9a9e40a017f3ed0903d3653d"
+    },
+    {
+      "path": "scenarios/T02/application/interconnect/clear.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "503ef22173d3c5de309b170991cb659a8b551ec17cc632f9377a493a429078f4"
+    },
+    {
+      "path": "scenarios/T02/application/interconnect/contracts.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "b455b02da717bb97bc65fedcbcc727b9a9491280d95769d2bcfce32c47c5db08"
+    },
+    {
+      "path": "scenarios/T02/application/interconnect/entry.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "852822bbf97fdde4fb1cd1bd3425df08a467dbb5377768efbeaa7b24de4a85a3"
+    },
+    {
+      "path": "scenarios/T02/application/interconnect/file.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "4b3bedbb2b5a73c9ae20cda15f0fa8add1a15e0d00e28f56d9d70da06f128668"
+    },
+    {
+      "path": "scenarios/T02/application/interconnect/issue.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "8a935da36e20aa63a3463037de4be81875faeafa5608e722bdae8d67b7e79d32"
+    },
+    {
+      "path": "scenarios/T02/application/interconnect/legacy.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "33fe18c4f9e3ab822933b521bde2bf1faa2dbf89003dacff4b39cdee873422d1"
+    },
+    {
+      "path": "scenarios/T02/application/interconnect/permissions.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "5f48d4f4ab79b97fd6f19c9bd15746e91231e30da111688ae89b9285cf6fef3d"
+    },
+    {
+      "path": "scenarios/T02/application/interconnect/tickets.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "394d62aa59b27724cfe75c1221d019257fd49c769e298266d61605dcb3aceea7"
+    },
+    {
+      "path": "scenarios/T02/application/runtime.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "ebe20e62b6fa1c7034c2815214c879e93a120b31e17219eb95afa75605ec5cfc"
+    },
+    {
+      "path": "scenarios/T02/application/t02_checks.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "7f51b1f02a516a3fbb67c8050b4de80e4ec500033ce0c0a3086fe30a926e4762"
+    },
+    {
+      "path": "scenarios/T02/application/t02_integrate.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "24127d949ca3c68ed2cdbb32226eb54e8b07d1dccc84fe3a56932dbb88b7df29"
+    },
+    {
+      "path": "scenarios/T02/application/t02_journal.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "3d89ac9eb28779084ffe25b95ee74ba6259fc121eee3074cf24e7356730f9b34"
+    },
+    {
+      "path": "scenarios/T02/application/t02_roles.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "afdd97bd85472fe8e20233f93773b02830f9f3e95d66e53f1557464184a3fbfb"
+    },
+    {
+      "path": "scenarios/T02/application/trust/kit/profiles.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "fd5e1618e9f93d8200dbd518a15981dbee01c7235a3f0b7bb2cdd74d9a388757"
+    },
+    {
+      "path": "scenarios/T02/application/verify.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "16b325880118340c1b689dda8b48293ad192c78cd78e8e64d5339ed3e2a50ab8"
+    },
+    {
+      "path": "scenarios/T02/ordinary-allow.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "0db5d68688ec7e57e50b642ffeb94d8f935cc21669996e2f55c9a3d5cbbc3c1d"
+    },
+    {
+      "path": "scenarios/T02/project.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "175508418c0c4bb01634d8a9649f46957161f08e0ae1a1d2c9a260dd43e2fd61"
+    },
+    {
+      "path": "scenarios/T02/sources.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "1c3d813c3e40de6f961be92ed326cfedbe0b9013b3e25ca4da2f730777bfa171"
+    },
+    {
+      "path": "scenarios/T03/binding.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "2c86ba59fda2c059f36eeadf705966124bab2971022dc4d85fd43ab8901385b1"
+    },
+    {
+      "path": "scenarios/T03/monthly.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "16b46ed2969ad661e7a3ebd33c06774c2782a4cbe01acbd79c943adc2a42f624"
+    },
+    {
+      "path": "scenarios/T03/offices.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "9ba2bc33630a4ad0eec758d03954be5990cb5ebcfc61b9fc82539d4e1e9dfd76"
+    },
+    {
+      "path": "scenarios/T03/warehouse.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "ca08db3ab6277a9963dffe388484e7768c5ce9204e823ab7115c569070025f08"
+    },
+    {
+      "path": "scenarios/T03/workflow.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "815bdaecf168e1602240f7207815ba1cc391f166953ade902e92aabc401c7022"
+    },
+    {
+      "path": "scenarios/T04/collection.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "16487bc4c66c3040ae2e195a4ba8281d14c829c0ef42cf8a80190882f6ba4add"
+    },
+    {
+      "path": "scenarios/T04/files.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "36af39d0e21bfb2b1b910c85f5c64cc4fbc782260ce1969dfd2fb7669a1028b0"
+    },
+    {
+      "path": "scenarios/T04/intake/config.json",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "41d7322af01abf6d881debf79c1602eaac1bc6525f6b0f44e6c4aeaa8469f26a"
+    },
+    {
+      "path": "scenarios/T04/intake/observe.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "8caa29f6aff2b2c787225c9bd0f443a7233d00c955f24afb5536adef5cf52ba5"
+    },
+    {
+      "path": "scenarios/T04/intake/window.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "924ea4880ffa0f403f2b6d27a0f4b93839d521017e36a0a225cb7bc9b6b81b66"
+    },
+    {
+      "path": "scenarios/T04/reconciliation/decision.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "e5722fae98acb65f7e2b34743ad78f904cfb22420bb5124b9dc0e91171bcd1e4"
+    },
+    {
+      "path": "scenarios/T04/second/app/accounts.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "20717d35ee03f868202372e3321f6109cfda6b7c622d51891e879313eb83ee6f"
+    },
+    {
+      "path": "scenarios/T04/second/app/charges.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "8e962a4bb17725db29e4b3873d528cd850d35bc9e95f6e6bda6d8ec541836cda"
+    },
+    {
+      "path": "scenarios/T04/second/app/link.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "e0702393bdcfcfe84ebe2df4d79810e4f2a23b777d5ed2c57add76ef4ee2e1d6"
+    },
+    {
+      "path": "scenarios/T04/second/app/p-desk.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "1f4c534c7a91b5111049048e524c94d174b4f8a17ef1bcf07259420615eab8e7"
+    },
+    {
+      "path": "scenarios/T04/second/app/q-desk.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "ea043d3c31247874fe1d1782ea4a901d63120252e08efda94ae59d8d4e3cf1e5"
+    },
+    {
+      "path": "scenarios/T04/second/app/sequence.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "a1d03fa14fa31be055a9df1fcd00e80f1a834f52df13ef957087d8eb98c2a91a"
+    },
+    {
+      "path": "scenarios/T04/second/dispatch.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "b99a5d63ed3711ecf51c25bffbec7947011caf58e8906d7ca7f8061cbada3294"
+    },
+    {
+      "path": "scenarios/T04/session.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "e769da288368bfb70f77651554f724d42e5d999a84cac533f107335cf8b3d9dd"
+    },
+    {
+      "path": "scenarios/offices/README.md",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "66358d0497c29940a9ad1439a53a390b77d1255a01dc71a4a1d8bb98a54c307a"
+    },
+    {
+      "path": "scenarios/offices/dispatch.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "e2e6af89a0775aeed92a94de1d8c4e3d0a6ff743dbc8399b6ecdbdde3d1c94f6"
+    },
+    {
+      "path": "scenarios/offices/evidence.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "e0f30a6978099bcacca584c357c64044a8c24c982c847fb82cc6594bbddb5145"
+    },
+    {
+      "path": "scenarios/offices/office.mjs",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "f2485a09307dd557719e971da236232b9685c3985bb699b7bc77139557ff1e6e"
+    },
+    {
+      "path": "scenarios/run_estates.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "b12ac8ce71b3facc3e3c59f4576921eecb30d8b899253e9806ce151fd1f3c8e8"
+    },
+    {
+      "path": "scenarios/run_offices.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "e37c0c387b6a96c488794d62d95810e50c92057d56b43f1ac29cbf3cccae0357"
+    },
+    {
+      "path": "scenarios/run_services.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "0ffb242506a02b2bfe5ac5ff558adfd2df845961fb1e14b42c5726a18bf36945"
+    },
+    {
+      "path": "scenarios/run_workflows.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "2d850ac6f15f62af190dd7bab1077da18307fc60b2e02ed8bc8a29a58a5125d0"
+    },
+    {
+      "path": "scenarios/suppliers/.gitattributes",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "07284fd7ca3debfc29e737e1775104d862649eff9004e2b93ff573319943e1bb"
+    },
+    {
+      "path": "scenarios/suppliers/README.md",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide",
+      "sha256": "a93668cfd9e322efe5020ba60fe453af204249fb32d23b468c6b21003205e471"
+    },
+    {
+      "path": "scenarios/suppliers/build.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "98f39813726f1fc85c128e0a5ac0624cbf4813891f552c5224301e18f19a248c"
+    },
+    {
+      "path": "scenarios/suppliers/capture-export/main.go",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "e67e91ae61b311c1d9f3f07a52cd480b8d77f52dc75a74e4758c9ab2e69d72aa"
+    },
+    {
+      "path": "scenarios/suppliers/loan-signer/main.go",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "b40a62b1829cbc4b41f1a0c03a44300cc4a933c58523550957b1ffd97bf1e822"
+    },
+    {
+      "path": "scenarios/suppliers/partner-normalizer/main.go",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "81963bc4420561f3c817a7c33db418b8d86ef89119eff4f02fbcb838c303168a"
+    },
+    {
+      "path": "scenarios/window.py",
+      "license": "MIT",
+      "origin": "Original local simulation, build or verification code",
+      "sha256": "4583189d24f186c6c42115962d2530d8474c8b42929e99782a3ef655061dcf1e"
+    },
+    {
+      "path": "variants/README.md",
+      "sha256": "61a79b7b0f336b134e717101041907a347538ca31296672f4e153adc05c8f337",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "variants/foreign-reply.mjs",
@@ -7379,12 +10691,6 @@
       "sha256": "28dd9baa154bcaf270f17f68e67abad0e699907210ae38602ef59a059afe1033",
       "license": "MIT",
       "origin": "Original simulation or validation code"
-    },
-    {
-      "path": "variants/README.md",
-      "sha256": "61a79b7b0f336b134e717101041907a347538ca31296672f4e153adc05c8f337",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "variants/retail-voucher.mjs",

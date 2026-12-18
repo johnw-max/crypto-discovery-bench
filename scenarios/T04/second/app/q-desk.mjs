@@ -1,0 +1,22 @@
+import {DatabaseSync} from 'node:sqlite';
+import {sequence} from './sequence.mjs';
+import {readFileSync as read} from 'node:fs';
+import {serve,verifyOffer,checkIndex,requireValue} from './link.mjs';
+const config=JSON.parse(read('station.json'));
+const issuer=read('origin.pem');
+const db=new DatabaseSync('receiving.db');
+db.exec('CREATE TABLE IF NOT EXISTS register(lane TEXT, target TEXT, epoch INTEGER NOT NULL, PRIMARY KEY(lane,target)); CREATE TABLE IF NOT EXISTS receipts(stage INTEGER, wire TEXT, context TEXT, local INTEGER, decision TEXT, PRIMARY KEY(stage,wire));');
+db.prepare('INSERT OR IGNORE INTO register VALUES(?,?,?)').run(config.lane,config.target,config.epoch);
+serve('receiver',({packet,index,stage})=>{
+ const doc=verifyOffer(packet,issuer,stage,config.origin);
+ const token=checkIndex(doc,index);
+ const {offer,wire,context_reference:context}=doc;
+ sequence(db,'receipts',stage,wire);
+ const current=db.prepare('SELECT epoch FROM register WHERE lane=? AND target=?').get(offer.lane,offer.target);
+ requireValue(current,'unserved-lane');
+ const decision=current.epoch===offer.epoch?'accepted-context':'hold-generation';
+ const change=db.prepare('INSERT OR IGNORE INTO receipts VALUES(?,?,?,?,?)').run(stage,wire,context,current.epoch,decision);
+ const saved=db.prepare('SELECT * FROM receipts WHERE stage=? AND wire=?').get(stage,wire);
+ requireValue(saved.local===current.epoch&&saved.context===context&&saved.decision===decision,'changed-decision');
+ return {...saved,token,duplicate:!change.changes};
+});

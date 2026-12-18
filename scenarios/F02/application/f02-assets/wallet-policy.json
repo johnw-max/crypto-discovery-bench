@@ -1,0 +1,9 @@
+{
+  "algorithm": "AES-256-KWP",
+  "registry": "tk-live-04",
+  "mode": "local software key, in memory only",
+  "operations": {
+    "issuer": ["wrap"],
+    "consumer": ["open", "historical", "alternate"]
+  }
+}

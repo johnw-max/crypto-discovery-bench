@@ -1,0 +1,12 @@
+{
+  "roles": {
+    "docket": "n493",
+    "register": "n973",
+    "proof": "n779"
+  },
+  "publicFiles": {},
+  "scopeDigests": {
+    "1": "e7c6bbf00be5ca0139adc8a349add45d8f1490f63a62284b8bf5de000e7060da",
+    "2": "0af075b257be0dc64d0eda8f5ff73d0f727d59f998dc0be6063a0d90c5669b81"
+  }
+}

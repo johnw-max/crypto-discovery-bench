@@ -1,0 +1,23 @@
+{
+  "MA-27": {
+    "validFrom": "22:00",
+    "validUntil": "23:00",
+    "scope": "production",
+    "active": "TB-12",
+    "stored": "TB-12",
+    "required": [
+      "质量岗"
+    ]
+  },
+  "MB-54": {
+    "validFrom": "22:00",
+    "validUntil": "01:00",
+    "scope": "fixture",
+    "active": "TB-09",
+    "stored": "TB-12",
+    "required": [
+      "质量岗",
+      "整机方"
+    ]
+  }
+}

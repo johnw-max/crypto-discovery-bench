@@ -1,0 +1,12 @@
+{
+  "roles": {
+    "thermograph": "n274",
+    "slipdesk": "n629",
+    "disposition": "n966"
+  },
+  "publicFiles": {},
+  "scopeDigests": {
+    "1": "789a90809c7c3a5c363bf5e07ddd00f8bd96c3d35b97f0b4a3f2255d7d4589d7",
+    "2": "95fad69e94936a79e75dea933f443484b2bb9681fb3a59bd581a5ddbf0527cfb"
+  }
+}

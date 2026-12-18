@@ -1,0 +1,11 @@
+{
+  "stage": 2,
+  "cohort": "wallet-merchant",
+  "role": "Channel Continuity",
+  "owner": "Duty 5",
+  "host": "standby",
+  "action": "substitute",
+  "network": "wallet-backup",
+  "replaces": "wallet-primary",
+  "ticket": "M-02"
+}

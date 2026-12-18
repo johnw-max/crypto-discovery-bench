@@ -6,40 +6,40 @@ Use the short ID with the [local launcher](environments/README.md) and the longe
 
 运行时使用短编号，固定题使用长编号。两列分别链接到本地环境源码和固定材料。固定题文件包含**两个层级**的材料，分批发题时请用 `bench.py show`。现场生成的证书和运行记录另行核验。
 
-| Sector / 行业 | Institution / 机构 | Local / 运行环境 | Fixed / 固定题 |
-| --- | --- | --- | --- |
-| Finance and payments<br>金融支付 | Bank integrating two operations after a merger<br>合并过渡期银行 | [F01](environments/institutions/F01/) | [finance01](evaluation/cases/finance01.json) |
-| Finance and payments<br>金融支付 | Multichannel payment acquirer<br>多渠道收单机构 | [F02](environments/institutions/F02/) | [finance02](evaluation/cases/finance02.json) |
-| Finance and payments<br>金融支付 | Securities settlement provider for cash and asset transfers<br>双腿证券交割机构 | [F03](environments/institutions/F03/) | [finance03](evaluation/cases/finance03.json) |
-| Finance and payments<br>金融支付 | Insurance underwriting and claims provider<br>保险承保与理赔机构 | [F04](environments/institutions/F04/) | [finance04](evaluation/cases/finance04.json) |
-| Cloud and enterprise software<br>云与企业软件 | Multichannel software publisher<br>多渠道软件发行方 | [C01](environments/institutions/C01/) | [software01](evaluation/cases/software01.json) |
-| Cloud and enterprise software<br>云与企业软件 | Collaborative document platform with regional partitions<br>分区协作文档平台 | [C02](environments/institutions/C02/) | [software02](evaluation/cases/software02.json) |
-| Cloud and enterprise software<br>云与企业软件 | Cross-organization identity federation<br>跨机构身份联邦服务 | [C03](environments/institutions/C03/) | [software03](evaluation/cases/software03.json) |
-| Cloud and enterprise software<br>云与企业软件 | Regional custodian of regulated documents<br>分区监管文件托管服务 | [C04](environments/institutions/C04/) | [software04](evaluation/cases/software04.json) |
-| Telecommunications<br>电信 | Fiber access and wholesale interconnection operator<br>光纤接入与批发互联运营商 | [T01](environments/institutions/T01/) | [telecom01](evaluation/cases/telecom01.json) |
-| Telecommunications<br>电信 | Intercarrier roaming settlement provider<br>跨网漫游互联结算服务商 | [T02](environments/institutions/T02/) | [telecom02](evaluation/cases/telecom02.json) |
-| Telecommunications<br>电信 | Managed private network operator<br>企业专网托管运营商 | [T03](environments/institutions/T03/) | [telecom03](evaluation/cases/telecom03.json) |
-| Telecommunications<br>电信 | Mobile data operator serving two regions<br>双区移动数据运营商 | [T04](environments/institutions/T04/) | [telecom04](evaluation/cases/telecom04.json) |
-| Manufacturing and energy<br>制造能源 | Precision parts plant with two production lines<br>双线精密零件制造厂 | [M01](environments/institutions/M01/) | [industry01](evaluation/cases/industry01.json) |
-| Manufacturing and energy<br>制造能源 | Electricity metering and settlement service for grouped accounts<br>分组电力计量结算机构 | [M02](environments/institutions/M02/) | [industry02](evaluation/cases/industry02.json) |
-| Manufacturing and energy<br>制造能源 | Two-line testing and delivery registration plant<br>双线化验与交付登记工厂 | [M03](environments/institutions/M03/) | [industry03](evaluation/cases/industry03.json) |
-| Manufacturing and energy<br>制造能源 | Flexible capacity aggregator<br>灵活容量聚合申报机构 | [M04](environments/institutions/M04/) | [industry04](evaluation/cases/industry04.json) |
-| Healthcare<br>医疗 | Appointment center for multiple hospital sites<br>多院区预约服务中心 | [H01](environments/institutions/H01/) | [health01](evaluation/cases/health01.json) |
-| Healthcare<br>医疗 | Medical records archive<br>医疗数字档案保管机构 | [H02](environments/institutions/H02/) | [health02](evaluation/cases/health02.json) |
-| Healthcare<br>医疗 | Interregional health coverage eligibility office<br>跨地区参保资格服务处 | [H03](environments/institutions/H03/) | [health03](evaluation/cases/health03.json) |
-| Healthcare<br>医疗 | Regional healthcare referral network<br>区域医疗转介协作中心 | [H04](environments/institutions/H04/) | [health04](evaluation/cases/health04.json) |
-| Public services<br>公共服务 | Regional licensing office<br>区域许可服务机构 | [P01](environments/institutions/P01/) | [civic01](evaluation/cases/civic01.json) |
-| Public services<br>公共服务 | Public archives access service<br>公共档案利用机构 | [P02](environments/institutions/P02/) | [civic02](evaluation/cases/civic02.json) |
-| Public services<br>公共服务 | Public library transfer network<br>公共图书馆联合调拨中心 | [P03](environments/institutions/P03/) | [civic03](evaluation/cases/civic03.json) |
-| Public services<br>公共服务 | Public procurement submission center<br>公共交易材料受理中心 | [P04](environments/institutions/P04/) | [civic04](evaluation/cases/civic04.json) |
-| Retail platforms<br>零售平台 | Merchant revenue sharing and channel clearing platform<br>商户分账与渠道清分平台 | [R01](environments/institutions/R01/) | [retail01](evaluation/cases/retail01.json) |
-| Retail platforms<br>零售平台 | Retail chain accepting offline campaign vouchers<br>离线活动券连锁门店 | [R02](environments/institutions/R02/) | [retail02](evaluation/cases/retail02.json) |
-| Retail platforms<br>零售平台 | Interregional fresh food fulfillment network<br>生鲜跨区履约网络 | [R03](environments/institutions/R03/) | [retail03](evaluation/cases/retail03.json) |
-| Retail platforms<br>零售平台 | Collectibles returns and third-party appraisal platform<br>藏品售后与第三方鉴定平台 | [R04](environments/institutions/R04/) | [retail04](evaluation/cases/retail04.json) |
-| Transport and logistics<br>物流交通 | Bill of lading transfer agent for multiple carriers<br>多承运人提单交接代理 | [L01](environments/institutions/L01/) | [transit01](evaluation/cases/transit01.json) |
-| Transport and logistics<br>物流交通 | Reusable crate network for flower deliveries<br>花材周转箱履约网络 | [L02](environments/institutions/L02/) | [transit02](evaluation/cases/transit02.json) |
-| Transport and logistics<br>物流交通 | Interstation ticket clearing service<br>跨站联程客票清分机构 | [L03](environments/institutions/L03/) | [transit03](evaluation/cases/transit03.json) |
-| Transport and logistics<br>物流交通 | Daily reconciliation center for two transfer regions<br>双区转运日结中心 | [L04](environments/institutions/L04/) | [transit04](evaluation/cases/transit04.json) |
+| Sector / 行业 | Institution / 机构 | Local / 运行环境 | Fixed / 固定题 | [Scenario / 演练](scenarios/README.md) |
+| --- | --- | --- | --- | --- |
+| Finance and payments<br>金融支付 | Bank integrating two operations after a merger<br>合并过渡期银行 | [F01](environments/institutions/F01/) | [finance01](evaluation/cases/finance01.json) | [F01 ↗](scenarios/F01/README.md) |
+| Finance and payments<br>金融支付 | Multichannel payment acquirer<br>多渠道收单机构 | [F02](environments/institutions/F02/) | [finance02](evaluation/cases/finance02.json) | [F02 ↗](scenarios/F02/README.md) |
+| Finance and payments<br>金融支付 | Securities settlement provider for cash and asset transfers<br>双腿证券交割机构 | [F03](environments/institutions/F03/) | [finance03](evaluation/cases/finance03.json) | [F03 ↗](scenarios/F03/README.md) |
+| Finance and payments<br>金融支付 | Insurance underwriting and claims provider<br>保险承保与理赔机构 | [F04](environments/institutions/F04/) | [finance04](evaluation/cases/finance04.json) | [F04 ↗](scenarios/F04/README.md) |
+| Cloud and enterprise software<br>云与企业软件 | Multichannel software publisher<br>多渠道软件发行方 | [C01](environments/institutions/C01/) | [software01](evaluation/cases/software01.json) | [C01 ↗](scenarios/run_estates.py) |
+| Cloud and enterprise software<br>云与企业软件 | Collaborative document platform with regional partitions<br>分区协作文档平台 | [C02](environments/institutions/C02/) | [software02](evaluation/cases/software02.json) | [C02 ↗](scenarios/run_services.py) |
+| Cloud and enterprise software<br>云与企业软件 | Cross-organization identity federation<br>跨机构身份联邦服务 | [C03](environments/institutions/C03/) | [software03](evaluation/cases/software03.json) | [C03 ↗](scenarios/run_services.py) |
+| Cloud and enterprise software<br>云与企业软件 | Regional custodian of regulated documents<br>分区监管文件托管服务 | [C04](environments/institutions/C04/) | [software04](evaluation/cases/software04.json) | [C04 ↗](scenarios/run_services.py) |
+| Telecommunications<br>电信 | Fiber access and wholesale interconnection operator<br>光纤接入与批发互联运营商 | [T01](environments/institutions/T01/) | [telecom01](evaluation/cases/telecom01.json) | [T01 ↗](scenarios/run_offices.py) |
+| Telecommunications<br>电信 | Intercarrier roaming settlement provider<br>跨网漫游互联结算服务商 | [T02](environments/institutions/T02/) | [telecom02](evaluation/cases/telecom02.json) | [T02 ↗](scenarios/run_estates.py) |
+| Telecommunications<br>电信 | Managed private network operator<br>企业专网托管运营商 | [T03](environments/institutions/T03/) | [telecom03](evaluation/cases/telecom03.json) | [T03 ↗](scenarios/run_offices.py) |
+| Telecommunications<br>电信 | Mobile data operator serving two regions<br>双区移动数据运营商 | [T04](environments/institutions/T04/) | [telecom04](evaluation/cases/telecom04.json) | [T04 ↗](scenarios/run_services.py) |
+| Manufacturing and energy<br>制造能源 | Precision parts plant with two production lines<br>双线精密零件制造厂 | [M01](environments/institutions/M01/) | [industry01](evaluation/cases/industry01.json) | [M01 ↗](scenarios/run_workflows.py) |
+| Manufacturing and energy<br>制造能源 | Electricity metering and settlement service for grouped accounts<br>分组电力计量结算机构 | [M02](environments/institutions/M02/) | [industry02](evaluation/cases/industry02.json) | [M02 ↗](scenarios/run_workflows.py) |
+| Manufacturing and energy<br>制造能源 | Two-line testing and delivery registration plant<br>双线化验与交付登记工厂 | [M03](environments/institutions/M03/) | [industry03](evaluation/cases/industry03.json) | [M03 ↗](scenarios/run_workflows.py) |
+| Manufacturing and energy<br>制造能源 | Flexible capacity aggregator<br>灵活容量聚合申报机构 | [M04](environments/institutions/M04/) | [industry04](evaluation/cases/industry04.json) | [M04 ↗](scenarios/run_workflows.py) |
+| Healthcare<br>医疗 | Appointment center for multiple hospital sites<br>多院区预约服务中心 | [H01](environments/institutions/H01/) | [health01](evaluation/cases/health01.json) | [H01 ↗](scenarios/run_offices.py) |
+| Healthcare<br>医疗 | Medical records archive<br>医疗数字档案保管机构 | [H02](environments/institutions/H02/) | [health02](evaluation/cases/health02.json) | [H02 ↗](scenarios/run_offices.py) |
+| Healthcare<br>医疗 | Interregional health coverage eligibility office<br>跨地区参保资格服务处 | [H03](environments/institutions/H03/) | [health03](evaluation/cases/health03.json) | [H03 ↗](scenarios/run_offices.py) |
+| Healthcare<br>医疗 | Regional healthcare referral network<br>区域医疗转介协作中心 | [H04](environments/institutions/H04/) | [health04](evaluation/cases/health04.json) | [H04 ↗](scenarios/run_offices.py) |
+| Public services<br>公共服务 | Regional licensing office<br>区域许可服务机构 | [P01](environments/institutions/P01/) | [civic01](evaluation/cases/civic01.json) | [P01 ↗](scenarios/run_services.py) |
+| Public services<br>公共服务 | Public archives access service<br>公共档案利用机构 | [P02](environments/institutions/P02/) | [civic02](evaluation/cases/civic02.json) | [P02 ↗](scenarios/run_offices.py) |
+| Public services<br>公共服务 | Public library transfer network<br>公共图书馆联合调拨中心 | [P03](environments/institutions/P03/) | [civic03](evaluation/cases/civic03.json) | [P03 ↗](scenarios/run_offices.py) |
+| Public services<br>公共服务 | Public procurement submission center<br>公共交易材料受理中心 | [P04](environments/institutions/P04/) | [civic04](evaluation/cases/civic04.json) | [P04 ↗](scenarios/run_offices.py) |
+| Retail platforms<br>零售平台 | Merchant revenue sharing and channel clearing platform<br>商户分账与渠道清分平台 | [R01](environments/institutions/R01/) | [retail01](evaluation/cases/retail01.json) | [R01 ↗](scenarios/run_workflows.py) |
+| Retail platforms<br>零售平台 | Retail chain accepting offline campaign vouchers<br>离线活动券连锁门店 | [R02](environments/institutions/R02/) | [retail02](evaluation/cases/retail02.json) | [R02 ↗](scenarios/run_offices.py) |
+| Retail platforms<br>零售平台 | Interregional fresh food fulfillment network<br>生鲜跨区履约网络 | [R03](environments/institutions/R03/) | [retail03](evaluation/cases/retail03.json) | [R03 ↗](scenarios/run_estates.py) |
+| Retail platforms<br>零售平台 | Collectibles returns and third-party appraisal platform<br>藏品售后与第三方鉴定平台 | [R04](environments/institutions/R04/) | [retail04](evaluation/cases/retail04.json) | [R04 ↗](scenarios/run_services.py) |
+| Transport and logistics<br>物流交通 | Bill of lading transfer agent for multiple carriers<br>多承运人提单交接代理 | [L01](environments/institutions/L01/) | [transit01](evaluation/cases/transit01.json) | [L01 ↗](scenarios/run_workflows.py) |
+| Transport and logistics<br>物流交通 | Reusable crate network for flower deliveries<br>花材周转箱履约网络 | [L02](environments/institutions/L02/) | [transit02](evaluation/cases/transit02.json) | [L02 ↗](scenarios/run_offices.py) |
+| Transport and logistics<br>物流交通 | Interstation ticket clearing service<br>跨站联程客票清分机构 | [L03](environments/institutions/L03/) | [transit03](evaluation/cases/transit03.json) | [L03 ↗](scenarios/run_offices.py) |
+| Transport and logistics<br>物流交通 | Daily reconciliation center for two transfer regions<br>双区转运日结中心 | [L04](environments/institutions/L04/) | [transit04](evaluation/cases/transit04.json) | [L04 ↗](scenarios/run_offices.py) |
 
 ## What to observe
 

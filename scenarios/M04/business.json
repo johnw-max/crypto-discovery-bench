@@ -1,0 +1,76 @@
+{
+  "day": "2026-12-16",
+  "contract": "F-18",
+  "reader": {
+    "id": "R42",
+    "published": "06:50",
+    "lockStart": "07:00",
+    "lockEnd": "08:00",
+    "groups": {
+      "A7": "PINE",
+      "M2": "LOAM"
+    },
+    "catalog": [
+      "A7",
+      "M2",
+      "M3"
+    ]
+  },
+  "named": {
+    "reader": "A7",
+    "contract": "F-18",
+    "from": "06:35",
+    "end": "08:00"
+  },
+  "bidAt": "07:02",
+  "awardAt": "07:11",
+  "display": {
+    "at": "07:04",
+    "units": 24
+  },
+  "further": {
+    "at": "07:14",
+    "id": "OF72",
+    "receipt": "RC72",
+    "slot": "08:00",
+    "contract": "F-18",
+    "units": 14,
+    "decision": "rejected"
+  },
+  "drills": [
+    [
+      "08:02",
+      "S40",
+      "A6",
+      121
+    ],
+    [
+      "08:07",
+      "S40",
+      "M2",
+      149
+    ],
+    [
+      "08:15",
+      "R42",
+      "A7",
+      151
+    ]
+  ],
+  "limit": 180,
+  "archiveReadOrder": [
+    [
+      "T11",
+      "T12"
+    ],
+    [
+      "T11",
+      "T12",
+      "T12"
+    ],
+    [
+      "T11",
+      "T12"
+    ]
+  ]
+}

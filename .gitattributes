@@ -1,3 +1,4 @@
 * text eol=lf
 /environments/** -text !eol
 /containers/** -text !eol
+/scenarios/** -text !eol

@@ -1,0 +1,20 @@
+{
+  "MA-27": {
+    "station": "A",
+    "sender": "n201",
+    "reviewer": "n850",
+    "revision": "B07",
+    "nominalUm": 12000,
+    "toleranceUm": 5,
+    "count": 3
+  },
+  "MB-54": {
+    "station": "B",
+    "sender": "n450",
+    "reviewer": "n996",
+    "revision": "P14",
+    "nominalUm": 8100,
+    "toleranceUm": 8,
+    "count": 3
+  }
+}

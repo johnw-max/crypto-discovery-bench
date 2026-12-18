@@ -1,0 +1,4 @@
+{
+  "H01": {"network":"H","currency":"CRD","fileKey":"FILE-H11","inspection":"notice","approver":"home-clearing","clerk":"home-intake"},
+  "T01": {"network":"T","currency":"CRD","fileKey":"FILE-T12","inspection":"signed","approver":"transit-clearing","clerk":"transit-clearing"}
+}

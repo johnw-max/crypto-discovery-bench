@@ -1,0 +1,6 @@
+[
+ {"network":"H","id":"home-clearing","channel":"settlement","actions":["approved"]},
+ {"network":"H","id":"home-intake","channel":"settlement","actions":["received"]},
+ {"network":"T","id":"transit-clearing","channel":"settlement","actions":["received","approved"]},
+ {"network":"T","id":"transit-lab","channel":"simulation","actions":["approved"]}
+]

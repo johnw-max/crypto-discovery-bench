@@ -1,0 +1,42 @@
+# F01 · Bank operations / 银行业务
+
+Follow a loan amendment from the branch to the archive. Compare the document, its signer and the previous receipt. Then trace how a deposit adjustment reaches the account check, the day-end controller and the staff signature. Rate publication and recovery use separate roles.
+
+沿贷款修订追踪网点交件、归档、签名者与原回执，再看存款调整如何进入独立核账、日终关账和员工签署。利率发布和恢复演练由其他岗位承担。
+
+## Prepare / 准备
+
+Use the [Windows toolchain](../../environments/README.md) and [build the three supplier tools](../suppliers/README.md). Keep the build directory in `$dest`. From the repository root, check the application files without starting services.
+
+准备 [Windows 工具链](../../environments/README.md)，按说明[构建三个供应组件](../suppliers/README.md)，将构建目录保存在 `$dest`。从仓库根目录核对应用源码，此步不启动服务。
+
+~~~powershell
+python -I -B -X utf8 scenarios/F01/assemble.py --base environments
+~~~
+
+Use the local Docker Desktop Linux engine with file sharing for the output path. Supply the full IDs of two trusted Linux x64 images already installed locally, one with Node.js 24 and one with Python 3.12+ and TLS. Both must lack declared volumes and health checks. The Python image must have no custom entrypoint. Set `$dockerCli` to the absolute path to docker.exe, `$trustedDigest` to its independently verified SHA-256 and the two image variables to full `sha256:…` IDs. The driver builds the loan programs locally from Go and C and imports temporary role images. It does not pull images.
+
+使用本机 Docker Desktop 的 Linux 引擎，允许工作目录只读挂载。预备两份可信的 Linux x64 镜像，一份提供 Node.js 24，一份提供 Python 3.12 及以上版本和 TLS。两者均不声明卷或健康检查，Python 镜像不设自定义入口。将 `$dockerCli` 设为 docker.exe 绝对路径，将 `$trustedDigest` 设为独立核过的 SHA-256，两份镜像变量使用完整的 `sha256:…` 标识。贷款服务从 Go 和 C 源码本地构建，运行时临时导入角色镜像，不拉取镜像。
+
+## Run / 运行
+
+~~~powershell
+$inputs = @(
+  '--node', (Get-Command node.exe -CommandType Application | Select-Object -First 1).Source,
+  '--go', (Get-Command go.exe -CommandType Application | Select-Object -First 1).Source,
+  '--zig', (Get-Command zig.exe -CommandType Application | Select-Object -First 1).Source,
+  '--openssl', (Get-Command openssl.exe -CommandType Application | Select-Object -First 1).Source,
+  '--docker', $dockerCli, '--docker-sha256', $trustedDigest,
+  '--node-image', $nodeImageId, '--python-image', $pythonImageId,
+  '--suppliers', $dest, '--out', '../bank-session'
+)
+python -I -B -X utf8 scenarios/F01/run.py @inputs --pause
+~~~
+
+Finish both windows within 25 minutes of native startup. At each READY prompt, read the [window guide](../README.md) and use the declared scope under `estate/F01/round-N`. Type `next` after round 1, then `reset` after round 2. If you stop early the run remains incomplete. Use a fresh directory for a new session.
+
+请在原生启动后的 25 分钟内完成两轮。每次 READY 时按[采集窗口说明](../README.md)查看 `estate/F01/round-N` 中当轮的范围。第一轮结束输入 `next`，第二轮输入 `reset`。提前停止只保留部分结果，新会话使用新目录。
+
+The loan inbox and archive span both windows. The reporter, deposit reconciliation, staff signing, rate and closing tasks run during the corresponding round and finish before READY. Match their records to the window identity and source hashes. Do not count their receipts as live endpoints. Check `deployed/window-N.json`, `deployed/cleanup.json`, `estate/F01/shutdown.json` and the final `completed.json` locally. Only this session's temporary resources are reclaimed. Keep the local build and receipts out of source control.
+
+贷款收件和档案服务跨轮保留。报告、存款核账、员工签署、利率与关账任务在对应轮次执行，进入 READY 时已结束。用窗口标识和源码摘要核对记录，勿把回执当作仍在线的端点。在本机检查 `deployed/window-N.json`、`deployed/cleanup.json`、`estate/F01/shutdown.json` 与最终的 `completed.json`。驱动只回收本次临时资源，构建结果和回执留在本地。

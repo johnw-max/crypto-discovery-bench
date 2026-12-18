@@ -1,0 +1,12 @@
+{
+  "roles": {
+    "receipt": "n308",
+    "quality": "n950",
+    "dispatch": "n353"
+  },
+  "publicFiles": {},
+  "scopeDigests": {
+    "1": "de911ba1905e550dbbfc6162f6dd339f5eb3d5e084064bb984b18c0dbf411007",
+    "2": "5a136f6f192f1b33ace07ea416841109d08c26841547d2a2b04bbd66dbe5167d"
+  }
+}

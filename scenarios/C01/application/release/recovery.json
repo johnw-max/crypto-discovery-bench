@@ -1,0 +1,18 @@
+{
+  "sites": [
+    {
+      "station": "n433",
+      "reference": "d10",
+      "prefetch": [
+        41
+      ]
+    },
+    {
+      "station": "n750",
+      "reference": "d11",
+      "prefetch": []
+    }
+  ],
+  "fromTime": "05:00",
+  "untilTime": "05:30"
+}
