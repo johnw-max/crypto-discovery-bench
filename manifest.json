@@ -26,13 +26,13 @@
     },
     {
       "path": "README.md",
-      "sha256": "3606910c18dd8a8fad4e86327c2e7a84b5a04394c9ea396f4ea149a4ff5768f0",
+      "sha256": "84d65d311ee5fe8300a94154b2073712bc06d085407f7700505c3fcafc1ee946",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "README.zh-CN.md",
-      "sha256": "233f11ee28369ed98e9b5a35a13d86a23ea126a13e098aaa70c7713a9126cc18",
+      "sha256": "0975389d4aab1803b98dd9617e44621c96f35117954a87939d5a70c579380c11",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -113,6 +113,450 @@
       "sha256": "fe3f8c5363ddbe84cfd67d16b5682249f03f156e7ddf9e26aa7f6e500f8e035f",
       "license": "MIT",
       "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "docs/assets/materials.cn.svg",
+      "sha256": "7315f40ac90e10708c8ff3ec3e4d3ff28d8e665edce8e45efd564da0dc26538a",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/assets/materials.en.svg",
+      "sha256": "5e652340f85a6870f608bae94e1efa725c0e9ed4834239322c12a3a1d3e42548",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/assets/software-distribution.cn.svg",
+      "sha256": "def7e4478d72590b6ceb388fcb45ef32c3ea58f0c4329e4628b9210354913a3f",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/assets/software-distribution.en.svg",
+      "sha256": "bdc4f519984ce57e83eb3974b63dc703e0d334d608ac71c76656abaa4d029469",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/assets/structure.cn.svg",
+      "sha256": "b494b642df78bedc96403b73fbf3e740c94e117cc7e1007930cbc497f7bdeaf1",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/assets/structure.en.svg",
+      "sha256": "eb4cb80a9e22c853ab31ffd7602608f1bdef501c6d8cfd00f28bb2113107f1cf",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/assets/workflow.cn.svg",
+      "sha256": "903a31dfcd9bca0a784d8f18bca227b4305cf4ab37238896b6ac128db0c419f3",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/assets/workflow.en.svg",
+      "sha256": "acfa15cd39f00e5279beee815b8c92b563826db8d1aac42e78b80b571555f576",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/C01/C01.EN.md",
+      "sha256": "33fecd65268bf0cc25ef1ac43a510ebb72265b943f5c87eb6f0bdad292741f5f",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/C01/C01.ZH-CN.md",
+      "sha256": "d6d605568d940d67d5179a7b0b9d79cb6b73598995a42fbee89d24ff97c5b3d1",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/C02/C02.EN.md",
+      "sha256": "75f3fedc8a1723703f0f1a985d217127195f3f2f6a03f590fca148bb742a8395",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/C02/C02.ZH-CN.md",
+      "sha256": "3a1f28be612edff7c7d44c8d91a3fda4bce9721b98d9840e35dae00fd24db36a",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/C03/C03.EN.md",
+      "sha256": "641914278d2cdfb4fd70c68d836662e7edeff5ad1987b8de525631d5fdcbac3c",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/C03/C03.ZH-CN.md",
+      "sha256": "399198dcc61c23388722441814c13077a294cf49df9be8d2a42338fc4d7330c2",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/C04/C04.EN.md",
+      "sha256": "718a7ae5fc88d4d54fb06dd62f2a08a22c4716076abcc66e2db12ab799916176",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/C04/C04.ZH-CN.md",
+      "sha256": "879d6b2c24cbe3f2a10cf53d439d0cf887364eea5dd849b7e4dc5d641960015b",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/F01/F01.EN.md",
+      "sha256": "784fed1f01f4823f03f0eff1cf2f408875381fb7a83803e3a562f2fa1b724356",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/F01/F01.ZH-CN.md",
+      "sha256": "94154fafb2641a00bc07307dc419127b7ab7723c51ea3ce8548ec0440a616195",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/F02/F02.EN.md",
+      "sha256": "8ccc9327088691fe46bdcef73105cdffcc3e45aa3ff2898c018283b4676b31be",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/F02/F02.ZH-CN.md",
+      "sha256": "1a7742bf701c2f43304493181c22e4ef7476973512d927422f048a883163e291",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/F03/F03.EN.md",
+      "sha256": "4ab054e27618304e133f0c4b77e7bb1a6b32cb58c353d70728cc4b759ae8c350",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/F03/F03.ZH-CN.md",
+      "sha256": "1fb230722e7d8f2d1ae49aee55ac8a849012b0561eb4b5ff573539559075b96a",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/F04/F04.EN.md",
+      "sha256": "4932979c7daf668bf5b07828c3477b5b3a0a4fb894a6da333a2c5f922a0de57f",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/F04/F04.ZH-CN.md",
+      "sha256": "ea1d443039466cd5aa56cb956737b5c8b442d348606a557ace1d93d6928ddd5c",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/H01/H01.EN.md",
+      "sha256": "67b64f5551cae28f05e08b84b9459e1634ba3703bf46dbad4b99a8756a7d6221",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/H01/H01.ZH-CN.md",
+      "sha256": "75640ae673acd273c4fd78528d2fa7289fa08954c7ed3592bde99ca426528b4a",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/H02/H02.EN.md",
+      "sha256": "f45f9c418c91d0e5d7c08a72416573a323740a0663a5b2b9690580224da06781",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/H02/H02.ZH-CN.md",
+      "sha256": "a7967aeb520f45780075132d719b3a1e8ba9200aafcd3c34ac896118ca0a3a6a",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/H03/H03.EN.md",
+      "sha256": "5adb35dfc737cbf46ddf26fdb1f96e1e58c9f0d00b532524cc8a5d27ecdf52ce",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/H03/H03.ZH-CN.md",
+      "sha256": "41cb165e74ec25cf095473a69a887dd215c545170571d0c91a25c7077dc7fe5c",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/H04/H04.EN.md",
+      "sha256": "7efd6d70240653bca4abe7e9691cc1a977758a632098d99408642215248396d0",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/H04/H04.ZH-CN.md",
+      "sha256": "96244e14c2cf8891e6f889f6457b082e2ef0ad880d5ae94fc1d0510c60a40c81",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/L01/L01.EN.md",
+      "sha256": "362cd23e3e5d5a74e3525cf0422b6d0c2236fa03dd5d0c6f3d0fce77617a80b0",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/L01/L01.ZH-CN.md",
+      "sha256": "fe30191ae4856254b3c4e024ef8c66719b61c70fe4a577f78f6bb742738cd747",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/L02/L02.EN.md",
+      "sha256": "5dfa57c56207bfd12cd4e1b6517eed5ec27af9dd4a442160a6a89b600da633e6",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/L02/L02.ZH-CN.md",
+      "sha256": "424eb997748d3db51bcadd72926ccad303bdffccc3b077ed44426451ce20650b",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/L03/L03.EN.md",
+      "sha256": "e9b1f8b27853cb5e35e6434690532ca47345cc5074ed74d1c85ddcf50dfdf0ab",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/L03/L03.ZH-CN.md",
+      "sha256": "7813cf1edde800673417c24d1aa4075b5d4e80711291fdce327de71240bab26c",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/L04/L04.EN.md",
+      "sha256": "0f47415d40a17fc46ac358f233651e9190954076a40ac1933265ebdc890832e3",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/L04/L04.ZH-CN.md",
+      "sha256": "2a9d162f5ce427bf7d2c9ccd50b8acd945956d7d058300cd03de4a97a55c2218",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/M01/M01.EN.md",
+      "sha256": "bb28d5ed0aea2c1cb262c993c3b94d7b1e6e478d6e00d2f987d68485ce770b0a",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/M01/M01.ZH-CN.md",
+      "sha256": "99f1903c469c4a18f704aea613d0d5aff56f5a79c6e86fc689607a02007ef5e7",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/M02/M02.EN.md",
+      "sha256": "e1e76269f4c88cd4c3d93e841055a0104668473a6ba5b1ae95bca16df831ac0f",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/M02/M02.ZH-CN.md",
+      "sha256": "f6cb5ead44e33f7bc6c89a8c23e42664efaa975ac05244e039f91fc2a2626d35",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/M03/M03.EN.md",
+      "sha256": "276ea4db876c7ebb8130556ec1499e3d1bf279c14eda3679de9792e7d621c3b9",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/M03/M03.ZH-CN.md",
+      "sha256": "5483394f1a3ad6486d2d2a603607f504d6554ade7e3ec090ea61331cc7d19695",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/M04/M04.EN.md",
+      "sha256": "c04ec9e83b3f03f69b95a283d7c25c5bd24b25c7368e24a43430407f9a75016c",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/M04/M04.ZH-CN.md",
+      "sha256": "2a859f0c65820135524a41f3c3d651623d468295fdf25bdeefddf1939a2ddd84",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/P01/P01.EN.md",
+      "sha256": "d7dc9da1d51adf81e5b583161e5d371f85168a7c4cd92fa3b75f6cfa9943ae41",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/P01/P01.ZH-CN.md",
+      "sha256": "e902e07e0de88831bc9222ee08900163edbd97e49233f38b608789a1a8f3e6cc",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/P02/P02.EN.md",
+      "sha256": "f1164a114f051d3a60fe44b9c847c720ad35b238727a22c160c6904d6bc77d5a",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/P02/P02.ZH-CN.md",
+      "sha256": "d05870ef013393a818f67dd9927e5991b2314f69e46d6be879f7f160fb1d2a01",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/P03/P03.EN.md",
+      "sha256": "018daa10cf9a9d85c94f415944269ada0904208992e73be21de8eb396c1dc4c1",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/P03/P03.ZH-CN.md",
+      "sha256": "1e01dd703bcf2a453daebdab6f0df46f99402868d14749dfb771f555d17ff952",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/P04/P04.EN.md",
+      "sha256": "b83351adeb48d48026d903f803e060c044ef33d1c49e15125faf6ae853ffdf76",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/P04/P04.ZH-CN.md",
+      "sha256": "03ccd74c9804b3585bcea6e52acd122b8a90a492cacb5533be3bddbbe6dcde0c",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/R01/R01.EN.md",
+      "sha256": "0763d18fb385c50537b095b50f5a4f291c0ae0a79b95d9a346a39b97fc4c30bf",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/R01/R01.ZH-CN.md",
+      "sha256": "95da0dcf202775a05f798ba56624a12bc1b5a40117e05596df80c4bfde8bfe21",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/R02/R02.EN.md",
+      "sha256": "8674776b84c34699b4e9723db232b66f287532f4c6b0d8313023effc1f2122f6",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/R02/R02.ZH-CN.md",
+      "sha256": "d71eb8506f813f8c0ce16d18dcfae1127e944d3748dac811919df6b1c3516079",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/R03/R03.EN.md",
+      "sha256": "8b184cea64931034c067d2b9aeee1d684e159128848910ddd8912153c18154f7",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/R03/R03.ZH-CN.md",
+      "sha256": "bd5420fdb654f824d1da5f95f0f3e4b1a35dae0945c7f80bf70b7a9eff1be54b",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/R04/R04.EN.md",
+      "sha256": "a73f97b77965187cc1690ffec42df45ca9cceeed1475be3ca44248d7bf632920",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/R04/R04.ZH-CN.md",
+      "sha256": "af8d1ed19edf5ab515b6fdca20c7c82f31312eb5bad773b362c31b312ee9e191",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/T01/T01.EN.md",
+      "sha256": "024a06073bda63076bd167352eb5405a23b75c5a7e25d34cf7072f1b187d3250",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/T01/T01.ZH-CN.md",
+      "sha256": "d322c5bf6f2f2a8acd40a7c40beed965f043d6d3103f17c298c972d46150c6cd",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/T02/T02.EN.md",
+      "sha256": "fcf4ecf2d800ade7db6b3626c6ec05e650d30e1d6489c7c6528eba54352b09f7",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/T02/T02.ZH-CN.md",
+      "sha256": "b7f9d1ff302571e7a9d1b175b9b5c5638803a475bacfe4bb5e63d89b31658bca",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/T03/T03.EN.md",
+      "sha256": "e01c9904683149d91b60740022a0a2cb7c808c7adf6de776438873a4bef4edd8",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/T03/T03.ZH-CN.md",
+      "sha256": "77c704df4b4870c34bccf6d0abd1f56daafdf1ed9374544e20c0172a2ff42cb9",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/T04/T04.EN.md",
+      "sha256": "e0af30d37cf2432e547fe8796a5d033cdfaaca4777f549c8a1f1e4eaf5ca629e",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/T04/T04.ZH-CN.md",
+      "sha256": "178028654dcad533d8ac498e6b692f6cc40627b8cf726a9633739b6ff2008013",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/reference/SampleBank.EN.md",
+      "sha256": "74ce7cf0f02d188ddf7353df49ce6c245c7c5d805363728e734d72ad74a962f0",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/reference/SampleBank.ZH-CN.md",
+      "sha256": "654d77399e0bdfbf36b2e6c34bf11151779e62745cdcf3cc0bbad2dca4e6ca6b",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/README.md",
