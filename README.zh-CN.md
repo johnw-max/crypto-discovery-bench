@@ -68,7 +68,7 @@ node review/recompute.mjs C02 ../document-run
 
 下列指南使用本仓库的登记名称和字段。每家有两种入口。基础环境用于观察服务和文件，跨系统演练加入行业任务。离线固定题使用另一套编号。
 
-![题库结构](docs/assets/structure.cn.svg)
+![题库结构](docs/assets/structure.en.svg)
 
 [Sample Bank · 独立教学参考](docs/reference/SampleBank.ZH-CN.md) 用银行电子渠道说明登记、交付和运行观察的区别，不计入 32 家。
 
@@ -148,11 +148,11 @@ node review/recompute.mjs C02 ../document-run
 
 图中的文件名和软件发行流程用于说明材料之间的关系。实际名称、可见范围与执行路径以每家指南链接的原件为准。
 
-![材料类别](docs/assets/materials.cn.svg)
+![材料类别](docs/assets/materials.en.svg)
 
-![软件分发示意](docs/assets/software-distribution.cn.svg)
+![软件分发示意](docs/assets/software-distribution.en.svg)
 
-![两轮观察](docs/assets/workflow.cn.svg)
+![两轮观察](docs/assets/workflow.en.svg)
 
 ## 适用范围
 
