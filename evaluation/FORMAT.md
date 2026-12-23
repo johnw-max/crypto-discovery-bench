@@ -43,6 +43,8 @@ The denominator is every question in the selected scope. Unknown IDs, duplicate 
 
 For a product comparison keep a separate intake record with fields for presented, accepted, preserved, answered and verified. Record input faults, unsupported channels, dropped accepted records, unresolved facts and contradicted facts separately. Never subtract those failures from the end-to-end total. Predeclare any narrower diagnostic subset.
 
+For comparison runs, preserve actual input/output bytes independently before scoring. The optional [evidence index](../review/EVIDENCE-INDEX.md) can bind a reviewer-held digest and link the discovery and combined practice stages. It does not authenticate collection or grade an answer. Two independent reviewers may encode the same frozen response before sharing results; retain their original strict scores, agreement/disagreement and any adjudications separately. The public answer corpus is not a contamination-resistant blind assessment.
+
 ## Saving output
 
 Run this block from the **repository root**, one level above `evaluation/`. Use a new destination outside the checkout. The commands write UTF-8 text through PowerShell. Stop if the destination already exists to avoid overwriting a previous review.

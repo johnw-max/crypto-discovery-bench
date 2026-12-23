@@ -1,6 +1,6 @@
 # 离线评测
 
-[English](README.md) · [机构目录](../DIRECTORY.md) · [数据格式与评分规则](FORMAT.md)
+[English](README.md) · [机构目录](../DIRECTORY.md) · [数据格式与评分规则](FORMAT.md) · [独立证据索引](../review/EVIDENCE-INDEX.md)
 
 主卷含 8 个行业、32 家模拟机构、254 个系统。每家六问，分别考察资产盘点与归属、依赖、资产风险、系统风险、工程建议和迁移计划。题面、证据和公开判读说明都用中文。
 

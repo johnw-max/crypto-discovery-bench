@@ -2,6 +2,8 @@
 
 [English overview](../README.md) · [中文总览](../README.zh-CN.md) · [Benchmark runtime / 统一运行环境](../portable/README.md) · [Linux containers / Linux 容器](../containers/README.md)
 
+For independently retained observation bytes, use the optional [evidence index / 证据索引](EVIDENCE-INDEX.md). It complements the signed-transaction verifier rather than replacing it.
+
 ## 1. Recalculate a business processing chain · 复算业务处理链
 
 After completing a local institution run, use Node.js 24 to verify its signed business records and independently recalculate the processing results. The verifier uses the supplied input bytes and the application modules from the trusted source checkout, in dependency order. It verifies the Ed25519 signature with the registered public key, reconstructs each declared input, and compares the recalculated result and its upstream references with the signed record.

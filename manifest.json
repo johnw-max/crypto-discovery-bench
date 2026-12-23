@@ -44,7 +44,7 @@
     },
     {
       "path": "containers/REMOTE-SCAN.md",
-      "sha256": "be3d3ac4fc1e4ebad833356cf006de8c792b97b42bb7f6e306715e7780646232",
+      "sha256": "56a60a07bf821527bfbcf98a4ca8091dc9458b36c1376e2d4c04044a13751d06",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -8072,13 +8072,13 @@
     },
     {
       "path": "evaluation/FORMAT.md",
-      "sha256": "bf1c63341c5c2e36ad2ca11572eb358181fea139f8926f7efd23c5b02e9612d7",
+      "sha256": "8b63fcc50dbf89d574aca317d49867b9ca3eb0751e8654e5ec0fc9317d68ff82",
       "license": "CC-BY-4.0",
       "origin": "Original project documentation, licensing and index"
     },
     {
       "path": "evaluation/GUIDE.zh.md",
-      "sha256": "bd7845041258625e90cb22cf863a44eeff72e54208f0c2b85cd6416833db4790",
+      "sha256": "3c000b2618437bde3d465ecbe04228b5742ae4b355c6e71c5ab8c1fad9d1ff4f",
       "license": "CC-BY-4.0",
       "origin": "Original project documentation, licensing and index"
     },
@@ -8102,7 +8102,7 @@
     },
     {
       "path": "evaluation/README.md",
-      "sha256": "53daa5d720f7c8ba8bb5bcfdef1a69e0d8d9ebdada5f87d86fbe676d408fc269",
+      "sha256": "d0e05f3cb89a9c1b02f73f5f43419fdd277680b5a91f2749fef40525f06cea4c",
       "license": "CC-BY-4.0",
       "origin": "Original project documentation, licensing and index"
     },
@@ -8510,7 +8510,7 @@
     },
     {
       "path": "evaluation/manifest.json",
-      "sha256": "c43e96386d61e6c026052c13963efb1b7cf97214a7c602e5ed5757b08801c817",
+      "sha256": "2eae134c3fbba7ae5a354d4d8ab8eba8188b0de4720630d2e7f7956fd1c912bb",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -8827,8 +8827,14 @@
       "origin": "Original simulation or validation code"
     },
     {
+      "path": "review/EVIDENCE-INDEX.md",
+      "sha256": "fdb942b67fb92838662790f55f29f84b3f5c531254caee8412165058dd83e242",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
       "path": "review/README.md",
-      "sha256": "5074818cc822694ba172467893398a8ba18f82c7dab22a7250ac85280cd652f7",
+      "sha256": "6c1ea91db7df1b1e70b1d45e3b7d5031f924534155afa6198e51cff17f817af5",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -8839,8 +8845,20 @@
       "origin": "Original simulation or validation code"
     },
     {
+      "path": "review/evidence_index.py",
+      "sha256": "0b60f4d08dc88f5e51c8d1bd64424e8efd8fc292a6f762f3792daaa7453a8aa5",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
       "path": "review/recompute.mjs",
       "sha256": "a25a91962e4b06aba208f4872806e4c20635e1ec11215e74079fbaf7774dae7f",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "review/test_evidence_index.py",
+      "sha256": "5e48fa5b725c5257b2c586e6e7af7481845571d7f9f8cb0cd555ab2c3ca4b7b3",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },

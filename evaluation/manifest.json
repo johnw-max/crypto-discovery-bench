@@ -411,13 +411,13 @@
     },
     {
       "path": "FORMAT.md",
-      "sha256": "bf1c63341c5c2e36ad2ca11572eb358181fea139f8926f7efd23c5b02e9612d7",
+      "sha256": "8b63fcc50dbf89d574aca317d49867b9ca3eb0751e8654e5ec0fc9317d68ff82",
       "origin": "Original project documentation, licensing and index",
       "license": "CC-BY-4.0"
     },
     {
       "path": "GUIDE.zh.md",
-      "sha256": "bd7845041258625e90cb22cf863a44eeff72e54208f0c2b85cd6416833db4790",
+      "sha256": "3c000b2618437bde3d465ecbe04228b5742ae4b355c6e71c5ab8c1fad9d1ff4f",
       "origin": "Original project documentation, licensing and index",
       "license": "CC-BY-4.0"
     },
@@ -441,7 +441,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "53daa5d720f7c8ba8bb5bcfdef1a69e0d8d9ebdada5f87d86fbe676d408fc269",
+      "sha256": "d0e05f3cb89a9c1b02f73f5f43419fdd277680b5a91f2749fef40525f06cea4c",
       "origin": "Original project documentation, licensing and index",
       "license": "CC-BY-4.0"
     },

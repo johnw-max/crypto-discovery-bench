@@ -64,6 +64,8 @@ Use the current scope-round-N.json while the live runner is held at READY; do no
 
 独立参考工具的静态检查只读取已验证的准备文件；现场检查在 READY 期间使用当前 scope 文件，按指定 SNI/端口取证以及可选 SSH 逐文件核对摘要。关闭或中断的范围不得继续使用。
 
+For byte-level traceability, the optional [evidence index / 证据索引](../review/EVIDENCE-INDEX.md) binds the release, current round scope, independent input/output and receipt copies to a reviewer-held digest. It is separate from a scan result and cannot authenticate a scanner's claims.
+
 ## 5. Comparison and acceptance
 
 Capture the external tool's raw records, its authorization/scan scope, timestamps, endpoint address/SNI/port, public key/certificate identities and reported file identifiers. Compare the actual runtime cert fingerprint and approved path/digest against the ready manifest. Preserve missing/unsupported observations explicitly, and distinguish configuration, available files, observed protocols, static code and live cryptography. A two-role proof or successful internal business receipt does not demonstrate full institution coverage. Repeat each round and institution with the same scope and a separately managed external scanner. Product-specific adapters and evidence belong in their separate private or public adapter project; this fixture supplies the same contract to all tools.

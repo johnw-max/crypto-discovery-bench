@@ -32,6 +32,8 @@ The first view asks how to separate services that share a network location. The 
 
 ## Evaluate a tool
 
+For an optional independently retained byte index and linked first/second practice stages, see [evidence index](../review/EVIDENCE-INDEX.md). The public answer guides make this corpus practice and reproducibility material, not a contamination-resistant blind test.
+
 1. Choose an institution in [the catalog](catalog.csv). Run `show` for one view, or export the two `packet` views below. Supply only the selected JSON to the tool. Keep the checkout, answer guides and example worksheets separate from the respondent.
 2. Ask for an answer to each question, including exhibit IDs, relevant rows, assumptions and remaining unknowns. Save the original output separately. Finish the discovery task before giving the same system business evidence.
 3. After answers are fixed, use the matching [review guide](answers) to encode each decision and its support in a [CSV worksheet](FORMAT.md). Score it with `bench.py`. Comparable reports keep omissions in the totals and state what actually reached the tool.
