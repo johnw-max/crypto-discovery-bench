@@ -29,6 +29,9 @@ ok(!existsSync(out)&&!inside(kit)&&!inside(roots),'new external output required'
 const seal=join(kit,'kit.lock.json');
 for(const [name,h] of Object.entries(read(seal)))equal(fp(join(kit,name)),h,name);
 const basis=load(roots);
+const runtime=process.env.QZ_WORKFLOW_LINUX_STAGE;
+const cache=process.env.QZ_WORKFLOW_CACHE_DIR;
+const nativeEntry=base=>cache?[process.env.QZ_WORKFLOW_CACHE_ENTRY,runtime,cache]:[join(runtime||base,'launch.py')];
 const native=join(out,'native/M02');
 mkdirSync(out);
 const workers=office(out);
@@ -46,13 +49,14 @@ function step(n){
 }
 async function start(){
  ok(toolsPath&&(!manual||manual==='--pause'),'use trusted TOOLS.json with optional --pause');
- const tools=read(toolsPath),args=['-I','-B','-X','utf8',join(roots,'launch.py'),'start','M02','--out',join(out,'native')];
+ const tools=read(toolsPath),args=['-I','-B','-X','utf8',...nativeEntry(roots),'start','M02','--out',join(out,'native')];
  const ids={};
- for(const id of ['python','node','go','zig','openssl']){
+ for(const id of ['python','node','go',runtime?'cc':'zig','openssl']){
    const [p,h]=tools[id];ok(isAbsolute(p));equal(fp(p),h);ids[id]=h;
    if(id!=='python')args.push('--'+id,p);
  }
  equal(fp(process.execPath),ids.node);
+ if(runtime)args.push('--jobs','1');
  const child=spawn(tools.python[0],args,{cwd:out,windowsHide:true,stdio:['pipe','pipe','inherit']});
  const done=once(child,'close').finally(()=>commands?.stream.close());
  let verified=false,failure;
@@ -96,6 +100,6 @@ function fingerprint(dir){
  }
 }
 fingerprint('');
-put(join(out,'receipt.json'),{mode,native:!!native,session:workers.session,basis:basis.basis,kit:fp(seal),stages,files,
+put(join(out,'receipt.json'),{runtimeProfile:runtime?'linux-amd64':'windows-amd64',mode,native:!!native,session:workers.session,basis:basis.basis,kit:fp(seal),stages,files,
   collection:false,model:false,product:false});
 console.log('M02',mode,'receipt',fp(join(out,'receipt.json')));

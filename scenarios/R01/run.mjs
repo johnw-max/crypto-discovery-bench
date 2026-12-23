@@ -27,8 +27,11 @@ const env=realpathSync(source),kit=import.meta.dirname,out=resolve(dest),tools=g
 function inside(base){const a=relative(base,out);return !isAbsolute(a)&&a!=='..'&&!a.startsWith('..'+sep)}
 ok(!existsSync(out)&&!inside(kit)&&!inside(env),'choose a new external directory');
 const lock=join(kit,'kit.lock.json');for(const [file,h] of Object.entries(get(lock)))eq(fp(join(kit,file)),h,file);
+const runtime=process.env.QZ_WORKFLOW_LINUX_STAGE;
+const cache=process.env.QZ_WORKFLOW_CACHE_DIR;
+const nativeEntry=base=>cache?[process.env.QZ_WORKFLOW_CACHE_ENTRY,runtime,cache]:[join(runtime||base,'launch.py')];
 const b=load(env),native=join(out,'native/R01');
-const ids={};for(const id of ['python','node','go','zig','openssl']){
+const ids={};for(const id of ['python','node','go',runtime?'cc':'zig','openssl']){
  const [p,h]=tools[id];ok(isAbsolute(p));eq(fp(p),h,id);ids[id]=h;
 }
 eq(ids.node,fp(process.execPath));
@@ -45,8 +48,9 @@ function take(n){
  windows.push({n,at:frame.at,anchor:frame.anchor,observed:new Date().toISOString()});
 }
 async function start(){
- const args=['-I','-B','-X','utf8',join(env,'launch.py'),'start','R01','--out',join(out,'native')];
- for(const id of ['node','go','zig','openssl'])args.push('--'+id,tools[id][0]);
+ const args=['-I','-B','-X','utf8',...nativeEntry(env),'start','R01','--out',join(out,'native')];
+ for(const id of ['node','go',runtime?'cc':'zig','openssl'])args.push('--'+id,tools[id][0]);
+ if(runtime)args.push('--jobs','1');
  const child=spawn(tools.python[0],args,{cwd:out,windowsHide:true,stdio:['pipe','pipe','inherit']});
  const done=once(child,'close').finally(()=>commands?.stream.close()),log=[];let error;
  child.stdin.on('error',e=>{error??=e});
@@ -81,5 +85,5 @@ function record(folder){
  }
 }
 record('');
-put(join(out,'receipt.json'),{mode,kit:fp(lock),basis:b.basis,native:!!native,windows,files,scanner:false,model:false,product:false});
+put(join(out,'receipt.json'),{runtimeProfile:runtime?'linux-amd64':'windows-amd64',mode,kit:fp(lock),basis:b.basis,native:!!native,windows,files,scanner:false,model:false,product:false});
 console.log('R01',mode,fp(join(out,'receipt.json')));

@@ -3,5 +3,10 @@
 !environments/**
 !portable/
 !portable/**
+!scenarios/
+!scenarios/**
+!specialty/
+!specialty/**
+!manifest.json
 **/__pycache__/
 **/*.pyc

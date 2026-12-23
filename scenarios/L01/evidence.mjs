@@ -55,8 +55,8 @@ export function evidence(b,native,n){
  }
  const job=tech.result.invocations[0];
  eq([job.name,job.parent,job.exit,job.image,job.input_sha256,job.output_sha256],
-    ['waybill.exe',scope.hosts.n355.pid,0,sha(raw('software/n355/bin/waybill.exe')),sha(document),files['technical/index.json']]);
- const linuxPath='software/n572/releases/waybill.elf';
+    [(process.platform==='linux'?'waybill.elf':'waybill.exe'),scope.hosts.n355.pid,0,sha(raw((process.platform==='linux'?'software/n355/bin/waybill.elf':'software/n355/bin/waybill.exe'))),sha(document),files['technical/index.json']]);
+ const linuxPath=(process.platform==='linux'?'software/n572/releases/waybill.exe':'software/n572/releases/waybill.elf');
  const linux=existsSync(join(root,linuxPath))?sha(raw(linuxPath)):null;
  const registry=get(join(native,'role-identities.json'));
  eq(services.registration,fp(join(native,'role-identities.json')));
@@ -98,5 +98,5 @@ export function evidence(b,native,n){
  });
  return {native:true,at,until,times,page:original.document,receipts:inputs['carrier-books'].context.receipts,
     anchor:sha(opBytes),archive:results['dispatch-close'],receiver,index,creds,roles,registration,correction,path,reload,
-    job,linux,targets,live,channels,selected:volumes.selected,disk:existsSync(join(root,'nodes/svc-offset-index/unit/service.crt')),files};
+    job,...(process.platform==='linux'?{windowsRelease:linux}:{linux}),targets,live,channels,selected:volumes.selected,disk:existsSync(join(root,'nodes/svc-offset-index/unit/service.crt')),files};
 }

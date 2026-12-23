@@ -54,8 +54,8 @@ export function snapshot(basis,n,native){
  }
  const jobs=tech.result.invocations,index=bytes('technical/index.json');
  equal(jobs.length,1);const j=jobs[0];
- equal([j.name,j.parent,j.exit,j.input_sha256,j.output_sha256,j.image],['meter.exe',scope.hosts.n799.pid,0,digest(raw),digest(index),digest(bytes('software/n799/bin/meter.exe'))]);
- const elf=existsSync(join(base,'software/n567/releases/meter.elf'))?digest(bytes('software/n567/releases/meter.elf')):null;
+ equal([j.name,j.parent,j.exit,j.input_sha256,j.output_sha256,j.image],[(process.platform==='linux'?'meter.elf':'meter.exe'),scope.hosts.n799.pid,0,digest(raw),digest(index),digest(bytes((process.platform==='linux'?'software/n799/bin/meter.elf':'software/n799/bin/meter.exe')))]);
+ const elf=existsSync(join(base,(process.platform==='linux'?'software/n567/releases/meter.exe':'software/n567/releases/meter.elf')))?digest(bytes((process.platform==='linux'?'software/n567/releases/meter.exe':'software/n567/releases/meter.elf'))):null;
  const registry=read(join(native,'role-identities.json')),services=get('technical/services.json');
  equal(services.registration,fp(join(native,'role-identities.json')));
  for(const name of ['trace.json','services.json','index.json'])equal(op.parts[name],hashes['technical/'+name]);
@@ -85,6 +85,6 @@ export function snapshot(basis,n,native){
  const targets=scope.targets.filter(t=>['n567','n729','n799','svc-intake-queues'].includes(t.node));
  return {cycle:values['cycle-control'].cycle,status:values['posting-ledger'].status,rows:values['sensor-intake'].valid,
    routes:answer.batches,postedTotal:values['settlement-out'].postedTotal,anchor:digest(evidence),at:transfer.at,mode:'native',
-   hashes,elf,jobs,files,dispatch,handoff,reload,targets,gateway,summary:values['settlement-out'],index:JSON.parse(index),
+   hashes,...(process.platform==='linux'?{windowsRelease:elf}:{elf}),jobs,files,dispatch,handoff,reload,targets,gateway,summary:values['settlement-out'],index:JSON.parse(index),
    gatewayFile:existsSync(join(base,'nodes/svc-intake-queues/unit/service.crt'))};
 }

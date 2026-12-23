@@ -6,11 +6,37 @@ Follow one transaction across roles. Record what was available to your collector
 
 选择一家机构，沿一笔业务追踪不同岗位，分别记录采集范围、实际采集结果和支持结论的证据。这些可选专项演练在[基础环境](../portable/README.md)上增加行业流程。若要按公开标准评分，请使用独立的固定题。现场运行不自动计分。
 
-The normal institution run uses the common [container runtime](../portable/README.md). The commands below are for specialist native workflow exercises and use their own prerequisites.
+The [common container runtime](../portable/README.md) supports base institution runs and the additional specialist workflows for 28 institutions. The four finance workflows have separate native-toolchain and local Linux container prerequisites.
 
-常规机构运行使用统一[容器运行环境](../portable/README.md)。以下命令用于原生专项业务流程，需满足对应前置条件。
+[统一容器运行环境](../portable/README.md)支持基础环境和 28 家机构的专项业务流程。四家金融机构的专项多容器流程使用独立的原生工具链和本地 Linux 容器前置条件。
 
-## Specialist workflow setup / 专项流程准备
+## Specialist workflow in the common runtime / 统一运行环境中的专项流程
+
+Build the image and create the named output volume as described in the runtime guide. Use the institution ID; `accept` runs both observation rounds, `start` leaves each window open, and `verify` checks retained completed evidence without rerunning the business workflow.
+
+按运行指南构建镜像并创建输出卷。使用对应机构编号；`accept` 自动完成两轮，`start` 保持各轮采集窗口开放，`verify` 核验已有完整记录，不重新执行业务流程。
+
+```sh
+docker run --rm --network none --platform linux/amd64 crypto-bench-linux:local specialist list
+docker run --rm --network none --platform linux/amd64 -v crypto-bench-data:/work crypto-bench-linux:local specialist accept C02 --out /work/C02-specialist
+docker run --rm --network none --platform linux/amd64 -v crypto-bench-data:/work crypto-bench-linux:local specialist verify C02 --out /work/C02-specialist
+docker run --rm -it --network none --platform linux/amd64 -v crypto-bench-data:/work crypto-bench-linux:local specialist start C02 --out /work/C02-live
+```
+
+At the collection prompt, keep the live process open. The following example indexes the declared files and endpoint names for the first observation round, and keeps business forms separate from technical inputs. The same volume is used for each index; the output index files are outside the case directory. Change the round and file names for round 2 before closing that window.
+
+在采集提示处保持现场进程。下面的例子生成第一轮技术材料和业务表单的独立索引，文件保存到机构运行目录以外的同一输出卷。第二轮采集前相应修改轮次和文件名。只在授权范围内实际采集；索引本身不会扫描。
+
+```sh
+docker run --rm --network none --platform linux/amd64 -v crypto-bench-data:/work --entrypoint python3 crypto-bench-linux:local -I -B /opt/benchmark/scenarios/window.py C02 --run /work/C02-live --round 1 --out /work/C02-technical-1.json
+docker run --rm --network none --platform linux/amd64 -v crypto-bench-data:/work --entrypoint python3 crypto-bench-linux:local -I -B /opt/benchmark/scenarios/window.py C02 --run /work/C02-live --round 1 --level forms --out /work/C02-forms-1.json
+```
+
+The default image publishes no service ports. The scope identifies local synthetic endpoints and declared inputs, not access from arbitrary remote networks. For an authorized external collection path, consult the [remote scanning profiles](../containers/REMOTE-SCAN.md). Keep actual collector evidence distinct from these declared inputs and use the [evidence index](../review/EVIDENCE-INDEX.md) where applicable.
+
+默认容器不发布业务端口；采集范围标明本地合成端点和可采材料，不代表任意远端网络均可访问。授权的外部采集方式见[远程扫描配置](../containers/REMOTE-SCAN.md)。实际采集结果与声明的可采材料应分开保留，适用时使用[证据索引](../review/EVIDENCE-INDEX.md)。
+
+## Native specialist setup / 原生专项工具链
 
 Start at the repository root in PowerShell. Use Windows x64, Python 3.14, Node.js 24.19, OpenSSL 3.5.7, Go 1.26.8 and Zig 0.14.1. The [build guide](../environments/README.md) explains the pinned compilers. Use trusted local tools and new, short output paths outside the checkout. Leave files in their original byte encoding, including line endings.
 
@@ -20,9 +46,9 @@ Start at the repository root in PowerShell. Use Windows x64, Python 3.14, Node.j
 python -I -B -X utf8 scenarios/run_services.py C02 --out ../document-session --pause
 ~~~
 
-The commands below use C02 as an example. For another institution, use the launcher listed below, its case ID and its actual output directory. The scenario guide identifies whether its pause prompt is READY or OPEN. At the first prompt, keep the session open. From a second PowerShell window at the repository root, save a local index of **available inputs**. Collect only the designated material for this round. Keep the collector's own log and output separately.
+The following Windows-native control uses C02 as an example. For another institution, use the launcher listed below, its case ID and its actual output directory. The scenario guide identifies whether its pause prompt is READY or OPEN. At the first prompt, keep the session open. From a second PowerShell window at the repository root, save a local index of **available inputs**. Collect only the designated material for this round. Keep the collector's own log and output separately.
 
-以下命令以 C02 为例。运行其他机构时，请按照下方入口表及对应指南，替换机构编号和实际输出目录，并留意 READY 或 OPEN 采集提示。在第一轮提示处保持会话开启。另开 PowerShell 窗口，从仓库根目录保存**可采输入**的本地索引。只采集当轮指定材料，另存采集器自己的尝试记录与结果。
+以下 Windows 原生专项以 C02 为例。运行其他机构时，请按照下方入口表及对应指南，替换机构编号和实际输出目录，并留意 READY 或 OPEN 采集提示。在第一轮提示处保持会话开启。另开 PowerShell 窗口，从仓库根目录保存**可采输入**的本地索引。只采集当轮指定材料，另存采集器自己的尝试记录与结果。
 
 ~~~powershell
 python -I -B -X utf8 scenarios/window.py C02 --run ../document-session --round 1 --out ../document-1.json
@@ -64,7 +90,7 @@ Use the short ID after a grouped launcher, as in the example above. Each accepts
 
 分组入口后接机构短编号，使用上面的 `--out` 和 `--pause`。可以显式提供 `--node`、`--openssl`、`--go` 和 `--zig` 路径。不加 `--pause` 时分组入口连续完成两轮。金融演练另有专用步骤，需要预备本地 Linux 容器镜像。入口不下载镜像。
 
-| Institution / 机构 | Entry / 入口 | Evidence to follow / 核对重点 |
+| Institution / 机构 | Native entry / 原生入口 | Evidence to follow / 核对重点 |
 | --- | --- | --- |
 | F01 | [Banking / 银行](F01/README.md) | Branch adjustment, lending and day-end approval / 网点调整、贷款与日终审批 |
 | F02 | [Acquiring / 收单](F02/README.md) | Checkout, authorization and separate clearing batches / 收银、授权与另行清算的批次 |

@@ -1,0 +1,92 @@
+{
+  "T04_artifact_adaptation": {
+    "collection.json": {
+      "after_sha256": "808f4c963b4dffc56cafa496aeea492b092c2d92bc29aecd15e52ee00a031ada",
+      "before_sha256": "16487bc4c66c3040ae2e195a4ba8281d14c829c0ef42cf8a80190882f6ba4add",
+      "substitutions": [
+        [
+          "readback-min.exe",
+          "readback-min.elf",
+          4
+        ],
+        [
+          "readback.exe",
+          "readback.elf",
+          4
+        ],
+        [
+          "bench-client.exe",
+          "bench-client.elf",
+          4
+        ],
+        [
+          "bench-engine-v1.dll",
+          "bench-engine-v1.so",
+          4
+        ],
+        [
+          "bench-engine-v2.dll",
+          "bench-engine-v2.so",
+          2
+        ],
+        [
+          "journal.exe",
+          "journal.elf",
+          4
+        ],
+        [
+          "n531/bin/session.exe",
+          "n531/bin/session.elf",
+          4
+        ],
+        [
+          "releases/session.elf",
+          "releases/session.exe",
+          2
+        ]
+      ]
+    },
+    "intake/window.mjs": {
+      "after_sha256": "4422365cfa9504ce1aeac27f9174d116cdb08e38a716bc16251027b669bcd565",
+      "before_sha256": "924ea4880ffa0f403f2b6d27a0f4b93839d521017e36a0a225cb7bc9b6b81b66",
+      "substitutions": [
+        [
+          "session.exe",
+          "session.elf",
+          1
+        ],
+        [
+          "journal.exe",
+          "journal.elf",
+          1
+        ]
+      ]
+    },
+    "second/dispatch.mjs": {
+      "after_sha256": "c8043ac4b6175e91a389a03522ffb14b5f6e21dea5b1ea552cf66430117d6d2c",
+      "before_sha256": "b99a5d63ed3711ecf51c25bffbec7947011caf58e8906d7ca7f8061cbada3294",
+      "substitutions": [
+        [
+          "session.exe",
+          "session.elf",
+          2
+        ],
+        [
+          "journal.exe",
+          "journal.elf",
+          2
+        ]
+      ]
+    }
+  },
+  "environment_manifest_sha256": "d70df744cf6d0de962b42071d72faec520d578bc81ca029fadd3274f7dd5e50b",
+  "runner_sha256": "a9a7c29ebef1c345a6daad84afdfec8a04e29f01251351e849a1df27f840611b",
+  "scenario_manifests": {
+    "C02": "b9017cc2417a99fd64809e31fd66a121ef7d92b186c70bf8dd046ee4a3673d15",
+    "C03": "e970993e495e84faa4981d0faf06163a9a6e29a03522fe608b1db360703fb9a6",
+    "C04": "e38e0ba9b1e787d7157397e981659211dcaacf98cd50fa922a531f8efe383a76",
+    "P01": "eace2e70fd9535c2c9d0c05436357e8b432e97fc5303477fd08bbd2ce122b1d5",
+    "R04": "4f22ab973e8bdfe312d1e102808a9e48f6ed669a420801a0825a2f3a40ddff37",
+    "T04": "36af39d0e21bfb2b1b910c85f5c64cc4fbc782260ce1969dfd2fb7669a1028b0"
+  }
+}

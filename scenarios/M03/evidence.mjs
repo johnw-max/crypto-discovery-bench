@@ -87,7 +87,7 @@ export function binding(b,native,n){
  const service=get('technical/services.json'),scope=get('scope.json'),trace=get('technical/trace.json');
  eq(trace.delivery,'file');
  const index=raw('technical/index.json'),jobs=trace.result.invocations;
- eq(jobs.map(j=>j.name),['reports.exe','journal.exe']);
+ eq(jobs.map(j=>j.name),[(process.platform==='linux'?'reports.elf':'reports.exe'),(process.platform==='linux'?'journal.elf':'journal.exe')]);
  for(const j of jobs)eq([j.parent,j.exit,j.image],[scope.hosts.n412.pid,0,sha(raw('software/n412/bin/'+j.name))]);
  eq([jobs[0].input_sha256,jobs[0].output_sha256,jobs[1].input_sha256],[sha(msg),sha(index),sha(index)]);
  for(const key of ['index.json','trace.json','services.json'])eq(files['technical/'+key],meta.parts[key]);

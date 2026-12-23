@@ -76,7 +76,7 @@ export function readRound(basis,stage,base){
  }
  const jobs=get('technical/trace.json').result.invocations;
  const index=bytes('technical/index.json');
- check(jobs.length===2 && jobs[0].name==='gauge.exe' && jobs[1].name==='journal.exe' &&
+ check(jobs.length===2 && jobs[0].name===(process.platform==='linux'?'gauge.elf':'gauge.exe') && jobs[1].name===(process.platform==='linux'?'journal.elf':'journal.exe') &&
     jobs[0].input_sha256===sha(document) && jobs[0].output_sha256===sha(index) && jobs[1].input_sha256===sha(index),'compiled evidence');
  for(const job of jobs)check(job.exit===0 && job.parent===scope.hosts.n850.pid &&
     job.image===sha(bytes('software/n850/bin/'+job.name)),'deployed image');

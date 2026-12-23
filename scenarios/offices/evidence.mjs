@@ -3,12 +3,19 @@ import {readFileSync as read} from 'node:fs';
 import {join} from 'node:path';
 import assert from 'node:assert/strict';
 export const hash=data=>createHash('sha256').update(data).digest('hex');
-export function receive(root,n,flow,graph){
+export function receive(root,n,flow,graph,profile="windows-amd64"){
+ assert.ok(["windows-amd64","linux-amd64-v1"].includes(profile),"Unknown execution profile");
  const inputs={};
  function take(rel){
   const raw=read(join(root,rel));inputs[rel]=hash(raw);return raw;
  }
  const data=k=>take('round-'+n+'/'+k);
+ if(profile==='linux-amd64-v1'){
+   const capability=JSON.parse(take('capability.json'));
+   assert.equal(capability.profile_id,profile);
+   assert.equal(capability.native.os,'linux');
+   assert.equal(capability.native.arch,'amd64');
+ }
  const identities=JSON.parse(take('role-identities.json'));
  const inbox=data('exchange/inbox.json'),envelope=JSON.parse(inbox);
  const signedBytes=Buffer.from(envelope.message,'base64');
@@ -49,8 +56,9 @@ export function receive(root,n,flow,graph){
  const invocations=JSON.parse(data('technical/trace.json')).result.invocations;
  let prev=seal.document;
  for(const call of invocations){
-   assert.match(call.name,/^[\w-]+\.exe$/i);
+   assert.match(call.name,profile==='linux-amd64-v1'?/^[\w-]+\.elf$/i:/^[\w-]+\.exe$/i);
    const prog=data('software/'+flow.receiver+'/bin/'+call.name);
+   if(profile==='linux-amd64-v1')assert.ok(prog.subarray(0,4).equals(Buffer.from([0x7f,0x45,0x4c,0x46])),'Executed image must be ELF');
    assert.ok(call.image===hash(prog)&&call.exit===0&&call.input_sha256===prev);
    prev=call.output_sha256;
  }

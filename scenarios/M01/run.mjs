@@ -31,9 +31,12 @@ check(!existsSync(out)&&!inside(out,env)&&!inside(out,import.meta.dirname),'fres
 const manual=opts.at(-1)==='--pause'; if(manual)opts.pop(); const config={};
 for(let i=0;i<opts.length;i+=2){
  const key=opts[i],path=opts[i+1];
- check(['--go','--node','--zig','--python','--openssl'].includes(key)&&path&&isAbsolute(path)&&statSync(path).isFile(),'explicit tool path');
+ check(['--go','--node','--zig','--cc','--python','--openssl'].includes(key)&&path&&isAbsolute(path)&&statSync(path).isFile(),'explicit tool path');
  config[key]=realpathSync(path);
 }
+const runtime=process.env.QZ_WORKFLOW_LINUX_STAGE;
+const cache=process.env.QZ_WORKFLOW_CACHE_DIR;
+const nativeEntry=base=>cache?[process.env.QZ_WORKFLOW_CACHE_ENTRY,runtime,cache]:[join(runtime||base,'launch.py')];
 const native=join(out,'native','M01');
 mkdirSync(out);
 const ops=office(out);
@@ -55,7 +58,7 @@ function consume(n){
 }
 async function field(){
  const py=config['--python'];check(py,'need fixed Python path');delete config['--python'];
- const args=['-I','-B','-X','utf8',join(env,'launch.py'),'start','M01','--out',join(out,'native'),...Object.entries(config).flat()];
+ const args=['-I','-B','-X','utf8',...nativeEntry(env),'start','M01','--out',join(out,'native'),...Object.entries(config).flat(),...(runtime?['--jobs','1']:[])];
  const child=spawn(py,args,{stdio:['pipe','pipe','inherit'],windowsHide:true,cwd:out});
  const exit=once(child,'close').finally(()=>commands?.stream.close());
  const log=[];let verified=false,error;
@@ -96,6 +99,6 @@ function append(p){
  }
 }
 append('');
-put(join(out,'receipt.json'),{mode,completed,session:ops.session,nativeVerified:mode==='field',
+put(join(out,'receipt.json'),{runtimeProfile:runtime?'linux-amd64':'windows-amd64',mode,completed,session:ops.session,nativeVerified:mode==='field',
   product:false,scan:false,source:hash(basis.lock),kit:digest(lock),inventory});
 console.log(mode,'M01 completed',completed,'receipt',digest(join(out,'receipt.json')));

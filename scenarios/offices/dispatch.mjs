@@ -7,7 +7,7 @@ import {pathToFileURL} from 'node:url';
 import {spawnSync} from 'node:child_process';
 import {hash, receive} from './evidence.mjs';
 
-const [code, output, round] = process.argv.slice(2);
+const [code, output, round, profile = "windows-amd64"] = process.argv.slice(2);
 assert.match(code, /^[A-Z][0-9]{2}$/);
 assert.match(round, /^[12]$/);
 const n = Number(round);
@@ -23,7 +23,7 @@ const {roles, publicFiles} = read(join(scenario, 'offices.json'));
 const names = Object.keys(roles);
 assert.equal(names.length, 3);
 const unit = join(base, 'institutions', code);
-const source = receive(root, n, read(join(unit, 'flow.json')), read(join(unit, 'services', 'graph.json')));
+const source = receive(root, n, read(join(unit, 'flow.json')), read(join(unit, 'services', 'graph.json')), profile);
 if (n === 2) {
   const prior = read(join(out, 'work-1.json')).source;
   assert.notEqual(prior.mail, source.mail);

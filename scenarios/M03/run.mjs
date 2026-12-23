@@ -29,9 +29,12 @@ ok(!existsSync(out)&&!within(root)&&!within(kit),'fresh directory');
 const lock=join(kit,'kit.lock.json');
 for(const [f,h] of Object.entries(read(lock)))eq(fp(join(kit,f)),h,f);
 const basis=load(root),tools=read(toolsPath);
+const runtime=process.env.QZ_WORKFLOW_LINUX_STAGE;
+const cache=process.env.QZ_WORKFLOW_CACHE_DIR;
+const nativeEntry=base=>cache?[process.env.QZ_WORKFLOW_CACHE_ENTRY,runtime,cache]:[join(runtime||base,'launch.py')];
 const native=join(out,'native/M03');
 const ids={};
-for(const id of ['node','python','go','zig','openssl']){
+for(const id of ['node','python','go',runtime?'cc':'zig','openssl']){
  const [p,h]=tools[id];ok(isAbsolute(p));eq(fp(p),h,id);ids[id]=h;
 }
 eq(fp(process.execPath),ids.node);
@@ -47,8 +50,9 @@ function consume(n){
  evidence.push({n,at:support.window.at,anchor:support.anchor,time:new Date().toISOString()});
 }
 async function field(){
- const args=['-I','-B','-X','utf8',join(root,'launch.py'),'start','M03','--out',join(out,'native')];
- for(const id of ['node','go','zig','openssl'])args.push('--'+id,tools[id][0]);
+ const args=['-I','-B','-X','utf8',...nativeEntry(root),'start','M03','--out',join(out,'native')];
+ for(const id of ['node','go',runtime?'cc':'zig','openssl'])args.push('--'+id,tools[id][0]);
+ if(runtime)args.push('--jobs','1');
  const child=spawn(tools.python[0],args,{cwd:out,windowsHide:true,stdio:['pipe','pipe','inherit']});
  const done=once(child,'close').finally(()=>commands?.stream.close());const log=[];let failure;
  child.stdin.on('error',e=>{failure??=e});
@@ -84,5 +88,5 @@ function record(folder){
  }
 }
 record('');
-put(join(out,'receipt.json'),{mode,native:!!native,kit:fp(lock),basis:basis.basis,evidence,manifest,product:false,scanner:false,model:false});
+put(join(out,'receipt.json'),{runtimeProfile:runtime?'linux-amd64':'windows-amd64',mode,native:!!native,kit:fp(lock),basis:basis.basis,evidence,manifest,product:false,scanner:false,model:false});
 console.log('M03',mode,fp(join(out,'receipt.json')));

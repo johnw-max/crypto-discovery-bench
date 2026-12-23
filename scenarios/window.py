@@ -54,6 +54,15 @@ def index(run, tag, n, level="technical"):
     home = checked(run / FOLDERS.get(tag, "native") / tag)
     rnd = checked(home / f"round-{n}")
     scope = read(rnd / "scope.json")
+    profile_file = home / "capability.json"
+    linux = False
+    if profile_file.exists():
+        capability = read(profile_file)
+        native = capability["native"]
+        need(native["os"] == "linux" and native["arch"] == "amd64"
+             and isinstance(capability["profile_id"], str), "Unexpected platform profile")
+        linux = True
+    suffixes = SUFFIXES | ({".so"} if linux else set())
     need(scope["phase"] == n, "Wrong round")
     targets = []
     for row in scope["targets"]:
@@ -69,8 +78,12 @@ def index(run, tag, n, level="technical"):
                 add(entry)
         else:
             need(item.is_file() and item.is_relative_to(run), "Outside run")
-            need(item.suffix.lower() in SUFFIXES or item.name in ("known_hosts", "signature", "verified"),
+            need(item.suffix.lower() in suffixes or item.name in ("known_hosts", "signature", "verified"),
                  "Unlisted file type")
+            if item.suffix.lower() == ".so":
+                header = item.read_bytes()[:20]
+                need(len(header) == 20 and header[:6] == bytes.fromhex("7f454c460201")
+                     and header[16:20] == bytes.fromhex("03003e00"), "Expected ELF amd64 shared object")
             with item.open("rb") as stream:
                 for line in stream:
                     need(not re.search(rb"^-*BEGIN [A-Z ]*PRIVATE KEY-*", line.strip()), "Key material")
@@ -94,8 +107,12 @@ def index(run, tag, n, level="technical"):
                 need({k: files[k] for k in files.keys() - before} == expected, "Node content differs")
         if (home / "repos").exists():
             catalog = read(Path(__file__).resolve().parents[1] / "manifest.json")["files"]
+            prefixes = ("environments/", "scenarios/") + (("portable/overlay/",) if linux else ())
+            if linux and tag in FOLDERS:
+                # Only this institution's exact published platform adapter is eligible.
+                prefixes += (f"specialty/finance/{tag}/overlay/",)
             sources = {(Path(row["path"]).suffix, row["sha256"]) for row in catalog
-                       if row["path"].startswith(("environments/", "scenarios/"))}
+                       if row["path"].startswith(prefixes)}
             before = set(files)
             add(home / "repos")
             for name in files.keys() - before:
@@ -109,7 +126,8 @@ def index(run, tag, n, level="technical"):
         if (rnd / "software").exists():
             before = set(files)
             add(rnd / "software")
-            need(all(Path(p).suffix.lower() in (".exe", ".dll", ".elf", ".pyz")
+            installed = {".exe", ".dll", ".elf", ".pyz"} | ({".so"} if linux else set())
+            need(all(Path(p).suffix.lower() in installed
                      for p in files.keys() - before), "Unexpected installed file type")
         for name in ("hsm-keys.csv", "interviews.json"):
             if (rnd / name).exists():
@@ -168,12 +186,18 @@ def index(run, tag, n, level="technical"):
     need(selected and level in ("technical", "forms"), "Empty selection")
     scope_hash = digest(rnd / "scope.json")
     material = {k: v for k, v in files.items() if audience(k) in {"technical", "forms"}}
-    binding = json.dumps([tag, n, scope_hash, material], sort_keys=True,
+    binding_fields = [tag, n, scope_hash, material]
+    platform_binding = {}
+    if linux:
+        platform_binding = {"profile_id": capability["profile_id"], "capability_sha256": digest(profile_file)}
+        binding_fields.append(platform_binding)
+    binding = json.dumps(binding_fields, sort_keys=True,
                          separators=(",", ":"), ensure_ascii=False).encode("utf8")
     return {"case": tag, "round": n, "level": level, "scope_sha256": scope_hash,
             "window_sha256": hashlib.sha256(binding).hexdigest(),
             "evidence": "declared inputs only", "collector_result": None,
-            "targets": targets if level == "technical" else [], "available_file_sha256": selected}
+            "targets": targets if level == "technical" else [], "available_file_sha256": selected,
+            **platform_binding}
 
 
 def main():

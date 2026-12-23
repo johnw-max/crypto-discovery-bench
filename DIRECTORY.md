@@ -2,9 +2,9 @@
 
 [English overview](README.md) · [中文总览](README.zh-CN.md) · [Benchmark runtime / 统一运行环境](portable/README.md)
 
-Choose an institution by industry. The technical guide explains the business systems and cryptographic assets. Use the benchmark runtime with the institution ID shown below. The source links identify its materials; the optional specialist scenario links describe additional workflows and prerequisites. The fixed assessment links lead to its corresponding exercise. For an independent assessment, use the commands in the evaluation guide to reveal evidence in stages rather than opening both levels together.
+Choose an institution by industry. The technical guide explains the business systems and cryptographic assets. Use the benchmark runtime with the institution ID shown below. The source links identify its materials. The specialist scenario links describe additional workflows; 28 use the common Linux container’s specialist command, while the four finance workflows have separate prerequisites. The fixed assessment links lead to its corresponding exercise. For an independent assessment, use the commands in the evaluation guide to reveal evidence in stages rather than opening both levels together.
 
-按行业选择机构。技术指南介绍其业务系统和密码资产；按表中的机构编号，通过统一运行环境启动；源码链接用于查看相应材料，专项演练链接提供可选业务流程及其额外前置条件。固定评估链接对应相应练习。独立评估时，请按评估指南逐步取得材料，避免提前查看两个层级的完整证据。
+按行业选择机构。技术指南介绍其业务系统和密码资产；按表中的机构编号，通过统一运行环境启动；源码链接用于查看相应材料。专项演练链接提供额外业务流程：28 家使用统一 Linux 容器的专项命令，四家金融机构另有独立前置条件。固定评估链接对应相应练习。独立评估时，请按评估指南逐步取得材料，避免提前查看两个层级的完整证据。
 
 | Sector / 行业 | Institution / 机构 | Guide / 文档 | Source / 环境源码 | Fixed / 固定题 | [Optional scenario / 专项演练](scenarios/README.md) |
 | --- | --- | --- | --- | --- | --- |
@@ -43,11 +43,11 @@ Choose an institution by industry. The technical guide explains the business sys
 
 ## Observing an institution / 机构观察
 
-- Collect only the files and local service endpoints in the authorized scope for the current observation. Record the host, port, service name and time together, since multiple service names may share a port.
+- Collect only the files and service endpoints authorized by the current observation window and selected collection profile. Record the host, port, service name and time together, since multiple service names may share a port.
 - Compare the observed material with the business inventory and interview records. Distinguish an unobserved asset from a verified absence, a certificate file from an active service identity, and a shared asset from a system dependency.
 - Preserve your observations separately from the fixed assessment evidence. For independent collection, complete and save observations before opening the assessment answers or organizer-only evidence.
 
-- 仅采集本轮观察范围内获准的文件及本地服务端点，并同时记录主机、端口、服务名称与观察时点。同一端口可能承载多个服务名称。
+- 仅采集本轮观察窗口及所选采集配置范围内获准的文件与服务端点，并同时记录主机、端口、服务名称与观察时点。同一端口可能承载多个服务名称。
 - 结合业务台账和访谈判断，区分未观测与已确认不存在、证书文件与在用服务身份、共享资产与系统依赖。
 - 将现场观察与固定评估材料分开保留。开展独立采集时，先完成并保存观察证据，再查看评分答案或仅供组织者使用的证据。
 

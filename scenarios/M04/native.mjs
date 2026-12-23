@@ -46,8 +46,8 @@ export function windowData(b,native,n){
  eq(technical.delivery,'file');
  const jobs=technical.result.invocations;eq(jobs.length,1);
  const j=jobs[0];
- eq([j.name,j.exit,j.image,j.input_sha256,j.output_sha256,j.parent],['offers.exe',0,sha(bytes('software/n262/bin/offers.exe')),sha(signed),sha(index),scope.hosts.n262.pid]);
- const other=sha(bytes('software/n514/releases/offers.elf'));
+ eq([j.name,j.exit,j.image,j.input_sha256,j.output_sha256,j.parent],[(process.platform==='linux'?'offers.elf':'offers.exe'),0,sha(bytes((process.platform==='linux'?'software/n262/bin/offers.elf':'software/n262/bin/offers.exe'))),sha(signed),sha(index),scope.hosts.n262.pid]);
+ const other=sha(bytes((process.platform==='linux'?'software/n514/releases/offers.exe':'software/n514/releases/offers.elf')));
  for(const file of ['trace.json','index.json','services.json'])eq(files['technical/'+file],op.parts[file]);
  const registry=get(join(native,'role-identities.json'));
  eq(svc.registration,fp(join(native,'role-identities.json')));
@@ -84,5 +84,5 @@ export function windowData(b,native,n){
     certs,live,disk:existsSync(join(dir,'nodes/svc-slot-filter/unit/service.crt')),
     target:scope.targets.filter(x=>x.node==='svc-slot-filter')};
  return {mode:'native file',slot,at,items:original.document.items,context:inputs['award-ledger'].context,
-    anchor:sha(action),files,scopeProof,jobs,other,credentials:next,close,received,index:JSON.parse(index)};
+    anchor:sha(action),files,scopeProof,jobs,other,alternateReleaseTarget:process.platform==='linux'?'windows-amd64':'linux-amd64',credentials:next,close,received,index:JSON.parse(index)};
 }

@@ -48,8 +48,8 @@ export function evidence(b,native,n){
  eq(calls.length,1);eq([calls[0].der,calls[0].sha256],[creds.dispatch.cert,sha(mail)]);
  const job=tech.result.invocations[0];
  eq([job.name,job.parent,job.exit,job.image,job.input_sha256,job.output_sha256],
-    ['shares.exe',scope.hosts.n260.pid,0,sha(raw('software/n260/bin/shares.exe')),sha(document),sha(indexBytes)]);
- const linux=sha(raw('software/n951/releases/shares.elf'));
+    [(process.platform==='linux'?'shares.elf':'shares.exe'),scope.hosts.n260.pid,0,sha(raw((process.platform==='linux'?'software/n260/bin/shares.elf':'software/n260/bin/shares.exe'))),sha(document),sha(indexBytes)]);
+ const linux=sha(raw((process.platform==='linux'?'software/n951/releases/shares.exe':'software/n951/releases/shares.elf')));
  const registry=get(join(native,'role-identities.json'));
  eq(services.registration,fp(join(native,'role-identities.json')));
  const results={},inputs={},signed={};
@@ -84,7 +84,7 @@ export function evidence(b,native,n){
  ok(registration && correction, 'Missing registration record');
  const {fingerprint:sourceHash,...actual}=original.document;
  return {mode:'native',page:actual,at:trace.at,desk:inputs['approval-desk'].context.desk,fingerprint:sourceHash,
-   anchor:sha(opBytes),bank,receiver,job,linux,index:JSON.parse(indexBytes),creds,roles,targets,live,selected,registration,correction,
+   anchor:sha(opBytes),bank,receiver,job,...(process.platform==='linux'?{windowsRelease:linux}:{linux}),index:JSON.parse(indexBytes),creds,roles,targets,live,selected,registration,correction,
    disk:existsSync(join(root,'nodes/svc-merchant-net/unit/service.crt')),files};
 }
 export function follow(b,native,kind){

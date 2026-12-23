@@ -1,14 +1,25 @@
 # Signed office workflows · 业务岗位签件演练
 
-For the default institution run, use the [benchmark runtime](../../portable/README.md). This guide covers an optional specialist workflow with its own prerequisites.
+Use the [benchmark runtime](../../portable/README.md) for both the base institution and this specialist business workflow. The common Linux amd64 container runs the three-desk workflow; Windows-native controls are available separately for platform-specific evidence.
 
-常规机构运行请使用[统一运行环境](../../portable/README.md)。本指南描述可选专项业务流程及其独立前置条件。
+基础环境与本专项业务流程均通过[统一运行环境](../../portable/README.md)使用。统一 Linux amd64 容器运行三岗位业务交接；Windows 原生控制另用于相应平台专项证据。
 
 Run a fictional institution twice within one local session. Each round verifies the signed source message and passes it through three successive short-lived office processes, each with its own temporary Ed25519 signing identity. Follow the evidence from an installed program to a business event and its downstream receipt. This extension does not run a scanner or issue a grade.
 
 每次启动一家虚构机构，连续运行两轮。每轮核验源系统签件，再由三个短时业务进程依次处理，各自使用临时 Ed25519 签名身份。沿安装件、业务事件和下游回执核对实际证据。扩展本身不启动扫描器，也不给测试结果打分。
 
 ## Start · 启动
+
+Build the common runtime image and create the output volume as described in the runtime guide, then choose an institution. The first command runs both rounds; the second leaves the live windows open.
+
+按统一运行指南构建容器镜像并创建输出卷，选择机构。第一条自动完成双轮，第二条保留现场采集窗口。
+
+```sh
+docker run --rm --network none --platform linux/amd64 -v crypto-bench-data:/work crypto-bench-linux:local specialist accept R02 --out /work/R02-specialist
+docker run --rm -it --network none --platform linux/amd64 -v crypto-bench-data:/work crypto-bench-linux:local specialist start L02 --out /work/L02-live
+```
+
+## Native Windows controls · 原生 Windows 控制
 
 Use the [Windows x64 toolchain and pinned compilers](../../environments/README.md) from the repository root. Choose a new output directory on a local disk. Use a plain path without permission wildcards. The first example runs both rounds automatically. The second leaves each collection window open.
 

@@ -8,7 +8,7 @@
     },
     {
       "path": "DIRECTORY.md",
-      "sha256": "26250d155ec51ea028bf73f74bd3c7ee9eb3dfaa573ac0701d0dda2e599c7cdf",
+      "sha256": "d0ad5022a6490eebc648f2277e5463e5c48217bf5049ae2026e956680db69359",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -26,13 +26,13 @@
     },
     {
       "path": "README.md",
-      "sha256": "4eac8d31cb0eb98203ef3d462ad462a58f51e4061c1eb8b13cde95974414824d",
+      "sha256": "f679a33f885be5ea9349e43dcf6bbbf862e1728aec87e4cb30c3c155cba573df",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "README.zh-CN.md",
-      "sha256": "1990bc8c36e59e9621104e0136135f22dc79d4e2e65e757e9dba8a0a61183720",
+      "sha256": "e3c85c8c4247ef44e51ea307c2b9726e06740c1074e344054512891438ffc376",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -176,13 +176,13 @@
     },
     {
       "path": "docs/institutions/C01/C01.EN.md",
-      "sha256": "e0eaacea567d4a158af800bd48f627b7795c7b1d93c919758d812313edbf2c46",
+      "sha256": "43c198358f25b70986276743d0ede253cd45c7e424ef67b444e178c5eac1ec91",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/C01/C01.ZH-CN.md",
-      "sha256": "be0d1b3708c2d84912dbb9e14762ba590a4d1d0b445889997f35e7e29115b6e5",
+      "sha256": "6f707eee48bca8f2acd4a6f332ee09dd70d204ce42c391dd087e7570dd75a455",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -212,13 +212,13 @@
     },
     {
       "path": "docs/institutions/C02/C02.EN.md",
-      "sha256": "c5884e7774756d0fad93ffbfacfb72f65eb9abb0d66882428ee849796dcb84fe",
+      "sha256": "5febbe89f20c2fe16bb71bdabf3f64201a3f6909db9ac7789c61d9f89eb147d4",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/C02/C02.ZH-CN.md",
-      "sha256": "ab0c16e886d88a52d188bf3a2efdf278c0b05fbd0dd66695d41556d89b4f951e",
+      "sha256": "66c20f966503a37fa6dc55af44bd08e7aae2ba08345eda347721ce65a2e55aa7",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -248,13 +248,13 @@
     },
     {
       "path": "docs/institutions/C03/C03.EN.md",
-      "sha256": "cd2f1d59c19085002e037aaf15d080d2e6716276f219760b1cda397bb4198723",
+      "sha256": "e32b099e8ba998ae659a30a1d04494dc52f9fd2e3103d6ba10cf74cfd1f5ec01",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/C03/C03.ZH-CN.md",
-      "sha256": "2e8cf828e5d0a9cf23c9aa6f5bb0cf9703ebce3a6b2e2ffa3bc4150cab328d60",
+      "sha256": "64028d7587b04ae8e54831ac8322cd1f8351300864705ab32d70dc3f45495f28",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -290,13 +290,13 @@
     },
     {
       "path": "docs/institutions/C04/C04.EN.md",
-      "sha256": "f6292534cbda170304f070b4ecee2a4bc2cb29da8026244bd867e6f1fbd18055",
+      "sha256": "bc94783e15f39b7f0302a04e54a428a837244d51f3010265a0562646d8781d04",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/C04/C04.ZH-CN.md",
-      "sha256": "0c19fb7878302cbea9e7573af0f8d93666fa20a444fa82d1942f865c8c2cbbd9",
+      "sha256": "613d788efb9d61ad73a461eb0b503f3bebf0c4e334067cb8a3917436edbb505b",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -332,13 +332,13 @@
     },
     {
       "path": "docs/institutions/F01/F01.EN.md",
-      "sha256": "a8f1cc4fd70da4b505ae1be04faf53b090794e0747dd3bfecb24696e9f230d08",
+      "sha256": "4f94bd2861052cd17b8912f56c8f0a66b8a375cee4a8798111249a1671ba5ef0",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/F01/F01.ZH-CN.md",
-      "sha256": "8a7c39e29269301a305dd26ee703e2ba0fed5ab4fde8695b731c707fc0a455ce",
+      "sha256": "ebff4c74053d9ebbec982ef4ebd0f258cacae80889d4217659a2b24ce5dcb23c",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -368,13 +368,13 @@
     },
     {
       "path": "docs/institutions/F02/F02.EN.md",
-      "sha256": "44c59e32f315b20df121731c2de2920c0ee008384b58ed546383f33ea9678983",
+      "sha256": "593b402abf3dee16b1084f7cf88ab84b8268c61d331ba1213158209618fce93b",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/F02/F02.ZH-CN.md",
-      "sha256": "e92cbc0913657d3863948506c3e2a8d9962a860dba27bf14537f4dedeaf1da76",
+      "sha256": "25c77db7a13e2eae31f0bf7d1b8e6972aed8316fcaf49544ed44095c3c99f1f7",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -404,13 +404,13 @@
     },
     {
       "path": "docs/institutions/F03/F03.EN.md",
-      "sha256": "ceab1f8e75cca014eddf82ab28e284273a4a9723ca6d4fa89f2a404d101248a7",
+      "sha256": "d573108c640dd75666cbab19eb27176214c796396ec096a472cbadaee16b986c",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/F03/F03.ZH-CN.md",
-      "sha256": "36ca9df2ffbb1bdd91a7d013661646d0989d682edfb8086a2ea39f66866e115c",
+      "sha256": "9d107c66bdbf4f398290f3d782b1e77120fb57b4d5aae84c84ee3dd8e39b2a7a",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -446,13 +446,13 @@
     },
     {
       "path": "docs/institutions/F04/F04.EN.md",
-      "sha256": "ec40f4502faf7336a30dbd61ac0c1d8b918a7bdd1987dbc1c7c45fda6f78447a",
+      "sha256": "02fcf0efe78d738097353d52cf969411fcf8c12358ea871fe227982b1570a943",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/F04/F04.ZH-CN.md",
-      "sha256": "884fd28711ea09f6381802c76b2f44bfb8add12b9192b14a0fa91beebb594428",
+      "sha256": "ece1c74b2bbbf66efb945b6e1de063100ddaa446fac72f8c52ea46227fc6430c",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -488,13 +488,13 @@
     },
     {
       "path": "docs/institutions/H01/H01.EN.md",
-      "sha256": "3c2808469a52430c4ce7e9a7c10b67923ca3821d59b4bb2e2ce9693a28c8998f",
+      "sha256": "233d7c21fbb199acd2b9149c5d2339419075422b259dd279ad870de4ce6b206c",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/H01/H01.ZH-CN.md",
-      "sha256": "6667d9af471ac17a170f7e9b549c1c9e9c2544b8e9d4ba78047afa5c8eaa4c84",
+      "sha256": "8ead9ae1936fa6030d45b8fe8cd09bdeeda1d275f46198ac2a52f56a1cbe57d2",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -524,13 +524,13 @@
     },
     {
       "path": "docs/institutions/H02/H02.EN.md",
-      "sha256": "a2390f252da3f19028b349057f71f124bb31c0ae4d5bda24fa97f2af71f5f7b8",
+      "sha256": "cd8c62212f9e2dc32c6a2d6c676daa413f7426bbe5713ea7afe41fbc56be0030",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/H02/H02.ZH-CN.md",
-      "sha256": "c7f17467167698b49d643989786314d0441fa22ff5fc1050421df517ef9fd3df",
+      "sha256": "0574449e9a61c72e7d67cf9159e411214d6a632ac4383222dd04c98581e52115",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -566,13 +566,13 @@
     },
     {
       "path": "docs/institutions/H03/H03.EN.md",
-      "sha256": "f26783e00f50d22dd54ca899049d98e03e755c096a2274efee698b1ce5190115",
+      "sha256": "b2cdeac44a37a02a73c99cd493ace030b4b4025c2f401b517611787fc5ace990",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/H03/H03.ZH-CN.md",
-      "sha256": "0b97fb5005f0b9753c3ae50d6acd9ee0a190e7f6daa86f87f4ca5f5d17fee52b",
+      "sha256": "80118b5380ccc0585e62093c4024339706ad02b77a71d50ab048449c39fb25f0",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -602,13 +602,13 @@
     },
     {
       "path": "docs/institutions/H04/H04.EN.md",
-      "sha256": "a339584680da42faa7d45580ac3809eba3ef24af7e846caa9ace9504a038ea42",
+      "sha256": "e02fcfa4ee5521ccba9eb206f0aa8f1c6599e6b0dcd4d1ae3168164d4df220f3",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/H04/H04.ZH-CN.md",
-      "sha256": "a202aea9ed26fef8d580eb23438c639a56f3bc2b08e71170e6be02a4ba54bb37",
+      "sha256": "c5fbfe436ea68e28b40f3a0a7b728e1855d2e989ea5ff5df527cc86e95621bdc",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -638,13 +638,13 @@
     },
     {
       "path": "docs/institutions/L01/L01.EN.md",
-      "sha256": "affe14dd67d47fdadb0e17d21a048710e4641756f843007c78fdf94fead6273f",
+      "sha256": "0be08af91f9f54ffce382dab12ad9fd007450f978b820dd9509045c76d85b3a2",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/L01/L01.ZH-CN.md",
-      "sha256": "f00fc8f538add96a85026744b491987447c98d4fbc84eff46ab01739f6a965d2",
+      "sha256": "c04bfc877f0442b1882443a7764830782500e498f4af3da5dfbe6a0f12bedd0e",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -680,13 +680,13 @@
     },
     {
       "path": "docs/institutions/L02/L02.EN.md",
-      "sha256": "b609fe7834ffe3667faf30e2103d3516a36022dd6fcc7e92e9f5f980ff0bb5b6",
+      "sha256": "5bc9d5d48da7998ea59423909dd887f2d79f17784f1ddba655ca38294b1225cc",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/L02/L02.ZH-CN.md",
-      "sha256": "89e37243a776340c8daf7fc0526ed271503ee54fdbb9195c3e765666dd327ec2",
+      "sha256": "da8cc5f97ef60e71370792b3e91fd73adbbc249f29d49daaa6e86e066c7c9181",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -716,13 +716,13 @@
     },
     {
       "path": "docs/institutions/L03/L03.EN.md",
-      "sha256": "d1082a59ac0c42b65c0e2a570e4685bf38d55bfb07f80b1c8015796cc92b614f",
+      "sha256": "6afdcd693af5ce03317b805bd96e128f64c4d13a50dec65a79bd927463dfc759",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/L03/L03.ZH-CN.md",
-      "sha256": "e5e5f397e7ca2e78425a99a1f5c0770bd3dbd02e7dd6baf932f81b61dae7c508",
+      "sha256": "44f3dac9e4978bf9dd7b0dfda0544ab137406a48845b589ff65f3f229d62bd4a",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -752,13 +752,13 @@
     },
     {
       "path": "docs/institutions/L04/L04.EN.md",
-      "sha256": "cb4dcf939e7506104437ec50a421cd94c2434683a7fb0b4e12154a38a2c4fb4b",
+      "sha256": "5076fc05222f3403fcf0e768193420d7210327be64abb3c7ba603d6cbb19b58e",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/L04/L04.ZH-CN.md",
-      "sha256": "b3c27da478c7ac57f44d75d478825054cb01aca7e80a8d57f6e389fcc1b4b85c",
+      "sha256": "262669298ef700a571120bdafa5ed0b8aaf0aa25a0c234e10dce2405a0a7aadd",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -788,13 +788,13 @@
     },
     {
       "path": "docs/institutions/M01/M01.EN.md",
-      "sha256": "45a1fcf577e427f8de81d557b5b8b8ed91605eef6bc80b422ed0b8acc596712d",
+      "sha256": "97b8d2315ff48cdeeaec299e695c104c5cbf19f1b6da4dac0587a74759fdf08f",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/M01/M01.ZH-CN.md",
-      "sha256": "f68980bba7e337af05ec2f1fab747d7164564469f28be94b31b0b3cc4006e58d",
+      "sha256": "fe8162f6f8ea66706cbeb320addbcb01794b349b94ae287c19b030edbaa8199b",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -830,13 +830,13 @@
     },
     {
       "path": "docs/institutions/M02/M02.EN.md",
-      "sha256": "745b090ca6c72b1c371552409a12df5e7087bb0fa0c7ff69d632215b6bfb0b99",
+      "sha256": "4fcc3b1e2cf71cb5abc56d060d7147f3ece055d7a4a80871e1be9c2a388fb540",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/M02/M02.ZH-CN.md",
-      "sha256": "89fd7f9ae22cc1d8927dc9bcdec40d8720722f986fd30c738e727fefe676b2d2",
+      "sha256": "1066eae60cb4bc45c7afb48b7e2e02c7cea9570948318b8c23a427a8289a728a",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -866,13 +866,13 @@
     },
     {
       "path": "docs/institutions/M03/M03.EN.md",
-      "sha256": "7f3bd9304eea670e316f02f86bdf929f70b2397e45ebcc3ebd64c285832c02b6",
+      "sha256": "1a4451e434ff863a7d3cc472b89c1cbc678044814f1646b18b69727765320f3a",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/M03/M03.ZH-CN.md",
-      "sha256": "9560110ba0fb2feab748346a8f6130ed31b21044115710c54c4dd4329980814c",
+      "sha256": "090ed9d98995dc8a59905ffa75c11f582d75ff45e29e5b559ac606b3e463d57d",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -902,13 +902,13 @@
     },
     {
       "path": "docs/institutions/M04/M04.EN.md",
-      "sha256": "85035b53f689b685eceeecabae264abd52c3a400fe2b561d40d42bc3315af8b7",
+      "sha256": "4c498af6a1b285022630cbc714450e590c3f5e1add15c6e4496d60793ddbd317",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/M04/M04.ZH-CN.md",
-      "sha256": "6d7f421a5d004db66dbb5370bc8070a87491d0f594803910f5853db120888af3",
+      "sha256": "a4befb1c24052691151232bdef0b17437c9bec4dbfea9513a802f6253e7f3630",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -938,13 +938,13 @@
     },
     {
       "path": "docs/institutions/P01/P01.EN.md",
-      "sha256": "e0057531b182820577e82b63bcac961abbd1f9a90acb4e3fb7ff81558304dde2",
+      "sha256": "9e6afd8da6553314083d87fce4d1732b8d1ba16f9f8ce27755a0e5a116d325e5",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/P01/P01.ZH-CN.md",
-      "sha256": "54322556ea5b02d7bc44ee9d0eabf5fe516cfeb11b573f74ab4803026b19a670",
+      "sha256": "3e8269e012940d944f0ecc72762e2359d5e36d787b8d93f9de0f6406d454270b",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -974,13 +974,13 @@
     },
     {
       "path": "docs/institutions/P02/P02.EN.md",
-      "sha256": "eb64b436c6d75c7cb23a9e6c62680c113644d588035fe751090dbc1657c0404a",
+      "sha256": "d1e7557721f95c413469d159c084677643f344590bf58d1001c7ef9d92091130",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/P02/P02.ZH-CN.md",
-      "sha256": "a86520f2e8e6f22e142cb51aa0aad96585c84d39b7d23e1d5fc8c352ee43e925",
+      "sha256": "f2b31e87413d15af08564832abb235ae9d7f8f314fb774e658c38ab2f98be86e",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -1010,13 +1010,13 @@
     },
     {
       "path": "docs/institutions/P03/P03.EN.md",
-      "sha256": "b8e363c3e22f9269090b8bd6eb6987f550444c31fb27ddbf841196df1b77b6a9",
+      "sha256": "480e35bdb5ebc0233e0005a260709ed1c69fa1b03fd1e3f23673553f4f4bf3f8",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/P03/P03.ZH-CN.md",
-      "sha256": "b2bc605573d1455536249b6a3f809d5b8498f34eeae908e912e4f85a4244e0ac",
+      "sha256": "69e2642c816c67c8fee56f7e1b5152e652bb6b7017610c7d7b6e86297de6b1f7",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -1046,13 +1046,13 @@
     },
     {
       "path": "docs/institutions/P04/P04.EN.md",
-      "sha256": "e1bb93689bc68bb918fd07727edfe7267193dbd94fd2a7a62a2c30dbd3c06254",
+      "sha256": "985b70199199c76398e9aa236e1f756210f0662e387b93254aaa92d7d3ac98dd",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/P04/P04.ZH-CN.md",
-      "sha256": "ef62b9547bd31f26967ba257ef899f8bd7cf518d029efe7ba91ccf813a813abd",
+      "sha256": "7cbf0d65fd4ff9dbf826d6d49e4162830ba98e98aa88e02a18b37e3cb27bf43f",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -1088,13 +1088,13 @@
     },
     {
       "path": "docs/institutions/R01/R01.EN.md",
-      "sha256": "f84ad560c36ddd154b54b47293306047c04e9d37eb175bc61d146dd3785bc9cf",
+      "sha256": "9f708828ad4079ab914bd5d92562c2301f68abe408ec0b0f3e2f3af626584f6b",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/R01/R01.ZH-CN.md",
-      "sha256": "01fddb636c2ba8598a5a4cd61eb4810694040e7930591204d9bcdfa020a91276",
+      "sha256": "15e64dbf6a63b8a1790802f671d9dc1c99b68bbefe2b08590960cf00757a770f",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -1124,13 +1124,13 @@
     },
     {
       "path": "docs/institutions/R02/R02.EN.md",
-      "sha256": "d6bcb08e124359b3bb95abc31474ba1d5525e36f7ac31cc26b29a0e19153ffea",
+      "sha256": "02981317025647aa8baedfbb726f9a18726c2024066d39fb4bb24b191183efed",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/R02/R02.ZH-CN.md",
-      "sha256": "0f260e9e43446c9a78d608f4b76e4308dfb892fa8d6636316a97fa9e9055ccf8",
+      "sha256": "a926938dbdbec899ac612df3d80c9870d58c4e23524bb6113f3bc3ea59607657",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -1160,13 +1160,13 @@
     },
     {
       "path": "docs/institutions/R03/R03.EN.md",
-      "sha256": "d391ec163f228ad0206a47b1e2606abde2c8fff99a5b41762e391aa7fae6091e",
+      "sha256": "bbc61bc990cae07ee0f5930a123f3d0686da275ad509c2da02bace3998763927",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/R03/R03.ZH-CN.md",
-      "sha256": "655929738a5195f470604af15cd8e8e16f63c79504d363cb8e9f7a57470f179a",
+      "sha256": "2e7ffd37ab34a523e8a59457bbfa8c66423affcde5dfe0e95bb2f1066173bf56",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -1196,13 +1196,13 @@
     },
     {
       "path": "docs/institutions/R04/R04.EN.md",
-      "sha256": "046da1b7615235174f42cbb9c749419afe3cdb4c7e0a461c79284e133c00506e",
+      "sha256": "aefa6703cb4393d602987f25b1042beb672da6dc8cc221d0e78752acdddeb5ac",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/R04/R04.ZH-CN.md",
-      "sha256": "f02d73f32db9baca586438da6718f29713892b825f2fb3cbc70042e2556bf171",
+      "sha256": "5731761b93915d88b42a35431dcc898ef9fb11188076cb78414b4e53bf905149",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -1232,13 +1232,13 @@
     },
     {
       "path": "docs/institutions/T01/T01.EN.md",
-      "sha256": "469fd5d6fe1184e85fcd69f514d1bc52102e34fa19e231b0877e6273a1497351",
+      "sha256": "6698277ae98b106d9d2c6e421df85392183e74c5fa406d7bf5ace31d97da6d97",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/T01/T01.ZH-CN.md",
-      "sha256": "8b3e99d71009af376942b8841e934681fbbecf1861803284a446c8c8fdb23cfa",
+      "sha256": "d3703ca99e341d1ecf177476ce7897a4f5aa0c868b95b1141dc08bc48c6eeb67",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -1286,13 +1286,13 @@
     },
     {
       "path": "docs/institutions/T02/T02.EN.md",
-      "sha256": "08de4e8c91bca64761d1b0ca23e31b6e27cf9a9d0614d789b855a159aa2b3653",
+      "sha256": "5f241d3032b1a4068bd01a49f18df977a014130a1de61d3126c715e6ee0131c2",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/T02/T02.ZH-CN.md",
-      "sha256": "19d52f3609f1dc470ff1e79058fedf4d611f24fd3ed0122bc71199aca60c4ad0",
+      "sha256": "46acaf867df71cfe51f5ff2ac11a988ccd6e50bf0010f61d40d96fd1d5b03e8a",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -1328,13 +1328,13 @@
     },
     {
       "path": "docs/institutions/T03/T03.EN.md",
-      "sha256": "ef6da6d49779021857b638362822eeed3aacde81f12ab554a9a9a97b3bba5ed3",
+      "sha256": "64bba141fe3e113628e2fe4ddf39af75881a8043e299443fb2bdba660ff64f34",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/T03/T03.ZH-CN.md",
-      "sha256": "e5ff0c75630f3a8145ae46fa41411a37fd1f301a83093d1aae0824e3736393f0",
+      "sha256": "3a3592f7257896e1a964e934fb57365da2a8f0e3e06a329682eeb3d534cca468",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -1364,13 +1364,13 @@
     },
     {
       "path": "docs/institutions/T04/T04.EN.md",
-      "sha256": "f8b62c58a507f91f249854ff4271a3c4c84390639df3db14698e4684ca558032",
+      "sha256": "3452a6d1ffe7517fb76fac335bcbb44d716acfd381ab9565720458af8f99dc59",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/T04/T04.ZH-CN.md",
-      "sha256": "4f54ff97604667415791e5d0ec73fa5d7265be2a07b0bf49144a8ba1f3c1b17d",
+      "sha256": "4b659dc48996d3cf4f7b4777f231bd1947a9fe8028146dd44ae0dbbb6ca36f7c",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -8684,19 +8684,19 @@
     },
     {
       "path": "portable/Dockerfile",
-      "sha256": "35f0f175319b8cf8cdc478cb7dccdf18976ffe4032700f24a2d1b31700315aee",
+      "sha256": "f398ea96e83e2b67bf561c77503642902f2af0f2a5debbd38f502fdf763e428f",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
     {
       "path": "portable/Dockerfile.dockerignore",
-      "sha256": "6f179ff849839f1da745b67f88a31e6d4f3608fdf1cca555a560e04410f8d185",
+      "sha256": "afb1334eb707d0be570633b30f7616b1038ac7913ad5255c3c885e56ef48f547",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
     {
       "path": "portable/README.md",
-      "sha256": "bd06971e1b2b419148dd135f36c8155e92bdad5abc2040064875462abeb6e83d",
+      "sha256": "8e76cae4c25fcb7146b246c4d3274e997c54391120fffa760171c7cd984fc095",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -8708,7 +8708,7 @@
     },
     {
       "path": "portable/launch.py",
-      "sha256": "8c0a8cacec55ab72a0216bfffb26d34e2f2ee67f46e26975272b6d625dfde921",
+      "sha256": "daab304598b39b6f9c256262bb1b590a28bc20779adf6f4134cff54446ca71ab",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
@@ -10762,13 +10762,13 @@
       "path": "scenarios/L01/evidence.mjs",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "775dcdb6e0d5303a123bef70bf36be3233407e3119616529e0487633ea94f575"
+      "sha256": "32bbab914ca066dc26cbc8605b8c0624a041d0d64fc89b267ea4ded9ea5cbed9"
     },
     {
       "path": "scenarios/L01/kit.lock.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "690e1e7e04a75dd877f4dd735510c612242433de2fdb69415f59aa9b6e445019"
+      "sha256": "e724b84e52c02710dc0d3628d6aca34a5c39ecc3761fd1ccb9b9e0bdea55b541"
     },
     {
       "path": "scenarios/L01/office.mjs",
@@ -10780,7 +10780,7 @@
       "path": "scenarios/L01/run.mjs",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "88285eb3dc963be92a6a7a071449889fb0f4d135e80d47c8521f4fccef4e6ced"
+      "sha256": "86fa25e59f85d1a253c3b2bc32a33f4d92414d6d5863209b2d916f314a642efe"
     },
     {
       "path": "scenarios/L02/disposition.mjs",
@@ -10882,7 +10882,7 @@
       "path": "scenarios/M01/kit.lock.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "a810feed5f5ef609a9bdf50e728899d612de4319879e90bdfdb7e40d4d920325"
+      "sha256": "c9104d73799ceaab03c99d523ddffcc3dcbb850a8a256dbbca238eb0d204c9dc"
     },
     {
       "path": "scenarios/M01/material/drawing.json",
@@ -10954,13 +10954,13 @@
       "path": "scenarios/M01/run.mjs",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "d53b2ecc62738fb187cadd2e06e1be2e76c7de0b9a04b80e1e6fb203a21a2fdf"
+      "sha256": "aa4e608f5b7fc9228fcf53ba702f18622b446e52abfd13e871ee8c4c56e60169"
     },
     {
       "path": "scenarios/M01/sources.mjs",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "bccf800bddf21d0db30aa8acd06bdd02b75a6b2e0bcaab5651b19ad3f19e23f0"
+      "sha256": "5703c0dab1ec00799bf09a3c4b131388268dda7738b2a855ac9a0b097bbc9386"
     },
     {
       "path": "scenarios/M02/apps/accept.mjs",
@@ -11014,13 +11014,13 @@
       "path": "scenarios/M02/input.mjs",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "56a0a22e6748eb569d2fa3d82135bfb5a7b1b0ccdd2c88897f40463c216dbe67"
+      "sha256": "59408d23a6e1097b47e297076f3639410f53af3cc3ea7356b07ad7866149bedf"
     },
     {
       "path": "scenarios/M02/kit.lock.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "87f9346f0c3655f5f5fe3d335927ee3aa6ee7fd9af7251ec97f237a42c6cd247"
+      "sha256": "0079656bed6b0735bf06ec3e36abbbe3ed8033fde26d8b7dafb91ba6ec014344"
     },
     {
       "path": "scenarios/M02/office.mjs",
@@ -11044,7 +11044,7 @@
       "path": "scenarios/M02/run.mjs",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "beefc16d24a4399364b317804d84c29fd725fc7a74aa1800cad075506bf9a423"
+      "sha256": "0946bd53dfea86219d7e20885b3fa39546d1711062e64d20e93e7d1af3de71c0"
     },
     {
       "path": "scenarios/M03/apps/check.mjs",
@@ -11104,19 +11104,19 @@
       "path": "scenarios/M03/evidence.mjs",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "e359fa6711d49629a320626233320b4d159d8f17d866f86afbc8ff9b84b9095a"
+      "sha256": "8aa388ce8d159893ac727a5114cc271bc430618abb7bc044b17726ded8d9e361"
     },
     {
       "path": "scenarios/M03/kit.lock.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "ae17fe7e634b262ad99226bcd1a15dc094d0971a89f4c38555df02d431ad5a0b"
+      "sha256": "04f8c8eece02dc1892ed81bacba08a486af8067dd25016af8f4e00f727f9a8a7"
     },
     {
       "path": "scenarios/M03/run.mjs",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "39e1f44f054b49a4d537591054495d163d1dfb54cf71434ab5edcc73b9abed26"
+      "sha256": "2c3caaba2966249c64b2db48d12c6ce0c17b2872eca5c1571977c200f54c3ff4"
     },
     {
       "path": "scenarios/M04/apps/accept.mjs",
@@ -11194,19 +11194,19 @@
       "path": "scenarios/M04/kit.lock.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "40cb70bf14db50b3d1adbe15d67a43cc7e4f9b94fab7051ef13f401b7731399d"
+      "sha256": "4d45daf4c6add502664c664e7d22e9aa4be60e670598e7ba061ae9970789132f"
     },
     {
       "path": "scenarios/M04/native.mjs",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "9b9061ca520f513c6bb38e3ad606465069d56a934f3b10b95f681f4af9421f30"
+      "sha256": "461cf5f627e31a35934741f67998d0cb29d63737c949539d78d7959b79314991"
     },
     {
       "path": "scenarios/M04/run.mjs",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "71f94c488d65a6b5cf15a7273fa6ae087d764cc270173c2cd5599e674ab3d393"
+      "sha256": "f7bf3d2b5d280757879b7584296c0a169a7b75a71c73de3065ba746d953a84f9"
     },
     {
       "path": "scenarios/P01/authority.json",
@@ -11446,13 +11446,13 @@
       "path": "scenarios/R01/evidence.mjs",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "50cf4347103cf6098236e9c12f030301dc993dfeecf185ede106242b8b043b22"
+      "sha256": "4a766e1269ecb3345946fcb1fa6a6b4729b48117c3c38a5f6812a2a1ae9cfb05"
     },
     {
       "path": "scenarios/R01/kit.lock.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "e47ec6eccef4a3f160b81cba94651caca74bf3ee40f3e8468ad058c3fa394bb8"
+      "sha256": "47e63384ea612018096cb18850303f023e7625b2c71c72db8162e648b653690a"
     },
     {
       "path": "scenarios/R01/office.mjs",
@@ -11464,7 +11464,7 @@
       "path": "scenarios/R01/run.mjs",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "29e63e44d24ba34c06d930ab61230d70099e7ea969db6ac2b1fd5278f2e72d92"
+      "sha256": "e64659fa9942ff25795d365a013c2c3a851aaa844615948b42ac41ee383e3833"
     },
     {
       "path": "scenarios/R02/inquiry.mjs",
@@ -11776,7 +11776,7 @@
       "path": "scenarios/README.md",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "a22ecf8f847d1df7afd8ea698a9b2e043a5ccc95bc141a6549239bcc9ce54add"
+      "sha256": "4be2991807cca6ced428c3795dffbab2ce0454374e49e49726b5b89e5ed3afb5"
     },
     {
       "path": "scenarios/T01/dispatch.mjs",
@@ -12082,19 +12082,19 @@
       "path": "scenarios/offices/README.md",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "53278f577e68d5b166b34300f8cea19b67aca84e24368fc0d35765be3f48adb1"
+      "sha256": "e82b0d716a96651a9469995325d6b582d181fad94d8e1e1a2ac743bac0c3d5f9"
     },
     {
       "path": "scenarios/offices/dispatch.mjs",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "e2e6af89a0775aeed92a94de1d8c4e3d0a6ff743dbc8399b6ecdbdde3d1c94f6"
+      "sha256": "4396d4ece97c3342d75acea6fc12bb7ffd2cba34a4ae8ef4b6dde80e13337fcd"
     },
     {
       "path": "scenarios/offices/evidence.mjs",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "e0f30a6978099bcacca584c357c64044a8c24c982c847fb82cc6594bbddb5145"
+      "sha256": "7c3dc9f93b057dc9c33677adf835fabfdbd665eebe27c3239e7a177e99617a94"
     },
     {
       "path": "scenarios/offices/office.mjs",
@@ -12166,7 +12166,187 @@
       "path": "scenarios/window.py",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "4583189d24f186c6c42115962d2530d8474c8b42929e99782a3ef655061dcf1e"
+      "sha256": "966e6914cd551983b97ef62fdc397aa4ab259ac3c80cb19eb72e92c5a4675b6e"
+    },
+    {
+      "path": "specialty/common.py",
+      "sha256": "ade8a40f9494ac63a7adeee5c0f9ff0bb8ccc4d8c11c5aa32a82b288c1352538",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "specialty/dispatch.py",
+      "sha256": "b8a6fd3515717d4c57780ac4c1b1d1f1666c22bafa83d45dcba47f5b158b489a",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "specialty/estates-lock.json",
+      "sha256": "448ced692451ebb3ecda2ddc7494a6481d8328f8285722e65f6d1adec8c3209a",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 specialty profile"
+    },
+    {
+      "path": "specialty/estates-overlay/C01/binaries/kit/native_binary.py",
+      "sha256": "9b2fde45db5c54eb5d2b1284e963684aa4c61fc1d51e9845355e3b6acc7e68d3",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 specialty profile"
+    },
+    {
+      "path": "specialty/estates-overlay/C01/extras.py",
+      "sha256": "df456b25915f6f961f0ccc915dee6649ea7ffeeba2b3936acf6253b20546726f",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 specialty profile"
+    },
+    {
+      "path": "specialty/estates-overlay/C01/ordinary-allow.json",
+      "sha256": "d22a5e33081a7aeee4c3af39b006c0f75834cb2e3f7fed9e9aa284edbd54cf96",
+      "license": "CC-BY-4.0",
+      "origin": "Derived fictional workflow file index, Linux amd64 specialty profile"
+    },
+    {
+      "path": "specialty/estates-overlay/C01/project.py",
+      "sha256": "5b2f1570d988d8d460d355e3381d9085a54afe88c7893ca27fc3030452e20cac",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 specialty profile"
+    },
+    {
+      "path": "specialty/estates-overlay/C01/runtime.py",
+      "sha256": "00e719d3d3030de7927c2c1f6f67deecd2ad1d8eed346acc4748bc58735d34e4",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 specialty profile"
+    },
+    {
+      "path": "specialty/estates-overlay/C01/verify.py",
+      "sha256": "dff79a310dc48120c821f3ac48a7d576901a43c4b78dff66a72088e8241c6a5f",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 specialty profile"
+    },
+    {
+      "path": "specialty/estates-overlay/R03/binaries/kit/native_binary.py",
+      "sha256": "9b2fde45db5c54eb5d2b1284e963684aa4c61fc1d51e9845355e3b6acc7e68d3",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 specialty profile"
+    },
+    {
+      "path": "specialty/estates-overlay/R03/extras.py",
+      "sha256": "df456b25915f6f961f0ccc915dee6649ea7ffeeba2b3936acf6253b20546726f",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 specialty profile"
+    },
+    {
+      "path": "specialty/estates-overlay/R03/ordinary-allow.json",
+      "sha256": "ccc9f4850deadd93c1695760f85db2365df9fd37f16709ed92f4cbfdb52030f2",
+      "license": "CC-BY-4.0",
+      "origin": "Derived fictional workflow file index, Linux amd64 specialty profile"
+    },
+    {
+      "path": "specialty/estates-overlay/R03/project.py",
+      "sha256": "2d7988405f23f99810598429e4ed0ce87261941a276c133bf3f81e7a4515a762",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 specialty profile"
+    },
+    {
+      "path": "specialty/estates-overlay/R03/runtime.py",
+      "sha256": "6b8e4dacb47903948f9b20fd4c631dd32606fb880bb9d34de1c37f243f632985",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 specialty profile"
+    },
+    {
+      "path": "specialty/estates-overlay/R03/verify.py",
+      "sha256": "b839a129b944ae02609608b7649ba180756e2063e27e437da12a50a43bec09f9",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 specialty profile"
+    },
+    {
+      "path": "specialty/estates-overlay/T02/binaries/kit/native_binary.py",
+      "sha256": "460c7073657b3cd485ffd5fcbd1ed2a363f988e8b56e898818c6f9804497601e",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 specialty profile"
+    },
+    {
+      "path": "specialty/estates-overlay/T02/extras.py",
+      "sha256": "df456b25915f6f961f0ccc915dee6649ea7ffeeba2b3936acf6253b20546726f",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 specialty profile"
+    },
+    {
+      "path": "specialty/estates-overlay/T02/ordinary-allow.json",
+      "sha256": "a78b4a9d9452e6f71bab9110bbcc74fd09cd282be95a32f86c85eef1cdb43676",
+      "license": "CC-BY-4.0",
+      "origin": "Derived fictional workflow file index, Linux amd64 specialty profile"
+    },
+    {
+      "path": "specialty/estates-overlay/T02/project.py",
+      "sha256": "810ba733887f8a94e7215cbccb0734d8f06dad66c5e7f40e3b7631b5b0780543",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 specialty profile"
+    },
+    {
+      "path": "specialty/estates-overlay/T02/runtime.py",
+      "sha256": "e147426bb79ea5767ba94065f64410875bd370cce1895903b6c95d1f01413d3d",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 specialty profile"
+    },
+    {
+      "path": "specialty/estates-overlay/T02/verify.py",
+      "sha256": "4def1bacaac21863d231cd6443d65120d6451379d57c3b95ac6600db8f30a455",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 specialty profile"
+    },
+    {
+      "path": "specialty/estates.py",
+      "sha256": "346e6af78b0bd52b29cc2ecfd7cb24314897daaa4e475bc26abeead2ef81be60",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 specialty profile"
+    },
+    {
+      "path": "specialty/office-scope-lock.json",
+      "sha256": "e7b14c40b5a0b41d0fa9d1c7201a003b676da2461e9aaea7f92ac0a1d1ce1b19",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "specialty/offices.py",
+      "sha256": "8a40799b98c6505bd7c9fde0654b426477648b2903ae2e7ea0f513e094a20a6c",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "specialty/services-lock.json",
+      "sha256": "fa00cc823e6a6198a8bc374a3ef50c828bcd618401cea523e18e0483d419b6fe",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "specialty/services.md",
+      "sha256": "5bc714582e4813188de4b2cdad5402858055c968986c0219be1226ad1c19f30c",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow, file index or guide"
+    },
+    {
+      "path": "specialty/services.py",
+      "sha256": "6bc4531dc68a1732e9f4327974c5bf2514b7c4c40aab23cd1039b459e0be59fc",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "specialty/verify_offices.mjs",
+      "sha256": "bf02a1cb0f1ff3cbf0992cd3bf45a5178d2a0fb85bacc4f9414e486dc573e52a",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "license": "MIT",
+      "origin": "Original simulation or validation code",
+      "path": "specialty/workflow-native-cache.py",
+      "sha256": "7f2ab3eebff94b07df237bcb6bed6285f82010b8432384fb2da73d02bc6a5c1f"
+    },
+    {
+      "license": "MIT",
+      "origin": "Original simulation or validation code",
+      "path": "specialty/workflows.py",
+      "sha256": "8eabe625a654b8e2de08dd53b0962902568050156a5d8b01bcab59f2b57f41b1"
     },
     {
       "path": "variants/README.md",

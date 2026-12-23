@@ -19,6 +19,9 @@ RUN set -eux; \
     mkdir -p /work /opt/benchmark; chown 65532:65532 /work
 COPY environments /opt/benchmark/environments
 COPY portable /opt/benchmark/portable
+COPY scenarios /opt/benchmark/scenarios
+COPY specialty /opt/benchmark/specialty
+COPY manifest.json /opt/benchmark/manifest.json
 WORKDIR /work
 USER 65532:65532
 RUN python3 -I -B /opt/benchmark/portable/launch.py list --workspace /work
