@@ -6,9 +6,9 @@ Follow a loan amendment from the branch to the archive. Compare the document, it
 
 ## Prepare / 准备
 
-Use the [Windows toolchain](../../environments/README.md) and [build the three supplier tools](../suppliers/README.md). Keep the build directory in `$dest`. From the repository root, check the application files without starting services.
+Use the [Windows toolchain](../../environments/README.md) and [build the three supplier tools](../suppliers/README.md). Keep the build directory in `$dest`. From the repository root, check the application files without starting services. This source check does not verify the supplier build, tools, images or live services.
 
-准备 [Windows 工具链](../../environments/README.md)，按说明[构建三个供应组件](../suppliers/README.md)，将构建目录保存在 `$dest`。从仓库根目录核对应用源码，此步不启动服务。
+准备 [Windows 工具链](../../environments/README.md)，按说明[构建三个供应组件](../suppliers/README.md)，将构建目录保存在 `$dest`。从仓库根目录核对应用源码。此步不启动服务，也不核验供应组件构建、本地工具、镜像或实际运行状态。
 
 ~~~powershell
 python -I -B -X utf8 scenarios/F01/assemble.py --base environments
@@ -33,9 +33,18 @@ $inputs = @(
 python -I -B -X utf8 scenarios/F01/run.py @inputs --pause
 ~~~
 
-Finish both windows within 25 minutes of native startup. At each READY prompt, read the [window guide](../README.md) and use the declared scope under `estate/F01/round-N`. Type `next` after round 1, then `reset` after round 2. If you stop early the run remains incomplete. Use a fresh directory for a new session.
+Finish both windows within 25 minutes of native startup. At each READY prompt, read the [window guide](../README.md) and use the declared scope under `estate/F01/round-N`. Generate the technical and forms indexes before leaving each window, for example:
 
-请在原生启动后的 25 分钟内完成两轮。每次 READY 时按[采集窗口说明](../README.md)查看 `estate/F01/round-N` 中当轮的范围。第一轮结束输入 `next`，第二轮输入 `reset`。提前停止只保留部分结果，新会话使用新目录。
+请在原生启动后的 25 分钟内完成两轮。每次 READY 时按[采集窗口说明](../README.md)查看 `estate/F01/round-N` 中当轮的范围。转轮或关闭前分别生成技术和表单索引，例如：
+
+~~~powershell
+python -I -B -X utf8 scenarios/window.py F01 --run ../bank-session --round 1 --out ../bank-1.json
+python -I -B -X utf8 scenarios/window.py F01 --run ../bank-session --round 1 --level forms --out ../bank-1-forms.json
+~~~
+
+Verify both indexes as described in the window guide. Enter `next` after round 1, repeat with round 2 and new index names, then enter `reset`. An early stop retains an incomplete result. Start another session in a new directory.
+
+按窗口指南复核两份索引。第一轮结束输入 `next`，第二轮改用轮号 2 和新的索引文件名重复操作，再输入 `reset`。提前停止只保留未完成的结果，新会话使用新目录。
 
 The loan inbox and archive span both windows. The reporter, deposit reconciliation, staff signing, rate and closing tasks run during the corresponding round and finish before READY. Match their records to the window identity and source hashes. Do not count their receipts as live endpoints. Check `deployed/window-N.json`, `deployed/cleanup.json`, `estate/F01/shutdown.json` and the final `completed.json` locally. Only this session's temporary resources are reclaimed. Keep the local build and receipts out of source control.
 

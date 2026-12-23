@@ -1,25 +1,44 @@
-# Recalculate a service chain
+# Verify signed business handoffs · 签名业务交接复核
 
-[English quick start](../README.md#run-a-document-service) · [中文快速开始](../README.zh-CN.md#先看一家) · [Linux containers](../containers/README.md)
+[English overview](../README.md) · [中文总览](../README.zh-CN.md) · [Local environments / 本地运行](../environments/README.md) · [Linux containers / Linux 容器](../containers/README.md)
 
-Complete `accept` and `verify` for C02 first. Use Node.js 24 from the repository root. Pass the directory **containing** `C02/`. The first command checks both rounds of the local run. Use the second only if you have the corresponding Linux container receipt.
+## 1. Recalculate a business processing chain · 复算业务处理链
 
-先按快速开始完成 C02 的 `accept` 和 `verify`。在仓库根目录使用 Node.js 24，传入包含 `C02/` 的上一级目录。第一条命令复核本地两轮记录。只有在同一次本地运行的基础上完成 Linux 容器实验后，才执行第二条命令。
+After completing a local institution run, use Node.js 24 to verify its signed business records and independently recalculate the processing results. The verifier uses the supplied input bytes and the application modules from the trusted source checkout, in dependency order. It verifies the Ed25519 signature with the registered public key, reconstructs each declared input, and compares the recalculated result and its upstream references with the signed record.
+
+完成机构的本地运行后，可使用 Node.js 24 核验业务签名记录并独立复算处理结果。复核工具从可信源码检出目录加载应用模块，按照依赖顺序处理提供的原始输入字节。它利用登记的公钥核验 Ed25519 签名，重建各步骤声明的输入，将复算结果及上游引用与原始签名记录对照。
+
+Complete the [local C02 exercise](../environments/README.md) including `accept` and `verify` first. Run the following from the repository root, passing the parent directory containing `C02/` rather than the institution directory itself.
+
+先按[本地运行指南](../environments/README.md)完成 C02 的 `accept` 和 `verify`。在仓库根目录执行以下命令，传入包含 `C02/` 的父目录，而非机构子目录本身。
 
 ```powershell
 node review/recompute.mjs C02 ../document-run
+```
+
+## 2. Compare a container delivery receipt · 对照容器交付回执
+
+If the corresponding local run has also been used to prepare and complete a [Linux container exercise](../containers/README.md), pass that exercise's receipt as an additional argument:
+
+如果相应的本地运行还用于准备并完成了 [Linux 容器演练](../containers/README.md)，可通过额外参数传入该次演练的回执：
+
+```powershell
 node review/recompute.mjs C02 ../document-run ../document-evidence/receipt.json
 ```
 
-The verifier reads the delivered input bytes, rebuilds each declared projection, checks the Ed25519 signature against the registered key, and runs the local processing modules in dependency order. It compares every result with the signed record. With a container receipt it also checks declared senders and routes, distinct container identities, the recorded delivery mode, both transaction hashes and the negative controls. It checks evidence inside a supplied receipt. It cannot see unrecorded traffic, attest to the runtime independently or detect a coordinated replacement of all trust anchors. Use a trusted source checkout and retain the original run manifest separately. The verifier imports code from the checkout only.
+The verifier then compares declared senders, receiving paths, container identities, transfer modes, payload and transaction digests, and negative controls with the signed records. It checks consistency of the evidence contained in the supplied receipt. It does not observe unrecorded traffic, independently attest the runtime or detect coordinated replacement of all trust anchors. Use a trusted checkout and preserve the original run manifest separately. No modules from the observation directories are executed.
 
-A physical transfer, a verified signature and a changed decision answer different questions. Altering one input might change a downstream decision, pass a field through unchanged, or affect only an intermediate routing record. No score is awarded for the number of links.
+复核工具还会将声明的发送者、接收路径、容器身份、交接方式、报文与交易摘要及拒绝条件同签名记录对照。它检查提供的回执中证据是否一致，但无法观测未记录的流量、独立证明运行现场，也无法识别所有信任锚同时被替换的情况。应使用可信源码并单独保管原始运行清单；复核不会执行观察目录中的模块。
 
-## What happens with contradictory records?
+Physical delivery, a valid signature and a business decision are separate observations. Compare the input and downstream record to determine whether a field affects the decision, passes through unchanged or is used only for intermediate routing.
 
-Use a new output root for H01 and M04. The launcher places each institution in a separate directory. The final command requires a Node.js 24 build with `node:sqlite`.
+实物或文件交付、有效密码签名和业务决策是不同的观察结果。应对照输入及后续记录，确定某字段是参与业务判断、保持不变地传递，还是仅用于中间路由。
 
-在新的输出目录分别构建和核验 H01 与 M04。最后一条命令需使用包含 `node:sqlite` 的 Node.js 24。
+## 3. Additional exercises for conflicting records · 冲突记录的补充实验
+
+Run the appointment service (H01) and flexible capacity aggregator (M04) in a fresh output root. The last command requires a Node.js 24 build with `node:sqlite`.
+
+在新的输出目录中运行预约服务（H01）与灵活容量聚合机构（M04），最后一条命令需要包含 `node:sqlite` 的 Node.js 24 构建。
 
 ```powershell
 python -I -B -X utf8 environments/launch.py accept H01 --out ../pair-run
@@ -31,12 +50,12 @@ node review/recompute.mjs M04 ../pair-run
 node review/ambiguities.mjs ../pair-run
 ```
 
-This offline experiment changes copies of the second-round data in memory. In H01 the local roster indexes one revision per session. Two conflicting revisions make the selected route depend on row order. Neither route proves a committed admission. In M04 replaying an identical offer produces two matching rows. Check the identity and metered quantity before counting two awards. The command asserts these two failure modes and also runs a separate single-writer control in an in-memory SQLite database. Conflicting revisions roll back as a batch. Replaying identical records commits one distinct award, while a different quantity under the same identity is rejected. This exercises a comparison policy in isolation. It makes no claim about concurrent writes or production settlement. Use a Node 24 build that includes node:sqlite.
+The additional exercise modifies copies of second-round inputs in memory. For appointments, it introduces conflicting revisions for the same session and compares the effect of row order on subsequent routing. For capacity offers, it repeats a submitted offer and compares record identity, duplicate counting and the quantity calculation. A separate in-memory SQLite control evaluates a single-writer policy for conflict rollback and idempotent replay, including changed quantities under the same identity.
 
-This exercise intentionally exposes the limits of each application. It does not alter a signed run or adjudicate the fixed exhibits.
+补充实验只在内存中修改第二轮输入的副本。预约场景为同一场次增加冲突修订，比较记录次序对后续路由的影响；容量申报场景重复提交某笔申报，比较记录身份、重复计数和容量计算。程序通过独立的内存 SQLite 数据库检查单写入者的冲突回滚和幂等重放规则，其中也包括相同身份下数量变化的情况。
 
-复算工具从可信检出目录加载处理程序，以原始输入和上游记录重新计算签名结果。有容器回执时，还会核对实际传输路径和反例。请另行保管运行清单。工具无法核实未记录的流量，也不能识别所有信任依据同时被替换的情况。
+These additional inputs and database controls leave the original signed run unchanged. The isolated exercise does not establish production concurrent-write or settlement behavior and is not part of the fixed offline assessment.
 
-冲突实验只在内存中改变第二轮材料的副本。H01 测试同一场次的冲突修订如何受行序影响，M04 测试同一申报重复出现是否会被重复计数。程序另用内存数据库核对单写入者的回滚和去重规则。原始签名记录保持不变。这项实验不验证并发写入，也不参与固定题评分。
+新增输入及数据库对照项不会修改原始签名记录。这类隔离实验不证明生产环境的并发写入或结算行为，也不计入固定材料的离线测评。
 
 [Optional offline experiments / 其他离线实验](../variants/README.md)

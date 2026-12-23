@@ -411,13 +411,13 @@
     },
     {
       "path": "FORMAT.md",
-      "sha256": "353ba03d8d1bcf757bf1d0277c5f45542d19bf09c2a25db43ec8ace8d48e8593",
+      "sha256": "bf1c63341c5c2e36ad2ca11572eb358181fea139f8926f7efd23c5b02e9612d7",
       "origin": "Original project documentation, licensing and index",
       "license": "CC-BY-4.0"
     },
     {
       "path": "GUIDE.zh.md",
-      "sha256": "2f4b8fd5025527e6d464dfd03f000bc4a8100808c209c0f1510d7e62beaa3afc",
+      "sha256": "962e7909b5defe5df02e0d5cc55fec609343d1d22e78149e3e7a80be2772e71c",
       "origin": "Original project documentation, licensing and index",
       "license": "CC-BY-4.0"
     },
@@ -435,13 +435,13 @@
     },
     {
       "path": "ORIGIN.md",
-      "sha256": "29db6ab03390d9b08aebb2d363a9f41f0711c2159e0179a43498b219caadf608",
+      "sha256": "619ca8711398fc09ddfe719525e77f6e91cd164958b442dd84b0c0121a8b43da",
       "origin": "Original project documentation, licensing and index",
       "license": "CC-BY-4.0"
     },
     {
       "path": "README.md",
-      "sha256": "db80b017a10be95f6b2aa2daf78bfec14ebd57cb19e68b9755c5f60dd2961f60",
+      "sha256": "f8234322bf62120b63072393c533275b4996b908ec04ed5f6465b054370f54b1",
       "origin": "Original project documentation, licensing and index",
       "license": "CC-BY-4.0"
     },
@@ -585,8 +585,8 @@
     },
     {
       "path": "starter/manifest.json",
-      "sha256": "9288a90cd9cba5a6e2902771d963bc3428acf153ebaec11eb930f89fe7656711",
-      "origin": "Introductory edition 1, unchanged",
+      "sha256": "d1a1a250224a5c429273f19f438d98ebe5edf8da24e6295716b514e0523d8360",
+      "origin": "Introductory practice file manifest",
       "license": "CC-BY-4.0"
     },
     {
@@ -597,8 +597,8 @@
     },
     {
       "path": "starter/README.md",
-      "sha256": "96fba66c4a7312e5d2de3a71d2d9938faee6e5dece3220aa27bc74856a80843c",
-      "origin": "Introductory edition 1, unchanged",
+      "sha256": "857ce77a8502ee8088c41e9e4b8f5d991839e0fa702f4bf51a8054b257674c59",
+      "origin": "Introductory practice documentation",
       "license": "CC-BY-4.0"
     },
     {

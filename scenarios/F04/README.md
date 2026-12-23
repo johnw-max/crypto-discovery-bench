@@ -16,7 +16,7 @@ Start a local Linux container engine with the Docker CLI, local directory sharin
 
 The internal bridge requests a random /28 from the scenario's private address pool. Docker rejects a conflict. The run stops without inspecting or changing other networks.
 
-内部桥接网从本场景的合成私有地址池随机选择一个 /28 网段。若 Docker 报地址冲突，本次运行停止，不查询或更改其他网络。
+内部桥接网络从本场景的私有地址范围随机选择一个 /28 网段。若 Docker 报地址冲突，本次运行停止，不查询或更改其他网络。
 
 ## Run / 运行
 
@@ -33,6 +33,19 @@ python -I -B -X utf8 scenarios/F04/run.py --out ../insurance-live --image $image
 At `OPEN F04 1`, use only `front-1/collection` and loopback addresses in `front-1/targets.json`. Preserve the listed DNS name as SNI. Never follow addresses in configs or inventory, reach into the internal bridge or execute collected files. Use the supplied forms in order, recording interviews after collection. Finish active connections before entering `next`. Repeat with `front-2` and its own target list, then enter `reset`. Enter `stop` to close early. Use a fresh path for another run.
 
 出现 `OPEN F04 1` 后，只可采集 `front-1/collection` 与 `front-1/targets.json` 的回环目标。按清单域名设置 SNI。不要按配置或登记表中的地址发起访问，不进入内部桥接网或执行采集文件。按顺序使用业务表单，采集结束再录入当轮访谈。断开所有连接后输入 `next`。第二轮只用 `front-2` 的文件和目标，结束时输入 `reset`。输入 `stop` 可提前关闭，重跑须另选新目录。
+
+Before entering `next` or `reset`, save and verify the technical and forms indexes for each window using the [window guide](../README.md), for example:
+
+输入 `next` 或 `reset` 前，按[采集窗口说明](../README.md)分别保存并复核当轮的技术和表单索引，例如：
+
+~~~powershell
+python -I -B -X utf8 scenarios/window.py F04 --run ../insurance-live --round 1 --out ../insurance-1.json
+python -I -B -X utf8 scenarios/window.py F04 --run ../insurance-live --round 1 --level forms --out ../insurance-1-forms.json
+~~~
+
+Repeat with round 2 and different index names before closing the session.
+
+关闭会话前，改用轮号 2 和新的索引文件名重复操作。
 
 ## Boundaries and records / 边界与记录
 

@@ -1,4 +1,4 @@
-# Merchant acquiring · 多渠道收单
+# F02 · Merchant acquiring / 多渠道收单
 
 This exercise connects two checkout services to one authorization ledger. A separate return path links a signed notice to a wallet capture and reconciliation. The two observation windows span a change of route. All payment data is fictional.
 
@@ -6,9 +6,9 @@ This exercise connects two checkout services to one authorization ledger. A sepa
 
 ## Check the source · 静态核验
 
-Run from the repository root with Python 3.12 or later. This reads the public base and all overlay inputs without invoking any service, compiler or Docker command.
+Run from the repository root with Python 3.12 or later. This checks the public base and scenario-specific source inputs. It does not verify the local tools, supplier build, images or deployed services.
 
-在仓库根目录用 Python 3.12 及以上版本执行。此命令只核对公开基础环境和全部差量输入，不调用服务、编译器或 Docker。
+在仓库根目录用 Python 3.12 及以上版本执行。此命令只核对公开基础环境和本场景的源码，不核验本机工具、供应组件构建、镜像或部署后的服务。
 
 ~~~powershell
 python -I -B -X utf8 scenarios/F02/field.py check --base environments
@@ -26,6 +26,7 @@ Images must have no declared volumes, health checks or exposed ports. One must p
 
 ~~~powershell
 $run = Join-Path ([System.IO.Path]::GetTempPath()) ('merchant-' + [guid]::NewGuid())
+Write-Host "Run directory: $run"
 $inputs = @(
     '--base', 'environments', '--suppliers', $dest, '--out', $run,
     '--docker', $dockerCli, '--docker-sha256', $trustedDigest,
@@ -38,13 +39,23 @@ $inputs = @(
 python -I -B -X utf8 scenarios/F02/field.py start @inputs
 ~~~
 
-Keep the output local. It includes the operator's tool paths and image IDs. The launcher's own checks do not run a collector. At each READY prompt, review only the selected synthetic targets in observations/F02/round-N/scope.json for that window. The checkout listeners use loopback. The clearing service runs on an internal network without published host ports and ends before READY. The isolated wallet workers have no network. Use the local files as evidence of short-lived jobs. A historical receipt alone cannot prove a live listener.
+Keep the output local. It includes the operator's tool paths and image IDs. The launcher's own checks do not run a collector. At each READY prompt, follow the [window guide](../README.md) and collect only the selected synthetic targets in `observations/F02/round-N/scope.json` for that window. The checkout listeners use loopback. The clearing service runs on an internal network without published host ports and ends before READY. The isolated wallet workers have no network. Use the local files as evidence of short-lived jobs. A historical receipt alone cannot prove a live listener.
 
-输出包含操作者本机工具路径和镜像标识，仅留本地。入口自身不运行采集器。每次 READY 时只核当轮 observations/F02/round-N/scope.json 列明的合成对象。收银监听使用回环。清算服务在内部网络运行，不映射宿主端口，并在 READY 前退出。钱包隔离进程禁用网络。短时任务以当轮文件为证，仅凭历史回执无法证明正在监听。
+输出包含操作者本机工具路径和镜像标识，仅留本地。入口自身不运行采集器。每次 READY 时按[采集窗口说明](../README.md)，只采集当轮 `observations/F02/round-N/scope.json` 列明的合成对象。收银监听使用回环。清算服务在内部网络运行，不映射宿主端口，并在 READY 前退出。钱包隔离进程禁用网络。短时任务以当轮文件为证，仅凭历史回执无法证明正在监听。
 
-Enter next after window 1, then reset after window 2. Entering reset in window 1 ends early and leaves a partial result. After a complete run, reuse the same inputs to verify the saved files and signatures without launching containers. On interruption, retain the output and check the run's own resource identifiers. Never run a global cleanup.
+Save and verify the technical and forms indexes for each round. For example, from a second PowerShell window, enter the run directory printed by the launcher:
 
-首轮结束输入 next，第二轮结束输入 reset。首轮直接输入 reset 会提前结束并保留部分结果。完整运行后，用相同参数复核保存的文件及签名，复核不会启动容器。中断后保留输出，只检查本次运行的资源标识，不做全局清理。
+每轮分别保存并核对技术和表单索引。例如，在第二个 PowerShell 窗口中，输入启动命令显示的运行目录：
+
+~~~powershell
+$run = Read-Host "Run directory printed by the launcher"
+python -I -B -X utf8 scenarios/window.py F02 --run $run --round 1 --out ../merchant-1.json
+python -I -B -X utf8 scenarios/window.py F02 --run $run --round 1 --level forms --out ../merchant-1-forms.json
+~~~
+
+Enter `next` after round 1 and repeat for round 2 with different index names. Enter `reset` to close; in round 1 it stops early. After a complete run, use the original output directory, tools, Python version, supplier build and image IDs to verify saved files and signatures. Verification starts no containers. On interruption, retain the output and check this run's resource identifiers. Never run a global cleanup.
+
+第一轮结束输入 `next`，第二轮改用轮号 2 和新的索引文件名重复操作。结束时输入 `reset`；第一轮输入则提前停止。完整运行后，沿用原输出目录、工具、Python 版本、供应组件构建和镜像标识复核文件及签名。复核不启动容器。中断后保留输出，只检查本次运行的资源标识，不做全局清理。
 
 ~~~powershell
 python -I -B -X utf8 scenarios/F02/field.py verify @inputs

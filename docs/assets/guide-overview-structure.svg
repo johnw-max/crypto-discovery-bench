@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="630" viewBox="0 0 1000 630" role="img" aria-labelledby="title desc">
+<title id="title">Crypto Discovery Benchmark structure</title><desc id="desc">The benchmark covers 32 institutions across eight sectors. Each institution supports live observation and a separate fixed-evidence assessment. Sample Bank is an independent reference.</desc>
+<rect x="10" y="10" width="980" height="610" rx="20" fill="#f4f8fc" stroke="#c7d8e8"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#237b9f"/></marker></defs>
+<g font-family="Arial, sans-serif" fill="#153c5a">
+<text x="34" y="46" font-size="25" font-weight="bold">Crypto Discovery Benchmark</text><text x="34" y="72" font-size="15">Institution library, materials and assessment routes</text>
+<rect x="34" y="100" width="932" height="90" rx="14" fill="#e0eef8" stroke="#9abbd5"/>
+<g text-anchor="middle" font-weight="bold"><text x="185" y="139" font-size="25">8 sectors</text><text x="500" y="139" font-size="25">32 institutions</text><text x="815" y="139" font-size="25">254 systems</text></g>
+<g text-anchor="middle" font-size="14"><text x="185" y="165">Four cases per sector</text><text x="500" y="165">Synthetic business environments</text><text x="815" y="165">Business roles and assets</text></g>
+<path d="M500 190 V220" fill="none" stroke="#237b9f" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="34" y="226" width="932" height="91" rx="14" fill="#ffffff" stroke="#a5bfd6"/>
+<text x="58" y="256" font-size="17" font-weight="bold">Institution guides and technical materials</text>
+<text x="58" y="284" font-size="15">Business system map  ·  Source code and configuration  ·  Certificates and keys  ·  Signed business records</text>
+<path d="M500 318 V337 H271 V360" fill="none" stroke="#237b9f" stroke-width="2.5" marker-end="url(#arr)"/><path d="M500 337 H729 V360" fill="none" stroke="#237b9f" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="34" y="366" width="445" height="145" rx="14" fill="#e1f2f4" stroke="#8ebec2"/>
+<rect x="521" y="366" width="445" height="145" rx="14" fill="#e8ebf9" stroke="#a5acd3"/>
+<text x="58" y="395" font-size="19" font-weight="bold">Live observation</text><text x="545" y="395" font-size="19" font-weight="bold">Fixed-evidence assessment</text>
+<rect x="58" y="415" width="170" height="45" rx="8" fill="#fff" stroke="#91bfc4"/><rect x="278" y="415" width="177" height="45" rx="8" fill="#fff" stroke="#91bfc4"/>
+<g text-anchor="middle" font-size="15"><text x="143" y="442">Observation 1</text><text x="366" y="442">Observation 2</text></g><path d="M230 437 H275" stroke="#237b9f" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="58" y="488" font-size="14">Collect and compare your own evidence.</text>
+<text x="545" y="427" font-size="16" font-weight="bold">192 fixed questions</text><text x="545" y="451" font-size="15">54 discovery + 138 combined-evidence questions</text><text x="545" y="488" font-size="14">Save the first answers before adding business records.</text>
+<rect x="34" y="536" width="932" height="58" rx="12" fill="#ffffff" stroke="#c4d2e0" stroke-dasharray="6 4"/>
+<text x="58" y="571" font-size="18" font-weight="bold">Sample Bank</text><text x="250" y="571" font-size="15">Separate reference and pre-populated product sample</text>
+</g></svg>

@@ -8,7 +8,7 @@
     },
     {
       "path": "DIRECTORY.md",
-      "sha256": "c1e304cbfbcaf9678a4c58afd69b428faac103f555ad0b8736b4c6e9504653f2",
+      "sha256": "8a0407d43d17ef27d95ad4a3938c919898ab45a9006ea2094a963a65c1d34fd7",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -26,19 +26,19 @@
     },
     {
       "path": "README.md",
-      "sha256": "84d65d311ee5fe8300a94154b2073712bc06d085407f7700505c3fcafc1ee946",
+      "sha256": "15dbed5c29986e9b4680e490192d804c2a86879684fb4ab7aac00652bf3a18da",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "README.zh-CN.md",
-      "sha256": "ca903d4c7917c709cf1490d98db90d8f97843a5f3ac519e13bc14707953f0a65",
+      "sha256": "de7826ed2dfc08966205ce7d3e9710d24deea03a524cbe9cee4cc4938ad6f4e2",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "containers/README.md",
-      "sha256": "52f72ad9011e5e1d5e3c47e0f7572e2743451eaef4034675e756ef5cca12d94f",
+      "sha256": "712d3038f8331272d3f8bbb50f0525e97324f03960e80064dbd9448b0048d570",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -115,2168 +115,1286 @@
       "origin": "Original simulation or validation code"
     },
     {
-      "path": "docs/assets/materials.en.svg",
-      "sha256": "5e652340f85a6870f608bae94e1efa725c0e9ed4834239322c12a3a1d3e42548",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation"
-    },
-    {
-      "path": "docs/assets/software-distribution.en.svg",
-      "sha256": "bdc4f519984ce57e83eb3974b63dc703e0d334d608ac71c76656abaa4d029469",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation"
-    },
-    {
-      "path": "docs/assets/structure.en.svg",
-      "sha256": "eb4cb80a9e22c853ab31ffd7602608f1bdef501c6d8cfd00f28bb2113107f1cf",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation"
-    },
-    {
-      "path": "docs/assets/workflow.en.svg",
-      "sha256": "acfa15cd39f00e5279beee815b8c92b563826db8d1aac42e78b80b571555f576",
+      "path": "docs/assets/guide-overview-structure.svg",
+      "sha256": "76295024c644e029b690634b51705d026a159a14eacfca24f96f74fc28df551f",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/C01/C01.EN.md",
-      "sha256": "9c62794a0627f93785969f1b6e179c2ef144b2c994b58e27163b8bcdb2ccd781",
+      "sha256": "61c2e2fadba413b2be75711c0de532fcad6b9978a5a22bf19aa2a71b701451af",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/C01/C01.ZH-CN.md",
-      "sha256": "a511f0b1cea32bd32ce779a1e16022dbaccd9f66dedd2595b639ded3ca9b524f",
+      "sha256": "33b616609f1633bd4b933fef96e3c42c39a7c64e1088d9faed0dbfffef229509",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/C01/map.svg",
+      "path": "docs/institutions/C01/guide-c01-arch.svg",
+      "sha256": "1b9dd12bc9805c94a9e3aa26167f1e1ef4abe9e7a5fb3e3ef94db768fdb86323",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "dd4feab4a5b0d63955a8477129fd0798a64d76e89ed492c32b7c301e36a9dad0"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/C01/system-01.svg",
+      "path": "docs/institutions/C01/guide-c01-cert-footprint.svg",
+      "sha256": "05748572b433cb876ca5e8ebec883a66d9343479a3b0ff1015318e4ef4fe14f2",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "b14a40af1ad99c2af7dceb0eba804cb74ac8368ea88fda2f0a1b901f48d050e4"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/C01/system-02.svg",
+      "path": "docs/institutions/C01/guide-c01-dr-drill.svg",
+      "sha256": "390ee23d171ae3b6915296ab6283a0769605715aef931ae2f93f3bb1b3ba49cc",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "5edd25d7ddbdde8e82fac9cb873da6f1ed1e50c837fe3ae6af0b57db3fad251d"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/C01/system-03.svg",
+      "path": "docs/institutions/C01/guide-c01-signing-timeline.svg",
+      "sha256": "f9c0d5e48550a955add417d4cd4ea1ce63853ff5708755a5a6ffb4ac0bd8ffbf",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "ee6baa03dd976e55466594077eabd2cf64841cdd146d4c389f97eb7de9e993fe"
-    },
-    {
-      "path": "docs/institutions/C01/system-04.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "18fa7c18bbf20ca153f316d71773f51f743959eccf6fa79defbc6cc20afe05ce"
-    },
-    {
-      "path": "docs/institutions/C01/system-05.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "36811eca279b4df63dd555ece38ac09e9a1e900c2a949da15034353b1664bd7b"
-    },
-    {
-      "path": "docs/institutions/C01/system-06.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "0d360b664dc3c2355c93271214646c0c4a04bcc5b9de0c42affd4c83244766ec"
-    },
-    {
-      "path": "docs/institutions/C01/system-07.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "c15e152864cad4143f8496cc0d65ef2e6f35fbf733826126a586053e54ba4bbe"
-    },
-    {
-      "path": "docs/institutions/C01/system-08.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "66474972688b983867b2398dc9513067abfdfa5843a5a83f63822315e4bd7b47"
-    },
-    {
-      "path": "docs/institutions/C01/system-09.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "5e80fd1927a762901a52d2e733cf70acaf46ace49d5c2901d20b3908c07a196a"
-    },
-    {
-      "path": "docs/institutions/C01/system-10.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "11372bf4d075deca76b17751e5d69dd822c2bf17cad69f389281d8b9ee4a556d"
+      "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/C02/C02.EN.md",
-      "sha256": "bf87156922a310c8b29e40180161dbc6a3726799f9238743641aed50e3193f6d",
+      "sha256": "68760bc4c9af191ded6f8a6f3901d984f4cd5387aaddd2cf365b377a60b1d964",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/C02/C02.ZH-CN.md",
-      "sha256": "2e4907a4746ea2837c48eb015aa6c2173a998fec28dc5ed73b9e1791b90a4d61",
+      "sha256": "36a1cc243c1ed06fcf96242d29f081a9a4a3b1c1d6c2747a6c1920b6797c5711",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/C02/map.svg",
+      "path": "docs/institutions/C02/guide-c02-arch.svg",
+      "sha256": "dcf0d9379e61f7459b8d979d990385e0eeb82a3006b1cd22bed5f8ccc2200081",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "7b18e914b60bd593f39f912f96b13540b6f7c5a36f9a9b86d38ecafde4a64dc7"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/C02/system-01.svg",
+      "path": "docs/institutions/C02/guide-c02-handoff-timeline.svg",
+      "sha256": "69124c4e2895dfec2c30cdc882fd39f0f792dafe0a98b1d80f6ba4a7ecbc738d",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "652d2f70f78a528749eaabb57cf5ffcae6d698eefa34e46dc46bee3bd995190c"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/C02/system-02.svg",
+      "path": "docs/institutions/C02/guide-c02-north-crypto-layers.svg",
+      "sha256": "d51fd3a801d7cd13f44e3b6029567451d85534028a4b1c0977f40e9c85a5b707",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "7b48f52609a844e0fb8f4f1942a285e26873a53547457c478c33acb9f7859dee"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/C02/system-03.svg",
+      "path": "docs/institutions/C02/guide-c02-rounds-and-materials.svg",
+      "sha256": "1cc0bb160529f138d73e9ca507273782978b8b4fdb5955346a5afe1b345b1bdb",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "18f3089a18f0e50d8d3ff9287045ae085f4c70c2b2fc5f5a9c757fd545884628"
-    },
-    {
-      "path": "docs/institutions/C02/system-04.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "339d61d45438095894a43749d60296c0606ece871f0fbc67cf0f2c9927b27cc9"
-    },
-    {
-      "path": "docs/institutions/C02/system-05.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "069e2b00f01ba625846f6e99fc04cf0f69a6050ab8f43ad64c3910c5ac02f8c0"
-    },
-    {
-      "path": "docs/institutions/C02/system-06.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "00a6c7772e97a513bb7daf002c6e646a2a4b516723e0bc2528824252b0e1199f"
-    },
-    {
-      "path": "docs/institutions/C02/system-07.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "47afb45ea104df940cd92214a24254175f05b5d1e91d23922399b86264282e47"
-    },
-    {
-      "path": "docs/institutions/C02/system-08.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "5ef29666aaac10406db730699d2e0842eb2c5e86b95dab3e4e1f52bd86e45388"
-    },
-    {
-      "path": "docs/institutions/C02/system-09.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "ecf82e9a81717181b49ff47b89983b8017621b198e19a5cad8a4d0cd6a8d7840"
-    },
-    {
-      "path": "docs/institutions/C02/system-10.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "5fab15e42f0f71776002e16f4262aeec47aafb261c4a7db8de3a0b4b2ae94772"
-    },
-    {
-      "path": "docs/institutions/C02/system-11.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "8e4c50dac1dfbdeb928dbf2b2785c712541b495d2d5d3949ce0c8cc7b22820e6"
+      "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/C03/C03.EN.md",
-      "sha256": "17ddfb6f267efb177ceee4d4baddfeb516ef11006e6704e29377e83fd1604d40",
+      "sha256": "7d7bfac769b84b1132309db7c885bd49b9ffc8dd52552e70314cc2036316ecb0",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/C03/C03.ZH-CN.md",
-      "sha256": "5e1938e575a8b012bf6d9c268645542b9773358f1bd560299545fea916ef946e",
+      "sha256": "34a0bbc9c7710d562a7062596ee16cb910cda1ce580fe0ddde16879e8a971535",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/C03/map.svg",
+      "path": "docs/institutions/C03/guide-c03-arch.svg",
+      "sha256": "073d42a976d94817d4eee3bb67a3da3ec50f1b8737ea81dd42eed73e80c4a781",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "da3974636f5e3869c9d2937e5d7e1d88fb475e0e44d71faab627cd4d453e3609"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/C03/system-01.svg",
+      "path": "docs/institutions/C03/guide-c03-archive-timeline.svg",
+      "sha256": "5699079d163399b0ce8ecefe3315bcb884d27e5cf5b523ea4602a9b8339bfc33",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "a419454ab2ba9e4146fe2d4fe3bdd9fbab680edd214225309d3745ee798700e4"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/C03/system-02.svg",
+      "path": "docs/institutions/C03/guide-c03-handoff-crypto.svg",
+      "sha256": "4c88860d67b6872ea92c5cffdc3b98780d4b4bade5efaafb45c97c7481121412",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "654e259595eb402ed9e0e3b8b3bf24a94413a0bae6b82d23fc99ba281a69ce6e"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/C03/system-03.svg",
+      "path": "docs/institutions/C03/guide-c03-pilot-timeline.svg",
+      "sha256": "143ee1f3c81b748bdfb4ba12b69d790bf20dbf064904d51bacbf3f859ca7d752",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "db1c56b4ff291b75b7b6c44da76f6f73cf6cb0433aabe0b4af95b4a5b78a4670"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/C03/system-04.svg",
+      "path": "docs/institutions/C03/guide-c03-round-changes.svg",
+      "sha256": "0cbf22a1d1cd2d74cef53b92b0d44aa423c0a86da58fb4345567c3e25052cc2f",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "9db7f495d376fd5dc163c7e6049c8251895069f05fc76f2ededafa0611890393"
-    },
-    {
-      "path": "docs/institutions/C03/system-05.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "73c1c098dad71aaa22af5755808acc2f894abc6a540ec79ca132d47d312478dc"
-    },
-    {
-      "path": "docs/institutions/C03/system-06.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "33b2e90a383b664cf441818cf6279e508db85cae74b6a9dec102d1491ed56cf8"
-    },
-    {
-      "path": "docs/institutions/C03/system-07.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "b4d943ad3eb1dce411aef90836f10ff0157c4af4bae5faf2d2aed46485dfa42d"
-    },
-    {
-      "path": "docs/institutions/C03/system-08.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "9b7cef562178f2d4c32ce64ac987bad63ed4263d97f3671a7e4cb48926e1db9c"
-    },
-    {
-      "path": "docs/institutions/C03/system-09.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "693bc24c29c5a318ef5722c794de3b5c3c0e11137d3c0ce4ad3c5a32dec24082"
-    },
-    {
-      "path": "docs/institutions/C03/system-10.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "8c03cf8ea81b2d62da98ccc35c49407c93f3021c0659ebddaf16e07782343803"
+      "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/C04/C04.EN.md",
-      "sha256": "11afcb89a17ac0d9ae7edebf225801cbc90917e759fef7f644953ef22f5ecbe8",
+      "sha256": "6c59466b25748fd8878c042a5143ce81c423ae252648f0c5d5bcbfc665d870b7",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/C04/C04.ZH-CN.md",
-      "sha256": "48bc1e2957f5833965ad1c5c8c4a12694ebd708dd9b7a9bf4617d549f9df8ea6",
+      "sha256": "636ff6f4b785b5d30ad0a7acd385ec3a33013da0356c60c4aac27f6fb7c69f4f",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/C04/map.svg",
+      "path": "docs/institutions/C04/guide-c04-arch.svg",
+      "sha256": "92983db17d3763c85c706df5cb4a293471964f7e002fcbd6cfa8621a371ff676",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "baf1df107a30084c9b33dfd7b4490bd111191a14d6c285b1a87231bcd81e249b"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/C04/system-01.svg",
+      "path": "docs/institutions/C04/guide-c04-crypto-layers.svg",
+      "sha256": "b03938f503c3033db3a1790ef338be89725102dbea964c50bba3eba18355cad0",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "f3d1258ec5cb08fc14b48143a97b971d631c300cab929706b9ec8a2d5c859bd9"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/C04/system-02.svg",
+      "path": "docs/institutions/C04/guide-c04-receipt-chain.svg",
+      "sha256": "2393f2dac98df0d26a314ffafb66db11b59e70b51088cb56d1c1f0b9ef157f84",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "ef6f1b81f71fb9cd5ad4ff97128595da31712d2de8d57fe4cfd1de9208a4793f"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/C04/system-03.svg",
+      "path": "docs/institutions/C04/guide-c04-round-drift.svg",
+      "sha256": "ef10de649a195f6f4162e409ff4c709d7192c5627ff09950f821beac5db3f095",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "ac7e0d33e7599e5b8878deee02ff2e2913f4b8f783825e8627d12f42d9566162"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/C04/system-04.svg",
+      "path": "docs/institutions/C04/guide-c04-trial-hops.svg",
+      "sha256": "7735db2b31293f4d68deef410389004c1d39557b8d5412de224de901c28a8b46",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "269f2ea617612a3ef34016e3861c7f36d8038dbe90cafb46fbc2bb5f171e2ddb"
+      "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/F01/F01.EN.md",
-      "sha256": "3e1e337475d5a9201deac2fa9a38fe551698d9b380af4a471b50e9dd46d47b6f",
+      "sha256": "4301bff130a4f86c2573c81c440e9a09f7f9c7018c2149ee8e8aae82db73eadb",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/F01/F01.ZH-CN.md",
-      "sha256": "35bdb169031d0105c817902341ae6eda861c0d39748ac341e0b0bcd2655696e0",
+      "sha256": "b06943412e4bff8882372aa8bb295c50c6f8edfc7f48e79556253dab9c22beaf",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/F01/map.svg",
+      "path": "docs/institutions/F01/guide-f01-arch.svg",
+      "sha256": "0d9957e9d4e69a87a622ee32480c541f9226666a9f3319c899c04eb0835f42a3",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "28581b8670eba2aeb61de792b2de5d40f2e19618728a86b4a8e86e1ba0c8eb74"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/F01/system-01.svg",
+      "path": "docs/institutions/F01/guide-f01-closing-handoff.svg",
+      "sha256": "7185f423a9c94f2bba62b96f01c5b33c127339e46dc4be5517bdffbe4b2cb153",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "6d6af8479f2a29ee6ed60ab1afb626ff614a63fc76d9aa214ac01c2198336d02"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/F01/system-02.svg",
+      "path": "docs/institutions/F01/guide-f01-hsm-custody.svg",
+      "sha256": "582a13e72d684a6ee8255158430ba6508d8646c4b7d83790665281d2bae6ace0",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "17d3551e371128f09a8fe65bcae3a258846fc9a31f16a464367dbc16e58456c4"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/F01/system-03.svg",
+      "path": "docs/institutions/F01/guide-f01-ingress-cohost.svg",
+      "sha256": "40e55964b3e4e71c5007a6e858225573d10265c7196346b06858d54ea0d8a78a",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "21a3f422841dc556c68059e83bb84a604dd43c44884b29d4ddd799e2e87a3576"
-    },
-    {
-      "path": "docs/institutions/F01/system-04.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "e500df68de043fb44efc31ec407e6972408b9806a2bb9e5fa7480890a28fd080"
-    },
-    {
-      "path": "docs/institutions/F01/system-05.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "ba3cc64b645e9c513536559ed1a8d523d62b94b84041699d5f54209bdf38004a"
-    },
-    {
-      "path": "docs/institutions/F01/system-06.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "6e180dc076b5c684d2f1815b442b17b2927ef4c611df2521cb0cd2f8f774cc28"
-    },
-    {
-      "path": "docs/institutions/F01/system-07.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "3bdf7353f900664e6285d1d713f42b506d8c258ccac0240f0a517d370cc96316"
-    },
-    {
-      "path": "docs/institutions/F01/system-08.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "f207af3ecfca7fbc6110c0870f7561ac9af597ee753292cbeeacdf3d1d444282"
-    },
-    {
-      "path": "docs/institutions/F01/system-09.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "e2d950efcdade747113f81b659aa5f7566053c72ca8d33329169a5e0402bd2bc"
-    },
-    {
-      "path": "docs/institutions/F01/system-10.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "956d0212d13bf645837796c43b1b17daed8b8cf4885fdf6f3fc584459a635082"
-    },
-    {
-      "path": "docs/institutions/F01/system-11.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "8f561f3be7e98602f7dd56c1f2aaebae8aeef84024a853e4be422865f0c2703d"
-    },
-    {
-      "path": "docs/institutions/F01/system-12.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "3e063f4bb18059cf397a23df073f5b9e56508d4dd3fd2b0e1f8f503e66b43305"
-    },
-    {
-      "path": "docs/institutions/F01/system-13.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "3ed4d5e57d146a70b64697ad001ce4af920ed36b2f4c967fe3a6f9137620d0e3"
-    },
-    {
-      "path": "docs/institutions/F01/system-14.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "79ca4659f7126b176d53becb311c35c0208cc89be2f55e482797328df0ec2e69"
-    },
-    {
-      "path": "docs/institutions/F01/system-15.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "f617ee704dbe0ff8de590622607a472bffad4a8d26aec565a31af8fbbdfb44c3"
-    },
-    {
-      "path": "docs/institutions/F01/system-16.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "204b4a6f486d7a1b6babb4f3ad7dd658f71dd2ad77a34ec4c132c4ededa67896"
-    },
-    {
-      "path": "docs/institutions/F01/system-17.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "d15d0bc7513bd7c44f9581569fc74037435e91f25e6beb02b826f9644e28fc88"
-    },
-    {
-      "path": "docs/institutions/F01/system-18.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "62254c5ad619b85cfaa950e698c3abab9d5014157514ee5ea55d7a76f4c31243"
+      "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/F02/F02.EN.md",
-      "sha256": "abc86d640303380c99a5dda11cab2ca52ad60d95e2baf468a8d76755774ae06d",
+      "sha256": "0cd0fa8506de688b5aff7cbe346eaa5727245d32f73fa12d326e3e2f91c5d40b",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/F02/F02.ZH-CN.md",
-      "sha256": "30a741b815980c254f0d9ed4e9bffe2d2d81e15a49c3f049403e71b552cd396e",
+      "sha256": "dcb15dcddca3372c21af3158651752fc81ec67cec533406988780703b45c6a62",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/F02/map.svg",
+      "path": "docs/institutions/F02/guide-f02-arch.svg",
+      "sha256": "ca0284cc31afa008a9300b673d3bed20a9ae21a18ce7abb43999766024ed8391",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "2e8a3d5d226885ad54abd36909a86120e04a829637a2042d1712c906f27b1401"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/F02/system-01.svg",
+      "path": "docs/institutions/F02/guide-f02-mtls-credentials.svg",
+      "sha256": "54658b05fc392504a95fff22906c92644c79527e73e0f1271fde580e7478091a",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "2ca80844ffce53683f71cd979c5ba5b7a4589cee33e95af7e9d800dc0bd1949c"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/F02/system-02.svg",
+      "path": "docs/institutions/F02/guide-f02-receipt-clearing.svg",
+      "sha256": "83088e5181fd463971451fad63bceae35787098bb685fe63e21abc68efe83391",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "b48b80dc6e24b44ab9c2eb38dca0e37a58355bc1ccd9d1683f06b6a1ffad9c82"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/F02/system-03.svg",
+      "path": "docs/institutions/F02/guide-f02-token-custody.svg",
+      "sha256": "1e669b5190bfe2b16922077680cd99c054697b57124afa2cce7326c1ee343b3c",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "ce0c51f1051a9f4143758088922b85d78d253fb82bb242df5aea0e444f5bbdd0"
-    },
-    {
-      "path": "docs/institutions/F02/system-04.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "723a395bcb6a0faa0d6f0d50edf79d4a41dac71101de1472043231cfebdc895d"
-    },
-    {
-      "path": "docs/institutions/F02/system-05.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "bfb413c3cd374781964b96b148d2a80b8bfd0f27dff192c39410a750333770e2"
-    },
-    {
-      "path": "docs/institutions/F02/system-06.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "7ad747b41101829902b4e764c7be86e9cfda08988e01d6e685f360310e1cd6f9"
-    },
-    {
-      "path": "docs/institutions/F02/system-07.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "ffafd1940ba9a97f1c6211a04b304c2c85ae0ce49c787fca249ae36f8819d2c0"
-    },
-    {
-      "path": "docs/institutions/F02/system-08.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "bf1a6c33910db32d24781d64791bc978dfe35763fc9395efb177f7521adb4a69"
-    },
-    {
-      "path": "docs/institutions/F02/system-09.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "d367a0b6d4ca5276fe71ec9d3edbf7ab0fe8376244d48da6e2ec6e2585f692f7"
-    },
-    {
-      "path": "docs/institutions/F02/system-10.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "d9f294f637b77ee00d610768757a86c3b799f66905265defad5dd7250f6050c5"
-    },
-    {
-      "path": "docs/institutions/F02/system-11.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "7d19272939544db6bfabe1c257ad7be2498859f0e10a77906acb13955d3ff229"
-    },
-    {
-      "path": "docs/institutions/F02/system-12.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "5b3865e0e1aad6e56a59dc5f71ad61fba3dcb3937c078e4ed6197e72da80f4a0"
-    },
-    {
-      "path": "docs/institutions/F02/system-13.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "eea589152bc1f0bd78fe5fba1366a4dbd35f16269e1e06896f7d8eaf9d6766ec"
-    },
-    {
-      "path": "docs/institutions/F02/system-14.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "e4a6117ca13118b9e31d557b058f3a3045cf23126d9cbe826672440104db92f2"
-    },
-    {
-      "path": "docs/institutions/F02/system-15.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "4cf34d671fa1e68b8f71933de56bb71c2c9d0f7a5272b91c88358121593ab494"
-    },
-    {
-      "path": "docs/institutions/F02/system-16.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "0f50cdf9732d1f0c08910a964d158e827c69e7021cde17654bf1280e708484a9"
-    },
-    {
-      "path": "docs/institutions/F02/system-17.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "8ddaa5f4cdd310956a4a29ea8249055ffad92068912d4ff0151268771d103c5d"
-    },
-    {
-      "path": "docs/institutions/F02/system-18.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "0b50ad6175edda1ff7e47e76b1816f641cb37fd3ef2827cbca6d9a84e471e4db"
+      "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/F03/F03.EN.md",
-      "sha256": "a1ba061a3c6964a2fcce5c8a729bd12bedd53278ff010a2975ef450bcef27d71",
+      "sha256": "0fdd86b309d6cf70fc00864e0c1bad5eefa8da1cabd040681f10d9a9000df220",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/F03/F03.ZH-CN.md",
-      "sha256": "2503582635da3c033a38c9ed701eea7ca2ce8b501a19f22960c8c0a810a5f297",
+      "sha256": "8f2aaf73c53a9e1b06ce575b14df6138fe54a34be50f8bee8c470e7fb1615f71",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/F03/map.svg",
+      "path": "docs/institutions/F03/guide-f03-arch.svg",
+      "sha256": "49ad27b71c634dc45158f74b257efe304b671c56616b4ef857e6cfc7d635f2ce",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "1699705c7833d7bdc4e1ab7d8ce12c2d41182aaa09cc516afb3ce5270d349c3f"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/F03/system-01.svg",
+      "path": "docs/institutions/F03/guide-f03-evidence-boundaries.svg",
+      "sha256": "cd746bf7c3b1e54ce245be8f710a4d435bfb95f4efa68bb9d38ee790f9b18413",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "80c43c8d24bd7b09cd1de56c9fcd71937efea5047fcd507b285d6542c29ee9b4"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/F03/system-02.svg",
+      "path": "docs/institutions/F03/guide-f03-handoff-crypto.svg",
+      "sha256": "73d6e0f26475c9bced405c3c2c695ae775751460407dcecd68ac96b5d16d8a58",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "ea6454e68dfc42a7d00f4e71a611862af25ac0829227c883b0da04280571a936"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/F03/system-03.svg",
+      "path": "docs/institutions/F03/guide-f03-recovery-lineage.svg",
+      "sha256": "2d726f71f76918695a42868f07fc45ddfbf0c279b586ca16608745ed11f6a052",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "dbc69995dd558b6fc8e64590b7dc0fa6e6521221ce8c15b1847670930d2a5773"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/F03/system-04.svg",
+      "path": "docs/institutions/F03/guide-f03-timeline-rounds.svg",
+      "sha256": "77305f419c2d80f9c3815de581ac4c4fc57d2a86a448062a14a956060d564934",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "50aa4ca84d36a4c87b95a1665a20c9bf03806ec597cb9297a789ff41e14e90e9"
-    },
-    {
-      "path": "docs/institutions/F03/system-05.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "139cd3b85b1234dfb3e301baa2f26614cb391abd443dbd511f196d809e126a1f"
-    },
-    {
-      "path": "docs/institutions/F03/system-06.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "e91f7ecf89e3115b566e77604a40f745c9c55f1187162ab268b75c335f4f338b"
-    },
-    {
-      "path": "docs/institutions/F03/system-07.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "301e5b203127797d165df8c9fe261d802edf2a04c239bac46f66576a7533769b"
-    },
-    {
-      "path": "docs/institutions/F03/system-08.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "da7c9179808cb37271ef114230de87151e6c03c1c5888d543aa11f53a210db81"
-    },
-    {
-      "path": "docs/institutions/F03/system-09.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "ca1ed6b96ec9ab361a23ab3e68c8a4c0121acc9940bd2304abde60b9eeca6329"
-    },
-    {
-      "path": "docs/institutions/F03/system-10.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "910433c701a3a7d9f7877405e213c2205c0c613def5f078e264dbbaba599a96b"
-    },
-    {
-      "path": "docs/institutions/F03/system-11.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "dc8229eb6c951aadcc8ec03353dea02ed15b1c15e4acd39164e6f6ab8bf271ed"
-    },
-    {
-      "path": "docs/institutions/F03/system-12.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "d9e2084e459873e4421cb0858b5b2cc0503a0b6603598048671716d468f69ffb"
+      "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/F04/F04.EN.md",
-      "sha256": "3c9c5ea6eabeaf2580dc06281b08a13c3c2a642b333905d49f8b6a071de38cda",
+      "sha256": "733d299501f2b7bd6378d9988ac714361db2ef3ea6b5750ae981563c978ed027",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/F04/F04.ZH-CN.md",
-      "sha256": "2ba5fa150b17e944625faadd13f6e8966538f77f5f9f5f252bc7f3721eb0f697",
+      "sha256": "43016db90b69e21baa8ce94e2deaeee30065e21501c8204e1232885276cacf83",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/F04/map.svg",
+      "path": "docs/institutions/F04/guide-f04-arch.svg",
+      "sha256": "6fec17cb82c2806f0d0f7d1cb1d6136fdf4d9c967260fe9a89d5d156457e99c5",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "e1d0346a2477ba4409038000b0d2c566d7dd39989775f6915bd2bfbc42f4c503"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/F04/system-01.svg",
+      "path": "docs/institutions/F04/guide-f04-channels-compare.svg",
+      "sha256": "2e37df9354eee67184d6720837cb2dddb224ea8db503c84d002b637585128df7",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "91169c937990b8e2616cd65544fcba92c752c753a00c34798e7566b7ff9be816"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/F04/system-02.svg",
+      "path": "docs/institutions/F04/guide-f04-claims-pipeline.svg",
+      "sha256": "99787c84f80ec895384562807d812ee512f100142810cf434585fdf22388f2e5",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "d75abafeeaca79024cd265a5d63275964407d0669604cbb6fc363369996ca642"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/F04/system-03.svg",
+      "path": "docs/institutions/F04/guide-f04-hsm-map.svg",
+      "sha256": "e9e32579cd73848718272442456f092779331363f016f228a6be7e626e1b35ab",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "c32b33348afa3bc0c5db59c5dee7651e175b4467a525f4fe8ca0f9b5ba0c519f"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/F04/system-04.svg",
+      "path": "docs/institutions/F04/guide-f04-verification-horizon.svg",
+      "sha256": "eeec003e9bb028dc69f5a535766ec5bf2d89c1c011cd72b61a8b0aab4b98ee60",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "a47a94684a9bfaa8e55ba2217efb5963778b667b5058ff8e2a5a8ba033bb3b69"
-    },
-    {
-      "path": "docs/institutions/F04/system-05.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "a0aed003358386ba8c5c2da2a8a3c0c0bb1f148876478a97245e6c6501de5ea8"
-    },
-    {
-      "path": "docs/institutions/F04/system-06.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "bddf8308fe0bd7608cef4097c9de8935c5bf019471f9ce78ef748d9d10f70ca2"
-    },
-    {
-      "path": "docs/institutions/F04/system-07.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "eae09409f1c9f12a886fb3b80d0477247cb65545c00859f05fa7d986e802e16c"
-    },
-    {
-      "path": "docs/institutions/F04/system-08.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "6cd2ae875121f901c07e0062ce03b101adf0f6008b601122cd33492b1b95121c"
-    },
-    {
-      "path": "docs/institutions/F04/system-09.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "58ad00d7200cdafc0506d4dc345cdd267b8667e3bc99a44335bf1dea88410b93"
+      "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/H01/H01.EN.md",
-      "sha256": "c16b86151c5f06dc1229036579471f1e435f50b5c96935eb47d31a2de4f1028d",
+      "sha256": "5998ed5cf4f8ab445d639247ac15bb95207b36f4b7b513225fdfe4d3e6ba471f",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/H01/H01.ZH-CN.md",
-      "sha256": "4053f34eac1b11a588f32eaa244872f23d9748dc7c3fbe4285074a04fe439188",
+      "sha256": "3daa8e395628c304112986b65bffb27af29b683737b5c653ced7334d16d0afd4",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/H01/map.svg",
+      "path": "docs/institutions/H01/guide-h01-arch.svg",
+      "sha256": "baa73b214ed25971cba2668b380880fddc5c01abe0bb840db3c673a7e468da8f",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "42e26c6b0b6b59387060ea152add7b88ea2aa3be37f5ac90e7a6c5a42ef67058"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/H01/system-01.svg",
+      "path": "docs/institutions/H01/guide-h01-checkin-layers.svg",
+      "sha256": "48ff8573f3ecb7d44dcd58053eb07faa47edbd4c3c6d135d5cbbd6fda414a95f",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "6a974408d397744c1d8f58b888e844a500043fe9e20b970ea589474c85a9c21b"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/H01/system-02.svg",
+      "path": "docs/institutions/H01/guide-h01-round-changes.svg",
+      "sha256": "a466fad62138064e4da65418560dae371f84ea1a821acb99c13ddc37de89d2f7",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "dc2e3b36858ae57f8f3eff5e7eac428e8859b2ca656468ff19bac1e1fc73b587"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/H01/system-03.svg",
+      "path": "docs/institutions/H01/guide-h01-ticket-horizon.svg",
+      "sha256": "39f9f6c5d64f525562872b96a5228e3e062eef8899d1468250a97eab93d0d23a",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "21ef3645142d3886b695ab7973a6d33fab4b4fabcbcb6bbd93ee53f59d584697"
-    },
-    {
-      "path": "docs/institutions/H01/system-04.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "1445035454804022827346b376c70bef0cbcee6a4ffebd4c00ec168fa0eabfe4"
-    },
-    {
-      "path": "docs/institutions/H01/system-05.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "ed262aa9fe1756bf7c00e25fb5e7eddcbdd1b8acdf3cbd71988074d46b743277"
-    },
-    {
-      "path": "docs/institutions/H01/system-06.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "949429fe6a6fff41a8dc77d1a64fa161bb49b8611dbc810b3618df6b5f09e7b6"
+      "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/H02/H02.EN.md",
-      "sha256": "dc24bc35155c0549f49fede9bfc92b979c21dd49fba345726033bac27a22d8e1",
+      "sha256": "44ac375fbd310896e3514bb93ed8d315b897f1db971315354239fdc7304f988f",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/H02/H02.ZH-CN.md",
-      "sha256": "5812e33a7629b82e9973f487ea1e473199ac5269e617d945cdbf4c8efa7cbd63",
+      "sha256": "ff905c6612ef912bfed83ba31dccada2ee078729248a0a128597e5dd359616ca",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/H02/map.svg",
+      "path": "docs/institutions/H02/guide-h02-arch.svg",
+      "sha256": "15c92d3b4ed84404cb94c8d7d950e63480a168cc5e02fe546d54ba595a8f9bdf",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "34c5036028fae61206acd33967018244c855d58d1a556158702a082dd9516a66"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/H02/system-01.svg",
+      "path": "docs/institutions/H02/guide-h02-handoff-crypto.svg",
+      "sha256": "5dfb62782fe618391341a28c8935745210d6e836431be7d381ebc7f713ec7786",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "6f1688e48af551360b76227c12f89c220872a9fba7d01df0fa8a3bb0ccb79bdc"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/H02/system-02.svg",
+      "path": "docs/institutions/H02/guide-h02-read-timeline.svg",
+      "sha256": "d67aa94dc023dfbbc43dc2e5deea7e9b38ae28f48f9eb04875381e78fa1ccc34",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "9d07cd56996b48141db2e26c4caf461a222721a97bed44c0e5752d792c3402dc"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/H02/system-03.svg",
+      "path": "docs/institutions/H02/guide-h02-recovery-creds.svg",
+      "sha256": "5874370e5b7d3da0e1d4c420d72f551d5401a4639439c0a403ca8bf95d86cdb1",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "75a344708b850f3ae9d2fb90b35a1878b97e3f62020e47c1b8938f64db3b77d5"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/H02/system-04.svg",
+      "path": "docs/institutions/H02/guide-h02-round-changes.svg",
+      "sha256": "d426e66fcc6e6671b32d4f8cf55407a827ad240ac30274734a59019874719fb5",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "4d9d0ac265048dd6c863ae9f061aa9e6086c3c82eee1be3b7673935dd191a3c9"
-    },
-    {
-      "path": "docs/institutions/H02/system-05.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "4e5cf9c4fd47e8a5c10ce6cb11eb71fb87bc1390dd1fe3426532283d25df3209"
-    },
-    {
-      "path": "docs/institutions/H02/system-06.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "732fe6554c6996f5d370162ba1bf491dc51b1aa2aef397b8a0f70fd0c851c1fa"
+      "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/H03/H03.EN.md",
-      "sha256": "dccc1cd3137593ca3af9fc01f4abe5d9a0de6c95dd9bfd2bb0e41b9612721383",
+      "sha256": "3921da2f572b217a0a152862e85213471fbe2a0a474b6a1d97c6c1a33112950e",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/H03/H03.ZH-CN.md",
-      "sha256": "71c53f7c307479b96761bb0b3446a735c5ffd196ac1eef836cc4cbaf905222d4",
+      "sha256": "8824f35f1fd800cd31c2838ea6f84bca48a017219ff6baf7cea24bed0a117674",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/H03/map.svg",
+      "path": "docs/institutions/H03/guide-h03-arch.svg",
+      "sha256": "b4a4af64b39cfe3ec39152277d4db901d98131e6480ee104d79493e6ef446c73",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "9b62818b372af224cc4d343f03b14f569ef3c27df3d136b8d5338cf6d441ce88"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/H03/system-01.svg",
+      "path": "docs/institutions/H03/guide-h03-crypto-layers.svg",
+      "sha256": "6bebdb36843bac09c4754b9eda1dd585bfc71a4a116a2b699ca57c3f5ac8a6c6",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "94ac734ccb893478571aad67038213b20182c51dfa33b24d1d534ac777212d47"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/H03/system-02.svg",
+      "path": "docs/institutions/H03/guide-h03-handoff-seq.svg",
+      "sha256": "987b248c0e08c91b560f65e83a22a532cd7ce2852b8995deb33e624c328f8d4b",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "58b40c31d919dcb0325b2a1bcb0ef133fe76ee0d9fe0a85eabc32c506d5bfc75"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/H03/system-03.svg",
+      "path": "docs/institutions/H03/guide-h03-two-rounds.svg",
+      "sha256": "00d66e8549767988234a74537febcb041c61ba0147aaa0061b436690e4ef2bce",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "748f24fea894f38314f03e68a91308cf6babe3bbb5d17be455e895ad801e2a63"
-    },
-    {
-      "path": "docs/institutions/H03/system-04.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "884db6950dc880c32073f950de96afe6627d8fd8aa5fcdd4691c83b62d892a9d"
-    },
-    {
-      "path": "docs/institutions/H03/system-05.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "e718ced2069d1365be076328d04dfd01e78a29e80492eba4608d392f80177f7a"
-    },
-    {
-      "path": "docs/institutions/H03/system-06.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "8d02a9729f6e99ea423f4fe75e554327749986270e0e08697916a1f7f4c3164a"
+      "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/H04/H04.EN.md",
-      "sha256": "76e8e45d4f63a7cf59a766993b5a50cc00d73a7ea03fe52ba001dee3f5898b45",
+      "sha256": "47539cf9698d2dbba69b86896c4fc57d1637d57274de9359007ab0d6dd7c15f5",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/H04/H04.ZH-CN.md",
-      "sha256": "c33fa2ddd7e5b2c5ac3aa43502feefff41000f0a7465f3caf5d15073842e642b",
+      "sha256": "da739f18c3e159a4de56805e88e52f3ab416bbf2f62ac7a7c1c5a266eb744a0e",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/H04/map.svg",
+      "path": "docs/institutions/H04/guide-h04-arch.svg",
+      "sha256": "0e1e123c7dabfa0a90672cb9487fae20a3a95795225a4ffb4e5efb738e471bbd",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "c4c103f0db051080043be27a5e16bf7ad3f0a255836e13ec2233eda5690e699d"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/H04/system-01.svg",
+      "path": "docs/institutions/H04/guide-h04-crypto-layers.svg",
+      "sha256": "01f8e124b8013301493c850d3cf5fa84f08a7e8e0fd471e72ba4c8377ac00b8d",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "c58bf1170617bb0d52e91c7624f5fcd3e90371ef01236bdc6f32174dfbbfc2a9"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/H04/system-02.svg",
+      "path": "docs/institutions/H04/guide-h04-receipt-sequence.svg",
+      "sha256": "ce2243553fa8e8f7098dae44007149751c76923040e132f0af72016fa460457e",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "abe62fdb8d5d03b9cdf95f816c93b9da2ade15af16db54b05985f9b65c08caad"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/H04/system-03.svg",
+      "path": "docs/institutions/H04/guide-h04-round-certs.svg",
+      "sha256": "e39957a10169e1328983f82b99ea7f46c821a3add3b032f41de4a669818d396a",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "b628ef795ba3e9657c229f8f9d3765ccca5de2087c4dcea974e2d1e3ca690cd1"
-    },
-    {
-      "path": "docs/institutions/H04/system-04.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "04d760f47a057ae9c34fe000664a7406ea74d6b5a7a0ff1742a917527ae3059f"
-    },
-    {
-      "path": "docs/institutions/H04/system-05.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "57bb0f7d4734d991c2d3d23ecf279cd09924c26976e12692400c7d82dbf77afb"
-    },
-    {
-      "path": "docs/institutions/H04/system-06.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "8680ae1d1e8ab9b7ffa51b6b88eb3a19e2623a04f23dd2cba35fb586c7eb1fbf"
+      "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/L01/L01.EN.md",
-      "sha256": "ebc6962cf7a3565cfbf0445f4628e8410231b1d804fc639e696ac0e78a4badf3",
+      "sha256": "e9325b7ae84bf3d33148c3ca2d1c71f0d181e29ee059442a7f9768842e552b34",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/L01/L01.ZH-CN.md",
-      "sha256": "7e33686d7b0b216fb958d9e3254b04402df309c8ccd3065510cbbe89983069d1",
+      "sha256": "31a58a94ee75b94f0fb00eadb177785584719b64ae3b8020e9c0642d087bb34b",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/L01/map.svg",
+      "path": "docs/institutions/L01/guide-l01-arch.svg",
+      "sha256": "5c68889ba930ad56d3c47b0e8343f3b7cfa84bdf0fd9393c4d6d46774c3e745a",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "22dcd88775a453e28e54c4d9227cee160b82315e2381d5b9d002d7b70de04047"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/L01/system-01.svg",
+      "path": "docs/institutions/L01/guide-l01-cohost-certs.svg",
+      "sha256": "7887f75959e266552889f7787fb45c79e7d478793c127d12d3346319020dd8eb",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "455c24a0732f4b0c8762dc95acaa6821288af518d5f708451534cd8be8ccb66a"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/L01/system-02.svg",
+      "path": "docs/institutions/L01/guide-l01-custody-timeline.svg",
+      "sha256": "555eb935d160e8e2f25f41bb67e8b26ceaa6cff3a453196d43c1d2582e2823b1",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "551c0b9463303185c382fa5ba62699722717a53e0b8f61f0c3605d617314ccf7"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/L01/system-03.svg",
+      "path": "docs/institutions/L01/guide-l01-intake-proxy.svg",
+      "sha256": "a599eb3abf122a0825a94751debd5cca7a347deb40116b4272e59e85a788444c",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "19e93aa59fd5913d8856403a50dd73afcd6b5136532a4fdefcbb6b7248b2652d"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/L01/system-04.svg",
+      "path": "docs/institutions/L01/guide-l01-issuance-layers.svg",
+      "sha256": "ceaddfb220ca50debe401f4d8f0d8136bbae8992ace8cd709e7cfd4ff7f45f63",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "f69337bc8fd32b06eef8dc7ef86650424dc56e1cc7520bfefd87659ba173a2db"
-    },
-    {
-      "path": "docs/institutions/L01/system-05.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "0d908e6607cdadeb26955d4b219f4f8bac905f8d49231b64f85eb65ec699f2e2"
-    },
-    {
-      "path": "docs/institutions/L01/system-06.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "2996a7a3d462049d6ce4a71e896bbbe6eaa1bcda0e457572b391418253977169"
+      "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/L02/L02.EN.md",
-      "sha256": "5dbbf6a0c42b271aa7aaf81f9799d603bd3fdeba5fb9542c805ca3f6223b647c",
+      "sha256": "dd09825c5db1cba9172772966a0a9a234d1609a1540e706c3107a40077caa204",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/L02/L02.ZH-CN.md",
-      "sha256": "96d027a70fefd0e95e742e0c50680a240f1c7ec2136f7d939607cbbd9ea812c8",
+      "sha256": "331b9b2e59febb41789e57501c0b91b2ee046889ed2c1d8ccb7d09513ed46b40",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/L02/map.svg",
+      "path": "docs/institutions/L02/guide-l02-arch.svg",
+      "sha256": "b13ee08ebf99bd6ef19a144af5a7d1c38ce55bcfd2b6a814fe442e28266cc1e8",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "f576beab02c6c823cc08f7370c3a597dd2e6fa959f7c126c3a11d516777c107a"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/L02/system-01.svg",
+      "path": "docs/institutions/L02/guide-l02-cert-map.svg",
+      "sha256": "f20fdff2b10ee9506d694b70e1c8308f123fc7e3c96d357de9f179dc2f90c2e8",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "44a28945aba989b3f23adc392e566fa91333ebd90221bab499e88cc13255851d"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/L02/system-02.svg",
+      "path": "docs/institutions/L02/guide-l02-crypto-layers.svg",
+      "sha256": "19ce1a412aabaabc90666df19dfcf39f3ca11d0e8eb9a94773ac3d0d0074ea36",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "f18347337f73557de98a48530b634ad8004dbd9da29a751655ee1ed83e0574e7"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/L02/system-03.svg",
+      "path": "docs/institutions/L02/guide-l02-handoff-timeline.svg",
+      "sha256": "a6dab94f4cd728ac102af3ad1d2b73c16c51e156f9e6ea685a50890f90f6562d",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "83e3a11152d5292fb033b8fd230f00132eb190d21836468eaeb6f52cf9a0b364"
-    },
-    {
-      "path": "docs/institutions/L02/system-04.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "a8b1d786f28ed07ca834caa986092e3bba9ce7f41d357fd8ccbc6eb3ca0c41b9"
-    },
-    {
-      "path": "docs/institutions/L02/system-05.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "1eea9dcfee3307031b00e6a950a7d6084824c31a6b252d3c7d082ab2e92b67cf"
-    },
-    {
-      "path": "docs/institutions/L02/system-06.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "ae121d5e59f1ec515cc659f77dd5f38bf45ce8bc3f52639cb784aec9b5bcf2d4"
-    },
-    {
-      "path": "docs/institutions/L02/system-07.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "500faad9faaeca12c06f251ac2af6856f9c1e528785dde103918e0ecf9090bfc"
+      "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/L03/L03.EN.md",
-      "sha256": "933543f348897c6317605f0ceb0a68c54d1510a3babf52d3da64740ccb08b96c",
+      "sha256": "e679f3dbb82923263d6a14361d779649afa303401e9c3b93c7daa8ff35814fc5",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/L03/L03.ZH-CN.md",
-      "sha256": "d788e722a60dda49599c76a977db77af7b4dddf4986b2f8759fe6c7f69e797b2",
+      "sha256": "16d5569146133c6e4b2cbed0264d31a3a49c8c02f332dc4a1761f88b965d50bc",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/L03/map.svg",
+      "path": "docs/institutions/L03/guide-l03-arch.svg",
+      "sha256": "5548b337d88efd39e78d9d2fe3d2e47a4350605feabc10fbb0ebe995949c787c",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "4a08b48f99c93c1004f12bed269f708f200c95989892f201bf9f5ac86471b495"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/L03/system-01.svg",
+      "path": "docs/institutions/L03/guide-l03-cert-sharing.svg",
+      "sha256": "5c6ff11b810dfb2ef81ee8ae11c9cc7b653b7d2ad99741b5758b0b0c32276758",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "1363ade8790dfb9d17da91951a5c4eca0c4a22e9604bb8e9d3f01022aa5735c7"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/L03/system-02.svg",
+      "path": "docs/institutions/L03/guide-l03-handoff-crypto.svg",
+      "sha256": "2b0702d8df6300afa684bec7547bb3b3280ab3d822cc6ed006b2d83b4c45ad39",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "7f75304fa55d01eaadacad74bfd8d2909d246a9ef4a2c0f194c345b79e5e03db"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/L03/system-03.svg",
+      "path": "docs/institutions/L03/guide-l03-reconcile-flow.svg",
+      "sha256": "40af327cae85ddf103126229c0d592e16566534cf65f6ae0e060278ccfb1ea08",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "cd09aad7f3fa21be9c7226d3f8c24adf90f59926d56c465a77b1ea77b75ec9c5"
-    },
-    {
-      "path": "docs/institutions/L03/system-04.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "f76e916b152e071f101fc525ca291d52351709bfc3db5ae5740998e411ce2cd5"
-    },
-    {
-      "path": "docs/institutions/L03/system-05.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "4b7d0a906a98b8bd0f5da43f081e65591be25d8edaf4b99066a3c28ecbd45cd6"
-    },
-    {
-      "path": "docs/institutions/L03/system-06.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "4498825dcf79482bf4015ad3208d29bdaa6b38486bd720d96f64287092766e93"
-    },
-    {
-      "path": "docs/institutions/L03/system-07.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "c5c97a02d479aa4a2f13c1fc39a1f90b2d795b6fd4f276923dc3b05afd7c85b3"
+      "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/L04/L04.EN.md",
-      "sha256": "3e7e12c29c847ec732cbed32fa34cc8044a5268d7c3d613934dd7b982f04c596",
+      "sha256": "3f17ff8f9740529c5d91edbf80230ed1d65ef91a2d25b249033f31784283c50a",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/L04/L04.ZH-CN.md",
-      "sha256": "42a560246a3a5a33370fb41c3c78736ee1bd87ca01591b39552bce4f4f5d59b1",
+      "sha256": "2d40f956c46c5ec00dec9194a321e9f157367e8dccbe48edf2f37faf015e4e00",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/L04/map.svg",
+      "path": "docs/institutions/L04/guide-l04-arch.svg",
+      "sha256": "c01ebc4fb22111d3fe8e70144e4848db3c8d90768a5cd817b2a617569a04568f",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "2873d3316f68e3d47ebb548b64e09ac4791ca04af2ba0fe38c4f7548aa5bf00e"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/L04/system-01.svg",
+      "path": "docs/institutions/L04/guide-l04-cert-copies.svg",
+      "sha256": "c5d2db013b77b7601526f6f5c8c0596efbc4e26d288ccb0067a1f205384312b8",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "18fc52965e436ba8e4651901f5eac2fdcfc4a54dc51ce2dfc65c7a68e3337f5a"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/L04/system-02.svg",
+      "path": "docs/institutions/L04/guide-l04-crypto-layers.svg",
+      "sha256": "24d4d6c5758cc809d5cb06a476137b3e4374032f73920bd3ce9a157581c999e8",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "2601dae0600239cdfefb4ac9dcdf025d42ca5befb7cdc20d8f7521f948b65b20"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/L04/system-03.svg",
+      "path": "docs/institutions/L04/guide-l04-route-cohost.svg",
+      "sha256": "7915c2c8106ac42301b8ad777f002a36b385962ca048804ff782d6bc80d30adc",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "6e685948ac4fd9be1ee11bb6cf4e68a558af376ade98043d98b93562b4918b2e"
-    },
-    {
-      "path": "docs/institutions/L04/system-04.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "5a3fbe30da9476c20a989e5981a45ec1e2f265437d833750e302779c44fc2a42"
-    },
-    {
-      "path": "docs/institutions/L04/system-05.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "7b6019f992a4bc9ac68329662be7fc88acf2c8587d78cdca077f56c7af7c4050"
-    },
-    {
-      "path": "docs/institutions/L04/system-06.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "ba0b3a9ca8853d11e53f15969ed156878a7382d034b5516336426e358777862f"
-    },
-    {
-      "path": "docs/institutions/L04/system-07.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "7aa4d45322061a5c68637238c86433d27e1e10f49ad699c346ba5e7eb87d34c4"
+      "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/M01/M01.EN.md",
-      "sha256": "ee3648e0940f000bb21d0fb9018fec0371dca4dd46bda980af4c9624170b1d3e",
+      "sha256": "9f27cff9939eb6e63dcd935a602b40956006ea4e306176c974502b7afa32f90d",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/M01/M01.ZH-CN.md",
-      "sha256": "8eaf387344843ab55eb9ae0f4c86559ed09f7fd2f39545a92825840a566db329",
+      "sha256": "b0b18205cf35fd9e2442b65bfa9622f5f087ccc563def4a8dfb5f7cc14782a50",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/M01/map.svg",
+      "path": "docs/institutions/M01/guide-m01-arch.svg",
+      "sha256": "9217f7865e19f5156a025625f55157490c160e9ba96eaa23055bdfb150ef6b9a",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "444de79b6fd338230ecb74ada29ee250875361481ca7c3452d36e6ee3caf7bef"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/M01/system-01.svg",
+      "path": "docs/institutions/M01/guide-m01-archive-gate.svg",
+      "sha256": "cfabb82a0392d516e78a306ea6e244b5a1a384768e2ebad86a5afaaa98d8a833",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "2fe949500072fc1036e1bbb7857dea776d2b64638915ca6e5d28544b6a5f15c5"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/M01/system-02.svg",
+      "path": "docs/institutions/M01/guide-m01-line1-layers.svg",
+      "sha256": "75114749553dbd02d39f9f5a52961f0d1a283ee7a2b505f63956fd1866977356",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "9f30e2882627967db701a51ca3c4bfe43e37c114303e275e8fe0a7fde024ea6a"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/M01/system-03.svg",
+      "path": "docs/institutions/M01/guide-m01-round-changes.svg",
+      "sha256": "f18cdc2089da94c99a9b130e438a8d1264070135b853ccce7a3bf2ce84aa5eb6",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "3fb5e1ffb1f73cc5e17527ce5458f6affe92bcdbc22218c263f2c8ec8950aec2"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/M01/system-04.svg",
+      "path": "docs/institutions/M01/guide-m01-two-lines-state.svg",
+      "sha256": "26f34c9c93acd2e9d7aa5f8fd238565eb5119157afcde26942fbfc80c1ae52e4",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "f978e88edd02643ca363610967ee963b55d1654b51c3b563e7a495caf1cb3b5f"
-    },
-    {
-      "path": "docs/institutions/M01/system-05.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "5ae8919398527e362fe9b2746c0debcee73c3b4c4d84aeef1deb8489a92b5ef5"
-    },
-    {
-      "path": "docs/institutions/M01/system-06.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "7049dae49f07c90725f97d672eaeed8fafc16e43967f08edeb31f3a24b5ad2ac"
-    },
-    {
-      "path": "docs/institutions/M01/system-07.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "0fb9ea046bf753f24e75dfb10d47d53d463686bafeee121aec69ce8f1234075e"
-    },
-    {
-      "path": "docs/institutions/M01/system-08.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "0ed11692ae9ece6b7e3326f7b2dd9dcfbd80fc4cb1faed40610c2d38af0392e8"
+      "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/M02/M02.EN.md",
-      "sha256": "83a0e586511368fdf73f3063270b733e7f5a74aa5ad4f92154e0228883102c2f",
+      "sha256": "87157f3c842136bf38f7c662638cba4f87de7b7bdbc6eba890617052452220ec",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/M02/M02.ZH-CN.md",
-      "sha256": "06086750877064e4e99c2f9f7c24014738eab5234699e1cffded09622899643c",
+      "sha256": "c570990e7d7a39eabfe929dc45c7f257e67007bb47276e1b6026d67dcb0faeb6",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/M02/map.svg",
+      "path": "docs/institutions/M02/guide-m02-arch.svg",
+      "sha256": "ba695f7e3abffe02b305dbbdf9570467e49396f928a5d7fb160b718f4654967b",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "dea2e806007fd567334ba1eb86197f03e33965258126d7a9b2f250b83cdf1e34"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/M02/system-01.svg",
+      "path": "docs/institutions/M02/guide-m02-handoff-layers.svg",
+      "sha256": "5ecea232e2efd4420338a7366e87e9b66432c4437bc96f88f03aa0be613485b9",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "9343b6038a296ecca445151924661c9fc79ed0817d9c4c82be187c1f7eea75fd"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/M02/system-02.svg",
+      "path": "docs/institutions/M02/guide-m02-pqc-profiles.svg",
+      "sha256": "e73b167975bfba67c8fba10fc59672a219d223e50934751f07c4af246402d71b",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "d0ec15bcd3d50bf8b79db2c82ae162bc561f38e4edf91a63d0e85581a97d98f8"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/M02/system-03.svg",
+      "path": "docs/institutions/M02/guide-m02-round-changes.svg",
+      "sha256": "91c99d8b55ff604a9ee1cf028d7294c533ba78461542071feb2654f2d5362fc3",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "5fd6d32596c7c7d9a8481136be3b2c76d567bc56d95fbd39903158e9735addc2"
-    },
-    {
-      "path": "docs/institutions/M02/system-04.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "ebac2190f2a1f5cfb7306adef797181ef97e0f465faef4253547b263313459c9"
-    },
-    {
-      "path": "docs/institutions/M02/system-05.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "d07a82d16ef07c54690fa7a1c4d7d96d1f3288c7808db2f921336c3a178681ab"
-    },
-    {
-      "path": "docs/institutions/M02/system-06.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "efb25896c59a6935d98e34c540891ac51f18752edd980a44fdeb811b8fc37e93"
-    },
-    {
-      "path": "docs/institutions/M02/system-07.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "304f8107432481c32520ba6d68623165d513a4f93d717e5c46e425f282468160"
-    },
-    {
-      "path": "docs/institutions/M02/system-08.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "1a91041df840e4a2f553c673166f8e9dd78325b0296921e7b73146eeb3538c52"
+      "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/M03/M03.EN.md",
-      "sha256": "ae58cf28ae2cc40fea39f0735959ca202f565431f0fe5df1145fa4882011c6cc",
+      "sha256": "51e56aa13f16d6d9177b046b6651e4bc47ce9b7fdf8ac580c3c00d105aaf16b3",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/M03/M03.ZH-CN.md",
-      "sha256": "46a5c91275cbc20d3088f9d6774f228ac89d89d3f91b8154db9d95d71af95592",
+      "sha256": "52c790f36c68a3cdf109b3a499bcf0498d7b090db24c178c2821e37cb3528cf9",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/M03/map.svg",
+      "path": "docs/institutions/M03/guide-m03-arch.svg",
+      "sha256": "68b5539baffaae4219370b2a3a1ea0decf8f89bb19601531ce1d260532d19d66",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "14bb1e83f3aab4d37703eb6f66ad95e78da529a1777770c2f0470c6defc52f08"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/M03/system-01.svg",
+      "path": "docs/institutions/M03/guide-m03-handoff-timeline.svg",
+      "sha256": "fb8b208fa03024414fa0cfebfbc76768d4124765ef0b930021af7ca453dfd8e2",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "981dfb5d2e1cde61ade02468d1944ee0388ca0c1bf76c3db26182d333ee42890"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/M03/system-02.svg",
+      "path": "docs/institutions/M03/guide-m03-retention-horizon.svg",
+      "sha256": "458c72488d68f0ebb412786f04cd3487fe15722158ec4a07be75dfb9f05e1217",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "44e64c4caf31aa79f10c83372055d8f535ec8a766b7229849287de52ba7cf4a4"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/M03/system-03.svg",
+      "path": "docs/institutions/M03/guide-m03-signing-layers.svg",
+      "sha256": "fbddf0b886bb5796f48c8ba97f0b9cbb55f6b72cd3df75ea6a8fa7e57340f243",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "6ade694e63187aee91366b21fe0c75d6cfc49062493e556f8020a621eea560e9"
-    },
-    {
-      "path": "docs/institutions/M03/system-04.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "68891ec72fa3003ba8a3b921941cf2c6e82a780e4190f261f07d213ebdfa13f2"
-    },
-    {
-      "path": "docs/institutions/M03/system-05.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "acbc9b9744ab5bbde05700d3d1bb41ab8b8cc092da4638d882bf01a1bf4866b8"
-    },
-    {
-      "path": "docs/institutions/M03/system-06.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "90e5a4f3ee0087adddc25441d0eed0ff716e1ce7ee8f2274ce9a61ee28a7dc07"
-    },
-    {
-      "path": "docs/institutions/M03/system-07.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "c9f48f84c1769b93fc84de41910607b8673bb7fb94bbf9fb45bc3ef11594a9d0"
-    },
-    {
-      "path": "docs/institutions/M03/system-08.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "ec53a25537653f896f9f78a03ba82c30df432650389381640a6b926418dc17fb"
+      "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/M04/M04.EN.md",
-      "sha256": "a7afa0ffff3b1c37e15f2eb3abbb88197b9da8a777c3158025ebbedddc2b19fc",
+      "sha256": "3342ec700e64c825c9c85410d4c5b13d663cfaf4b8f5379bd1c646acd656003f",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/M04/M04.ZH-CN.md",
-      "sha256": "8e95115ecb9eb265c0d805664dd78193955b67ca93eb41b83a0ef45df50e300b",
+      "sha256": "fac443dcce0f178745618bccbfd102f6d59173b2b9428cc1a81bd6d285178fba",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/M04/map.svg",
+      "path": "docs/institutions/M04/guide-m04-arch.svg",
+      "sha256": "3bc78000c492fa9c4ff25e43cb091ff6d926ed5479770ea156c21dfe7d39c503",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "16a79b865d4830a8a91d61801012a6e5f32328d5c80cfba68526e1eb4fd04387"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/M04/system-01.svg",
+      "path": "docs/institutions/M04/guide-m04-crypto-flow.svg",
+      "sha256": "c4b66d7598f64288f735505b605091a9108b40f32ea4f93ccd8341b2bffc5171",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "2c62d0c974161665e9bec819215c0a5412af17d0ff8ff1a3fa97e02710fcc7d3"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/M04/system-02.svg",
+      "path": "docs/institutions/M04/guide-m04-dedup-timeline.svg",
+      "sha256": "be5228e7922129c82dbd1a48354326e1cc25f2890c17655365fac8ca3939cb2c",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "438b79edc59ca796cc7f793d8c26735ea7e1a01f6739d0a4b747ca8cd11d72f6"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/M04/system-03.svg",
+      "path": "docs/institutions/M04/guide-m04-recovery-rounds.svg",
+      "sha256": "f70c6e3a633b029cc4e9b5716d8096c68d6933ed11bfc4be5356e31c88b64dab",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "a85fb80af4090a9c18e1b9968ce9b774ce57cdaea22865a968a4abedfe54278c"
-    },
-    {
-      "path": "docs/institutions/M04/system-04.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "b15af1e3885307c333e20bc18b43a600a6a225d7d2c70371451cbe09dc9c23fe"
+      "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/P01/P01.EN.md",
-      "sha256": "5e084e2e3a17d209bd1a3ed10bee3fdfeb2f6e14f775790d2c0eba9271dcfa81",
+      "sha256": "ec779ed024544ae73bfbb178f0f32b3b5f22d79cc1258ac2761f77c19bea264d",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/P01/P01.ZH-CN.md",
-      "sha256": "abecb483a43f0152774a87e6437039cc3d760692440d310ee070249d25d6c5fe",
+      "sha256": "47878408c7aac142fd15dc379c2f84394d3202ccbeb5c09b4da6d602aba0a5e4",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/P01/map.svg",
+      "path": "docs/institutions/P01/guide-p01-arch.svg",
+      "sha256": "bff7af9b853f5dc5ad3a114d73484f080b76ae79a12b40dceeefeb9d9b1a8e2c",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "3676e8c357f6607aab2584a36fb45b4444824294a4106c56d5b0bc7e586ad908"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/P01/system-01.svg",
+      "path": "docs/institutions/P01/guide-p01-batch-timeline.svg",
+      "sha256": "539c888b76fd23350d69f023aa78818e3635af809bea3e9e08e361c8bd57ef81",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "0b4b512fbad63906c49e3a10109b8c33815a3853e4ba86ce21890940f7f89a6e"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/P01/system-02.svg",
+      "path": "docs/institutions/P01/guide-p01-handoff-crypto.svg",
+      "sha256": "0bcfb34d15232d35fbbe817ff945b0e21c286fe40d3c6afa426a3b7f7ea25b2f",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "bb2cf622854b56c071ebd79403c86a8bc247ad0369afa7fb46406cd7aed41b53"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/P01/system-03.svg",
+      "path": "docs/institutions/P01/guide-p01-signing-trust.svg",
+      "sha256": "46101a86f0c882b8b76f6ab3424062cd738bb471537b86dc55f1f4aefed31300",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "5bfc9b3a7438de38889b1b25a60b50e5eea0d43820fe7843797c0261a13476a5"
-    },
-    {
-      "path": "docs/institutions/P01/system-04.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "1a3b9e8e38b5b267b629df9b2cd10e40d7b794a6533f70a45464a72037f487c1"
-    },
-    {
-      "path": "docs/institutions/P01/system-05.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "59ff1d694ef2942f7dc3ea887185cc29c1d807e2b3c9b12e947b25620d61886f"
-    },
-    {
-      "path": "docs/institutions/P01/system-06.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "9af22605adc291324a07fe288025e28ab2c893a3ad84eeae619d70c68451b2fc"
+      "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/P02/P02.EN.md",
-      "sha256": "c33164c126cf13c26c009ce6b0030c71412ad18c5fb7754ab988856fe2c09fc7",
+      "sha256": "7f15be54c9078b0ff952ae6fca1b554320798fbea319fba67d1cfff1ead1a579",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/P02/P02.ZH-CN.md",
-      "sha256": "c1874e23c9e632c14cff4e8ebf526d09a6d3f6722e04c82e971b00011db05534",
+      "sha256": "86d2d84f65d724bbe8d4fc45e488a1d99f04756ff97f7e9ea2a592a5aac9b3ea",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/P02/map.svg",
+      "path": "docs/institutions/P02/guide-p02-arch.svg",
+      "sha256": "f2a040c8388b528f5dbe3dc0bbcc96f849e5f5dc4bb61046c42287dc863cb5fb",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "a47bcb3d46c5cbba8fd276db1fc8c9fc8c77477dd84da7fe493d27fc487e2ed6"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/P02/system-01.svg",
+      "path": "docs/institutions/P02/guide-p02-cert-distribution.svg",
+      "sha256": "2754ad0d6b46c46539364631e29a424713177ae933f1160e30943272727b3871",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "be0a8117d8528f82f3360918c5b9a22371a0779a88bc7ca4d91628282c09c0c2"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/P02/system-02.svg",
+      "path": "docs/institutions/P02/guide-p02-decision-crypto.svg",
+      "sha256": "bcafa1fd553e7b741ca7884aeab5b261a915f079f5b9f3abc57653219a998455",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "1fce6232e90f796dd25dc8003d16cd2280c1b47dc36b886887c98b0fc2ad9a39"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/P02/system-03.svg",
+      "path": "docs/institutions/P02/guide-p02-rounds.svg",
+      "sha256": "15b453d105d712617a2aff0120e7c9ccb37b2930db27e5440b2c92bc9ac0197e",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "1e51c7ef8cd6840b3a42d5400c9f0e1e67b5565deb8b2ee9e541ebffb8dabf12"
-    },
-    {
-      "path": "docs/institutions/P02/system-04.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "ab75fc03d68d740a2f970b19e6156fbd116f509f8b27b50a88d14a8652bdb68a"
-    },
-    {
-      "path": "docs/institutions/P02/system-05.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "322e8473cc86b871bf6db3c3936b162b846cf0b0665c05110594aa9fa0dd1800"
-    },
-    {
-      "path": "docs/institutions/P02/system-06.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "7f2cf16dc29d6fe59fdcc3a97780df87172e3e7399490281f03bd3c3327b257c"
-    },
-    {
-      "path": "docs/institutions/P02/system-07.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "b4947f53042ddfd8624d20aabe3d6c49a199310a24d5cd83a7cb965fea0a9b99"
+      "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/P03/P03.EN.md",
-      "sha256": "c4b85ec08e212cc6fe4f10b6e01904cb67bdcba0b1ec43641deecbf2f278be21",
+      "sha256": "82c7ceb113796f5c6df89cdccea32f4edcd71fa28b099f89c4a314c4b0a291bd",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/P03/P03.ZH-CN.md",
-      "sha256": "9a1a0583421e1716a2e01fbdc347cea6a556dadbc70e0ff66038cac88317a769",
+      "sha256": "4284d70edf0c72ff615423f06b1b05e496892159391f31230955b0c0be9a085e",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/P03/map.svg",
+      "path": "docs/institutions/P03/guide-p03-arch.svg",
+      "sha256": "d4b3c217e71569636336c67b90e2e95f28ddbeec554fbbf5b6446aa61124d5c4",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "7d1649b61329fba15786fb780ba346478666138ad828100f89c936d5fff31f11"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/P03/system-01.svg",
+      "path": "docs/institutions/P03/guide-p03-cert-rounds.svg",
+      "sha256": "252f28b0d54621f3f765cc5d0aa4d84ad6ec1a459d3b7ca2d0e4046f890d0b7b",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "691b21ac1d5c68e364beffd2b3938c513b5e1e1fd553e2e7ddd69a1b16a662c2"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/P03/system-02.svg",
+      "path": "docs/institutions/P03/guide-p03-pass-crypto.svg",
+      "sha256": "a309c73974b5f1b3486f26d00130e82834fa76f0236fd823f12b6492d675a459",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "59f7038dff7d3459cc75af4c244ec6b3f2666c6597659929ecd747042291f57e"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/P03/system-03.svg",
+      "path": "docs/institutions/P03/guide-p03-reroute-timeline.svg",
+      "sha256": "ad2d554eb1360357b7aac8992396f25c9313b6a27c452cd623fb766953d6e309",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "a23e2d6fc49a2cf38e925f1c8b047a48f672c20a7ec1806cf7b80f95af4e6c76"
-    },
-    {
-      "path": "docs/institutions/P03/system-04.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "54f5f5a06030ea7b025b44cdb7eb3edeab979c14792cb48dc4ac44e9bd93e6a1"
-    },
-    {
-      "path": "docs/institutions/P03/system-05.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "d1b1b9c4f300ce63aee181195d5084d3bf3cd3367e58fbe89380f5ecb6574885"
-    },
-    {
-      "path": "docs/institutions/P03/system-06.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "d8325575b13546a65de65d4790588cb7aed712755a20c4f6edb8c113773fd4a9"
-    },
-    {
-      "path": "docs/institutions/P03/system-07.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "d7c94d1e3247976fa6102e4eaa0be2ea8111d7bb394e2c426443bcd59ecea819"
+      "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/P04/P04.EN.md",
-      "sha256": "a1486abf696f0d4be49a6436390ba4eebf2ae8eaaef56ed01a7e6036d820178e",
+      "sha256": "5561752d39966af8c2ed3dd8da2b1309fd0c4721b814414bdba7e583173d8b5e",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/P04/P04.ZH-CN.md",
-      "sha256": "89816e5ee61f0ab2d3f087b8a0df18d839b09aa2b8ef5f22a2ce2d8c31e50465",
+      "sha256": "b596eec1867b4ad9e67248c41f8d84e52f975520b6a50459fe0e78d92df5165e",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/P04/map.svg",
+      "path": "docs/institutions/P04/guide-p04-arch.svg",
+      "sha256": "d9879769f04eb9f280a82c691b671d3a8ca4f5e084c94c5b9e75dc065ee711b5",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "59ccb132a84f4b1b60a625205239c8ca7fff1001c465b1d9ae73d86bc96f43be"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/P04/system-01.svg",
+      "path": "docs/institutions/P04/guide-p04-handoff-crypto.svg",
+      "sha256": "c6b6627d09b7f012612103f9a85014253c646628594a32d1384d2342efbf2938",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "a6e9488cd9b434991cd37ece8f9db076010ab463a517da8d6c72caeed13b23a1"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/P04/system-02.svg",
+      "path": "docs/institutions/P04/guide-p04-horizons.svg",
+      "sha256": "9e64a3bde8a24791154e53b3b65e454047d2e8370c449811b4745c71e2b78dcf",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "e4bfa318942c6e341b65d78fa41942be8e72347b5cbf71b8ce702bb12327eef8"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/P04/system-03.svg",
+      "path": "docs/institutions/P04/guide-p04-round-changes.svg",
+      "sha256": "bed9674ddfc8fcab0466e6d9cbee72c8a4d0c8471c9ca6f3b9cf475a5d6b7fee",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "e09d1a70d38aadc9aae624214f5e26ae33b56d451f15829ed63d1380ad93d13c"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/P04/system-04.svg",
+      "path": "docs/institutions/P04/guide-p04-shared-cert.svg",
+      "sha256": "b204669008041c219b09c550bf5eee482389d13b0ad9db860d37b8100d4a0341",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "b91e487ff5695bb0f3fd36e369499f57d18874003f59d6cc001c9b0e835dd3cc"
-    },
-    {
-      "path": "docs/institutions/P04/system-05.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "991126b0152e55a1f95498a5afa87d40329eaac3171a538dc171a62ac6bef7d2"
-    },
-    {
-      "path": "docs/institutions/P04/system-06.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "df92a693d03acf0522cb9a7ecf562351886aa50ad4678b87cd21b86f33bd83c2"
-    },
-    {
-      "path": "docs/institutions/P04/system-07.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "41c94ad273534e984a157cd9c9b37ed1c45b04ec01fc50b12ef63fdf35e2ab7f"
-    },
-    {
-      "path": "docs/institutions/P04/system-08.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "1aba3ca71c0d75febb92dc8a2916e3c1a82009a8f53f808ce8fa8b661cb2671c"
+      "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/R01/R01.EN.md",
-      "sha256": "1289dcf751558a2cb7373fb6738de74b390bb5d4f0b285ec750e28b1a6ffe36c",
+      "sha256": "a2044ff826e075b95edb39cc5d4e6354d633a15902ed05a25b1ebb6904afcf7f",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/R01/R01.ZH-CN.md",
-      "sha256": "ac3d45f077ed972c11b40df6fceac5cb123326ecc99ee10ef6bd0396c4cadd60",
+      "sha256": "39c0f7655a1aadaeea2d99ce2ae5b9da3fe9bd9e18d9bb19292fc2a89e7560cf",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/R01/map.svg",
+      "path": "docs/institutions/R01/guide-r01-arch.svg",
+      "sha256": "5a944a93c343448d7c53e5180845de79584c50229f19907e90b2a88ef007d952",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "97750a831017314ade9035c5dbea9af07c0cd282ab11a23af0632e19b2609870"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/R01/system-01.svg",
+      "path": "docs/institutions/R01/guide-r01-release-timeline.svg",
+      "sha256": "c03bd87b8560cab8b04409fb93d889b1e277627aa315604d1ae08f5e58561ccc",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "6af315c511a1236ccebce817242d40736ad5575178fdec75ff2af65cfbe6baeb"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/R01/system-02.svg",
+      "path": "docs/institutions/R01/guide-r01-signing-layers.svg",
+      "sha256": "c3e666f885770ebe2c0ef9721d0bf8035bc21fd327abfa8cb6eccb85334468fe",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "e4c7f86e197525c501c027c7829cb686040c163d4a52105c2944242e234a9777"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/R01/system-03.svg",
+      "path": "docs/institutions/R01/guide-r01-two-round-changes.svg",
+      "sha256": "95acc073f5f0e7bbd33d49a903f77ff7c246e7944de70bf1fe1bdaba7e4f61a8",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "a5bd3a4bf9d5c6a5013c62e0b3ec07374e78352e16b54950af0655783dcd0122"
-    },
-    {
-      "path": "docs/institutions/R01/system-04.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "b4da10fd5cd15b58fa80ff0f9cbce122a78bb609cb8a3ba23a4913f3841085c3"
-    },
-    {
-      "path": "docs/institutions/R01/system-05.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "041880f9351d45ae951ef1a330c4cd52663f0d44731b46f871445aae91559ad4"
-    },
-    {
-      "path": "docs/institutions/R01/system-06.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "697035c2f7e733ab1839fdbb14ee4d48e70380f0683fb0a427b06dbba8a6c5aa"
-    },
-    {
-      "path": "docs/institutions/R01/system-07.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "f16481658ffedc41f2de384a9f2429b850d8b496f6b3d3f4ddcfbbaf6910d053"
+      "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/R02/R02.EN.md",
-      "sha256": "e9c37b31c933ac77363256743efee7ef644531c677309206dc144ea9836e49c8",
+      "sha256": "417f375b06d1bf02a5e87180630a615987e6541705de1a39f87be0fb1f052677",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/R02/R02.ZH-CN.md",
-      "sha256": "6bd328c59ca562d58baeea1c75e133b29ab84bf98e9afb8c397cedd420a83d2c",
+      "sha256": "9227b6cd077255fc4970f9f7e671cbf609838b028ab74664278f9a73a265b360",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/R02/map.svg",
+      "path": "docs/institutions/R02/guide-r02-arch.svg",
+      "sha256": "f9360e4f7cecb07e2d49233ab2d4a8242c860f0e8cdfcb4f81b3c9a3d001ae37",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "7f5d9251ec948f47f4e1bec4a2c4bf62aed5d5691dfe8c8ef1d2f8565634b916"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/R02/system-01.svg",
+      "path": "docs/institutions/R02/guide-r02-cert-rollout.svg",
+      "sha256": "cf4592831cbcc2f4329a1be498fe685acaf1b5aa9823c970434c9bd03b9e5e5d",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "d7a2e1105393e020a1a38ebe5325535e6bf5026096c0fd4681a33329f82df323"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/R02/system-02.svg",
+      "path": "docs/institutions/R02/guide-r02-handoff-mechanisms.svg",
+      "sha256": "2debd2a4e71b2b2c703524e1277e346b39373f3e1cd3755881759d47005ad84d",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "e7131360de070ffa5d13d78dba0a196047989c6e297b0c646e5c262bab66a1bb"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/R02/system-03.svg",
+      "path": "docs/institutions/R02/guide-r02-horizon.svg",
+      "sha256": "c81652d0c908716075e060f6dc22c65029018b1f81be90fae17497d0811cca70",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "953a8aae6b3be62a22e5c6d40b6b2f13e896a91c958fb5e2d13ad79087169d44"
-    },
-    {
-      "path": "docs/institutions/R02/system-04.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "616d7fd163dea8182b879a515931d60dab62a49646d0d7aa3fbe0de97bcc0120"
-    },
-    {
-      "path": "docs/institutions/R02/system-05.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "ef0decac9b6399f6d75e03196da784df4655ccd2d6e3fac56096853b0e98f087"
+      "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/R03/R03.EN.md",
-      "sha256": "454195e9befbaf575f7309b0d65946333819bfb6bf41f8af029ddb07a62b573b",
+      "sha256": "11261f6b05997af16b689fe5660b207827fcf3e8f776f4c2ce9ca4e0cf8e0ad9",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/R03/R03.ZH-CN.md",
-      "sha256": "a42ea7af2ffddca3218ebfbff17a870d5abee16a17b8c4b175df2e09f383f38a",
+      "sha256": "8b276ca55ea19f35a7fbc4a22082b020e679685e1ca2d91c3fa217dcf7c0bb99",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/R03/map.svg",
+      "path": "docs/institutions/R03/guide-r03-arch.svg",
+      "sha256": "b007b99314d76d9392d079202c61dbb5a04b5e29a558fb05a74fb45e6c7232b7",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "58b5ec56249c3d5097ef7659ebb279224ab42cbcca795281f5c95acf1289d67f"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/R03/system-01.svg",
+      "path": "docs/institutions/R03/guide-r03-cert-distribution.svg",
+      "sha256": "743a400f7f5acf0fcc8936be137e0256d14f7b21484128809ee94d97094bb853",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "9752bea0040a8128c575c77dd2bd91ac24e47c25d26ee87c71e222e9dd2bb0fe"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/R03/system-02.svg",
+      "path": "docs/institutions/R03/guide-r03-round-changes.svg",
+      "sha256": "abffc09770566ad568f92acfc32fe255d2a7c8a0b5e06b2c4be3ab3aa3e7ab1f",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "e3a6068d62b1bad74b0a90af014a5b7a9e36ad740a679323f9c2a9f95dc858d1"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/R03/system-03.svg",
+      "path": "docs/institutions/R03/guide-r03-transfer-crypto.svg",
+      "sha256": "10029ede9f355d5a062171929917762097166e670cfa847b84d111522bcc8be0",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "b0a52f0961429d08798997294559b28d6e34cbcd183b86eaa30f9edc59109bdf"
-    },
-    {
-      "path": "docs/institutions/R03/system-04.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "1e94291c067230cebd8213789bb9cf7476e01edacdfa50a7deecb5f62aa08f4b"
-    },
-    {
-      "path": "docs/institutions/R03/system-05.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "b5c8b7b60bc7eb2114471499e5cc27d03a0b58a7ea84f90c7be12230e147e913"
-    },
-    {
-      "path": "docs/institutions/R03/system-06.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "73cfb0c0d1353881dc277a13c4640bdd117d1cc01c0b76d965702da75c6ff87b"
-    },
-    {
-      "path": "docs/institutions/R03/system-07.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "dfb66a9e571156c31c0487acd1ca528a3cad63720ec17bde9c5e7d336d2697cc"
-    },
-    {
-      "path": "docs/institutions/R03/system-08.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "4f529aa7f8f073c82a69edd5b19f808ebb515f8da4645e3d55e6da8cd4acc2d2"
+      "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/R04/R04.EN.md",
-      "sha256": "0f659ad4ad61b78f86c822aeabdff0077e3298db63c81401560f98497b3795e4",
+      "sha256": "2a64a69f01e6888e7946264dff0d37ea7d01fddf7eafbefc041ae7347953de71",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/R04/R04.ZH-CN.md",
-      "sha256": "47c570d2207433856dfe2f71a44ebe0a42e315635622c2498b67a7d56eea1948",
+      "sha256": "a5fd5eef1983c3ffb371b017e1e6bd8267894fdc3d80f736c50bd6659fcf82bb",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/R04/map.svg",
+      "path": "docs/institutions/R04/guide-r04-arch.svg",
+      "sha256": "1af353cd988f5282c02e2f675cf8bf5d927065f21d9859047fa792563a26273e",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "1e5d23895f01a21eeb9f3fb1ea6d3faef3b65bca42d742ad9b888df318159263"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/R04/system-01.svg",
+      "path": "docs/institutions/R04/guide-r04-cert-evolution.svg",
+      "sha256": "662441689486df72ec25298aa1dda3deaa1723d9f66c71b349c02b0eb1bb21e8",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "dc0475f205426154e4ab75c28d881de332db7c964fdb960b66d072d9ad8156d8"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/R04/system-02.svg",
+      "path": "docs/institutions/R04/guide-r04-handoff-crypto.svg",
+      "sha256": "3a95a79e487b2ebdb522a1166df7ecb48c92ac0a3fe56172f4cd71370fd789ed",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "273abfc149a447819571a16d993d5b833c9bd69cf45a141e0263140f20262585"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/R04/system-03.svg",
+      "path": "docs/institutions/R04/guide-r04-review-flow.svg",
+      "sha256": "45b4cda5577da474c2ef081b9dd0cdaf2e8f202b1e19729d50aa1abdaa61e7b4",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "d98ead2ea3cddca2636bf4012451d4665cd5a15aa60d48382aed53382fdc2eeb"
-    },
-    {
-      "path": "docs/institutions/R04/system-04.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "9956a7f219cbf018717cf32e6e88f85a7b5a5e5e713e13b94b6e060021f0bdf7"
-    },
-    {
-      "path": "docs/institutions/R04/system-05.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "995bb1c9145c45dadc91e123d65b2e3001448cb152621cd095c41742c8641447"
-    },
-    {
-      "path": "docs/institutions/R04/system-06.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "7cb8cbc930c2dac9447739690be8478338591bb71bcbdbeb812e1b2827919c56"
-    },
-    {
-      "path": "docs/institutions/T01/01.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "263338b7fb42270a98611f3945e295f1af64eeb373feffa8bfa49efdd7a23819"
-    },
-    {
-      "path": "docs/institutions/T01/02.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "6d756a37a17e8c1b52e137b71c32d5a7ad4e7024b81c09e21eeba117e9b8475e"
-    },
-    {
-      "path": "docs/institutions/T01/03.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "446e91ad410715855c1fd1be94d691fd167425e7c0f96f29465480733249008b"
-    },
-    {
-      "path": "docs/institutions/T01/04.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "0042ef21e01982dbbea4531d4f743fff9f9f7c9e6a14a765a84a1c29d120991c"
-    },
-    {
-      "path": "docs/institutions/T01/05.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "82614b662d6e8f2d8708cd256ef26ff9f5b81eafded8478e2bd3bec9fae8aeda"
-    },
-    {
-      "path": "docs/institutions/T01/06.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "7fb5d8280469ae218bd2c0977746657b14da01348e1fa273b2a11183b67e176f"
-    },
-    {
-      "path": "docs/institutions/T01/07.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "bb20f29523b0920c4a0bb5cc137263552ea989eefdc46b20c40024e48b629517"
+      "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/T01/T01.EN.md",
-      "sha256": "de988e22f163dd75e314ef07e58c2c26b2a40a4a3b37808427a882c542e2c012",
+      "sha256": "fa2beabe7602bd8f32b64b277800870ffdc9251e4187e2fcf835ba85fa702296",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/T01/T01.ZH-CN.md",
-      "sha256": "872e761e10fe7b1d3feb5831df6bfe6a6a11804ce63ac71b832352aa1c96e76f",
+      "sha256": "c74fe532bc694dbcfdb4d271ae2e9dc141e13d0513b990052e5e732e03945326",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/T01/map.svg",
+      "path": "docs/institutions/T01/guide-t01-arch.svg",
+      "sha256": "ca3ae7625444ab921c92f307b7d0d0dcfbc562f1a37a66fd56c2976e34293e09",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "a98a8bb5a7d63ef6fec9b60ad2c10bcac9541f014d24152c0bd5937a8788c8c4"
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/T01/guide-t01-archive-cohost.svg",
+      "sha256": "379b2ac73114ba472cac3d9721001929342ed92a40a4c867e093cfec78f817b5",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/T01/guide-t01-audit-timeline.svg",
+      "sha256": "63015d73976b1808f323d60db81584cb2ebd108d9cb1068bd6f245d1a81ca31a",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/T01/guide-t01-policy-archive.svg",
+      "sha256": "88ee850c2a2f4f70d34614a9503b55487b1e32cd005e7b2f9d98637fce849292",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/T01/guide-t01-port8443-compare.svg",
+      "sha256": "f55451a1c7143ca928ae94d4c59ff32bf4e7ecd2d63bef8a7f41f595eba17b4d",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/T01/guide-t01-provisioning-sites.svg",
+      "sha256": "feac608e2754921b53f1ae23b09a2f33cb09a492dbccbefea70b1a15ab181b4e",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/institutions/T01/guide-t01-voice-roles.svg",
+      "sha256": "f71ee532c0cb3dc8788cc46cb1782a6383a9ffd8de420ae51b68e605eeaf075a",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/T02/T02.EN.md",
-      "sha256": "20270d03bdd35543ee3a6d4df045babdea2326f1c464053e99c609737185f85f",
+      "sha256": "78b8ff9ab3ef7cb35f6711fb1ffcc86ca63380ea092dc0d80875f7f43d208a8d",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/T02/T02.ZH-CN.md",
-      "sha256": "9b8080f982345e2b2c95a16d81ba6d2f649658631d22618a7fda4dff8679c961",
+      "sha256": "4ce2793ac509eaea3bf992d1e0b47f87d760cad329e762f1f0590d93a4c95792",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/T02/map.svg",
+      "path": "docs/institutions/T02/guide-t02-arch.svg",
+      "sha256": "4dad454cab7fe9c50406045127220b67834fd0fda9fe3d5f912b9bf5535ba68f",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "fb527bb79af4cf9b9499fb97cbf02c83d1b1b3ef7ca2dd26b325f9c31469765d"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/T02/system-01.svg",
+      "path": "docs/institutions/T02/guide-t02-inbound.svg",
+      "sha256": "e4122b5b0b578fb0be5b942e617e984aae0509d2d6590e8f27efd5ab1589e025",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "bc7383f415cdb4244f50074ebf18bbb03e6f95e0770a39f79e66413d7ec42e55"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/T02/system-02.svg",
+      "path": "docs/institutions/T02/guide-t02-observations.svg",
+      "sha256": "9851baeddb89f25146ac5d5ca153585b101ab02bc4d786e8b790b9a941515492",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "aa152bf026ef81c3136e1837681e70ded8ec0ed5966623d47536f10d2b9af2ca"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/T02/system-03.svg",
+      "path": "docs/institutions/T02/guide-t02-retention.svg",
+      "sha256": "9106fe90a3d1362aa4b82d3547abad299895187cd86894c31866f86a1437cf25",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "07f76b87d916e6eb8660c4295d990f77822d49300f63b7e665762daf99ec59b8"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/T02/system-04.svg",
+      "path": "docs/institutions/T02/guide-t02-settlement.svg",
+      "sha256": "f9bcae8c8e0708ef3ae019c362f77aa0b9a78fd4796528b113198e02bd403feb",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "3f4c6d585d5c3b0dd07ce27c25be8a751c10ee39563278d8514c5a2a2334f43b"
-    },
-    {
-      "path": "docs/institutions/T02/system-05.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "629e68edb0fefcbbf333e221de79f82dbf32c764d6f8e7f60ea04d5ba89b20f1"
-    },
-    {
-      "path": "docs/institutions/T02/system-06.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "5b8e0ca41d9107bb4cd9a1c1b48e3c1443001afa3b687f203d25064f13c9523b"
+      "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/T03/T03.EN.md",
-      "sha256": "f34527774a5acaf5902141c83cab92f74be24a91d35e8a93ecd9664b4bf82f53",
+      "sha256": "10be7a27d1d943fffc7a547a70278d29d898b5570421e8e9ee01fe1def6ae6a9",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/T03/T03.ZH-CN.md",
-      "sha256": "02b823f4e377209bafd289a0ca46080b64c6566af6318b908aae0cdb3289a8e6",
+      "sha256": "2a6b11a54631961dc24b7bdcdc59a818b6280e94dff9ec7e1b73621f7a1082ae",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/T03/map.svg",
+      "path": "docs/institutions/T03/guide-t03-arch.svg",
+      "sha256": "0a64a7d77c01c2f6295fdf10ca39bcd759a3e3dd94f9448d79ccd777fe9583be",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "a273b182730ebc49805a130f3b6e386f50125ed22b1771c4747beb31bd7b11d4"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/T03/system-01.svg",
+      "path": "docs/institutions/T03/guide-t03-layer.svg",
+      "sha256": "da6f5498f6b00969689f48ea673843e3bc09608c7114951d280c8bb403e8a2aa",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "a85d3d9c28294b334d95e4b7bc10dffd323d5354ec3c6a87af93606c2dc05335"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/T03/system-02.svg",
+      "path": "docs/institutions/T03/guide-t03-retention.svg",
+      "sha256": "1928298a7321153ffac00895b263db532d44151c529654348b0377b3fcd88362",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "502920623d14eb0ce3d4b6ec8737b4b7fc925b5b220608d481b00d34ef2d6094"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/T03/system-03.svg",
+      "path": "docs/institutions/T03/guide-t03-session.svg",
+      "sha256": "67ceafff34ecb8f9b4134a8cfdaba18bb1bb3d0b2d30f4fda7b874a5f7668f76",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "efc84cc2b1f4067629da6dcf83ab5ba648cc003a026cc81254e05dae408eda94"
-    },
-    {
-      "path": "docs/institutions/T03/system-04.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "3754affbdec927777901a747e008ed322ab778243fac2156a66d705b21d6b097"
-    },
-    {
-      "path": "docs/institutions/T03/system-05.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "33d1637c2e4b2e5e51ee549931d7a01fafb0af757fb4a7b10a54b25777789d91"
-    },
-    {
-      "path": "docs/institutions/T03/system-06.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "b952ebeee9656b3c3c29161aec94550d021fb21756654d708057ed1b11229659"
-    },
-    {
-      "path": "docs/institutions/T03/system-07.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "76a8a49ed9c609302280c79303a904e4b4cf549299277f380215f384b9138372"
-    },
-    {
-      "path": "docs/institutions/T03/system-08.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "e093790830e9845d5f401a5bacce7baabb2143b73df93e39b2d120475db50c43"
+      "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/T04/T04.EN.md",
-      "sha256": "a7010c03b24d8cbad7b9e3fe04169b226f8f8737cdaf96816abe341727bb07db",
+      "sha256": "4cedd96b323fe69351a6556b2f5855707233763e5438d2e414b817404cf7a25e",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/T04/T04.ZH-CN.md",
-      "sha256": "e2342e101bfc412a881ec135c6e18ce78b196b4bba9bb4753d9c174d1dbf0c52",
+      "sha256": "51b3fc0f39251bb4f05b090ba67883cfe38f494b84b4a2a2d1f461586e310449",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/T04/map.svg",
+      "path": "docs/institutions/T04/guide-t04-architecture.svg",
+      "sha256": "cf8f8bc6f7d83c61dbaa59ae8711adb043e438659afe0c8fdc721a852a35bcbc",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "20ac3130f6fdfce4bcf6c03f87c25558c1172c5b9692f8ba4f9141981eedc10c"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/T04/system-01.svg",
+      "path": "docs/institutions/T04/guide-t04-handoff.svg",
+      "sha256": "97f681289212024589275e2cb5ccb8dce286cb47ed432afc6ab0b7fac5bc62e1",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "da7223f30397786e8506eab7a43489f76ad0dfecab728695a25c489a6c51996b"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/T04/system-02.svg",
+      "path": "docs/institutions/T04/guide-t04-identity.svg",
+      "sha256": "5d6170e763b2bdd8d0b161b23a12c3daddb61c95b327333ffca74f64c968eb29",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "822be3cf69b1d5e54f80078d72f81ad09f988f323b22f1a6f5d5e7d77b50fe25"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/T04/system-03.svg",
+      "path": "docs/institutions/T04/guide-t04-observations.svg",
+      "sha256": "0820a1dc689cff6a0db10fa84e9478ef8dc3e50f293cbd6d8da08d6f8d2f125e",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "e7ac7495f24c1124b1c854cb0adb9eebdfa39c80223dea7661b8fb813ccbd54e"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/institutions/T04/system-04.svg",
+      "path": "docs/institutions/T04/guide-t04-trust.svg",
+      "sha256": "b71d74ea125657638d374810bac146377497b76fff5d67faf01816931a7259bd",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "79103dc858a134a1a7251bae978e029c3b12d7610724007e3daf4932178543a5"
-    },
-    {
-      "path": "docs/institutions/T04/system-05.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "f12c89e386a03f14e7304b03f889721e814b485c9f2921ae27f9b72fde988a59"
-    },
-    {
-      "path": "docs/institutions/T04/system-06.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "8d539b9f6f008d3c1574f82164b4c723f8992c18899430320e729dccad420c3c"
-    },
-    {
-      "path": "docs/institutions/T04/system-07.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "7267fbdefd2de49e50211104601e5171c93da3030d6ae2e3f95cef69905aeb8c"
-    },
-    {
-      "path": "docs/institutions/T04/system-08.svg",
-      "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "2e42c459abaa9eb6c3ced52f26616fe926312e4bb51bf9cbe315adf6c93fb2aa"
+      "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/reference/SampleBank.EN.md",
-      "sha256": "7b3b725dc6bea6b27d760a9fa80f47522305fbff52efba2f9bc312d23bef843b",
+      "sha256": "0dcd15f40de8170afe6b009d383975defa9aea709572a1c1cea544a2dcd59fc3",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/reference/SampleBank.ZH-CN.md",
-      "sha256": "a34d5dafa01ee1867264f3b64eb23449aa513b20788f589183abdf50ecfdbf29",
+      "sha256": "a74fe0a30575edf65c4a0e79b9b9f7fc921c436b84acb87d1db9cca81f84a59a",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/reference/map.svg",
+      "path": "docs/reference/guide-sb-arch.svg",
+      "sha256": "aa330c5cd51822d4ea68ec16c6060edcbde06c58ce78616a30d107198ff8a299",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "897e1596270ed6ca8a70a0857f757ca655bb68194d545d9367ff56ad94f30354"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/reference/system-01.svg",
+      "path": "docs/reference/guide-sb-channels-certs.svg",
+      "sha256": "4a9945ccb67b585962150cca8ed8041912544434a3b1aeb31d2df747216c2a37",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "5c858e3286b41347615ffe19ea1dcc7132f1534229a988e428db4bf2882a73c2"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/reference/system-02.svg",
+      "path": "docs/reference/guide-sb-experience-paths.svg",
+      "sha256": "051f7be1f928a3d6fe80d3620f5fc1c1ff850155a66a7206c65aaa46330d3a65",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "23e3af2b23ced369521faca23d420eb59604d7cafa79b9fd1cdfe9abab354c88"
+      "origin": "Original fictional scenario or documentation"
     },
     {
-      "path": "docs/reference/system-03.svg",
+      "path": "docs/reference/guide-sb-hsm-map.svg",
+      "sha256": "b53f98a65bb9fe34fd77a80749458b8f56dad3b86c4ea9de3d98e411f2a6d1b2",
       "license": "CC-BY-4.0",
-      "origin": "Original fictional scenario or documentation",
-      "sha256": "9842229af21013467fc467da530541215d8dcb443b98a7780c330a8afa6a22a1"
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "docs/reference/guide-sb-round-changes.svg",
+      "sha256": "edeeb9ac39ff7952d62fb0ed7b08259e514e6293762cfba539707baa0e791008",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/README.md",
-      "sha256": "4af27c889252eeeeba2c3b7097d606fbdf2d35930507c6c8d737a2f610c3f897",
+      "sha256": "23cb044bb4f465c233dcc1b290d1098eb823a917951d125c8421701d86e6f678",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -8900,13 +8018,13 @@
     },
     {
       "path": "evaluation/FORMAT.md",
-      "sha256": "353ba03d8d1bcf757bf1d0277c5f45542d19bf09c2a25db43ec8ace8d48e8593",
+      "sha256": "bf1c63341c5c2e36ad2ca11572eb358181fea139f8926f7efd23c5b02e9612d7",
       "license": "CC-BY-4.0",
       "origin": "Original project documentation, licensing and index"
     },
     {
       "path": "evaluation/GUIDE.zh.md",
-      "sha256": "2f4b8fd5025527e6d464dfd03f000bc4a8100808c209c0f1510d7e62beaa3afc",
+      "sha256": "962e7909b5defe5df02e0d5cc55fec609343d1d22e78149e3e7a80be2772e71c",
       "license": "CC-BY-4.0",
       "origin": "Original project documentation, licensing and index"
     },
@@ -8924,13 +8042,13 @@
     },
     {
       "path": "evaluation/ORIGIN.md",
-      "sha256": "29db6ab03390d9b08aebb2d363a9f41f0711c2159e0179a43498b219caadf608",
+      "sha256": "619ca8711398fc09ddfe719525e77f6e91cd164958b442dd84b0c0121a8b43da",
       "license": "CC-BY-4.0",
       "origin": "Original project documentation, licensing and index"
     },
     {
       "path": "evaluation/README.md",
-      "sha256": "db80b017a10be95f6b2aa2daf78bfec14ebd57cb19e68b9755c5f60dd2961f60",
+      "sha256": "f8234322bf62120b63072393c533275b4996b908ec04ed5f6465b054370f54b1",
       "license": "CC-BY-4.0",
       "origin": "Original project documentation, licensing and index"
     },
@@ -9338,7 +8456,7 @@
     },
     {
       "path": "evaluation/manifest.json",
-      "sha256": "d2a4641d3b060318a98ad9e7c92dd5a9efbf852b72d45980d210276065458fcf",
+      "sha256": "525f12e9c051c1d8731011436056be1f852c2ac46cd7ac3d52c0496cd1863477",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -9380,9 +8498,9 @@
     },
     {
       "path": "evaluation/starter/README.md",
-      "sha256": "96fba66c4a7312e5d2de3a71d2d9938faee6e5dece3220aa27bc74856a80843c",
+      "sha256": "857ce77a8502ee8088c41e9e4b8f5d991839e0fa702f4bf51a8054b257674c59",
       "license": "CC-BY-4.0",
-      "origin": "Introductory edition 1, unchanged"
+      "origin": "Introductory practice documentation"
     },
     {
       "path": "evaluation/starter/answers/case01.json",
@@ -9494,9 +8612,9 @@
     },
     {
       "path": "evaluation/starter/manifest.json",
-      "sha256": "9288a90cd9cba5a6e2902771d963bc3428acf153ebaec11eb930f89fe7656711",
+      "sha256": "d1a1a250224a5c429273f19f438d98ebe5edf8da24e6295716b514e0523d8360",
       "license": "CC-BY-4.0",
-      "origin": "Introductory edition 1, unchanged"
+      "origin": "Introductory practice file manifest"
     },
     {
       "path": "evaluation/starter/test_bench.py",
@@ -9512,7 +8630,7 @@
     },
     {
       "path": "review/README.md",
-      "sha256": "41d94e1b241b4d90a5cda85a0691a07b7b7052cd346ee0787ae49636d9a19815",
+      "sha256": "1014db7d408b5c320a903755f942e5c68c2ef5a2874fc4551548069d7fdace3e",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -9946,7 +9064,7 @@
       "path": "scenarios/F01/README.md",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "ef958b0f4e4ce0d548211a19bfdb3610481a0d85ffacc3bb94396aacccbc78d9"
+      "sha256": "5ba4761c550edaae2f55d4fb63df28ffb8c2cd7a8e324c4f67eeacb1f8784110"
     },
     {
       "path": "scenarios/F01/application/binaries/kit/native_binary.py",
@@ -10306,7 +9424,7 @@
       "path": "scenarios/F02/README.md",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "bbd2603877d31cd82759d59a00b2524dbc26371eb78de9c464f06a9edb77f6c5"
+      "sha256": "fc614a650e7bd26998f6d7e858d5d12a0efbcce33500472d8b15af5b592210c7"
     },
     {
       "path": "scenarios/F02/application/binaries/kit/native_binary.py",
@@ -10720,7 +9838,7 @@
       "path": "scenarios/F03/README.md",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "784d742f9248e26dffb4e43460ad4180cbe8bfa1712e0160803af18be09d0feb"
+      "sha256": "21428cedc638ef3b7470fbbdc5aae3007daef67bd57804940783c5b2f3ae317a"
     },
     {
       "path": "scenarios/F03/overlay.json",
@@ -10996,7 +10114,7 @@
       "path": "scenarios/F04/README.md",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "14a7407685e62b7e8af41c14f3d3d80077c7f673085b7accedf755e06ea3f1f0"
+      "sha256": "2bbd55abd83644a09578ecfe38b74a7fbcb9414b3835a2ce60b1d399265bf6f6"
     },
     {
       "path": "scenarios/F04/files.json",
@@ -12442,7 +11560,7 @@
       "path": "scenarios/README.md",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "5395938410f22ac8ecb9e461c87aa65c81830abfd979baf8a4d386c72f9c9204"
+      "sha256": "299a352912f43f0d27364b2908217012157a6dd3814507207cb0a3e59e82cd49"
     },
     {
       "path": "scenarios/T01/dispatch.mjs",
@@ -12748,7 +11866,7 @@
       "path": "scenarios/offices/README.md",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "66358d0497c29940a9ad1439a53a390b77d1255a01dc71a4a1d8bb98a54c307a"
+      "sha256": "1b756cdc37ee6271ed3d2eb17a4fcd250f031c6bedc2500a5b3c99a0e1cdbd17"
     },
     {
       "path": "scenarios/offices/dispatch.mjs",
@@ -12802,7 +11920,7 @@
       "path": "scenarios/suppliers/README.md",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "a93668cfd9e322efe5020ba60fe453af204249fb32d23b468c6b21003205e471"
+      "sha256": "84190c27309240a70dba58ac656bf6f73a57bd1c2e58c0ee6f03eb29d42208e3"
     },
     {
       "path": "scenarios/suppliers/build.py",
@@ -12836,7 +11954,7 @@
     },
     {
       "path": "variants/README.md",
-      "sha256": "61a79b7b0f336b134e717101041907a347538ca31296672f4e153adc05c8f337",
+      "sha256": "71a3f72e5a0037e7febf69f41bacea5f8b4ddfc011a6572fb4e0c79b093bc978",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },

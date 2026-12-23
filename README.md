@@ -1,159 +1,116 @@
 # Crypto Discovery Benchmark
 
-[简体中文](README.zh-CN.md) · [Institution directory](DIRECTORY.md) · [Scoring rules](evaluation/FORMAT.md) · [Choose an institution](#choose-an-institution-by-sector) · [Sample Bank reference](docs/reference/SampleBank.EN.md)
+[Browse institution guides](#institution-guides-by-sector) · [Run an environment](environments/README.md) · [Fixed assessment](evaluation/README.md) · [Sample Bank](docs/reference/SampleBank.EN.md) · [简体中文](README.zh-CN.md)
 
-Explore **32 fictional institutions in eight sectors**. Trace a certificate from a file to a running service, match a compiled program to its source and check which operations a signed record actually covers. Each institution has a two-round environment and a separate set of six questions based on fixed evidence.
+The benchmark provides locally runnable fictional environments modeled on the business structures of different types of institutions. It is intended for teams preparing for post-quantum cryptography (PQC) migration: first identify where cryptography is used and which business activities it protects, then understand the systems, constraints and verification steps involved in changing algorithms, certificates, keys and protocols.
 
-| Task | Start here | Requirements |
-| --- | --- | --- |
-| Trace a transaction across systems | [Two-round scenarios](scenarios/README.md) · [Choose an institution](DIRECTORY.md) | Windows x64. The four finance scenarios also use a local Linux engine. |
-| Collect from a running institution | [Local environments](environments/README.md) · [Optional Linux topology](containers/README.md) | Windows x64 toolchain below. The Linux exercise also needs a local Docker engine. |
-| Answer and score 192 questions | [Offline evaluation](evaluation/README.md) | Python 3.10+ with the standard library |
-| Verify a signed handoff | [Evidence review](review/README.md) | Node.js 24 and a completed local run |
-| Test conflicting records or changes in arrival order | [Offline experiments](variants/README.md) | Node.js 24, no build or prior run |
+## Benchmark overview
 
-Run the commands below from the repository root. The examples use the same document platform, `C02` for the live environment and `software02` for the fixed case. The [directory](DIRECTORY.md) pairs the IDs. Most case materials are in Chinese.
+The benchmark covers **8 sectors, 32 fictional institutions and 254 business systems**. Each sector contains four institutions, each with its own business context, system relationships, technical materials and exercise scenario. A separate Sample Bank reference environment introduces common cryptographic discovery cases through banking workflows.
 
-## Run a document service
+The diagram shows how the benchmark is organized. Each institution has a technical guide, a runnable simulation and fixed assessment materials. Live observation and fixed-evidence assessment are two complementary ways of using it.
 
-Two service names share a TLS address. Does your collector retain both identities? Compare the certificates across two rounds. Check separately whether the recipient accepted a document revision.
+![Overview Structure](docs/assets/guide-overview-structure.svg)
 
-Use a short checkout path and fresh output directories outside it. The Windows reference setup uses Python 3.14, Node.js 24.19, OpenSSL 3.5.7, Go 1.26.8 and Zig 0.14.1. Place these on `PATH` or supply trusted tool paths as described in the [local guide](environments/README.md). The build checks the [Go and Zig executable hashes](environments/build_local.py). No toolchain is bundled or downloaded.
+## Institution environments and technical materials
 
-**Check the environment.** This builds the programs, runs both rounds, stops the services and verifies the saved evidence. It does not invoke a collector.
+Each institution's guide begins with the business relationships and describes system responsibilities, business handoffs and the actual role of cryptographic assets. Depending on the institution's layout, the environments contain the following materials:
 
-```powershell
-python -I -B -X utf8 environments/launch.py list
-python -I -B -X utf8 environments/launch.py accept C02 --out ../document-run
-python -I -B -X utf8 environments/launch.py verify C02 --out ../document-run
-```
+| Material type | What can be observed and checked |
+| --- | --- |
+| Business systems and deployment information | System responsibilities, hosts, service endpoints, trust relationships, handoffs and shared assets |
+| Cryptographic assets | TLS certificates and copies, SSH public keys and pinned fingerprints, digital signatures, key usage, hardware security module (HSM) inventories and communications protocol configuration |
+| Software implementation | JavaScript, Python, Go, Java and other application source code, configuration files, and programs and native modules that can be built locally |
+| Business and governance materials | Registers, receipts, signed messages, business authorization, long-term retention requirements and processing rules |
 
-**Collect your own observations.** Start a separate run that pauses for inspection.
+These materials reflect the design of each synthetic environment. HSM records are simulated inventories, not evidence of actual hardware deployment. Hosting two services on the same machine, sharing a certificate and making a request from one service to another are three distinct relationships; an algorithm named in a configuration file is not by itself evidence of active business use. An online service may still present a certificate after its file is removed, and the same public key may appear in certificates from different issuers. Check certificate identity, public-key identity and actual usage separately. For signed handoffs, verify what the signature covers and whether the recipient completed the corresponding business operation.
 
-```powershell
-python -I -B -X utf8 environments/launch.py start C02 --out ../document-live
-```
+For example, the Collaborative document platform with regional partitions (C02) has two service names that share a TLS endpoint. Record the certificate presented by each service and compare the observations across the two rounds. Whether the receiving party accepted a particular document version requires a separate check of its business records.
 
-At each `READY`, use only the current round’s authorized files and loopback endpoints in `scope.json`. Preserve the requested service name (SNI). Enter `next` after round one and `reset` after round two. Keep [organizer evidence](DIRECTORY.md#what-to-observe) separate from the collector.
+## Two ways to use the benchmark
 
-For isolated hosts, [prepare the Linux containers](containers/README.md) from a completed Windows run. The runner creates new transport credentials and transfers the signed records. It publishes no host ports. Use `--pause` for a single case to inspect both rounds.
+### Run a simulated environment and collect your own evidence
 
-## Try a decision without building anything
+Each institution provides two observation points for investigating changes in asset inventories, certificates, application configuration and business handoffs. Choose an institution with a relevant business context, read its guide, and follow its setup instructions to launch the local environment. Collect files and local service information within the authorised scope for each round. Record the round, node, port and hostname requested through the TLS Server Name Indication (SNI) extension; the same address and port may present different certificates for different requested hostnames. Preserve the two sets of observations separately, and compare differences alongside the business materials.
 
-For the fixed case, determine how the document and recovery paths should be classified. Save the first response before sharing the additional business evidence.
+The public repository distributes the institution environments and scenario runner as source, without generated executables, private keys, or run histories. All 32 base environments can run on the Windows x64 reference setup with Python, Node.js, OpenSSL, Go and Zig. The four finance and payments cross-system workflows also require a local Linux container engine. Follow the repository and institution setup guides for the required versions and arguments.
 
-```powershell
-python -B -X utf8 evaluation/bench.py validate
-python -B -X utf8 evaluation/bench.py show software02 --level discovery
-python -B -X utf8 evaluation/bench.py show software02 --level combined
-```
+Collect only from the authorized local nodes, files and loopback endpoints in the current observation window; do not follow other addresses in configuration files. Preserve observations before consulting the organizer's materials. The public benchmark provides simulated environments and exercise materials but does not include a cryptographic discovery tool. Use your own collector; environment self-checks and runtime receipts help validate the simulation.
 
-The first view asks discovery questions. The second adds business exhibits and asks the remaining questions. Across the full set, **54 + 138 = 192** questions cover inventory and attribution, dependencies, asset risk, system risk, engineering recommendations and migration planning.
+### Assess decisions using fixed evidence
 
-A reviewer records decisions and cited exhibits in a worksheet. The [scorer](evaluation/README.md) checks both against the published key for the fixed exhibits. Missing answers stay in the total. Keep the key separate until responses are final. The [eight starter exercises](evaluation/starter/README.md) are scored separately.
+The 32 institutions also have **192 fixed questions**: 54 discovery questions and 138 questions that require further judgment using business evidence. They cover cryptographic inventory, system attribution, dependency identification, asset and system risk, engineering recommendations, and migration planning.
 
-## Trace a transfer
+The fixed assessment uses predefined exhibits so that conclusions can be compared under consistent conditions. Each institution has six questions, and a question belongs to only one evidence level. The original fixed-question files contain both evidence levels. For independent assessment, provide discovery evidence separately and save the responses before supplying the combined view with additional business exhibits. Consult the review guide only after the responses are final. The exhibits and public review guides are in Chinese. The data contract and command line are in English. The offline tool requires only Python 3.10 or later, without deploying an institution.
 
-After the local run, recalculate both rounds of the eight processing steps. Compare each result with its signed record.
+The assets covered by live collection and the cryptographic mechanisms actually used need separate live verification. The two approaches can be used independently.
 
-```powershell
-node review/recompute.mjs C02 ../document-run
-```
+## Sample Bank reference environment
 
-The [review guide](review/README.md) also explains how to check a Linux receipt. For a smaller experiment, [reverse the arrival order of two store journals or substitute a valid reply for the wrong case](variants/README.md).
+Sample Bank models typical banking activities, showing the relationships among customer channels, internal business systems, cryptographic services, code, certificates and keys. You can load the pre-populated Sample Bank assets in Qubit Zero. If you have obtained the separate simulated deployment package, follow its deployment instructions to start the environment and perform a live scan. The public benchmark repository does not include the standalone Sample Bank deployment package. Each of the 32 benchmark institutions has its own setup guide and can be run independently. Sample Bank is a separate reference, not part of the 32 institutions or 192 fixed questions.
 
-## Choose an institution by sector
+## Choose an institution
 
-These guides retain the labels and fields used in this repository. Use the base environment to observe services and files, or the two-round scenario for an industry workflow. Fixed questions have their own IDs.
+The institution guides below are grouped by sector for exploring business context and cryptographic assets. Each guide describes the systems, technical materials and exercise. The separate technical directory pairs each institution’s local environment ID with its fixed assessment ID. For example, use C02 for the local document platform and software02 for its fixed questions.
 
-![Organization](docs/assets/structure.en.svg)
-
-[Sample Bank · teaching reference](docs/reference/SampleBank.EN.md) illustrates registration, delivery and service observations. It is separate from the 32 runnable institutions.
+## Institution guides by sector
 
 ### Finance and payments
 
-| Institution and technical guide | Workflow and materials |
-|---|---|
-| [Bank integrating two operations after a merger (F01)](docs/institutions/F01/F01.EN.md) | Reporting staff match daily settlement notices to the closing receipt status and settlement response for each batch. |
-| [Multichannel payment acquirer (F02)](docs/institutions/F02/F02.EN.md) | An acquirer processes merchant transactions, forwards callbacks through queues, and matches receipts to clearing batches. |
-| [Securities settlement provider for cash and asset transfers (F03)](docs/institutions/F03/F03.EN.md) | A securities organization coordinates securities settlement, aligning cash-side and custody-side submission records against cutoff times. |
-| [Insurance underwriting and claims provider (F04)](docs/institutions/F04/F04.EN.md) | An insurer runs signing services for claim applications, tying each signing record to its claim through document references. |
+- [Bank Integrating Two Operations After a Merger (F01)](docs/institutions/F01/F01.EN.md)
+- [Multichannel Payment Acquirer (F02)](docs/institutions/F02/F02.EN.md)
+- [Two-Leg Securities Settlement Institution (F03)](docs/institutions/F03/F03.EN.md)
+- [Insurance Underwriting and Claims Institution (F04)](docs/institutions/F04/F04.EN.md)
 
 ### Cloud and enterprise software
 
-| Institution and technical guide | Workflow and materials |
-|---|---|
-| [Multichannel software publisher (C01)](docs/institutions/C01/C01.EN.md) | Release teams maintain archive manifests and sync mirrors while clients run recovery installs and keep installation records. |
-| [Collaborative document platform with regional partitions (C02)](docs/institutions/C02/C02.EN.md) | A regional document service enforces tenant permissions, updates version pointers during edits, and retains document read records. |
-| [Cross-organization identity federation (C03)](docs/institutions/C03/C03.EN.md) | The identity service issues employee assertions across applications, so teams can compare workstation caches with application receipts. |
-| [Regional custodian of regulated documents (C04)](docs/institutions/C04/C04.EN.md) | Reporting teams submit regulatory files through regional gateways. The delivery bridge checks the format version, selects a regional route and records dispatch. |
+- [Multichannel Software Publisher (C01)](docs/institutions/C01/C01.EN.md)
+- [Regional Collaborative Document Platform (C02)](docs/institutions/C02/C02.EN.md)
+- [Cross-Organization Identity Federation (C03)](docs/institutions/C03/C03.EN.md)
+- [Regional Regulatory File Custody Service (C04)](docs/institutions/C04/C04.EN.md)
 
 ### Telecommunications
 
-| Institution and technical guide | Workflow and materials |
-|---|---|
-| [Fiber access and wholesale interconnection operator (T01)](docs/institutions/T01/T01.EN.md) | Fiber access teams push regional policies to gateways and align provisioning actions with line activation records. |
-| [Intercarrier roaming settlement provider (T02)](docs/institutions/T02/T02.EN.md) | Roaming clearing teams group call detail records into batches and reconcile each batch against counterparty confirmations. |
-| [Managed private network operator (T03)](docs/institutions/T03/T03.EN.md) | Private-network teams log terminal device operations, check inventory with warehouses, and post usage entries for review. |
-| [Mobile data operator serving two regions (T04)](docs/institutions/T04/T04.EN.md) | Mobile network teams compile session records by regional handover batch and compare them against counterparty records for billing. |
+- [Fibre Access and Wholesale Interconnect Operator (T01)](docs/institutions/T01/T01.EN.md)
+- [Cross-network Roaming Interconnect and Settlement Provider (T02)](docs/institutions/T02/T02.EN.md)
+- [Managed Enterprise Private Network Operator (T03)](docs/institutions/T03/T03.EN.md)
+- [Dual-Region Mobile Data Operator (T04)](docs/institutions/T04/T04.EN.md)
 
 ### Manufacturing and energy
 
-| Institution and technical guide | Workflow and materials |
-|---|---|
-| [Precision parts plant with two production lines (M01)](docs/institutions/M01/M01.EN.md) | A parts factory gathers measurements from gauging stations, logs first-article records, and aligns them against quality ledgers. |
-| [Electricity metering and settlement service for grouped accounts (M02)](docs/institutions/M02/M02.EN.md) | Electricity metering teams gather per-meter readings, reconcile meter entries by cycle, and produce cycle settlement records. |
-| [Two-line testing and delivery registration plant (M03)](docs/institutions/M03/M03.EN.md) | A materials lab issues laboratory reports, checks their time records and logs handoffs in a delivery register. |
-| [Flexible capacity aggregator (M04)](docs/institutions/M04/M04.EN.md) | Capacity aggregators accept time-slot declarations, check supplier capacity vouchers, and archive submitted declarations for each interval. |
+- [Dual-Line Precision Parts Manufacturer (M01)](docs/institutions/M01/M01.EN.md)
+- [Grouped Electricity Metering and Billing Institution (M02)](docs/institutions/M02/M02.EN.md)
+- [Dual-Line Testing and Delivery Registration Plant (M03)](docs/institutions/M03/M03.EN.md)
+- [Flexible Capacity Aggregator (M04)](docs/institutions/M04/M04.EN.md)
 
 ### Healthcare
 
-| Institution and technical guide | Workflow and materials |
-|---|---|
-| [Appointment center for multiple hospital sites (H01)](docs/institutions/H01/H01.EN.md) | Outpatient clinics handle card reads and appointment revisions across campuses, tracking schedule changes against campus capacity rosters. |
-| [Medical records archive (H02)](docs/institutions/H02/H02.EN.md) | The archive sends a volume manifest for offline reading. Staff compare read records by copy and revision. |
-| [Interregional health coverage eligibility office (H03)](docs/institutions/H03/H03.EN.md) | Cross-region insurance teams answer eligibility lookups against roster snapshots and retain receipts returned by participating counterparties. |
-| [Regional healthcare referral network (H04)](docs/institutions/H04/H04.EN.md) | Referral coordinators exchange versioned referral records between districts, linking stage logs through registration sequence numbers. |
+- [Multi-Campus Outpatient Appointment Center (H01)](docs/institutions/H01/H01.EN.md)
+- [Medical Digital Archive Custodian (H02)](docs/institutions/H02/H02.EN.md)
+- [Interregional Health Coverage Eligibility Office (H03)](docs/institutions/H03/H03.EN.md)
+- [Regional Healthcare Referral Collaboration Center (H04)](docs/institutions/H04/H04.EN.md)
 
 ### Public services
 
-| Institution and technical guide | Workflow and materials |
-|---|---|
-| [Regional licensing office (P01)](docs/institutions/P01/P01.EN.md) | Regional licensing offices issue permits and publish revocation lists so reviewers can run offline verification checks. |
-| [Public archives access service (P02)](docs/institutions/P02/P02.EN.md) | Public archives process patron requests through formal access decisions and record authorised copies in a copy registry. |
-| [Public library transfer network (P03)](docs/institutions/P03/P03.EN.md) | The transfer desk issues a pass for a pickup branch. Staff reconcile its revision and cancellation receipts with the hold on that copy. |
-| [Public procurement submission center (P04)](docs/institutions/P04/P04.EN.md) | Procurement offices accept bids within submission windows, seal incoming files, and issue matching receipts to bidders. |
+- [Regional Licensing Office (P01)](docs/institutions/P01/P01.EN.md)
+- [Public Archives Access Agency (P02)](docs/institutions/P02/P02.EN.md)
+- [Public Library Transfer Centre (P03)](docs/institutions/P03/P03.EN.md)
+- [Public Procurement Submission Center (P04)](docs/institutions/P04/P04.EN.md)
 
 ### Retail platforms
 
-| Institution and technical guide | Workflow and materials |
-|---|---|
-| [Merchant revenue sharing and channel clearing platform (R01)](docs/institutions/R01/R01.EN.md) | The daily ledger sends merchant shares and negative entries for approval. Reviewers reconcile these with the receiving desk’s batch record. |
-| [Retail chain accepting offline campaign vouchers (R02)](docs/institutions/R02/R02.EN.md) | Retail stores accept and log vouchers offline, then forward store entries to regional teams for reconciliation checks. |
-| [Interregional fresh food fulfillment network (R03)](docs/institutions/R03/R03.EN.md) | Fresh-goods teams reserve stock across warehouses, issue release orders, and align handoffs against release time windows. |
-| [Collectibles returns and third-party appraisal platform (R04)](docs/institutions/R04/R04.EN.md) | Returns staff log collectible returns, attach appraisal reports, and align each object identifier with warehouse custody records. |
+- [Merchant Revenue Sharing and Channel Clearing Platform (R01)](docs/institutions/R01/R01.EN.md)
+- [Retail Chain Accepting Offline Campaign Vouchers (R02)](docs/institutions/R02/R02.EN.md)
+- [Cross-Region Fresh Food Fulfillment Network (R03)](docs/institutions/R03/R03.EN.md)
+- [Collectibles After-Sales and Third-Party Appraisal Platform (R04)](docs/institutions/R04/R04.EN.md)
 
 ### Transport and logistics
 
-| Institution and technical guide | Workflow and materials |
-|---|---|
-| [Bill of lading transfer agent for multiple carriers (L01)](docs/institutions/L01/L01.EN.md) | The agent issues bills of lading for several carriers and reconciles each bill with independent custody receipts. |
-| [Reusable crate network for flower deliveries (L02)](docs/institutions/L02/L02.EN.md) | Floral cold-chain staff collect logger uploads, check box-seal entries, and match those records against store delivery sign-offs. |
-| [Interstation ticket clearing service (L03)](docs/institutions/L03/L03.EN.md) | Transit clearing teams compile ride ledgers against ticket versions and align station submissions against reporting cutoffs. |
-| [Daily reconciliation center for two transfer regions (L04)](docs/institutions/L04/L04.EN.md) | The consolidator compares the west zone’s item list with the east zone ledger and registration receipts. |
+- [Multi-Carrier Bill of Lading Handover Agency (L01)](docs/institutions/L01/L01.EN.md)
+- [Reusable Crate Network for Flower Deliveries (L02)](docs/institutions/L02/L02.EN.md)
+- [Interstation Ticket Clearing Agency (L03)](docs/institutions/L03/L03.EN.md)
+- [Two-Zone Parcel Transit and Daily Settlement Center (L04)](docs/institutions/L04/L04.EN.md)
 
-## Reading the materials
+[Sample Bank reference](docs/reference/SampleBank.EN.md) · [Find an environment or assessment case](DIRECTORY.md) · [Scenario guide](scenarios/README.md) · [Local environments](environments/README.md) · [Fixed questions](evaluation/README.md) · [简体中文](README.zh-CN.md)
 
-The diagrams use illustrative filenames and a software distribution example. Follow the links in each guide for the actual files, scope and workflow.
-
-![Materials](docs/assets/materials.en.svg)
-
-![Software delivery illustration](docs/assets/software-distribution.en.svg)
-
-![Two-round exercise](docs/assets/workflow.en.svg)
-
-## Scope
-
-All materials are synthetic. A file, a linked library, a TLS response and a completed transaction support different claims. Leave unobserved activity unknown. Hardware inventories are simulated. The kit includes no discovery product or model client. The offline score does not measure live collection.
-
-[Sources and attribution](DIRECTORY.md#provenance) · [MIT code](LICENSE-CODE) · [CC BY 4.0 data and documentation](LICENSE-DATA.md)
+[Code license](LICENSE-CODE) · [Data and documentation license](LICENSE-DATA.md)

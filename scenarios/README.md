@@ -8,17 +8,17 @@ Follow one transaction across roles. Record what was available to your collector
 
 ## First run / 首次运行
 
-Start at the repository root in PowerShell. Use Windows x64, Python 3.14, Node.js 24, OpenSSL 3, Go 1.26.8 and Zig 0.14.1. The [build guide](../environments/README.md) explains the pinned compilers. Use trusted local tools and new, short output paths outside the checkout. Leave files in their original byte encoding, including line endings.
+Start at the repository root in PowerShell. Use Windows x64, Python 3.14, Node.js 24.19, OpenSSL 3.5.7, Go 1.26.8 and Zig 0.14.1. The [build guide](../environments/README.md) explains the pinned compilers. Use trusted local tools and new, short output paths outside the checkout. Leave files in their original byte encoding, including line endings.
 
-在仓库根目录打开 PowerShell。参考环境为 Windows x64、Python 3.14、Node.js 24、OpenSSL 3、Go 1.26.8 和 Zig 0.14.1。[构建指南](../environments/README.md)列出编译器版本校验。请使用可信的本地工具，在仓库外选一个未被占用的短路径。按原字节保留文件，包括换行符。
+在仓库根目录打开 PowerShell。参考环境为 Windows x64、Python 3.14、Node.js 24.19、OpenSSL 3.5.7、Go 1.26.8 和 Zig 0.14.1。[构建指南](../environments/README.md)列出编译器版本校验。请使用可信的本地工具，在仓库外选一个未被占用的短路径。按原字节保留文件，包括换行符。
 
 ~~~powershell
 python -I -B -X utf8 scenarios/run_services.py C02 --out ../document-session --pause
 ~~~
 
-At the first prompt, keep the session open. From a second PowerShell window at the repository root, save a local index of **available inputs**. Collect only the designated material for this round. Keep the collector's own log and output separately.
+The commands below use C02 as an example. For another institution, use the launcher listed below, its case ID and its actual output directory. The scenario guide identifies whether its pause prompt is READY or OPEN. At the first prompt, keep the session open. From a second PowerShell window at the repository root, save a local index of **available inputs**. Collect only the designated material for this round. Keep the collector's own log and output separately.
 
-在第一轮提示处保持会话开启。另开 PowerShell 窗口，从仓库根目录保存**可采输入**的本地索引。只采集当轮指定材料，另存采集器自己的尝试记录与结果。
+以下命令以 C02 为例。运行其他机构时，请按照下方入口表及对应指南，替换机构编号和实际输出目录，并留意 READY 或 OPEN 采集提示。在第一轮提示处保持会话开启。另开 PowerShell 窗口，从仓库根目录保存**可采输入**的本地索引。只采集当轮指定材料，另存采集器自己的尝试记录与结果。
 
 ~~~powershell
 python -I -B -X utf8 scenarios/window.py C02 --run ../document-session --round 1 --out ../document-1.json
@@ -31,18 +31,23 @@ The default index lists technical inputs and the current endpoint names. After s
 ~~~powershell
 python -I -B -X utf8 scenarios/window.py C02 --run ../document-session --round 1 --level forms --out ../document-1-forms.json
 python -I -B -X utf8 scenarios/window.py C02 --run ../document-session --round 1 --verify ../document-1.json
+python -I -B -X utf8 scenarios/window.py C02 --run ../document-session --round 1 --level forms --verify ../document-1-forms.json
 ~~~
 
-Both indexes must have the same `window_sha256`. Keep that value with your collector's original receipt. Before advancing, verify the first index again and match the hashes of any handed-off files. A successful check only proves that the declared inputs still match. If your collector does not record the input identity, leave the link to its results unverified.
+Both indexes must have the same `window_sha256`. Keep that value with your collector's original receipt. Before advancing, verify both indexes and match the hashes of any handed-off files. A successful check only proves that the declared inputs still match. If your collector does not record the input identity, leave the link to its results unverified.
 
-两个索引中的 `window_sha256` 应一致，将它和采集器的原始回执一起保存。转轮前复核首份索引，并核对实际交付文件的摘要。验证成功仅证明声明的输入仍一致。若采集器没有记录输入身份，结果与输入的对应关系仍待验证。
+两个索引中的 `window_sha256` 应一致，将它和采集器的原始回执一起保存。转轮前复核两份索引，并核对实际交付文件的摘要。验证成功仅证明声明的输入仍一致。若采集器没有记录输入身份，结果与输入的对应关系仍待验证。
 
-Enter `next` in the first terminal. Wait for the second prompt before indexing round 2. After collecting, type `reset` to close the session. Use a new directory to start over.
+Enter `next` in the first terminal. Wait for the second prompt before indexing round 2. After collecting and verifying both round 2 indexes, type `reset` to close the session. Use a new directory to start over.
 
-在首个窗口输入 `next`。看到第二轮提示后再生成第二轮索引。采集结束后输入 `reset` 关闭会话。重新运行时换用新目录。
+在首个窗口输入 `next`。看到第二轮提示后再生成第二轮索引。采集结束并核对第二轮的两份索引后，输入 `reset` 关闭会话。重新运行时换用新目录。
 
 ~~~powershell
 python -I -B -X utf8 scenarios/window.py C02 --run ../document-session --round 2 --out ../document-2.json
+python -I -B -X utf8 scenarios/window.py C02 --run ../document-session --round 2 --level forms --out ../document-2-forms.json
+# After collecting / 采集后
+python -I -B -X utf8 scenarios/window.py C02 --run ../document-session --round 2 --verify ../document-2.json
+python -I -B -X utf8 scenarios/window.py C02 --run ../document-session --round 2 --level forms --verify ../document-2-forms.json
 ~~~
 
 Compare the address, port, service name and certificate fingerprint together. A shared address may serve different names. Check the document recipient's record separately before concluding that delivery succeeded.
@@ -59,7 +64,7 @@ Use the short ID after a grouped launcher, as in the example above. Each accepts
 | --- | --- | --- |
 | F01 | [Banking / 银行](F01/README.md) | Branch adjustment, lending and day-end approval / 网点调整、贷款与日终审批 |
 | F02 | [Acquiring / 收单](F02/README.md) | Checkout, authorization and separate clearing batches / 收银、授权与另行清算的批次 |
-| F03 | [Securities / 证券](F03/README.md) | Settlement legs, confirmation and recovery / 双腿交收、确认与恢复 |
+| F03 | [Securities / 证券](F03/README.md) | Settlement legs, confirmation and recovery / 资金与证券交收、确认与恢复 |
 | F04 | [Insurance / 保险](F04/README.md) | Underwriting, claim instructions and archive receipts / 承保、理赔指令和档案签收 |
 | C02 C03 C04 P01 R04 T04 | [run_services.py](run_services.py) | Service identity and the recipient's copy / 服务身份与接收方副本 |
 | C01 T02 R03 | [run_estates.py](run_estates.py) | Delivery, scope changes and retained material / 交付、范围变化与保留材料 |

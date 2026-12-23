@@ -1,14 +1,14 @@
 # Signed office workflows · 业务岗位签件演练
 
-Run a fictional institution twice within one local session. Each round passes the native system's signed message to three short-lived office processes. Follow the evidence from an installed program to a business event and its downstream receipt. This extension does not run a scanner or issue a grade.
+Run a fictional institution twice within one local session. Each round verifies the signed source message and passes it through three successive short-lived office processes, each with its own temporary Ed25519 signing identity. Follow the evidence from an installed program to a business event and its downstream receipt. This extension does not run a scanner or issue a grade.
 
-每次启动一家虚构机构，连续运行两轮。每轮由三个短时业务进程接收原生系统的签件。沿安装件、业务事件和下游回执核对实际证据。扩展本身不启动扫描器，也不给测试结果打分。
+每次启动一家虚构机构，连续运行两轮。每轮核验源系统签件，再由三个短时业务进程依次处理，各自使用临时 Ed25519 签名身份。沿安装件、业务事件和下游回执核对实际证据。扩展本身不启动扫描器，也不给测试结果打分。
 
 ## Start · 启动
 
 Use the [Windows x64 toolchain and pinned compilers](../../environments/README.md) from the repository root. Choose a new output directory on a local disk. Use a plain path without permission wildcards. The first example runs both rounds automatically. The second leaves each collection window open.
 
-从仓库根目录使用[公开基座的 Windows x64 工具链与固定版本编译器](../../environments/README.md)。请选择本地磁盘上未使用的新目录，路径不要含通配符。第一条自动运行两轮，第二条在每轮开放采集窗口时暂停。
+从仓库根目录使用[Windows x64 工具链与指定版本编译器](../../environments/README.md)。请选择本地磁盘上未使用的新目录，路径不要含通配符。第一条自动运行两轮，第二条在每轮开放采集窗口时暂停。
 
 ```powershell
 python -I -B -X utf8 scenarios/run_offices.py R02 --out ../voucher-run
@@ -35,14 +35,14 @@ Pass trusted executable paths using `--node`, `--go`, `--zig` or `--openssl` if 
 | R02 | Offline till → central reconciliation → dispute desk | 离线收银 → 中央核销 → 争议查询 |
 | L02 | Crate temperature log → receiving slip → disposition | 周转箱温度记录 → 收货单 → 处置 |
 | T01 | Activation receipt → service checks → dispatch | 开通回条 → 质量核查 → 派工 |
-| T03 | Device assignment → warehouse confirmation → monthly posting | 设备绑定 → 入库确认 → 月结 |
-| H01 | Ticket reader → admission → capacity | 预约读票 → 入场登记 → 容量管理 |
+| T03 | Device assignment → warehouse inventory confirmation → monthly posting | 设备绑定 → 仓库库存确认 → 月结 |
+| H01 | Ticket precheck → admission → capacity | 预约凭证预检 → 入场登记 → 容量管理 |
 | H02 | Archive catalog → media readback → audit | 档案目录 → 介质核读 → 审核 |
 | H03 | Local roster → district reply → follow-up | 当地名册 → 异地回条 → 待办 |
 | H04 | Referral return → sequence check → outbox | 转介回执 → 序号核对 → 发件 |
-| P02 | Docket → registry → copy certificate | 档案受理 → 登记 → 复制凭证 |
+| P02 | Access decision → custody registration → copy-proof draft | 访问审批 → 保管登记 → 副本凭证草稿 |
 | P03 | Booking → cancellation → shelf allocation | 预约 → 取消申请 → 馆藏调配 |
-| P04 | Submission window → custody → registration | 递件窗口 → 保管 → 登记 |
+| P04 | Receipt window → sealed custody → offline receipt registry | 递件签收 → 封存保管 → 离线回执登记 |
 | L03 | Ticket edition → trip ledger → refund review | 票版 → 行程账 → 退票初核 |
 | L04 | Two cargo counters → receipt register → daily close | 双区点货 → 回执登记 → 日结 |
 

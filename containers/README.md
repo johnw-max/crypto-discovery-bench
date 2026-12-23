@@ -1,16 +1,20 @@
-# Linux container runner
+# Linux container runner · Linux 容器运行
 
-[Quick start](../README.md) · [中文指南](../README.zh-CN.md) · [Evidence review](../review/README.md)
+[English overview](../README.md) · [中文总览](../README.zh-CN.md) · [Local environments / 本地运行](../environments/README.md) · [Evidence review / 证据复核](../review/README.md)
 
-Use a completed Windows run to build an isolated Linux network for one institution. The containers create new transport credentials and transfer the original documents and signed packets. This tests delivery and verification. To recalculate the business decisions, use the [review tool](../review/README.md). A Windows run with no collector is recorded as `not-collected`.
+The runner uses a completed Windows institution run to build a corresponding isolated Linux network. It recreates the transport identities and verifies delivery of the original signed business material between separate containers. Use the [evidence review tool](../review/README.md) to recalculate the business processing decisions independently.
 
-Preparation and verification require Python 3.11+ and a trusted local Go toolchain. Running the prepared case also requires a local Linux Docker engine. Docker imports locally built scratch filesystems. The runner downloads no dependencies, pulls no images and publishes no host ports.
+容器运行器根据已完成的 Windows 机构运行构建对应的隔离 Linux 网络，重新生成传输身份，在相互独立的容器之间传递并核验原来的业务签名材料。若要独立复算业务处理结果，请使用[证据复核工具](../review/README.md)。
 
-## Prepare a case
+## 1. Prepare and run · 准备与运行
 
-Complete the [Windows quick start](../README.md#run-a-document-service) for C02 first. From the repository root, set `$Observed` to that output directory. Use new paths for `$Prepared` and `$Evidence`. Set the context to match your **local** engine.
+Preparation and offline verification require Python 3.11+ and a trusted local Go executable for preparation. Execution additionally requires a local Linux Docker engine. The runner imports locally built scratch filesystems, downloads no dependencies, pulls no images and publishes no ports on the host.
 
-先按[本地指南](../README.zh-CN.md#先看一家)完成 C02 的 Windows 双轮运行。以下命令在仓库根目录执行。`$Observed` 指向刚才的输出，`$Prepared` 和 `$Evidence` 分别使用新的构建目录和证据目录。准备和验证需要 Python 3.11 及以上版本和本地 Go 工具链。运行另需本地 Linux Docker 引擎，请按实际情况填写本地上下文。
+准备和离线核验需要 Python 3.11 或更高版本，准备过程还需可信的本地 Go 可执行文件。实际运行需要本地 Linux Docker 引擎。运行器导入本机构建的 scratch 文件系统，不下载依赖、不拉取镜像，也不发布宿主机端口。
+
+Complete the [local C02 exercise](../environments/README.md) first. From the repository root, point `$Observed` to the completed local output root containing `C02/`. Use new paths for both `$Prepared` and `$Evidence`. Set the Docker context to your local Linux engine. The example uses PowerShell.
+
+先按[本地运行指南](../environments/README.md)完成 C02 的双轮运行。以下命令在仓库根目录执行。`$Observed` 指向包含 `C02/` 的本地输出根目录；`$Prepared` 与 `$Evidence` 分别使用新的准备目录和证据目录。Docker context 应指向本地 Linux 引擎。以下以 PowerShell 为例。
 
 ```powershell
 $Observed = '../document-run'
@@ -23,42 +27,85 @@ python -B containers/containers.py verify --case C02 --prepared $Prepared
 python -B containers/containers.py run --case C02 --prepared $Prepared --out $Evidence --context $LocalDockerContext
 ```
 
-Set `$Go` to a trusted local Go executable. `--arch amd64` is the default. Use `--arch arm64` for a local Linux arm64 engine. Add `--docker` with the local Docker CLI path if Docker is not on PATH. The engine context must use a local Unix socket or a local Docker Desktop named pipe.
+| Command / 命令 | Purpose / 用途 |
+| --- | --- |
+| `prepare` | Build and bind a Linux bundle from a completed local run, without Docker. 根据完整本地运行构建并绑定 Linux 运行包，不调用 Docker。 |
+| `verify` | Check the prepared files and their bindings offline. 离线核验准备好的文件与绑定关系。 |
+| `run` | Start the selected institution on the local engine and save the runtime receipt. 在本地引擎启动所选机构并保存运行回执。 |
+| `stop` | Clean up only the resources recorded for an interrupted run. 仅清理中断运行所记录的资源。 |
 
-To build all 32 cases together, supply a complete set of Windows runs and use `prepare --case all`. This shares one Go cache. The output includes one child directory per case. Select one prepared case or use `run --case all`; batch execution records individual failures while continuing with the remaining cases. To clear an interrupted execution, point `stop --out` to the evidence directory and provide the same context.
+Set `$Go` to a trusted local executable. `--arch amd64` is the default for preparation; use `--arch arm64` for a corresponding local arm64 engine. Use `--docker` to specify the local Docker CLI if it is not on `PATH`. The context must resolve to a local Unix socket or supported local Docker Desktop named pipe.
 
-## What to compare
+`$Go` 必须指向可信的本地可执行文件。准备阶段的默认架构为 `--arch amd64`，对应本地 arm64 引擎时使用 `--arch arm64`。若 Docker CLI 不在 `PATH` 中，可通过 `--docker` 指定其路径。context 必须对应本地 Unix socket 或受支持的本地 Docker Desktop 命名管道。
 
-Within each run compare the negotiated service identity and the bytes actually delivered. Across runs compare document digests, receiver index output and the decision reached on each control. For a missing or unknown service name, record both a failed handshake and its original alert. The local and container TLS stacks can report different alerts for that same refusal. Keep scope gaps separate from a refused request. An omitted node has no eligible service or selected file in the observed scope.
+To prepare all 32 cases, first obtain all 32 completed Windows runs, then use `prepare --case all`. Preparation shares one Go cache and stores each case in a child directory. Use `verify --case all` and `run --case all` against the corresponding prepared bundle. When more than one case is run, the evidence root contains one child directory per case. Batch execution records individual failures while continuing with the remaining cases.
 
-## What the receipts show
+如需准备全部 32 家机构，须先完成全部 Windows 运行，再使用 `prepare --case all`。准备过程共用一套 Go 缓存，每家机构分别保存于子目录。针对相应的准备目录可以使用 `verify --case all` 和 `run --case all`。运行多家时，证据根目录下为各机构分别建立子目录；单家失败会被记录，其他机构仍继续执行。
 
-- Each case has one dedicated internal bridge. The independent role containers run without elevated privileges, bind no host ports, and keep synthetic private keys in disposable memory-backed state. The file handoff uses the local file channel, even when the machine has a separate, normal TLS role.
-- Business handoff verification uses the exact original two-round document bytes, a verified peer and a detached Ed25519 signature obtained with the transferred bytes. The receiver runs the Go executable built for that case. It retains wrong-round and modified-signature controls.
-- Across the institution, nodes report the deployed repository files and selected file bytes, along with active, closed and absent listeners in scope. The [13 repository directories](../DIRECTORY.md#what-to-observe) include two handoff roles, eight processing steps and three shared components. Scope entries without supporting files or endpoint evidence are reported without creating placeholder nodes. The node checks DER and PEM identity, issuer signature, stored SSH pins and cross-node key reuse from installed bytes. An issuer signature check covers the stated key relationship only. It does not check validity time or revocation. The PKCS#12 store remains in the Windows run. Copied source files are for inspection and do not run as services.
-- On cases with separate archive channels, the two names share a single retained listener. The client checks host-name and certificate pins, fresh local TLS/route evidence, cache versus backend delivery, the exact signed packet, and its separately pinned archive authority. Each authority pin is matched to its sealed public DER bytes. The signed archive context is verified after receipt. A change in source certificate equality is represented with freshly generated certificates and preserves known equality relationships. Missing collector observation is recorded separately from a running service's successful response.
-- Container, network, and image cleanup is scoped to the current run. The imported image IDs and unique tags are inspected after cleanup. Prepared image files and runtime receipts remain in the requested output paths.
+## 2. Observe the running environment · 观察运行现场
 
-This runner does not launch a collector, run binaries from the observed Windows directory or invoke a model. Windows-only DLL execution, private keys, original signing secrets, virtual HSM claims, and operating-system-specific runtime capture are outside its Linux evidence. The encrypted archive's signature and envelope context can be checked without decrypting its contents. The containers directory contains only source and instructions. The sibling evaluation directory includes fictional data and public scoring guides. Keep prepared artifacts, runtime receipts, and any private grading material outside the source tree.
+Add `--pause` to a single-institution `run` command to keep each round available for inspection after transfers and before the scoped listeners close. At the first `READY`, enter `next`; at the second, enter `finish`. The normal run advances automatically. Unexpected input or a closed input stream terminates the exercise and triggers cleanup.
 
-## Signed service graph
+单家运行时，可以在 `run` 命令末尾追加 `--pause`，使每轮交接结束后、当轮监听关闭前保留现场。首次看到 `READY` 时输入 `next`，第二次输入 `finish`。默认模式自动推进两轮；输入意外内容或关闭输入流将终止演练并触发清理。
 
-For each institution’s `services/graph.json`, preparation checks the original published repository files, source host scope, and independently sealed Ed25519 keys and transaction bytes. Each complete eight-service round is verified using a host-native Go checker before the Linux bundle is accepted. The same commands also check the standalone handoff, archive channels and individual nodes.
+The checkpoint indicates that a service is available for inspection, not that an external collector has observed it. Only inspect the current institution and round within the authorized local environment. A source hostname that would collide with another routing alias may receive a separate local hostname; the receipt preserves both `sourceHostname` and `hostname`.
 
-A service runs in the container of its own source host, including hosts whose names contain hyphens or digits. A host can contain multiple separate source repositories. Their exact files are listed in the node readback. Declared TLS services serve the original signed transaction on the internal bridge after all their upstream transactions pass signature and parent-digest checks. Declared file services use a local file handoff and verify that their scoped port refuses connections. An independent role reads the graph's final output, and the receipt ties each successful delivery to a producer's served count. Scoped listeners are removed after their round, followed by the case-owned containers, network, and image IDs.
+观察窗口只表明服务可供核查，并不证明外部采集器已经完成采集。应在获准的本地环境中仅观察当前机构与轮次。源主机名与其他角色的路由别名冲突时，可能分配不同的本地主机名；回执同时保留 `sourceHostname` 和 `hostname`。
 
-The Linux run checks transport, declared service dependencies and receipt verification. A host is created only when its files or endpoints are in scope.
+If an interrupted run left its cleanup state and receipt, use the same local Docker context and evidence path:
 
-## Observe the live checkpoints
+如果中断运行已留下清理状态及回执，可使用相同的本地 Docker context 和证据目录进行清理：
 
-Add `--pause` to a single-case run to keep the current round open after the transfers and before the per-round listeners close. At the first `READY` enter `next`. At the second enter `finish`. An unexpected line or closed input stops the exercise and triggers cleanup. The default run advances automatically. The flag never publishes a port or launches a collector. A checkpoint and its acknowledgement establish availability for inspection, not evidence of an external collection.
+```powershell
+python -B containers/containers.py stop --out $Evidence --context $LocalDockerContext
+```
 
-Use the current case and round only. A source hostname that would collide with a different role's routing alias gets a separate local hostname. The container receipt preserves both `sourceHostname` and `hostname`. Keep full receipts with the organizer. The [review tool](../review/README.md) compares the transferred transactions with a fresh calculation from the corresponding local run.
+Cleanup is restricted to the containers, network and exact imported image IDs associated with that run. Prepared files and evidence receipts remain in their output locations.
 
-## 容器观察与复核
+清理范围限于本次运行对应的容器、网络和实际导入的镜像 ID，不影响其他环境。准备文件及证据回执保留在各自输出目录。
 
-默认连续运行两轮。单家运行时可在 `run` 命令末尾添加 `--pause`，第一次看到 `READY` 时输入 `next`，第二次输入 `finish`。输入意外内容或关闭输入会触发清理。若运行中断，使用相同的本地上下文执行 `python -B containers/containers.py stop --out $Evidence --context $LocalDockerContext`。批量准备和运行可用 `--case all`，需完整的 Windows 运行记录。
+## 3. What the evidence shows · 证据及其边界
 
-每家使用独立的内部网络，不拉取镜像，不发布宿主机端口。容器生成新的传输凭据，按实际主机分布读取 13 个仓库目录中的文件并传递已有签名记录。跨环境比对交付内容、接收索引及反例结果，不要求新旧传输证书指纹相同。检查签发关系不能替代有效期或吊销检查。SSH 材料只供文件核对，PKCS#12 存储保留在 Windows 端。
+Each institution runs on a dedicated internal Docker bridge. Roles use separate unprivileged containers, publish no host ports and retain new synthetic transport secrets in disposable memory-backed working state. File-based handoffs remain file-based, even when a related machine also has a TLS role.
 
-容器不会启动采集器，也不重算八个处理步骤的业务结果。观察窗口仅表明服务可供核查。完整回执由组织者留存，使用[复核工具](../review/README.md)单独复算。
+每家机构使用独立的内部 Docker bridge 网络。各角色在单独的非特权容器内运行，不发布宿主机端口，新生成的合成传输密钥保留于临时内存工作区。即使相关主机还提供 TLS 服务，原有文件交接仍使用文件通道。
+
+### Network delivery and certificates · 网络交付与证书
+
+Within a run, compare the verified service name, certificate identity and delivered bytes. Across environments, compare the original business document digests, receiver index output and control results rather than requiring identical transport certificate fingerprints. Fresh certificates preserve supported key and certificate relationships, but are not the original Windows transport credentials.
+
+同一次运行中，应对照核验的服务名、证书身份及实际投递字节。跨环境比较时，应核对原始业务文档摘要、接收方索引输出与对照项结果，不要求传输证书指纹相同。新生成的证书保留有证据支持的密钥与证书关系，但不是原来的 Windows 传输凭据。
+
+A missing source observation must remain distinct from a rejected request. Archive observations distinguish absence of source collection, a sampled endpoint and an unsampled endpoint. Live probes can record refusal; a missing file or unobserved service cannot establish that refusal. TLS stacks on Windows and Linux may report different alerts for the same rejection.
+
+应将源环境未观测与现场请求被拒绝区分开来。档案观察会分别记录源环境无采集、端点已采样及端点未采样的情况。现场探测可以记录拒绝，但缺失文件或未采集服务不能证明拒绝已经发生。同一种拒绝在 Windows 与 Linux 的 TLS 实现中也可能产生不同告警。
+
+### Files, keys and archive material · 文件、密钥与档案材料
+
+The node receipts describe deployed repository files, selected file bytes and scoped listener states. Nodes without supporting files or endpoints are not created merely because a name appears in an inventory. Certificate checks can compare DER and PEM identity, issuer signatures and key relationships; verifying an issuer signature does not establish certificate validity time or revocation status. SSH pins are file evidence only. The PKCS#12 store remains in the Windows environment.
+
+节点回执记载部署仓文件、选定文件内容与纳入范围的监听状态，不能仅因清单中出现某个名称就创建缺少文件或端点证据的节点。证书检查可核对 DER 与 PEM 身份、签发签名及密钥关系，但签发者签名验证不证明证书仍在有效期内或未被吊销。SSH pin 仅为文件证据，PKCS#12 存储保留在 Windows 环境。
+
+For the archive channels, the client checks the individual service name and pinned certificate, route and cache/backend delivery evidence, the exact signed packet and its independently pinned archive authority. The signed archive context can be checked without decrypting the contents. A successful archive read does not imply that a separate original business transfer occurred over the network.
+
+档案通道的客户端分别核对服务名、固定证书身份、路由与缓存/后端交付证据、确切签名报文及独立固定的档案签发身份。可以核验签名档案的上下文而不解密其内容。档案读取成功并不意味着独立的原始业务交接通过网络发生。
+
+### Signed processing chain · 签名业务处理链
+
+The 13 deployed repository directories comprise publishing and reception roles, eight processing steps and three shared components. During preparation, the original published source, host scope, sealed Ed25519 public-key identities and signed records are checked. When the service graph is available, both rounds are verified with a host-native Go checker before the Linux bundle is accepted.
+
+13 个部署仓目录包括发布与接收角色、八个处理步骤和三个共享部件。准备阶段核查对应的公开源码、主机范围、固定的 Ed25519 公钥身份及签名记录。存在服务关系图时，Linux 运行包在接受之前需使用本机 Go 核验程序检查两轮记录。
+
+Each processing service runs in its corresponding container. TLS delivery uses the original signed transaction after verifying upstream signatures and parent digests. File delivery verifies the local handoff and that its scoped port refuses connections. An independent recipient records final delivery, while receipt controls check wrong rounds, keys, parent relationships and related transport conditions. These are checks of delivery and verification, not a fresh execution of the original eight business algorithms. Recalculate those results with the [evidence review tool](../review/README.md).
+
+各处理服务运行在对应容器中。TLS 交付在核验上游签名及父记录摘要后传递原始签名交易；文件交接则检查本地交付及指定端口确实拒绝连接。独立接收角色记录最终交付，回执中的对照项核查错误轮次、密钥、上游关系及相关传输条件。这些检查针对交付和核验，而非重新执行原来的八个业务处理算法。若需复算业务结果，请使用[证据复核工具](../review/README.md)。
+
+## 4. Scope and custody · 范围与保管
+
+The runner does not launch a discovery collector, execute binaries from the observed Windows directory or invoke a model. Original Windows private keys and signing secrets are not transferred. Windows-specific DLL execution, operating-system runtime captures and actual hardware security module operations remain outside the Linux evidence. Copied source files are for inspection, not for execution as services.
+
+运行器不启动资产发现采集器、不执行被观察的 Windows 目录中的二进制文件，也不调用模型。Windows 原有私钥及签名秘密不转移至容器。Windows 专属 DLL 执行、操作系统运行采集及真实硬件安全模块操作不属于 Linux 证据范围。复制的源文件仅用于检查，不作为服务执行。
+
+A single-case `run` writes `receipt.json` to the evidence directory; a multi-case run writes it under the corresponding institution's subdirectory. Keep full receipts and prepared artifacts outside the source checkout and separate from independent collector results. See the [institution directory](../DIRECTORY.md) and [offline evaluation guide](../evaluation/README.md) for the separate collection and assessment paths.
+
+单家 `run` 将 `receipt.json` 保存至证据目录；多家运行则分别保存至相应机构子目录。完整回执和准备文件应保管于源代码仓库之外，与独立采集结果分开。有关采集与测评的不同路径，请参阅[机构目录](../DIRECTORY.md)和[离线测评指南](../evaluation/README.md)。

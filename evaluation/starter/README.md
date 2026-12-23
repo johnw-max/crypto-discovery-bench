@@ -1,10 +1,10 @@
-# Crypto Discovery Benchmark
+# Crypto Discovery Benchmark — Introductory exercises
 
 Can your tool tell which service actually relies on a signing profile, what breaks if it changes, and when a migration needs to stop? Test it on eight fictional environments with 72 evidence-backed questions. The input starts at simulated discovery results. No scanner or live target is involved.
 
-## Start in a minute
+## Worked example for reviewers
 
-From this directory, use Python 3.10 or newer. No installation or network access is needed.
+From this directory, use Python 3.10 or newer. No installation or network access is needed. The sample worksheet is for reviewers only. To give a respondent an unseen attempt, provide only the selected JSON view, without the sample worksheet or answer keys.
 
 ```console
 python -B bench.py validate
@@ -16,15 +16,23 @@ The example earns **2 supported answers out of 4**. One choice lacks its evidenc
 
 ### Try a case
 
-An exhibition desk signs a cue list. A preview bay accepts the update, but the gallery rejects it. The gallery later plays one cue. Can the audience tour resume? The discovery records show what was loaded. The second view adds the tour schedule and release conditions.
+The exhibition cue case concerns whether a staged software update is ready for an audience tour. Discovery records describe the observed load state; the combined view adds schedule and release conditions.
 
 ```console
+python -B bench.py show case01 --level discovery
 python -B bench.py template --case case01 --level discovery
+```
+
+Give the respondent only the discovery JSON. Copy the template into a local UTF-8 CSV, finish the discovery review and preserve the original response before sharing the combined view. Then run:
+
+```console
 python -B bench.py show case01 --level combined
 python -B bench.py template --case case01 --level combined
 ```
 
-Copy the first template into a local UTF-8 CSV, fill it in and score it before opening the second view. Use the same case and level flags for the template and scorer. For a full run, omit both flags from the template and scorer. The commands print to standard output and leave your files alone.
+Use the same case and level flags for the template and scorer. For a full run, omit both flags from the template and scorer. The commands print to standard output and leave your files alone.
+
+The raw case files below are for catalog browsing by reviewers; they contain both views. Use `show` rather than passing a raw case to the respondent.
 
 | Practice cases | What changes the decision |
 |---|---|
@@ -37,7 +45,6 @@ Copy the first template into a local UTF-8 CSV, fill it in and score it before o
 
 ```csv
 case,question,answer,evidence
-case01,h2,hall_consumes_desk,a6 k3
 ```
 
 Use one row per question. Choose a listed option and separate evidence IDs with spaces. The option `unknown` is a decision that also needs evidence. A blank answer counts as missing. References must come from the selected case and the level of the question.
