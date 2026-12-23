@@ -2,9 +2,9 @@
 
 [English overview](README.md) · [中文总览](README.zh-CN.md) · [Benchmark runtime / 统一运行环境](portable/README.md)
 
-Choose an institution by industry. The technical guide explains the business systems and cryptographic assets. Use the benchmark runtime with the institution ID shown below. The source links identify its materials. The specialist scenario links describe additional workflows; 28 use the common Linux container’s specialist command, while the four finance workflows have separate prerequisites. The fixed assessment links lead to its corresponding exercise. For an independent assessment, use the commands in the evaluation guide to reveal evidence in stages rather than opening both levels together.
+Choose an institution by industry. The technical guide explains the business systems and cryptographic assets. Use the benchmark runtime with the institution ID shown below. The source links identify its materials. The specialist scenario links describe additional workflows; 28 use the container specialist command, while four finance workflows use the same specialist interface from the host with trusted local images. The fixed assessment links lead to its corresponding exercise. For an independent assessment, use the commands in the evaluation guide to reveal evidence in stages rather than opening both levels together.
 
-按行业选择机构。技术指南介绍其业务系统和密码资产；按表中的机构编号，通过统一运行环境启动；源码链接用于查看相应材料。专项演练链接提供额外业务流程：28 家使用统一 Linux 容器的专项命令，四家金融机构另有独立前置条件。固定评估链接对应相应练习。独立评估时，请按评估指南逐步取得材料，避免提前查看两个层级的完整证据。
+按行业选择机构。技术指南介绍其业务系统和密码资产；按表中的机构编号，通过统一运行环境启动；源码链接用于查看相应材料。专项演练链接提供额外业务流程：28 家在统一 Linux 容器内执行专项命令，四家金融机构通过宿主机专项入口及可信本地镜像运行。固定评估链接对应相应练习。独立评估时，请按评估指南逐步取得材料，避免提前查看两个层级的完整证据。
 
 | Sector / 行业 | Institution / 机构 | Guide / 文档 | Source / 环境源码 | Fixed / 固定题 | [Optional scenario / 专项演练](scenarios/README.md) |
 | --- | --- | --- | --- | --- | --- |

@@ -1,0 +1,159 @@
+{
+  "cash-timing": {
+    "dynamic": [
+      "role.json"
+    ],
+    "kind": "node",
+    "program": "decision.mjs",
+    "role_config": {
+      "inputs": [
+        "index"
+      ],
+      "parents": [
+        "cash-wire",
+        "daily-cutoff"
+      ],
+      "role": "cash-timing"
+    },
+    "source_hashes": {
+      "decision-rule.mjs": "39fc29fdd8221b9f53a36fc301daf19514d3efdbdf1cf0f7f7a2d803114b3495",
+      "decision.mjs": "bc71e0552e200f2fd1400590f9c44358f13466d31191a016fdb60d9179a07929"
+    },
+    "uid": 23201
+  },
+  "dvp-book": {
+    "dynamic": [
+      "role.json"
+    ],
+    "kind": "node",
+    "program": "decision.mjs",
+    "role_config": {
+      "inputs": [],
+      "parents": [
+        "pair-desk",
+        "exceptions",
+        "cash-timing"
+      ],
+      "role": "dvp-book"
+    },
+    "source_hashes": {
+      "decision-rule.mjs": "02616f551c94e2fb98c74e95a91956528a6f7e83ed5e1b8ecbcea529c4e1e04d",
+      "decision.mjs": "bc71e0552e200f2fd1400590f9c44358f13466d31191a016fdb60d9179a07929"
+    },
+    "uid": 23205
+  },
+  "exceptions": {
+    "dynamic": [
+      "role.json"
+    ],
+    "kind": "node",
+    "program": "decision.mjs",
+    "role_config": {
+      "inputs": [],
+      "parents": [
+        "leg-match"
+      ],
+      "role": "exceptions"
+    },
+    "source_hashes": {
+      "decision-rule.mjs": "61a3ce14b3e2a60783a7ce86e8419f0a60ce9bef182a228ce717c1cc4774ee95",
+      "decision.mjs": "bc71e0552e200f2fd1400590f9c44358f13466d31191a016fdb60d9179a07929"
+    },
+    "uid": 23203
+  },
+  "leg-match": {
+    "dynamic": [
+      "role.json"
+    ],
+    "kind": "node",
+    "program": "decision.mjs",
+    "role_config": {
+      "inputs": [],
+      "parents": [
+        "cash-timing",
+        "custody-desk",
+        "daily-cutoff"
+      ],
+      "role": "leg-match"
+    },
+    "source_hashes": {
+      "decision-rule.mjs": "077a6524643a23bf621cc2810eb80e332e129226300088187da2f5cf06f0ef30",
+      "decision.mjs": "bc71e0552e200f2fd1400590f9c44358f13466d31191a016fdb60d9179a07929"
+    },
+    "uid": 23202
+  },
+  "n304": {
+    "dynamic": [
+      "settlement.pem"
+    ],
+    "kind": "python",
+    "program": "restore.py",
+    "source_hashes": {
+      "rehearse.py": "148f3c910b09979abf378f80cc32795c24279c2a1e0e4e6470da27768271d6f8",
+      "restore.py": "e00dee47a308864ef5f62d81eb2b4e9a38419508640135eb742e31ca7d5855f7"
+    },
+    "uid": 23304
+  },
+  "n365": {
+    "dynamic": [
+      "operator.pem",
+      "mandate.pem",
+      "settlement.pem"
+    ],
+    "kind": "node",
+    "program": "reconcile.mjs",
+    "source_hashes": {
+      "auth.mjs": "fe25a6cd87f826f1e1ba4d9e044b37993166e5d7425508ecb36da1c2ef0ab150",
+      "reconcile.mjs": "1bd223b2555938d355a34c716b88ecb0e9993f4e02c3fe2d6e391e78af288c03",
+      "retrieve.mjs": "ffd45fd82796e5d8d9eb6e2bda467bca6a7351d269ccca004e5d538459e256d6"
+    },
+    "uid": 23365
+  },
+  "n772": {
+    "dynamic": [
+      "sender.pem",
+      "custody.pem"
+    ],
+    "kind": "python",
+    "program": "exchange.py",
+    "source_hashes": {
+      "consume.py": "62185177b0e17312b72efb1d5b0cff3e0ddcb75cb6326d2aab099d1e055b511a",
+      "exchange.py": "8c44d1d464034c5dada9c12263654c799ce4b4424e7e85fafa0a452c64879619",
+      "handoff.py": "d093698d6b161d67e8c324258bfaa428f526bfcaf92ea9f9bd02d976c80aba5b",
+      "receive.py": "604fed5c1d915a3d71f529e8f209db4623f5103a4da70be231aa7fef3afca7cd"
+    },
+    "uid": 23772
+  },
+  "pair-desk": {
+    "dynamic": [
+      "role.json"
+    ],
+    "kind": "node",
+    "program": "decision.mjs",
+    "role_config": {
+      "inputs": [],
+      "parents": [
+        "leg-match",
+        "exceptions"
+      ],
+      "role": "pair-desk"
+    },
+    "source_hashes": {
+      "decision-rule.mjs": "ceaf97a81035462f8f78569ba3b78eb3a9c9789f25d7ffb84360e69e4aca0895",
+      "decision.mjs": "bc71e0552e200f2fd1400590f9c44358f13466d31191a016fdb60d9179a07929"
+    },
+    "uid": 23204
+  },
+  "reg-book": {
+    "dynamic": [
+      "policy.json"
+    ],
+    "kind": "node",
+    "program": "issuer.mjs",
+    "source_hashes": {
+      "issuer.mjs": "b8e5ba6a995cda851d2a716134f5da301b13c8a638224d20078c1b8ecf0af23b",
+      "sheet.mjs": "0f84bbe3d5430f3ad8e605a2c97a91d63b2ef15c978427c1aa6bd63c0ecd6fb3"
+    },
+    "uid": 23101
+  }
+}

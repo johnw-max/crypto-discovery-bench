@@ -8,6 +8,20 @@ Follow an instruction across the cash and securities records. Match the member i
 
 沿一份交割指令核对现金与证券两条记录。将会员身份和授权与资金及证券两边的回执对应起来，再检查放行时已有的证据，并与恢复演练分开记录。
 
+## Linux specialist / Linux 专项运行
+
+Use the [finance specialist host command](../../portable/README.md#finance-specialist-on-the-host--宿主机金融专项) with trusted preinstalled images. Run from the checkout on the host, with a new output directory outside the checkout. This command automatically completes both observation rounds and performs independent verification; it does not open an interactive collection session or claim external collector success.
+
+使用[金融专项宿主机入口](../../portable/README.md#finance-specialist-on-the-host--宿主机金融专项)，先准备可信本地镜像，在仓库外选全新目录。本命令自动完成两个观察窗口及独立核验，不开启人工采集会话，也不代表外部采集器已成功。
+
+```text
+python -I -B -X utf8 portable/launch.py specialist accept F03 --out ../F03-finance --runtime-image <runtime-id> --node-image <node-id>
+```
+
+The retained evidence volume and local receipts are private run output. See the runtime guide for the supported host scope and memory reserve. The following sections describe the optional original Windows-native specialist control; use those prerequisites and commands only if specifically exercising that control.
+
+证据卷及回执是本机运行产物。宿主机支持范围和内存保护见运行指南。以下各节为可选 Windows 原生专项对照；仅在需要执行该原生对照时使用其独立的前置条件与命令。
+
 ## Setup / 准备
 
 Use the [Windows x64 toolchain](../../environments/README.md). The Python driver requires Python 3.12 or later. Use a trusted local Docker CLI and an existing Linux engine. The two distinct local x64 images must support Node.js 24 with built-in SQLite, and Python 3.12+ with OpenSSL 3, respectively. Do not use images with custom startup scripts, declared volumes or health checks. Set `$nodeImageId` (Node.js) and `$pythonImageId` (Python) to full image IDs beginning with `sha256:`. Put the tools on PATH or provide `--node`, `--go`, `--zig`, `--openssl` and `--docker` explicitly.

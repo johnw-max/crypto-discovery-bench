@@ -8,7 +8,7 @@
     },
     {
       "path": "DIRECTORY.md",
-      "sha256": "d0ad5022a6490eebc648f2277e5463e5c48217bf5049ae2026e956680db69359",
+      "sha256": "95caac9b7cdf6d776dd2ad6715ac67dfb0fd3eb94869210cdaa4d166dc21eb60",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -26,13 +26,13 @@
     },
     {
       "path": "README.md",
-      "sha256": "f679a33f885be5ea9349e43dcf6bbbf862e1728aec87e4cb30c3c155cba573df",
+      "sha256": "afb0db34b1ff333dbc2f40b0bb6fa9233a829a407624c29b75804293f876c218",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "README.zh-CN.md",
-      "sha256": "e3c85c8c4247ef44e51ea307c2b9726e06740c1074e344054512891438ffc376",
+      "sha256": "8e12fcb721568d49742f2b0e217ab02527140c9291871fa7e5d9384c6a3a55c4",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -332,13 +332,13 @@
     },
     {
       "path": "docs/institutions/F01/F01.EN.md",
-      "sha256": "4f94bd2861052cd17b8912f56c8f0a66b8a375cee4a8798111249a1671ba5ef0",
+      "sha256": "85ff7dd84e8b8f547869d22fdc691ef34256722c8af242eb82b1eeb21871e5b4",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/F01/F01.ZH-CN.md",
-      "sha256": "ebff4c74053d9ebbec982ef4ebd0f258cacae80889d4217659a2b24ce5dcb23c",
+      "sha256": "89582d670507ccc44875b299448062f6765b4993b9b59060249a64ef7c650d5e",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -368,13 +368,13 @@
     },
     {
       "path": "docs/institutions/F02/F02.EN.md",
-      "sha256": "593b402abf3dee16b1084f7cf88ab84b8268c61d331ba1213158209618fce93b",
+      "sha256": "87c923b8f5141a15ac76ed5ae15aa9b2c758e568555a6a851e50cf784676fab5",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/F02/F02.ZH-CN.md",
-      "sha256": "25c77db7a13e2eae31f0bf7d1b8e6972aed8316fcaf49544ed44095c3c99f1f7",
+      "sha256": "a495ad2e657ac96a652bf8e41ff592d5eb32995bd4019492cfe518993c874f4f",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -404,13 +404,13 @@
     },
     {
       "path": "docs/institutions/F03/F03.EN.md",
-      "sha256": "d573108c640dd75666cbab19eb27176214c796396ec096a472cbadaee16b986c",
+      "sha256": "bc107bc728a40258a189a6d9efe4858c0854ee864696570128110e3ff4c4b1e0",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/F03/F03.ZH-CN.md",
-      "sha256": "9d107c66bdbf4f398290f3d782b1e77120fb57b4d5aae84c84ee3dd8e39b2a7a",
+      "sha256": "a26c81157d72a0d6ed44f8c21e9dd5ee203f36da419cda60e94477763fc73a8e",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -446,13 +446,13 @@
     },
     {
       "path": "docs/institutions/F04/F04.EN.md",
-      "sha256": "02fcf0efe78d738097353d52cf969411fcf8c12358ea871fe227982b1570a943",
+      "sha256": "722b1ee20400c1848a508ed27d91329dc36e1d3be3033d53c2d8301fbf19ece6",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "docs/institutions/F04/F04.ZH-CN.md",
-      "sha256": "ece1c74b2bbbf66efb945b6e1de063100ddaa446fac72f8c52ea46227fc6430c",
+      "sha256": "7f83a7250e272292bcf9ab3b7c3f5ca6f4b36f82669b8befcb7b43f2adff42fc",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -8696,7 +8696,7 @@
     },
     {
       "path": "portable/README.md",
-      "sha256": "8e76cae4c25fcb7146b246c4d3274e997c54391120fffa760171c7cd984fc095",
+      "sha256": "e2738e7a5290551e11008dbe16255e0a6ae8be0b1a26ea972115431037c9539e",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -9280,7 +9280,7 @@
       "path": "scenarios/F01/README.md",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "94a64b98a109964d08d2f233d4f471da1bc58a96dc07fe8f30420c0651a6be66"
+      "sha256": "e15981ebe2299e79baa33f74ec84f8e616fdabdbffeedd165ecd550c77794d24"
     },
     {
       "path": "scenarios/F01/application/binaries/kit/native_binary.py",
@@ -9640,7 +9640,7 @@
       "path": "scenarios/F02/README.md",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "4341aaa1bbf57944393f1ad5f440c63372de781b92c6dc057fcec97f80c5a414"
+      "sha256": "02263e14dc622c8c9dd918a923d40d31230196c1b015b7c372495e89b0a08331"
     },
     {
       "path": "scenarios/F02/application/binaries/kit/native_binary.py",
@@ -10054,7 +10054,7 @@
       "path": "scenarios/F03/README.md",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "96bf5f5126a68cefe6175cb3ed1360e9491dbfd5c85851c2cb3e48b771611258"
+      "sha256": "9948a5712bdf33a64d9e01716d6ebe500294db82214b1497cd99f5a8097fcac5"
     },
     {
       "path": "scenarios/F03/overlay.json",
@@ -10330,7 +10330,7 @@
       "path": "scenarios/F04/README.md",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "f2448372583acebc1de485a34f29f5d1d5950905eede4002ced7663a1bffbd11"
+      "sha256": "31033bf1421dd208f035e576752391579d5b5efc2c7061eaf6bf076058e49468"
     },
     {
       "path": "scenarios/F04/files.json",
@@ -11776,7 +11776,7 @@
       "path": "scenarios/README.md",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "4be2991807cca6ced428c3795dffbab2ce0454374e49e49726b5b89e5ed3afb5"
+      "sha256": "3a89365a74360e18583d4b6044e7327dcad2d5b4e89e2eb0ae2be7588ddb434a"
     },
     {
       "path": "scenarios/T01/dispatch.mjs",
@@ -12176,7 +12176,7 @@
     },
     {
       "path": "specialty/dispatch.py",
-      "sha256": "b8a6fd3515717d4c57780ac4c1b1d1f1666c22bafa83d45dcba47f5b158b489a",
+      "sha256": "b0bd66425150ccf65c1a6e3c6bde611df4a5f15661fa4b5c96b3b77c8edfc97a",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
@@ -12299,6 +12299,1446 @@
       "sha256": "346e6af78b0bd52b29cc2ecfd7cb24314897daaa4e475bc26abeead2ef81be60",
       "license": "MIT",
       "origin": "Original simulation or validation code, Linux amd64 specialty profile"
+    },
+    {
+      "path": "specialty/finance.py",
+      "sha256": "a4287e55a671b6c436a8f33974a49d8f9f7881d3c8ad71a814ddeec133144e64",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/docker-proxy.py",
+      "sha256": "df5b7b1924a055416e09f65b1fa6570e1e1370642d8fd9dba459b5d3f530e4e2",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/host-controller.py",
+      "sha256": "cd67aa125d3716b812fb768c9b47b0900cd9c95d887ab02cf0764eff7f9e85f5",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/overlay/binaries/kit/native_binary.py",
+      "sha256": "3f32197239072fb55ef53b0fbf1b5228f7cbe76b4e2721b1d95b2a8967b57bc6",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/overlay/chain.py",
+      "sha256": "4300abf06d196c6e662753fc3a9a72a48c7062055affa7db5ca8a3aea3ceb725",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/overlay/closing-control.mjs",
+      "sha256": "090c65de5fb0accb9273f1814bdac05d33a1d4f2b160c8958496d9a40bcf195c",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/overlay/estate/current/environment/cases/F01/layout.json",
+      "sha256": "db29675b8648543884f9a479a40ddff146888bd103fd1d6ae4c36801c1ca5de1",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow material"
+    },
+    {
+      "path": "specialty/finance/F01/overlay/estate/current/environment/cases/F01/notes-1.json",
+      "sha256": "641c3f3930c01f1ea89e48b583780d3940466a2fc80f0fc1b27a70bc83e1a738",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow material"
+    },
+    {
+      "path": "specialty/finance/F01/overlay/estate/current/environment/cases/F01/notes-2.json",
+      "sha256": "7a221934ffd932b95552e640bc5fe5e464d702bbb20e561e54f2aab4df07ec8b",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow material"
+    },
+    {
+      "path": "specialty/finance/F01/overlay/estate/current/environment/f01_front.py",
+      "sha256": "e9d5177015b16d83533acf462ee3c162a4bcce3f7601c798a36bde8f59e9198a",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/overlay/estate/current/environment/lab.py",
+      "sha256": "3b89a7566fc6464f5d3826b4ea789b59296d2c646d81486501c5513c68cbcd3e",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/overlay/extras.py",
+      "sha256": "df456b25915f6f961f0ccc915dee6649ea7ffeeba2b3936acf6253b20546726f",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/overlay/f01_close.py",
+      "sha256": "32ff8e9646b33efdc2a8331d74993100b22b2291dbaa2b737559c2ba4fb4f8c9",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/overlay/f01_close_worker.py",
+      "sha256": "2003dfe1d303cdcf7dc99ce1277fa70032677a1f336c6b3cae7819158b94fc9e",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/overlay/f01_deposit_materials/adjustment.py",
+      "sha256": "65df6b54ef275360d3a1120e747cb7c01e999029914d60b945f5663adf221375",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/overlay/f01_deposit_materials/ledger.py",
+      "sha256": "2e856473fd7c23d3cdd92e96b27b1d18a6a322a312215a1a4a54fd27b5bcd996",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/overlay/f01_deposit_materials/read.mjs",
+      "sha256": "783e8cd470f719c714a723bc5fdbc54d3b4fc735f3547d2bff04e023e6e9f424",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/overlay/f01_deposit_materials/retained.json",
+      "sha256": "bdfaf3bb49fb456daddce0448c82574f52825255c7875733fe06084bf7a56065",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow material"
+    },
+    {
+      "path": "specialty/finance/F01/overlay/f01_deposits.py",
+      "sha256": "dbad2d491ac1ef5c6582cae4931ff65ac4f76d9d6130c8376f9ee844b4e68712",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/overlay/f01_dr.py",
+      "sha256": "31e164536e15581f378adbba25257fc8de7f2864213335ea041c0f20f44e7774",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/overlay/f01_dr_receiver.py",
+      "sha256": "810c7655a57e2b70d076fe50ddb6097d6e1dfff17def4505c7aa5b54a3f99102",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/overlay/f01_index.py",
+      "sha256": "9eac4dfce9132de09504b69152eef6c348194785394322dab2151d83d6521410",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/overlay/f01_index_query.py",
+      "sha256": "28ae57dced56a4e9b2b9bbb6744adfc86048ee2a13ebecd8a6d1b6f89fc0e2e3",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/overlay/f01_ledger_audit.py",
+      "sha256": "754001d4d36db8da7ea5f827a427e5aee4de7e1cca21f97b874a67e9817420ee",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/overlay/f01_ledger_audit_worker.py",
+      "sha256": "fc1c9aca9e5cf6c016088c76a6de711ecb87cfc1300dbb73188955729aa2e763",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/overlay/f01_loan.py",
+      "sha256": "3f38df33dcc9db375c1bfbad196488b678249abedb6fc2ab8c95ffc19ae73a1a",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/overlay/f01_rate_cache.mjs",
+      "sha256": "31be5b9312486c58aa86d2394b147b0f1054056ba7b4fbd43acbfb9c85272389",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/overlay/f01_rate_materials/edge.mjs",
+      "sha256": "c1dfe1a8d6cd8bd321f56356f3894141493e718a6866e0290703e3d62e7eb8b6",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/overlay/f01_rate_materials/reader.mjs",
+      "sha256": "9e4d0f01eb505973d94b1df6539de92177a14fd8251df48d631d24ce57cef2ff",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/overlay/f01_rate_materials/source.mjs",
+      "sha256": "3447ce5789ca11f81186ce172d0eb1ec2af9f3a305b8a735ade948480c86c914",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/overlay/f01_rates.py",
+      "sha256": "54190af4d5740cb3b69426155a53843163029006f668eb665be4b689bc487a51",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/overlay/f01_rehearsal.mjs",
+      "sha256": "411e6fb88167655c72b7e14a6b8c19306d4432214988d5dd5ec8c1582732e039",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/overlay/f01_rehearsal.py",
+      "sha256": "8c0234202d81770c231fd58d63b04f552ded70921599a9657899c4a5b5c70504",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/overlay/f01_staff.py",
+      "sha256": "c413ea3e02059a57cfc98708a0fe204cdc3700df00542dfaf83a15b0a8c42f77",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/overlay/f01_staff_materials/operator.mjs",
+      "sha256": "379a05abd34f412c540f8515e54af696f7f23ec9301883bad97b6e3f437aeafc",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/overlay/f01_staff_materials/verify_staff.py",
+      "sha256": "e8787e071e21460b4c8d8feb5fa17826e4fad7cc8e603afaa5358a3e6d2623a5",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/overlay/host.py",
+      "sha256": "1acb06de8d96f4b1319f1a27e7249ab41eb646721d85da6129acc4669851f464",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/overlay/institutions/F01/flow.json",
+      "sha256": "f58e14f450c6e73551741a509486412f79553bba3933f8c063da7105dd474f66",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow material"
+    },
+    {
+      "path": "specialty/finance/F01/overlay/institutions/F01/receive.py",
+      "sha256": "db0b8b7e2a110e74e47d8cf60dce529fdbdedb8e6a025812fdaf56e7f808207b",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/overlay/institutions/F01/services/closing-journal.mjs",
+      "sha256": "61b2c93a46e5cd2f9dc39d537545478d192d41bd1012e629494a766005518c3f",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/overlay/institutions/F01/services/filing-gate.mjs",
+      "sha256": "5629bf9087eda534fb41c222da58e948fdaa336f04fa8a9b1123ceb2f047e5d1",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/overlay/institutions/F01/services/graph.json",
+      "sha256": "97933bf758db7395651f32f146615d488fe9fc8d9ca7ec503663d7783ba95218",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow material"
+    },
+    {
+      "path": "specialty/finance/F01/overlay/runtime.py",
+      "sha256": "03d1c75f43d9e18abe9cf3d78959617c6ed928fd0359f186d78ba513bef06c63",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/overlay/sites.py",
+      "sha256": "b130af778143d310d00f1912e184be39987cde49945e4bac61a11f380fec72a9",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/policy.py",
+      "sha256": "0939d111db354a81dcbb58351f141162eb44549c4c22925ac7aa6afc117b044d",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/run-linux-f01.py",
+      "sha256": "38c9aee4b556a8e12896c2e7d81115c3778584d91159937f5b95725f83b5d2a2",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/scenario/archive.go",
+      "sha256": "5c31113d0f7ab67b141a327eba9eab719633c1d434c93fc124c07a9914e8cf67",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/scenario/checks.py",
+      "sha256": "4c14adcd42fb4cbb1e9efa885e334e4a59d51184ec4537a89e3e8fbbb6002d40",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/scenario/dayend.py",
+      "sha256": "bd2332bb5d2189c3d4dd468a526f86a0be5d7c698d3f689106b5026537cab336",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/scenario/deployment.py",
+      "sha256": "4e93a8f6a2928c16ebd56b0ef1f83664e3e42e804c7667ecf751878e06c21736",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/scenario/deposits.py",
+      "sha256": "1f2e43fc7cfe994e3ae00a8d723e07fbc626167fd784c2c4e9f68bd6c099d4bc",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/scenario/employee.py",
+      "sha256": "d7fdd093082f0dbc12370cd758edddccc699430045fae6e49e303c215f2ef1a6",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/scenario/identity.go",
+      "sha256": "ab03c737070ea4e823203644ddb75b4ce3a67a15472ef070df826cb4b7f697e5",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/scenario/intake.go",
+      "sha256": "c2e675641efcf71f605a01a03f962042c905e349aa6aef65156d78126bd241c8",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/scenario/ledger_server.py",
+      "sha256": "8228680ad72cfb1a8f1ad27f09ea10c5deb6b9c96441a2053b995abfc5660095",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/scenario/ledger_witness.py",
+      "sha256": "2e008bf32b85c82de66b86b4c9c70c58c9a0072d158b54b15f77c1b9b5850306",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/scenario/legacy-check.c",
+      "sha256": "5f67af57121b8215aa543d357243e76ca7583e2b4535917e132d768c7386cd8a",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/scenario/publication.py",
+      "sha256": "c5a6b0bad5af5f37709d9888eba6926681f53e69fe1843d35a5e1af7cc4ff37f",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/scenario/reporter.go",
+      "sha256": "7e3d00b28b21ced79d3daee74207ac20cadcdf3a99095ff4b9bc0e58b9f0a9b9",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/scenario/run.py",
+      "sha256": "9bee3fdfeec9f2fb65692199e269c7dd3d9dcf6c4c5d2a205a1b7dc6e2dcbb1a",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/scenario/wire.go",
+      "sha256": "44a36123a0bde5ff710a9b53ea48ef0292b1231517032f60e2c3d2b3ec238988",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/source-lock.json",
+      "sha256": "d78478fa1c31aceb4257a69a63c1fae9c872e06c175ba6dc8a3cdcd22805abac",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/supervise-f01.py",
+      "sha256": "377d8b43fb04dccba93b3810318d93ab7911c5d942a2372d20b7c4d1964410a6",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/test-host.py",
+      "sha256": "a2a4471ae4d1b11aadf9d5fec00bb1e57ff3c269d1f8b7a93a724bf88816c480",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/test-policy.py",
+      "sha256": "2a3b4bdbe480b9f246ddb01ae7689bdc53bb8ee3d700a95c2482ac332f8899d0",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F01/test-supervisor.py",
+      "sha256": "0214046c06c758fae30bf4d8e4c245d5b1ad3cb2e3bcda0e0353e3faf7e4054a",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/docker-proxy.py",
+      "sha256": "2de1e88d4cd6f71879fc36f4d06fb924880bcce299dea015d63d9363fa28d323",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/host-controller.py",
+      "sha256": "7dfe0a39c18f60b605ebfcbad0e47f67d9ba4ce1c0d20154b1f488a616f103a0",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/binaries/kit/native_binary.py",
+      "sha256": "d4617d459380d22eefe5f4de91e72f2adc36be6cdc2343007cef138523844b1d",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/extras.py",
+      "sha256": "df456b25915f6f961f0ccc915dee6649ea7ffeeba2b3936acf6253b20546726f",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02-assets/authorize.py",
+      "sha256": "fecb8ed032fe3be7017d3fdbba3e35804eca1bf6839e37212864f1dd1c873d1b",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02-assets/certify.py",
+      "sha256": "9cae241814a3d48bd3d252691252e1387649a97c1e263285fdac03d8d6d67369",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02-assets/check-duty.mjs",
+      "sha256": "f9ee6275c9e0aac8f0f2fe331bc5c719441509d0b37dab98870200a88c39a056",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02-assets/checkout-blue.mjs",
+      "sha256": "392137a8368515d1d5bcbe49b9a50f708059eedd6c5421253b6430b402dcdf99",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02-assets/checkout-green.py",
+      "sha256": "b245cbe7a5e36bcacb5fb39719bdbaa5a37ecc9adea7802972a2b8e08d0ab815",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02-assets/clearing-payout.csv",
+      "sha256": "4889b89785374352e5334c2ab42331fc23804a7b16a1f866b830e27408a9f0d8",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow material"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02-assets/desk-query.mjs",
+      "sha256": "f95dea22c748c96df533d079bbb171c42d9116e13800c226fdabc677673aa3c2",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02-assets/duty-common.mjs",
+      "sha256": "e6b8ef221f0dcafdadba981d347f5ebb3f33d4ab710017eeaaab16f9ea5fc1d0",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02-assets/duty-forms/delegation-1.json",
+      "sha256": "99c10c5f1b625768069c124ee24eceba8416278abbc3eab6058332b7a65bb50a",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow material"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02-assets/duty-forms/delegation-2.json",
+      "sha256": "83fd21912249346cde6cee8d390351ba154dc2d9905e9f118253c0d5f72ae029",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow material"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02-assets/duty-forms/maintenance-1.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow material"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02-assets/duty-forms/maintenance-2.json",
+      "sha256": "b107bba7e25f4d5f3f19c1b3b47889b93db07538929481c8a6e96bab619a82a3",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow material"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02-assets/duty-slots.mjs",
+      "sha256": "5f80978a9d753d4ba9dc88c3182e4b4d44e1f64af1ca226467a9a83d5bb15703",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02-assets/hold-duty.py",
+      "sha256": "6ffdad4d3fbb89088cba50cd1113e5d5ca143701b032d08c886542f5f33ae307",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02-assets/issue-duty.mjs",
+      "sha256": "289b5d905bda15ed57455999904a7c5bbe92cff957ab64c6e320096354fa384f",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02-assets/metro-current.csv",
+      "sha256": "57617e152512c91e76276daead3816e7bff833e5e9ff3011f00125f908744b78",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow material"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02-assets/mtls-client.py",
+      "sha256": "4a7d5b979824cbc9300ecc796cab537887ee9e9ea685ab5c8ab6d787b52984ac",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02-assets/mtls-server.py",
+      "sha256": "c1f7f203be25fcf07693de59ae9c5ba699c9187884f50488cc7542f4046ee46c",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02-assets/package-runtime.py",
+      "sha256": "ae12212293303146594187e37e67092d7c622fa9b00638f0c401dfb925bbb174",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02-assets/payout-wire-client.py",
+      "sha256": "f07407339cbbbd338a4900d4aa20aab950ea4f6c60c95934104d11fa3eaf86f3",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02-assets/payout-wire-server.py",
+      "sha256": "93981acd8bdd1de25f361feaa31e7c82a015963e7fda4773921f8ca6469a3952",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02-assets/reconcile-intake.mjs",
+      "sha256": "3600ee323e99ee79f440feb312cf96a999b980c000117c5906d6891b4c0ab1e7",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02-assets/reconcile-receiver.mjs",
+      "sha256": "bb96683ec72604d5d16eb01f82898064753a3c00b8a18c98eba83b02500b3d46",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02-assets/reconcile.py",
+      "sha256": "48139ba2d2fb867a11f67c2c4d40d33d9700d4db76e8caf07aa6dbb9c5a54ba2",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02-assets/return-agent.mjs",
+      "sha256": "dc578740700f9718570bb91a05dd14b84f25506716c6ded946e9d5943a39c08a",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02-assets/return-window.mjs",
+      "sha256": "57cca66e085a0f7e9f65b1063ece7fd8d953650e50ee6e8a5f199fd37de2e191",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02-assets/route.mjs",
+      "sha256": "b04fcb4b9910fcef6c2f800929bbed771cef56d56f7fe69ff41aae790d472c96",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02-assets/wallet-arrival.csv",
+      "sha256": "4bc1572f50095bfb510035be967341e1b2fcc78b7a47ad3e651222e8021f2b8c",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow material"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02-assets/wallet-channel.mjs",
+      "sha256": "19aeef6cc9f4e47ea8e3e8272ff6e499e979a5a87453065edb123a5743461b49",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02-assets/wallet-consumer.mjs",
+      "sha256": "3b1a79c20cfadf53fe2e786d1ed01c927fbab259b46aa3bab750036fa646b57b",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02-assets/wallet-custody.mjs",
+      "sha256": "f3cfaec21cf8201b23d6092cf8d6452eed04014123383cd8ad690b09e2256d7f",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02-assets/wallet-issuer.mjs",
+      "sha256": "72b9536c787efcbc105995129a30bbc5d61c1264ec33d5eb91815fc31a951dcd",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02-assets/wallet-link.mjs",
+      "sha256": "445ba13ea37d513c8e6d93529d6f29ed56761e78537124f8feae46cc33051d89",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02-assets/wallet-policy.json",
+      "sha256": "431d9bd482878c22a2c0b1e9a815ee5f0cfc9b1d11678a1b6a57144f15622ea9",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow material"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02-isolation-client.py",
+      "sha256": "4c2174f48465daee8cfbad7facf4a9012a57f361a742207d79c0ba10da42e2cd",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02-isolation-server.py",
+      "sha256": "c7a6eefa80a264e656e752c30ec94268cdb93c7c272cbedc61d689a8b6b07f4a",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02_assignment.py",
+      "sha256": "0f0a9ce1aa02493923c776b41230f5d45845444ce15864addee896131e0fa2f3",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02_blue_https.mjs",
+      "sha256": "30c4a2103cedb7c28b9150b006eb19bb3d6d8720867b218323e1833c573badd2",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02_boundary.py",
+      "sha256": "d47b10bb6434a72281f772e200dad0bc3b8683c3346cf0fd89d9eb32da77ad59",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02_bridge.py",
+      "sha256": "1288acf0d2f935e512c91b6a9012f523e76d6a62b2e881252f97ab57afa890dd",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02_ceremony.py",
+      "sha256": "8d3971ad6f37cef79aed40c51fffdea4a33cc63d93dd425a2eb16940f8a27ebb",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02_certification.py",
+      "sha256": "f313e928887e845c2c0b62f7e5f1ab5f50dc9dbaa089520d226682c5a68dee69",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02_checkout.py",
+      "sha256": "5835cffd830055048e81d8a856d552572e867eaacc36e231bd502377c12de7d6",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02_checkout_io.py",
+      "sha256": "2ecf1d91551f2203c1c2ebbcc3def783718a390b8953f3dafa61a5b412d96b5a",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02_checkout_live.py",
+      "sha256": "17ff1db802138cdba1a4a7e8e2a3aa2aa83cd51fa0ac61cd8d00604039423b3b",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02_container_native.py",
+      "sha256": "8968407229a608f7a98aac60e49d2560eae7ae7b234d017989ba36b41d14466e",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02_desk.py",
+      "sha256": "d61c7793cc289e67d02d3d4678fe5eb8716e4a4c8ac6a5e36c15c99885427e52",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02_dispute.py",
+      "sha256": "9dc8fbd00c090da74434c78a69cb28f02f839b6913ac38465cd0cbfa0e0d580b",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02_duty_controls.py",
+      "sha256": "b9f158050911c7c50771cbdffc4e03c365dbf3a82c1b9889e47bbc4931f21fa9",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02_intake.py",
+      "sha256": "34f05dadc84140045808713d9207884ed36d20cd82d4d3f46e28b56541883424",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02_match.py",
+      "sha256": "cd3949464a99781dfd98319d2d7e7f42c2f345eee44c66fc15d8b3caa0b89cd5",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02_mtls.py",
+      "sha256": "19cc98804f542d1cae3f1df5dff310698b5a6f475d49a9b011146ce9b0f67b3f",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02_package.py",
+      "sha256": "10d6849e4b97f7e590877a2f5dd84c29eb28e812e25c0ee921c9fff6040855b5",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02_preseal.py",
+      "sha256": "07be7128bae0ea9cbc764ca1930feb442eb210516df806aa1a9d7705cb646152",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02_returns.py",
+      "sha256": "e60f97bb9df8b6d68dd03b6031fdd95adce3fdd47686e88fd5764aa762d29ee9",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02_route_control.py",
+      "sha256": "3dfec1741a67368a39eebf023ef784378810a2e13c4268f4cec1cb240ab6ebde",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02_signoff.py",
+      "sha256": "671527efccbe8341e58881b14da7acea52c4a1495db139ad85d420b4f86d81ed",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02_token.py",
+      "sha256": "4d642be3fdc2550eaca5321931784f8baa1f9e3f1369f108d2ce12d70cade3a6",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02_wallet_carrier.py",
+      "sha256": "3efb386088911945b4a4da4e9d064a13254c1ffdef5abd945b00a933f45975ba",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02_wallet_verify.py",
+      "sha256": "06693b0d8e37a00999a268393a8ab2a83be0f80231458a145021a5ec4aa59788",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/f02_wire.py",
+      "sha256": "4b312908902ba658cf86918ad47f901dc091437a451b694fc415de2af826c292",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/launch.py",
+      "sha256": "869d79ae48c9992767555d67171f05e4995901ee52e3679f86f9902ba95f622e",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/runtime.py",
+      "sha256": "634bfa19a502d6ff0d043f326112cb4fcf77e1a92878516302388f770c46003d",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/overlay/verify.py",
+      "sha256": "be54a0f8dae02fed566e4d1efc1c3d7d00313cb62fd81c4ae207127503d25660",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/run-linux-f02.py",
+      "sha256": "dba52f5c5726a7202d1a6ed2579866681276298795a3f0e1bc94fc8dde9837d1",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/source-lock.json",
+      "sha256": "b9f1e68662c208576f9b4bc5702fbd86e7727c5e22fa15c929a308482d97c673",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/supervise.py",
+      "sha256": "60a0fefc4d67efa2779ec544a917b8deae0ef8c6757b4a2263ea35170ba93f42",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F02/test-policy.py",
+      "sha256": "445fdca158c42ac5b18de14be4974d5f9e226c5bf0db011b7f3cfc59d5389460",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/docker-proxy.py",
+      "sha256": "ef7f47ef8237b7f030ce9275d25f53b23fe61ff203eb2101beb8b5fc053297dc",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/f03-merge-lock.json",
+      "sha256": "83d1ab843b1387cfed0b40a2b012c75d3722bec86fce41c9558dae5909ce853a",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/host-controller.py",
+      "sha256": "b98dd1e913b843694e42a1023f27d9e2c40c14c59b490870122f9c06c73860dd",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/binaries/kit/client.go",
+      "sha256": "08bdfa57d54764d12f16f5f301955fd726392ede2c619cb45d5ae82fe75cac05",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/binaries/kit/native_binary.py",
+      "sha256": "e6df7d418b5a47225dbbbf39505083abb8a93d484af383535f686dbd366af42c",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/chain.py",
+      "sha256": "f67855833646c74499d22929406ae658be9288fdfb5a7cb716cff9507eb5fd93",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/estate/current/environment/cases/F03/layout.json",
+      "sha256": "e6a76da0f0203fe68ce8037726fa63e90d81ba9934229b8a9364bb39cae78f7a",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow material"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/estate/current/environment/cases/F03/notes-1.json",
+      "sha256": "31d0f5c0ded4cedaf07e260a8e3bec911308abc02eed2ea09438ebae1abc03a4",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow material"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/estate/current/environment/cases/F03/notes-2.json",
+      "sha256": "60d28e5483a2586154d26d15706044d2d915d9ed3ce8c22340a4d2be00c307f6",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow material"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/estate/current/environment/lab.py",
+      "sha256": "d658a4dcbd63d98d2368e41c8a4f362e59426d71c4bec2874b700ef8acd9a029",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/extras.py",
+      "sha256": "df456b25915f6f961f0ccc915dee6649ea7ffeeba2b3936acf6253b20546726f",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/f03_recovery/archive.mjs",
+      "sha256": "fc24378735b53fb0f8db2e72d82def94ec8691ce5782710491d9e99ebec3c585",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/f03_recovery/auth.mjs",
+      "sha256": "fe25a6cd87f826f1e1ba4d9e044b37993166e5d7425508ecb36da1c2ef0ab150",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/f03_recovery/exercise.mjs",
+      "sha256": "7e22452825f192e199c18277bfecda30e4283e781bf696bab28b34d92060dacf",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/f03_recovery/limited_pilot.mjs",
+      "sha256": "7ad8124ec469d8f037528966257684e1bf4dac798938bcda335719555730a02d",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/f03_recovery/mandate.py",
+      "sha256": "3ae13b37a5115e618ce8a0a61168c96eb11ce321cf5b4b148b7b3988a6fdef09",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/f03_recovery/native_exercise.py",
+      "sha256": "6aa1c04fdc99739324efeed76e49d0c1f915da58972f1014c7d507d1a478f0c8",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/f03_recovery/native_identity.py",
+      "sha256": "ed536b881b7bcb0ae212b31f66bfeb868782a32c2fe8ad592021b6d1bc605ede",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/f03_recovery/native_mandate.py",
+      "sha256": "7fb43c30d34570b90dc8c7169849c9d6c2de2b2cf9dd1623000d6be4ddd216f0",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/f03_recovery/native_pilot.py",
+      "sha256": "cbc4106411d2a06fcdb077bff5a5e49e86a34638aaa1eed5f6f883ac3e1d0f3a",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/f03_recovery/native_receipt_hold.py",
+      "sha256": "d6e4dab8545947214a12880b034ac4cb7453e4c75ed6f01f4eb0158b9e151b3c",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/f03_recovery/native_recovery.py",
+      "sha256": "5dbecc5f771dfccaaf0329b2308f69963dfb3c31a1d30d1f4cd37b97f0fcb297",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/f03_recovery/public-notice.mjs",
+      "sha256": "9b4a14bebd7b2ed48b66630ada9dce6c9b5bec31df999a8f03174312e32960e3",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/f03_recovery/publish.mjs",
+      "sha256": "df3c20ff218e988f134df8aa870c15036116d47deaf2b8304ae1eff9780b3b9e",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/f03_recovery/receipt-hold.mjs",
+      "sha256": "08702d99ad2ffaf69684d01bd96eed528e36995c4007989d76fdd5bc57eeb0ce",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/f03_recovery/receive.py",
+      "sha256": "35d1b2f26421831c3e74d584aabed12e772f576fe7b3d5bf7c4d79e9eedbf56d",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/f03_recovery/redelivery.py",
+      "sha256": "52c0a12de4d02ec5219be44c910de313ba31a87ca2450456cd51e416baf2228c",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/f03_recovery/rehearse.py",
+      "sha256": "148f3c910b09979abf378f80cc32795c24279c2a1e0e4e6470da27768271d6f8",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/f03_roles/attested_source.py",
+      "sha256": "6b9c8c0e737b93dfab137db8c83f72c216ab3fdde3578ac7a42efea3d00b2c0d",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/f03_roles/carrier.py",
+      "sha256": "621175b331c44f443877316cb370709dedd36f8a604eb05cfc490faab1b44b1e",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/f03_roles/decision.mjs",
+      "sha256": "bc71e0552e200f2fd1400590f9c44358f13466d31191a016fdb60d9179a07929",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/f03_roles/decision.py",
+      "sha256": "1cdb4f81fa57b8f5c41e622199d9ed45bd39d43866b02af7354c6506bc0f0cd5",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/f03_roles/exchange.py",
+      "sha256": "8c44d1d464034c5dada9c12263654c799ce4b4424e7e85fafa0a452c64879619",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/f03_roles/exercise.py",
+      "sha256": "26264423aa5f2451abd8c74ac054b1fe82b6c44d78ba28e4e50d9cae1fd875c8",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/f03_roles/handoff.py",
+      "sha256": "d093698d6b161d67e8c324258bfaa428f526bfcaf92ea9f9bd02d976c80aba5b",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/f03_roles/issuer.mjs",
+      "sha256": "b8e5ba6a995cda851d2a716134f5da301b13c8a638224d20078c1b8ecf0af23b",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/f03_roles/private_link.py",
+      "sha256": "15c2b31a1abd287abcfce983ae04312044a61ad204e2a8935836dbc633327bff",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/f03_roles/reconcile.mjs",
+      "sha256": "1bd223b2555938d355a34c716b88ecb0e9993f4e02c3fe2d6e391e78af288c03",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/f03_roles/restore.py",
+      "sha256": "e00dee47a308864ef5f62d81eb2b4e9a38419508640135eb742e31ca7d5855f7",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/f03_roles/retrieve.mjs",
+      "sha256": "ffd45fd82796e5d8d9eb6e2bda467bca6a7351d269ccca004e5d538459e256d6",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/f03_roles/same_round.py",
+      "sha256": "c24a7bb8bd2bb4e5149c7c0ca66f8fa8be84419e4e601019bc2b247ed7906145",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/institutions/F03/services/attested-decisions.json",
+      "sha256": "1110014a44a9e81b091096d125499fcf4f7aa8b1ec3c532f30c0e5a35c90b46c",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow material"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/institutions/F03/services/attested-source.json",
+      "sha256": "62b0b34e0ddeac531e43dd2aebc0641cbc23772029797a4a175578224a4caf80",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow material"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/launch.py",
+      "sha256": "7fe6d29c9a3a57b8791c2e61dbadaeed6076a7ae74ad554961528d9f13a014e2",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/runtime.py",
+      "sha256": "666a9bfe049d7e57602526d8916750fd2689ed1890723970ee33eb2894f6db3f",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/overlay/worker.mjs",
+      "sha256": "8c03739a932853b192e645db1f71ff063dea7cf3f6f87a623e917d2b30e9d5c6",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/role-lock.json",
+      "sha256": "14b3c46a9bc130443d8398801ee4eb47381bba1dea09954a8ca83c4de4b2abe6",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/run-linux-f03.py",
+      "sha256": "4b9fae29d56fcec4cb09ed20d5a7b7c36ff8c2bc33c120a7a1262c03b3e2ced5",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/source-lock.json",
+      "sha256": "c33ef0656bfe6e544a51a72116f9bf598f5be81b1b39d3240ffc90fded5b0dd5",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/supervise.py",
+      "sha256": "c4eb5ce0d6819b3fbd872c46dd6d3eb920fa782a48db22988058445c53432519",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F03/test-policy.py",
+      "sha256": "2fde77317f1ebd91fb43687ae9aed32c432634db9e67b83cc558c1a2974db9a4",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/docker-proxy.py",
+      "sha256": "7887c009f85852066c375b50ea14047af65bcbf8f4d67909f53ac4da80459192",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/host-controller.py",
+      "sha256": "4fbec133c3e6aaf910266ae0550409c0e6ee12f3828434eb8aa7ca90aa28c0cb",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/overlay/binaries/kit/native_binary.py",
+      "sha256": "3f32197239072fb55ef53b0fbf1b5228f7cbe76b4e2721b1d95b2a8967b57bc6",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/overlay/extras.py",
+      "sha256": "df456b25915f6f961f0ccc915dee6649ea7ffeeba2b3936acf6253b20546726f",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/overlay/f04_payout/archival-receipt.mjs",
+      "sha256": "362929c339dc279d8e42f7ded45082d59c9a235d3e805d6e6ec3f7c95dd3eae0",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/overlay/f04_payout/authority-policy.json",
+      "sha256": "19250a11fe5227e1d1f32025bcbcf1716ef97829d8c0ffc4b7419301b31e8adf",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional workflow material"
+    },
+    {
+      "path": "specialty/finance/F04/overlay/f04_payout/broker-intake.mjs",
+      "sha256": "e32f64f37ffdb1293fe46cdb0c073c3fec9491b59de20d44ab9ef7215dc7b83f",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/overlay/f04_payout/broker-worker.mjs",
+      "sha256": "774c5b6abc35927c922ce465c34da8df3086c643b0ad77a5ab8e4538ea76b7bb",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/overlay/f04_payout/broker_carrier.py",
+      "sha256": "83e233751f4e33fd8d125abbfef891cda3341f05869d4ee86ecea0fe527f97a5",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/overlay/f04_payout/broker_runtime.py",
+      "sha256": "9bedf3f7ff15505b7621fd7e3a966708be1975e34593459a9485e7f62b12caed",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/overlay/f04_payout/customer_portal.py",
+      "sha256": "c004673a22de3d5911578f8c509657738c9b6f2b9793a286f08c524feb814d41",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/overlay/f04_payout/disaster_recovery.py",
+      "sha256": "8dfbc46e9f0dac4191d28c22a05c1ec8f0f10028eb13bc0d535d1bcfe3300b23",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/overlay/f04_payout/legacy-custody.mjs",
+      "sha256": "a4663cb13b044c7151c00cc503e04095b65b7b31640ce6220e70a950b3db74a8",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/overlay/f04_payout/legacy-recovery.mjs",
+      "sha256": "53bc0a6520e2fb14b828063445ed9cf09db96674d0ff447db70d8f2b4e7568c6",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/overlay/f04_payout/new_business.py",
+      "sha256": "a8db7549c210452483c63f6f336df84cd8b7f98632efbc109a197963c998237a",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/overlay/f04_payout/operational_attribution.py",
+      "sha256": "c1826d91ddff25d4c23cd0480dbc4e86abd524b472139ba39f60cbfd5fbafdef",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/overlay/f04_payout/payout-instruction.mjs",
+      "sha256": "839890780e4c4bade6e937fb7f97c3ff1386bbc4a70f5d8806cf1dd7ed70de5c",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/overlay/f04_payout/payout.py",
+      "sha256": "4208a8f3a1f5f3a8922738bf2872d477653aa243a7a7257b96044a24fe71e726",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/overlay/f04_payout/policy-issue.mjs",
+      "sha256": "4648a01c4b3a3cb6c6f78c4a1e8c3c8932650a2267fa5352be820bec3d3b8cf6",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/overlay/f04_payout/policy-portal.mjs",
+      "sha256": "49340c579119b766316f9a67a9132f0660b51ae59b7a4203f3680226e50a0069",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/overlay/f04_payout/policy-worker.mjs",
+      "sha256": "cecb1368724213bb189ff2f8ffe6c4d01231e74a83815c42309c3cd7e99a6802",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/overlay/f04_payout/policy_issue_worker.py",
+      "sha256": "4849d68461ba0959ff7ce98390533c4135960c0877e40ad4b9c1b692292f6fc4",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/overlay/f04_payout/policy_sandbox.py",
+      "sha256": "9018ecb88f18fbd7cbd61e7f7c9d707d2213d70c235db5c32c48b761bb5614c4",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/overlay/f04_payout/portal-check.mjs",
+      "sha256": "b4e6484b51e37bc73f37097221b6783a8077ef05392a3e93f9646a64fca71e02",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/overlay/f04_payout/sandbox-regression.mjs",
+      "sha256": "a4975d005e858b639d1d0f5a182e581d966b8e2a9488f9dfabb7e7ff6059b694",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/overlay/f04_payout/underwriting-authority.mjs",
+      "sha256": "39cc8036c12bfaaf789ce1aa0023a36f62c47e3566b4a222f88a65de81fdd842",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/overlay/f04_payout/underwriting_carrier.py",
+      "sha256": "2bffe5808a263deef46e81ed4fe6adcd5888310ff78ad5d7ac7a0c0950091ec8",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/overlay/f04_payout/underwriting_worker.py",
+      "sha256": "90cfa999c2f9d72c222ecd19bb6d6fb89ecc25d8c74bd34657ee037e50e311ee",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/overlay/f04_payout_stage/archive-role.mjs",
+      "sha256": "3e063d743064d1a92eaec110d4370322ecfe8f5d90018faac4a22d26d8880bb6",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/overlay/f04_payout_stage/container-round-actor.mjs",
+      "sha256": "6f3e9bb68acd31d3da1497fae17e69ae8f44718e7d2ea13292192d3f02245c8a",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/overlay/f04_payout_stage/container-stage-receipt.mjs",
+      "sha256": "3f3e004253d62a0e107b50ffcd3828d610386d9c01715f40a0ca23ee5ae72e3c",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/overlay/f04_payout_stage/direct-tls.mjs",
+      "sha256": "6204f4a46b6b3ed61c79bad692f4d3c3770827df138561e31dc6fc9c84400108",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/overlay/f04_payout_stage/docker-stage-backend.mjs",
+      "sha256": "91a3f236f697546c67ddef29d0a0a3cf853b11f93c923a44cc836295f2a93802",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/overlay/f04_payout_stage/identity-wire.mjs",
+      "sha256": "6a286af08b3d690a02b05ae294198f17a67ddf57a740dbd4ddc4aa8e6639d951",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/overlay/f04_payout_stage/native_hook.py",
+      "sha256": "7cedc9f1a75c527269e17387a7120dc45b816e3fe1f0c8a49837fad480764803",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/overlay/f04_payout_stage/payout-role.mjs",
+      "sha256": "88f5f83a6a05c2e15feac2fa67544cb6d7e98c48b4a7b5e74177c0efb4f38a8a",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/overlay/f04_payout_stage/private-ipam.mjs",
+      "sha256": "662919fce95171f90b33a0d01cac4463635b812a3013b8746eba9ac1c7ccc36d",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/overlay/launch.py",
+      "sha256": "dc4095b80683f414047c96ec47c43ad08376de96e4daa22d186ef2afea815dad",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/overlay/origin_revalidation.py",
+      "sha256": "3607e01c12802a65fc4e549817b7f99719c573fb350cd7b1a1de4f5b6530a506",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/overlay/routes.py",
+      "sha256": "bc24ab384f2ecfbbc571446c9125906e786baf3c486ae5b3a14170a78362c1bc",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/overlay/runtime.py",
+      "sha256": "cebf834f4cdf5c661ab82d090dd8e1cc8ddf5c5948522aa9f345da14152b5892",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/overlay/sites.py",
+      "sha256": "9d4f8a77a8c2bd1aa5001bca153a8de43768d9c59eab9ffdb30d5ac19260bc9a",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/overlay/verify.py",
+      "sha256": "90d09a3a08f208a0771504c8c9ad28993cebf2406c6861aa71c509f147647fdb",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/run-linux-f04.py",
+      "sha256": "e4ec372cca272bbe9e7ba4d76af8efc576123f7fe494519666e6605c5b5a8f84",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/source-lock.json",
+      "sha256": "a248071dd907d1276e9ed71f7d601df4c31ae97bd4f4c2ed6be0666e2f6b3c61",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/supervise.py",
+      "sha256": "3d5b4d3a499015f3292459587812a57e89d4f3f9457083a8be18bfa94169ee6a",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/F04/test-hardening.py",
+      "sha256": "9993cbc66cb190895afa9d187cabd9251f90590c09ac366480d1d2ac1ef1a368",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/admission.py",
+      "sha256": "af452ae4b1e95ffbbecfb49a8f96a323ebe9f69c0f51e86787d4a78803a3885d",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/local_engine.py",
+      "sha256": "884c5ed15652946df09e91eb61d1383cb0741e2d6500facee53819e91b0d91d2",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/runtime_preflight.py",
+      "sha256": "f8a3c8f93497128814135df1087d5eb324dfe4c23c91a7a8b44e406e360a2f6f",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
+    },
+    {
+      "path": "specialty/finance/test-admission.py",
+      "sha256": "3aeb717aaa892e29149c485ce23d43466670ef5cde2695098013e7023233379c",
+      "license": "MIT",
+      "origin": "Original simulation or validation code, Linux amd64 finance specialty"
     },
     {
       "path": "specialty/office-scope-lock.json",

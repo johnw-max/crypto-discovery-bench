@@ -1,0 +1,5 @@
+merchant,channel,capture,net_cents
+north-shop,card,cc01,4900
+north-shop,wallet,cc01,2450
+south-shop,card,cc99,975
+south-shop,wallet,482,1950

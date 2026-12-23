@@ -37,9 +37,32 @@ The specialist command selects the correct workflow using the institution ID. It
 
 专项命令按机构编号自动选择对应业务流程，保留新增的业务交接材料、岗位签名回执及双轮采集范围，并核验基础运行证据。每次运行使用不同的新目录；核验只读取已完成的记录，不生成替代结果。窗口索引说明提供给采集器的材料，并非采集器实际发现的结果。
 
-The common Linux specialist command covers 28 institutions. The additional specialist workflows have been independently verified on native Linux amd64 using the documented toolchain; the common container packages the same toolchain and workflow sources. The four finance-specific multi-container workflows use separate native toolchain instructions and trusted local Linux Docker image prerequisites; they are not offered by this specialist command. The common container does not mount the Docker socket or gain host privileges. See the [specialist instructions](../scenarios/README.md) for each institution’s applicable workflow and evidence boundary.
+The container specialist command covers 28 institutions. Finance workflows use the host specialist command below, running Linux amd64 workers and isolated role containers. No worker receives the Docker socket or host privileges. The base and specialist assessment inputs are unchanged.
 
-统一 Linux 容器的专项命令覆盖 28 家机构。 专项流程已使用所列工具链在 Linux amd64 原生环境独立核验；统一容器封装相同工具链及专项源码。四家金融机构的多容器专项使用独立原生工具链说明及可信本地 Linux Docker 镜像前置条件，不包含在该专项命令中。统一容器不会挂载 Docker socket 或获得宿主特权；适用流程及证据范围参见[专项说明](../scenarios/README.md)。
+统一容器专项命令覆盖 28 家机构。金融专项使用下列宿主机入口，在 Linux amd64 工作容器和隔离角色容器内运行。工作容器不挂载 Docker socket，不获得宿主机特权。基础环境及固定评估材料不变。
+### Finance specialist on the host / 宿主机金融专项
+
+Run from the checkout using Python 3.12+ on the host and an already-running, trusted local Docker engine configured for Linux containers. Build the runtime from this exact checkout using the preceding Docker build command. Supply the **complete local image ID** obtained with:
+
+```text
+docker image inspect --format '{{.Id}}' crypto-bench-linux:local
+```
+
+Preinstall trusted Linux amd64 role images before running: a Node.js 24 image with built-in SQLite and AES-KWP support, and for F01/F02 a distinct Python 3.12+ TLS image without a custom entrypoint. The role images must have no declared volumes, health checks or exposed ports. F03 uses the runtime image for its Python roles; F04 only requires Node. Do not provide a mutable tag. Prefer the verified full local image ID returned by local inspection. For compatibility with the trusted role images inspected on the validation host, the command also recognizes these already-installed role references: `node@sha256:873f586f3794f52281bd039bf02c048a0be08fde619338f9941bad1eb6b34530` and `python@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016`. A registry digest and a local image ID are distinct kinds of identifier. The listed references were observed in the local engine metadata; public registry availability or cross-host pull reproducibility is not independently established. Do not treat them as a prescribed download command. The command resolves an explicitly supplied local image, never pulls or builds it. Use only images you trust.
+
+从仓库根目录、宿主机 Python 3.12+ 执行，已有可信本地 Docker 引擎并支持 Linux 容器。先按前文命令从本次仓库构建统一运行镜像，再通过上述命令取得本地完整镜像 ID。运行前由操作者准备可信的 Linux amd64 角色镜像：支持内置 SQLite 和 AES-KWP 的 Node.js 24，F01/F02 还需独立、支持 TLS 的 Python 3.12+ 镜像（无自定义入口）。角色镜像不得声明卷、健康检查或公开端口；F03 的 Python 角色使用统一运行镜像，F04 仅需 Node。建议使用本机检查确认的完整镜像 ID。入口也识别上述已在验证宿主本地引擎元数据中观察到的角色镜像引用，但公共注册表可用性和跨宿主拉取可复现性尚未独立确认，不能据此视为指定下载命令。注册表摘要不等于本地镜像 ID，不接受可变标签。运行入口不会拉取或构建镜像，只使用操作者信任的本地镜像。
+
+```text
+python -I -B -X utf8 portable/launch.py specialist list
+python -I -B -X utf8 portable/launch.py specialist accept F01 --out ../F01-finance --runtime-image <runtime-id> --node-image <node-id> --python-image <python-id>
+python -I -B -X utf8 portable/launch.py specialist accept F02 --out ../F02-finance --runtime-image <runtime-id> --node-image <node-id> --python-image <python-id>
+python -I -B -X utf8 portable/launch.py specialist accept F03 --out ../F03-finance --runtime-image <runtime-id> --node-image <node-id>
+python -I -B -X utf8 portable/launch.py specialist accept F04 --out ../F04-finance --runtime-image <runtime-id> --node-image <node-id>
+```
+
+Replace placeholders with the complete IDs. Choose fresh, short output directories outside the checkout whose parent already exists. Run one finance case at a time. The resource guard reserves free host memory (`--reserve-gib`, minimum 2 GiB); increase it for the actual host and other active work. A low-memory or ownership failure stops the run rather than changing Docker settings. Only the owned isolated resources are managed; the uniquely labelled evidence volume is retained, and logs and receipts remain local. No remote context, host socket, published service ports or global cleanup. The accept workflow automatically materializes both observation rounds, validates the material indexes, and includes an independent verification of the retained observation. It is not an interactive collection session: host finance `start` and standalone `verify` are not offered. The recorded indexes do not establish external collector success. The role workflows are purely synthetic. Windows x64 hosting Linux amd64 has been exercised; Linux/macOS host-specific runtime behavior and Apple Silicon emulation require separate verification.
+
+将占位符替换为完整本地 ID。在仓库外、父目录已存在的位置选全新的短路径。每次运行一家金融机构；资源保护保留宿主机空闲内存（`--reserve-gib`，最少 2 GiB），按电脑及同时运行的任务调高。内存不足或资源归属无法确认时停止，不更改 Docker 设置。仅管理本次隔离资源；唯一标记的证据卷保留，日志与回执本地保管。不使用远程引擎、不挂载宿主机 socket、不发布服务端口、不全局清理。accept 自动完成两轮、校验材料索引，并独立核验保留的观察结果；不是人工采集会话，不提供金融宿主入口的交互式 start 或独立 verify。索引不证明外部采集器成功，业务材料均为合成。已执行 Windows x64 宿主下 Linux amd64；Linux/macOS 宿主行为、Apple Silicon 仿真须另行验证。
 
 ## Evidence and platform-specific material / 证据与平台专项
 

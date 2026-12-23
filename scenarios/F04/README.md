@@ -8,6 +8,20 @@ Follow a broker submission through underwriting and policy issuance. Compare a c
 
 在两轮观察中，跟踪经纪交件、核保与保单签发，核对理赔记录、指令队列和归档回执。演练只处理本机生成的合成记录，无实际付款功能。
 
+## Linux specialist / Linux 专项运行
+
+Use the [finance specialist host command](../../portable/README.md#finance-specialist-on-the-host--宿主机金融专项) with trusted preinstalled images. Run from the checkout on the host, with a new output directory outside the checkout. This command automatically completes both observation rounds and performs independent verification; it does not open an interactive collection session or claim external collector success.
+
+使用[金融专项宿主机入口](../../portable/README.md#finance-specialist-on-the-host--宿主机金融专项)，先准备可信本地镜像，在仓库外选全新目录。本命令自动完成两个观察窗口及独立核验，不开启人工采集会话，也不代表外部采集器已成功。
+
+```text
+python -I -B -X utf8 portable/launch.py specialist accept F04 --out ../F04-finance --runtime-image <runtime-id> --node-image <node-id>
+```
+
+The retained evidence volume and local receipts are private run output. See the runtime guide for the supported host scope and memory reserve. The following sections describe the optional original Windows-native specialist control; use those prerequisites and commands only if specifically exercising that control.
+
+证据卷及回执是本机运行产物。宿主机支持范围和内存保护见运行指南。以下各节为可选 Windows 原生专项对照；仅在需要执行该原生对照时使用其独立的前置条件与命令。
+
 ## Requirements / 准备工作
 
 Use the repository root and preserve LF line endings. Follow the [Windows toolchain guide](../../environments/README.md) for Windows x64, Python 3.14, Node.js 24.19, OpenSSL 3.5.7, Go 1.26.8 and Zig 0.14.1. See the [compiler pins](../../environments/build_local.py). Place trusted executables on PATH or pass `--node`, `--openssl`, `--go`, `--zig` and `--docker`.

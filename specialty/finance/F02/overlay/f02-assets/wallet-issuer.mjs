@@ -1,0 +1,24 @@
+import {serve,assert,read,put,bytes,hash,encoded} from './wallet-channel.mjs';
+const seen=new Set();
+serve(async({stage:n},invoke)=>{
+  const d='round-'+n+'/';
+  const retained=read(d+'retained.json');
+  const normalized=JSON.parse(retained);
+  const novel=normalized.filter(x=>x.channel==='wallet' && !seen.has(x.source_digest));
+  assert.equal(novel.length,1);
+  const item=novel[0];
+  assert(Number.isSafeInteger(item.cents) && item.cents>0);
+  const identity=[item.merchant,item.channel,item.capture,item.cents,'captured'].join('|');
+  assert.equal(hash(identity),item.source_digest);
+  const row=[item.merchant,item.channel,item.capture,item.cents,'captured',item.source_digest].join(',');
+  assert.equal(read(d+'capture-export.csv').toString().split(/\r?\n/).filter(x=>x===row).length,1);
+  seen.add(item.source_digest);
+  const input=bytes({round:n,synthetic_capture:item,scope:'wallet-settlement-proof',source_digest:hash(retained)});
+  put(d+'synthetic-token.json',input);
+  const wrapped=await invoke('wrap',input,'wrapped');
+  assert(wrapped.length>input.length);
+  put(d+'token.kwp',wrapped);
+  await invoke('open',wrapped,'denied_role');
+  await invoke('export',Buffer.alloc(0),'denied_role');
+  return {envelope:encoded(wrapped),source:hash(retained),input:hash(input),handoff:hash(wrapped)};
+});

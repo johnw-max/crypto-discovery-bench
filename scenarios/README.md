@@ -6,9 +6,9 @@ Follow one transaction across roles. Record what was available to your collector
 
 选择一家机构，沿一笔业务追踪不同岗位，分别记录采集范围、实际采集结果和支持结论的证据。这些可选专项演练在[基础环境](../portable/README.md)上增加行业流程。若要按公开标准评分，请使用独立的固定题。现场运行不自动计分。
 
-The [common container runtime](../portable/README.md) supports base institution runs and the additional specialist workflows for 28 institutions. The four finance workflows have separate native-toolchain and local Linux container prerequisites.
+The [common runtime](../portable/README.md) supports the 32 base institutions; 28 specialist workflows run inside the container. The four finance workflows use the host specialist command with a trusted local Linux engine and already installed images.
 
-[统一容器运行环境](../portable/README.md)支持基础环境和 28 家机构的专项业务流程。四家金融机构的专项多容器流程使用独立的原生工具链和本地 Linux 容器前置条件。
+[统一运行环境](../portable/README.md)支持 32 家基础环境；28 家专项在统一容器内执行，四家金融专项通过宿主机入口调用可信本地 Linux 容器引擎和预装镜像。
 
 ## Specialist workflow in the common runtime / 统一运行环境中的专项流程
 
@@ -86,7 +86,7 @@ Compare the address, port, service name and certificate fingerprint together. A 
 
 ## Choose a scenario / 选择入口
 
-Use the short ID after a grouped launcher, as in the example above. Each accepts `--out` and `--pause`, with optional `--node`, `--openssl`, `--go` and `--zig` paths. Omitting `--pause` completes both windows automatically. Finance scenarios have dedicated instructions and need local Linux container images. No image is downloaded by these launchers.
+Use the short ID after a grouped launcher, as in the example above. Each accepts `--out` and `--pause`, with optional `--node`, `--openssl`, `--go` and `--zig` paths. Omitting `--pause` completes both windows automatically. For finance on the portable profile, use the host specialist accept command described in the runtime guide. The original native controls are described in each finance guide. No image is downloaded by these launchers.
 
 分组入口后接机构短编号，使用上面的 `--out` 和 `--pause`。可以显式提供 `--node`、`--openssl`、`--go` 和 `--zig` 路径。不加 `--pause` 时分组入口连续完成两轮。金融演练另有专用步骤，需要预备本地 Linux 容器镜像。入口不下载镜像。
 

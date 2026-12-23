@@ -1,0 +1,40 @@
+import fs from 'node:fs';
+import {serve,assert,read,put,bytes,hash,from64} from './wallet-channel.mjs';
+let previous;
+serve(async({stage:n,envelope},invoke)=>{
+  const d='round-'+n+'/';
+  const accepted=d+'accepted.json';
+  const wrapped=from64(envelope);
+  put(d+'token.kwp',wrapped);
+  await invoke('wrap',wrapped,'denied_role');
+  await invoke('export',Buffer.alloc(0),'denied_role');
+  const corrupt=Buffer.from(wrapped); corrupt[corrupt.length-1]^=1;
+  put(d+'corrupt-control.kwp',corrupt);
+  await invoke('open',corrupt,'rejected_integrity');
+  await invoke('alternate',wrapped,'rejected_integrity');
+  const states=[];
+  if(n===2){
+    const old=read('round-1/token.kwp');
+    put(d+'archive-replay-control.kwp',old);
+    await invoke('open',old,'held_wrong_round');
+    const audit=await invoke('historical',old,'historical_only');
+    assert.equal(hash(audit),previous);
+    assert.equal(JSON.parse(audit).round,1);
+    states.push({status:'historical_only',prior:hash(audit),accepted_exists:fs.existsSync(accepted)});
+  }
+  await invoke('open',wrapped,'held_intake');
+  assert(!fs.existsSync(accepted));
+  states.push({status:'held_intake',request:hash(wrapped),accepted_exists:fs.existsSync(accepted)});
+  put(d+'before-release.json',bytes(states));
+  await new Promise(resolve=>{process.once('message',m=>{assert(m.kind==='resume' && m.stage===n);resolve();}); process.send({kind:'held',stage:n,sha:hash(read(d+'before-release.json'))});});
+  const plain=await invoke('open',wrapped,'accepted');
+  const token=JSON.parse(plain);
+  assert(token.round===n && token.synthetic_capture.channel==='wallet' && token.scope==='wallet-settlement-proof');
+  const row=token.synthetic_capture;
+  assert.equal(hash([row.merchant,row.channel,row.capture,row.cents,'captured'].join('|')),row.source_digest);
+  put(accepted,plain);
+  previous=hash(read(accepted));
+  const observation={stage:n,issuer_source:token.source_digest,accepted:previous,received:hash(wrapped),capture:row.capture};
+  put(d+'resolution.json',bytes(observation));
+  return observation;
+});

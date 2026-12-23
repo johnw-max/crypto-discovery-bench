@@ -1,0 +1,46 @@
+{
+  "sender": "n786",
+  "receiver": "n796",
+  "from": "清算交接",
+  "to": "报表发送",
+  "relation": "清算站向报送岗交接关账回单的核验进展与同批清算应答",
+  "origin": [
+    "business/inputs.json",
+    "notes-1.json",
+    "notes-2.json"
+  ],
+  "steps": [
+    {
+      "at": "11-30/01",
+      "input": {
+        "batch": "11-30",
+        "receipt": null,
+        "notices": []
+      },
+      "context": {
+        "controlBatch": "11-30",
+        "responseNumber": 411
+      }
+    },
+    {
+      "at": "11-30/02",
+      "input": {
+        "batch": "11-30",
+        "receipt": [
+          94,
+          "A"
+        ],
+        "notices": []
+      },
+      "context": {
+        "controlBatch": "11-30",
+        "responseNumber": 411
+      }
+    }
+  ],
+  "repositories": {
+    "publish": "repo523",
+    "receive": "repo646"
+  },
+  "mode": "tls"
+}
