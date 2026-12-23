@@ -1,6 +1,6 @@
 # Linux container runner · Linux 容器运行
 
-[English overview](../README.md) · [中文总览](../README.zh-CN.md) · [Benchmark runtime / 统一运行环境](../portable/README.md) · [Evidence review / 证据复核](../review/README.md)
+[English overview](../README.md) · [中文总览](../README.zh-CN.md) · [Benchmark runtime / 统一运行环境](../portable/README.md) · [Evidence review / 证据复核](../review/README.md) · [Remote scanning profiles / 远程扫描配置](REMOTE-SCAN.md)
 
 This optional runner uses completed, verified institution observations and their matching source environment to build a corresponding isolated Linux network. It recreates the transport identities and verifies delivery of the original signed business material between separate containers. Use the [evidence review tool](../review/README.md) to recalculate the business processing decisions independently.
 
@@ -8,9 +8,9 @@ This optional runner uses completed, verified institution observations and their
 
 ## 1. Prepare and run · 准备与运行
 
-Preparation and offline verification require Python 3.11+ and a trusted local Go executable for preparation. Execution additionally requires a local Linux Docker engine. The runner imports locally built scratch filesystems, downloads no dependencies, pulls no images and publishes no ports on the host.
+Preparation and offline verification require Python 3.11+ and a trusted local Go executable for preparation. Execution additionally requires a local Linux Docker engine. The default scratch runner imports locally built filesystems, downloads no dependencies, pulls no images and publishes no ports on the host. The separately authorized standard access profile is optional.
 
-准备和离线核验需要 Python 3.11 或更高版本，准备过程还需可信的本地 Go 可执行文件。实际运行需要本地 Linux Docker 引擎。运行器导入本机构建的 scratch 文件系统，不下载依赖、不拉取镜像，也不发布宿主机端口。
+准备和离线核验需要 Python 3.11 或更高版本，准备过程还需可信的本地 Go 可执行文件。实际运行需要本地 Linux Docker 引擎。默认 scratch 运行器导入本机构建的文件系统，不下载依赖、不拉取镜像，也不发布宿主机端口。标准授权访问为可选配置。
 
 For the default Linux amd64 runtime, prepare a persistent derived source directory and generate fresh observations with the same pinned source and platform profile. Use a Linux amd64 environment with the tools documented in the [benchmark runtime guide](../portable/README.md), a trusted Go executable and access to a local Docker Linux engine. All output paths should be new and outside the source checkout. Do not use the original Windows-specific source folder with Linux-derived observations.
 
@@ -55,9 +55,9 @@ Add `--pause` to a single-institution `run` command to keep each round available
 
 单家运行时，可以在 `run` 命令末尾追加 `--pause`，使每轮交接结束后、当轮监听关闭前保留现场。首次看到 `READY` 时输入 `next`，第二次输入 `finish`。默认模式自动推进两轮；输入意外内容或关闭输入流将终止演练并触发清理。
 
-The checkpoint indicates that a service is available for inspection, not that an external collector has observed it. Only inspect the current institution and round within the authorized local environment. A source hostname that would collide with another routing alias may receive a separate local hostname; the receipt preserves both `sourceHostname` and `hostname`.
+The checkpoint indicates that a service is available for inspection, not that an external collector has observed it. Add --scope to generate the current target scope; optional authorized SSH and independent reference observations are described in [remote scanning profiles](REMOTE-SCAN.md). Only inspect the current institution and round within the authorized local environment. A source hostname that would collide with another routing alias may receive a separate local hostname; the receipt preserves both `sourceHostname` and `hostname`.
 
-观察窗口只表明服务可供核查，并不证明外部采集器已经完成采集。应在获准的本地环境中仅观察当前机构与轮次。源主机名与其他角色的路由别名冲突时，可能分配不同的本地主机名；回执同时保留 `sourceHostname` 和 `hostname`。
+观察窗口只表明服务可供核查，并不证明外部采集器已经完成采集。应在获准的本地环境中仅观察当前机构与轮次。源主机名与其他角色的路由别名冲突时，可能分配不同的本地主机名；回执同时保留 `sourceHostname` 和 `hostname`。 追加 --scope 生成当前目标范围；可选标准 SSH 授权及独立参考观测见[远程扫描配置](REMOTE-SCAN.md)。
 
 If an interrupted run left its cleanup state and receipt, use the same local Docker context and evidence path:
 
@@ -109,7 +109,7 @@ Each processing service runs in its corresponding container. TLS delivery uses t
 
 ## 4. Scope and custody · 范围与保管
 
-The runner does not launch a discovery collector, execute binaries from the observed source directory or invoke a model. Original source-environment private keys and signing secrets are not transferred. Windows-specific DLL execution, operating-system runtime captures and actual hardware security module operations remain outside the Linux evidence. Copied source files are for inspection, not for execution as services.
+The runner itself does not launch a discovery collector, execute binaries from the observed source directory or invoke a model. An explicitly authorized external scanner can collect current scoped files through the optional standard access profile. Original source-environment private keys and signing secrets are not transferred. Windows-specific DLL execution, operating-system runtime captures and actual hardware security module operations remain outside the Linux evidence. Copied source files are for inspection, not for execution as services.
 
 运行器不启动资产发现采集器、不执行来源观察目录中的二进制文件，也不调用模型。来源环境的原有私钥及签名秘密不转移至容器。Windows 专属 DLL 执行、操作系统运行采集及真实硬件安全模块操作不属于 Linux 证据范围。复制的源文件仅用于检查，不作为服务执行。
 

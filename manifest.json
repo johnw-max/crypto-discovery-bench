@@ -26,19 +26,25 @@
     },
     {
       "path": "README.md",
-      "sha256": "4d3f66526e3ceb7da69bd22e13b141c13dd787e44c99898d2c85834538fb15c1",
+      "sha256": "4eac8d31cb0eb98203ef3d462ad462a58f51e4061c1eb8b13cde95974414824d",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "README.zh-CN.md",
-      "sha256": "b3e4dea42dc683654bcb4cd0ec89b24dbe1790f70dfb7ac45e36ce14ba83f7d3",
+      "sha256": "1990bc8c36e59e9621104e0136135f22dc79d4e2e65e757e9dba8a0a61183720",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "containers/README.md",
-      "sha256": "c4f148a3148bdc020e3d3e14bdcc3cd0f328b4546054be9d1da28c73c680cbe1",
+      "sha256": "699ddeb6aaac70e23d4dcd135d84529971fab12ca3daf1b93e5bf0b0c3a9f70c",
+      "license": "CC-BY-4.0",
+      "origin": "Original fictional scenario or documentation"
+    },
+    {
+      "path": "containers/REMOTE-SCAN.md",
+      "sha256": "be3d3ac4fc1e4ebad833356cf006de8c792b97b42bb7f6e306715e7780646232",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -50,7 +56,7 @@
     },
     {
       "path": "containers/containers.py",
-      "sha256": "1fa6740c3f651d43b3f4ab7809b14ecd73409f618a038950b83d663faff160ae",
+      "sha256": "4c3318f7a16e10e004690429f7ccc183d821e49eccf36a0f3bdd143979a0ed08",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
@@ -91,6 +97,42 @@
       "origin": "Original simulation or validation code"
     },
     {
+      "path": "containers/remote-access-base.Dockerfile",
+      "sha256": "c20d7d517f956f6fa8bec5c3f9a81f0b1bc53fdbc1c6fa89579f6e5dc2a038cd",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "containers/remote_access.py",
+      "sha256": "37bf384f2b18985b9808a0395112fd585ddb0b7dab9d90ac28f3bfe8e44ab48c",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "containers/remote_access_node.py",
+      "sha256": "8d2c9a6361ac3e556c7e53e7fcbb94b8969d0e1097d4e6dc1f60603a15b9b8a4",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "containers/remote_scope.py",
+      "sha256": "924289eb88a7fa0b66c704b9b6494f274865045732e91be987bda5015645e6f3",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "containers/remote_tls_node.py",
+      "sha256": "bca7df50d855ef7c441ebd7780b7c24c11f7ab63b521c5b1cbedf614f42d46c4",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "containers/remote_verify.py",
+      "sha256": "8ec89073838780dcd5540a0804b50a14c427af97e8184eccbfaa41a7d04d9b00",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
       "path": "containers/role.go",
       "sha256": "9773e2d37909cfd4ac8eecf8a1c5df530b4fa8707363ec07fb62c34cd116e27f",
       "license": "MIT",
@@ -105,6 +147,18 @@
     {
       "path": "containers/site.go",
       "sha256": "fc4821e2f0e0c6900eba0a218320e08c9fcc83699501258bf342ed2972143c42",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "containers/test_remote_scope.py",
+      "sha256": "e6e957462c2ce80ee40528271ebe1cb2c2eeb00b0a5e51dfb0195b7308b98b45",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "containers/test_remote_verify.py",
+      "sha256": "6d42c277e871e9161c660e20a95d6b21ed6bbcedce42b4baec7f958cfdb8e4e1",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },

@@ -177,12 +177,16 @@ def select(path, case):
     return [path / tag for tag in cases]
 
 
-def run_case(engine, folder, dest, pause=False):
+def run_case(engine, folder, dest, pause=False, access_scope=False):
     plan, docs, nodes, sites, graph = check_here(folder)
     descriptors = nodes["nodes"]
+    if hasattr(engine,"access") and engine.roles:
+        eligible={r for r,d in descriptors.items() if any(x and x["files"] for x in d["rounds"])}
+        lab.require(engine.roles.issubset(eligible),"selected access role has no materialized files in either round")
     active = set(plan["participants"]) | set(EXISTING_CHANNEL_ROLES if sites is not None else ())
     state = {
         "prefix": "fixture-" + uuid.uuid4().hex[:16], "context": engine.context,
+        "preparedBindingsSHA256":lab.sha((folder/"bindings.json").read_bytes()),
         "roles": sorted(set(plan["participants"]) | {"issuer"}),
         "nativeHosts": {role: descriptor["sourceNode"] for role, descriptor in descriptors.items()},
         "estateRoles": sorted((set(descriptors) - active) |
@@ -222,15 +226,61 @@ def run_case(engine, folder, dest, pause=False):
             handoff.advance(engine, state, plan, docs, evidence["handoff"], original, stage)
             if pause:
                 evidence["checkpoint"] = {"stage": stage, "status": "ready"}
-                lab.record(receipt, evidence)
-                command = "next" if stage == 1 else "finish"
-                print(f'READY {plan["case"]} {stage} (type {command})', flush=True)
+                scope_path = dest / f"scope-round-{stage}.json"
+                opened = {}
                 try:
-                    signal = input().strip()
-                except EOFError as exc:
-                    raise ValueError("checkpoint closed") from exc
-                lab.require(signal == command, "checkpoint cancelled")
-                evidence.setdefault("acknowledgements", []).append(stage)
+                    if access_scope:
+                        import remote_scope
+                        current = remote_scope.expected(plan, nodes, sites, graph)["rounds"][stage-1]
+                        if hasattr(engine, "access"):
+                            for n in current["nodes"]:
+                                if n["fileRoot"] and engine.selected(n["role"]):
+                                    opened[n["role"]] = engine.access(n["role"], "open")
+                        scope = remote_scope.observed(plan, nodes, sites, graph, evidence, engine, state, stage, opened)
+                        if hasattr(engine, "tls"):
+                            probes = engine.tls(scope["network"])
+                            lab.require(len(probes) == len(scope["network"]), "independent probe coverage changed")
+                            for endpoint, probe in zip(scope["network"], probes):
+                                lab.require(all(endpoint[k] == probe[k] for k in ("role","address","port","sni")), "probe scope changed")
+                                lab.require(not probe.get("error"), "independent scoped TLS handshake failed: " + str(probe.get("error")))
+                                expected_leaf = endpoint["runtimeLeafSHA256"]
+                                lab.require(not expected_leaf or expected_leaf == probe["leafSHA256"], "runtime TLS fingerprint mismatch")
+                                endpoint.update({"independentTLS":probe, "runtimeLeafSHA256":probe["leafSHA256"],
+                                                 "observation":"independent-runtime-handshake"})
+                        lab.record(scope_path, scope)
+                        historical_scope = dest / f"scope-round-{stage}.ready.json"
+                        lab.record(historical_scope,scope)
+                        evidence["checkpoint"]["scopeManifest"] = scope_path.name
+                        evidence["checkpoint"]["scopeManifestSHA256"] = lab.sha(scope_path.read_bytes())
+                        evidence.setdefault("scopeManifests",[]).append({"stage":stage,"readySnapshot":historical_scope.name,
+                            "readySHA256":lab.sha(historical_scope.read_bytes()),"status":"open"})
+                    lab.record(receipt, evidence)
+                    command = "next" if stage == 1 else "finish"
+                    print(f'READY {plan["case"]} {stage} (type {command})', flush=True)
+                    try:
+                        signal = input().strip()
+                    except EOFError as exc:
+                        raise ValueError("checkpoint closed") from exc
+                    lab.require(signal == command, "checkpoint cancelled")
+                    evidence.setdefault("acknowledgements", []).append(stage)
+                finally:
+                    closure_errors={}
+                    for role in opened:
+                        try:
+                            engine.access(role, "close")
+                        except (ValueError, OSError, KeyError, subprocess.TimeoutExpired) as error:
+                            closure_errors[role]=str(error)
+                    if scope_path.is_file():
+                        import remote_scope
+                        remote_scope.close_checkpoint(scope_path,evidence,stage,closure_errors)
+                    lab.require(not closure_errors, "authorized access closure could not be verified; cleanup follows")
+                # Check approved material was not altered by an authorized scanner.
+                if opened:
+                    for n in evidence["estate"]["rounds"][stage-1]["nodes"]:
+                        if n["role"] not in opened: continue
+                        actual = json.loads(engine.call("exec", "-i", lab.resource(state,n["role"]),"/estate","file-check",stage))
+                        lab.require(actual["manifestSHA256"] == n["manifestSHA256"] and actual["files"] == n["files"],
+                                    "fixture artifact changed after external access")
                 del evidence["checkpoint"]
             if graph is not None:
                 services.finish_round(engine, state, graph, stage, graph_closures)
@@ -250,6 +300,15 @@ def run_case(engine, folder, dest, pause=False):
         raise
     finally:
         try:
+            if access_scope:
+                import remote_scope
+                for stage in (1,2):
+                    current=dest/f"scope-round-{stage}.json"
+                    if current.is_file() and lab.read_json(current).get("status")=="ready-local-checkpoint":
+                        remote_scope.close_checkpoint(current,evidence,stage,{"checkpoint":"run interrupted before closure"})
+        except (ValueError, OSError, KeyError) as error:
+            evidence["scopeClosureError"]=str(error)
+        try:
             evidence["cleanup"] = remove_owned(engine, state)
         except (ValueError, OSError, KeyError, subprocess.TimeoutExpired) as error:
             evidence["status"] = "cleanup-required"
@@ -265,12 +324,25 @@ def run(args):
     selected = select(path, args.case)
     lab.require(not args.pause or len(selected) == 1, "choose one case for live checkpoints")
     output = lab.distinct_destination(args.out, (path, lab.KIT))
-    engine = FixedEngine(args.docker, args.context)
+    access = bool(args.access_base or args.access_base_id or args.access_public_key)
+    lab.require(not (access or args.scope) or (args.pause and len(selected) == 1), "scope / SSH access requires one paused institution")
+    if access:
+        lab.require(args.access_base and args.access_base_id and args.access_public_key, "SSH requires explicit trusted base reference, exact image ID and public key")
+        from remote_access import AccessEngine
+        engine = AccessEngine(args.docker,args.context,args.access_base,args.access_base_id,args.access_public_key,args.access_subnet,args.access_role)
+    else:
+        lab.require(not args.access_role, "access roles require access profile")
+        if args.access_subnet:
+            lab.require(args.scope and args.pause,"explicit subnet requires a single paused scope run")
+            from remote_access import ScopedEngine
+            engine=ScopedEngine(args.docker,args.context,args.access_subnet)
+        else:
+            engine = FixedEngine(args.docker, args.context)
     errors = []
     for case in selected:
         tag = lab.read_json(case / "plan.json")["case"]
         try:
-            run_case(engine, case, output / tag if len(selected) > 1 else output, pause=args.pause)
+            run_case(engine, case, output / tag if len(selected) > 1 else output, pause=args.pause, access_scope=args.scope or access)
         except (ValueError, OSError, KeyError, subprocess.TimeoutExpired) as error:
             errors.append(f"{tag}: {error}")
     lab.require(not errors, "; ".join(errors))
@@ -316,6 +388,12 @@ def main():
     live = sub.add_parser("run", help="run a prepared case or batch in an explicit local context")
     live.add_argument("--prepared", type=Path, required=True)
     live.add_argument("--pause", action="store_true", help="hold one institution open at each ready checkpoint")
+    live.add_argument("--scope", action="store_true", help="emit current round product-neutral scope and runtime binding at each paused checkpoint")
+    live.add_argument("--access-base", help="explicitly trusted local SSH tool image reference")
+    live.add_argument("--access-base-id", help="exact sha256 image ID for the trusted local SSH tool image")
+    live.add_argument("--access-public-key", type=Path, help="authorized scanner's single OpenSSH PUBLIC key file (optional profile)")
+    live.add_argument("--access-role", action="append", help="optional exact runtime role; repeat to bound SSH authorization (default all materialized roles)")
+    live.add_argument("--subnet","--access-subnet",dest="access_subnet",help="dedicated non-overlapping private /24 to /26 CIDR for a paused scope run")
     live.set_defaults(handler=run)
     reset = sub.add_parser("stop", help="remove only resources recorded for an interrupted run")
     reset.set_defaults(handler=stop)
