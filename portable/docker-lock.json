@@ -1,0 +1,14 @@
+{
+  "profile": "linux-amd64-v1",
+  "base_image": "python:3.12.16-slim-trixie@sha256:c0f2c86bffc717a7b42cb53ff6022ff5f51f25f355ef496fca4b06b316e78fcd",
+  "platform": "linux/amd64",
+  "debian_snapshot": "20261222T000000Z",
+  "debian_release_sha256": "bfacad4ca61899ce20d4a0d439f29339f66541561b67506364efb88e27dee870",
+  "debian_security_release_sha256": "583e0084350ed44c95738e8ffcc90109bef96541777828844ba7086c9f3c2f43",
+  "gcc_package": "14.2.0-19",
+  "gcc_binary_sha256": "a23ecab8ff08f09ad8c80602c2c5df7f49e09c25905cb8975902e101bf72635f",
+  "go_version": "1.26.8",
+  "go_archive_sha256": "d0f743b33e8d8945e6b1f432edd15785c70507121d6e2a723b21285eddf8b57b",
+  "node_version": "24.24.0",
+  "node_archive_sha256": "e18f625c59096773a08eabc889e41a9b44a265478ca3ad36441b66f8216dde17"
+}

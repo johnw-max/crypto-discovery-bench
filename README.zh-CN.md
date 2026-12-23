@@ -1,6 +1,6 @@
-# Qubit Zero 密码资产发现题库
+# 密码资产发现基准
 
-[按行业阅读机构指南](#按行业阅读机构指南) · [运行与采集](environments/README.md) · [固定题评估](evaluation/GUIDE.zh.md) · [Sample Bank](docs/reference/SampleBank.ZH-CN.md) · [English](README.md)
+[按行业阅读机构指南](#按行业阅读机构指南) · [运行与采集](portable/README.md) · [固定题评估](evaluation/GUIDE.zh.md) · [Sample Bank](docs/reference/SampleBank.ZH-CN.md) · [English](README.md)
 
 这套题库模拟不同行业常见的业务结构，构建可在本地运行、采集与核对的虚构机构环境。它面向准备开展后量子密码（PQC）迁移的团队：先弄清楚密码技术在哪里使用、为哪些业务提供保障，再理解更换算法、证书、密钥和协议时需要考虑哪些系统、业务约束和验证步骤。
 
@@ -33,7 +33,7 @@
 
 每家机构安排两个观察时点，用于研究资产清单、证书、应用配置和业务交接可能发生的变化。选择一家具备相关业务背景的机构，阅读对应指南，再按对应部署说明启动本地环境。每轮按授权范围采集文件与服务信息，同时记录轮次、节点、端口及客户端在 TLS 握手中通过服务器名称指示（SNI）请求的主机名。同一地址和端口可能根据请求的主机名出示不同证书。把两次观察的记录分别保留，再结合业务材料比较差异。
 
-仓库以源码提供机构环境及场景工具，不附带预先生成的可执行文件、私钥或运行记录。32 家机构均可使用文档所述的参考工具链独立运行。运行前请查阅 [本地环境指南](environments/README.md)，了解已验证的运行环境与工具要求。另有 [容器运行工具](containers/README.md) 支持隔离网络中的业务交付演练；金融支付行业四家机构的跨系统业务演练也需要本地 Linux 容器引擎。
+仓库以源码提供机构环境及场景工具，不附带预先生成的可执行文件或私钥。32 家机构均可通过[统一运行环境](portable/README.md)独立运行：具备兼容 Docker Linux 引擎的电脑使用同一个 Linux amd64 容器。已在 Windows x64 宿主完成容器运行验证；Apple Silicon 需支持 amd64 仿真，尚未独立实测。[多容器业务交付指南](containers/README.md)提供可选的隔离网络演练；平台专项控制及个别业务流程的额外前置条件另有专门说明。
 
 采集应在本地授权范围内开展，只观察当轮允许的节点、文件及环回端点，不根据配置中的其他地址访问外部系统；保存采集结果后再核对组织者提供的材料。公开题库提供模拟环境和演练材料，不附带密码资产发现工具。请使用自己的采集工具；环境自检和运行回执仅用于核对模拟环境。
 
@@ -111,6 +111,6 @@ Sample Bank 模拟典型银行业务，展示从客户服务渠道到内部业�
 - [跨站联程客票清分机构（L03）](docs/institutions/L03/L03.ZH-CN.md)
 - [双区转运日结中心（L04）](docs/institutions/L04/L04.ZH-CN.md)
 
-[Sample Bank 参考环境](docs/reference/SampleBank.ZH-CN.md) · [技术目录：运行与固定题入口](DIRECTORY.md) · [演练指南](scenarios/README.md) · [本地环境](environments/README.md) · [固定题](evaluation/GUIDE.zh.md) · [English](README.md)
+[Sample Bank 参考环境](docs/reference/SampleBank.ZH-CN.md) · [技术目录：运行与固定题入口](DIRECTORY.md) · [专项演练指南](scenarios/README.md) · [统一运行环境](portable/README.md) · [固定题](evaluation/GUIDE.zh.md) · [English](README.md)
 
 [代码许可](LICENSE-CODE) · [数据与文档许可](LICENSE-DATA.md)

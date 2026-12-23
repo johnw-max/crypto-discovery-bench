@@ -1,10 +1,10 @@
 # Linux container runner · Linux 容器运行
 
-[English overview](../README.md) · [中文总览](../README.zh-CN.md) · [Local environments / 本地运行](../environments/README.md) · [Evidence review / 证据复核](../review/README.md)
+[English overview](../README.md) · [中文总览](../README.zh-CN.md) · [Benchmark runtime / 统一运行环境](../portable/README.md) · [Evidence review / 证据复核](../review/README.md)
 
-The runner uses a completed Windows institution run to build a corresponding isolated Linux network. It recreates the transport identities and verifies delivery of the original signed business material between separate containers. Use the [evidence review tool](../review/README.md) to recalculate the business processing decisions independently.
+This optional runner uses completed, verified institution observations and their matching source environment to build a corresponding isolated Linux network. It recreates the transport identities and verifies delivery of the original signed business material between separate containers. Use the [evidence review tool](../review/README.md) to recalculate the business processing decisions independently.
 
-容器运行器根据已完成的 Windows 机构运行构建对应的隔离 Linux 网络，重新生成传输身份，在相互独立的容器之间传递并核验原来的业务签名材料。若要独立复算业务处理结果，请使用[证据复核工具](../review/README.md)。
+这项可选工具根据已完成且核验通过的机构观察记录及其对应源码环境，构建相应的隔离 Linux 网络，重新生成传输身份，在相互独立的容器之间传递并核验原来的业务签名材料。若要独立复算业务处理结果，请使用[证据复核工具](../review/README.md)。
 
 ## 1. Prepare and run · 准备与运行
 
@@ -12,20 +12,27 @@ Preparation and offline verification require Python 3.11+ and a trusted local Go
 
 准备和离线核验需要 Python 3.11 或更高版本，准备过程还需可信的本地 Go 可执行文件。实际运行需要本地 Linux Docker 引擎。运行器导入本机构建的 scratch 文件系统，不下载依赖、不拉取镜像，也不发布宿主机端口。
 
-Complete the [local C02 exercise](../environments/README.md) first. From the repository root, point `$Observed` to the completed local output root containing `C02/`. Use new paths for both `$Prepared` and `$Evidence`. Set the Docker context to your local Linux engine. The example uses PowerShell.
+For the default Linux amd64 runtime, prepare a persistent derived source directory and generate fresh observations with the same pinned source and platform profile. Use a Linux amd64 environment with the tools documented in the [benchmark runtime guide](../portable/README.md), a trusted Go executable and access to a local Docker Linux engine. All output paths should be new and outside the source checkout. Do not use the original Windows-specific source folder with Linux-derived observations.
 
-先按[本地运行指南](../environments/README.md)完成 C02 的双轮运行。以下命令在仓库根目录执行。`$Observed` 指向包含 `C02/` 的本地输出根目录；`$Prepared` 与 `$Evidence` 分别使用新的准备目录和证据目录。Docker context 应指向本地 Linux 引擎。以下以 PowerShell 为例。
+对于默认 Linux amd64 运行方式，应生成一个独立的派生源码目录，并从相同锁定源码及平台配置生成新的机构观察记录。以下命令在具备[统一运行环境指南](../portable/README.md)所列工具、可信 Go 程序和本地 Docker Linux 引擎的 Linux amd64 环境中执行；输出路径均须为仓库外的新目录。Linux 派生的观察记录不能与 Windows 专项源码目录混用。
 
-```powershell
-$Observed = '../document-run'
-$Go = (Get-Command go -CommandType Application).Source
-$Prepared = '../document-build'
-$Evidence = '../document-evidence'
-$LocalDockerContext = 'desktop-linux'
-python -B containers/containers.py prepare --case C02 --root environments --observed $Observed --go $Go --out $Prepared
-python -B containers/containers.py verify --case C02 --prepared $Prepared
-python -B containers/containers.py run --case C02 --prepared $Prepared --out $Evidence --context $LocalDockerContext
+```sh
+Observed=../document-run
+Derived=../document-derived-environments
+Prepared=../document-build
+Evidence=../document-evidence
+LocalDockerContext=default
+python3 -I -B portable/prepare.py --stage "$Derived"
+python3 -I -B portable/launch.py accept C02 --out "$Observed"
+python3 -I -B portable/launch.py verify C02 --out "$Observed"
+python3 -B containers/containers.py prepare --case C02 --root "$Derived" --observed "$Observed" --go "$(command -v go)" --out "$Prepared"
+python3 -B containers/containers.py verify --case C02 --prepared "$Prepared"
+python3 -B containers/containers.py run --case C02 --prepared "$Prepared" --out "$Evidence" --context "$LocalDockerContext"
 ```
+
+For platform-specific native observations, use their matching [native source and toolchain guide](../environments/README.md). The source and observation manifests must match exactly.
+
+如需原生平台专项观察记录，请使用对应的[原生工具链指南](../environments/README.md)及其匹配源码环境，源文件与观察记录的清单必须匹配。
 
 | Command / 命令 | Purpose / 用途 |
 | --- | --- |
@@ -34,13 +41,13 @@ python -B containers/containers.py run --case C02 --prepared $Prepared --out $Ev
 | `run` | Start the selected institution on the local engine and save the runtime receipt. 在本地引擎启动所选机构并保存运行回执。 |
 | `stop` | Clean up only the resources recorded for an interrupted run. 仅清理中断运行所记录的资源。 |
 
-Set `$Go` to a trusted local executable. `--arch amd64` is the default for preparation; use `--arch arm64` for a corresponding local arm64 engine. Use `--docker` to specify the local Docker CLI if it is not on `PATH`. The context must resolve to a local Unix socket or supported local Docker Desktop named pipe.
+Pass a trusted local Go executable to `--go`. `--arch amd64` is the default for preparation; the tool also exposes `--arch arm64` for a corresponding local arm64 engine, but this architecture has not been independently validated. Use `--docker` to specify the local Docker CLI if it is not on `PATH`. The context must resolve to a local Unix socket or supported local Docker Desktop named pipe.
 
-`$Go` 必须指向可信的本地可执行文件。准备阶段的默认架构为 `--arch amd64`，对应本地 arm64 引擎时使用 `--arch arm64`。若 Docker CLI 不在 `PATH` 中，可通过 `--docker` 指定其路径。context 必须对应本地 Unix socket 或受支持的本地 Docker Desktop 命名管道。
+`--go` 必须指向可信的本地 Go 可执行文件。准备阶段的默认架构为 `--arch amd64`，工具也提供针对本地 arm64 引擎的 `--arch arm64` 选项，但该架构尚未独立验收。若 Docker CLI 不在 `PATH` 中，可通过 `--docker` 指定其路径。context 必须对应本地 Unix socket 或受支持的本地 Docker Desktop 命名管道。
 
-To prepare all 32 cases, first obtain all 32 completed Windows runs, then use `prepare --case all`. Preparation shares one Go cache and stores each case in a child directory. Use `verify --case all` and `run --case all` against the corresponding prepared bundle. When more than one case is run, the evidence root contains one child directory per case. Batch execution records individual failures while continuing with the remaining cases.
+To prepare all 32 cases, first obtain all 32 completed, verified runs using one matching source environment, then use `prepare --case all`. Preparation shares one Go cache and stores each case in a child directory. Use `verify --case all` and `run --case all` against the corresponding prepared bundle. When more than one case is run, the evidence root contains one child directory per case. Batch execution records individual failures while continuing with the remaining cases.
 
-如需准备全部 32 家机构，须先完成全部 Windows 运行，再使用 `prepare --case all`。准备过程共用一套 Go 缓存，每家机构分别保存于子目录。针对相应的准备目录可以使用 `verify --case all` 和 `run --case all`。运行多家时，证据根目录下为各机构分别建立子目录；单家失败会被记录，其他机构仍继续执行。
+如需准备全部 32 家机构，须先完成同一匹配源码环境下的 32 家运行及核验，再使用 `prepare --case all`。准备过程共用一套 Go 缓存，每家机构分别保存于子目录。针对相应的准备目录可以使用 `verify --case all` 和 `run --case all`。运行多家时，证据根目录下为各机构分别建立子目录；单家失败会被记录，其他机构仍继续执行。
 
 ## 2. Observe the running environment · 观察运行现场
 
@@ -56,8 +63,8 @@ If an interrupted run left its cleanup state and receipt, use the same local Doc
 
 如果中断运行已留下清理状态及回执，可使用相同的本地 Docker context 和证据目录进行清理：
 
-```powershell
-python -B containers/containers.py stop --out $Evidence --context $LocalDockerContext
+```sh
+python3 -B containers/containers.py stop --out "$Evidence" --context "$LocalDockerContext"
 ```
 
 Cleanup is restricted to the containers, network and exact imported image IDs associated with that run. Prepared files and evidence receipts remain in their output locations.
@@ -72,9 +79,9 @@ Each institution runs on a dedicated internal Docker bridge. Roles use separate 
 
 ### Network delivery and certificates · 网络交付与证书
 
-Within a run, compare the verified service name, certificate identity and delivered bytes. Across environments, compare the original business document digests, receiver index output and control results rather than requiring identical transport certificate fingerprints. Fresh certificates preserve supported key and certificate relationships, but are not the original Windows transport credentials.
+Within a run, compare the verified service name, certificate identity and delivered bytes. Across environments, compare the original business document digests, receiver index output and control results rather than requiring identical transport certificate fingerprints. Fresh certificates preserve supported key and certificate relationships, but are not the original source-environment transport credentials.
 
-同一次运行中，应对照核验的服务名、证书身份及实际投递字节。跨环境比较时，应核对原始业务文档摘要、接收方索引输出与对照项结果，不要求传输证书指纹相同。新生成的证书保留有证据支持的密钥与证书关系，但不是原来的 Windows 传输凭据。
+同一次运行中，应对照核验的服务名、证书身份及实际投递字节。跨环境比较时，应核对原始业务文档摘要、接收方索引输出与对照项结果，不要求传输证书指纹相同。新生成的证书保留有证据支持的密钥与证书关系，但不是原来源环境的传输凭据。
 
 A missing source observation must remain distinct from a rejected request. Archive observations distinguish absence of source collection, a sampled endpoint and an unsampled endpoint. Live probes can record refusal; a missing file or unobserved service cannot establish that refusal. TLS stacks on Windows and Linux may report different alerts for the same rejection.
 
@@ -82,9 +89,9 @@ A missing source observation must remain distinct from a rejected request. Archi
 
 ### Files, keys and archive material · 文件、密钥与档案材料
 
-The node receipts describe deployed repository files, selected file bytes and scoped listener states. Nodes without supporting files or endpoints are not created merely because a name appears in an inventory. Certificate checks can compare DER and PEM identity, issuer signatures and key relationships; verifying an issuer signature does not establish certificate validity time or revocation status. SSH pins are file evidence only. The PKCS#12 store remains in the Windows environment.
+The node receipts describe deployed repository files, selected file bytes and scoped listener states. Nodes without supporting files or endpoints are not created merely because a name appears in an inventory. Certificate checks can compare DER and PEM identity, issuer signatures and key relationships; verifying an issuer signature does not establish certificate validity time or revocation status. SSH pins are file evidence only. The original PKCS#12 store remains in the source environment.
 
-节点回执记载部署仓文件、选定文件内容与纳入范围的监听状态，不能仅因清单中出现某个名称就创建缺少文件或端点证据的节点。证书检查可核对 DER 与 PEM 身份、签发签名及密钥关系，但签发者签名验证不证明证书仍在有效期内或未被吊销。SSH pin 仅为文件证据，PKCS#12 存储保留在 Windows 环境。
+节点回执记载部署仓文件、选定文件内容与纳入范围的监听状态，不能仅因清单中出现某个名称就创建缺少文件或端点证据的节点。证书检查可核对 DER 与 PEM 身份、签发签名及密钥关系，但签发者签名验证不证明证书仍在有效期内或未被吊销。SSH pin 仅为文件证据，原 PKCS#12 存储保留在来源环境。
 
 For the archive channels, the client checks the individual service name and pinned certificate, route and cache/backend delivery evidence, the exact signed packet and its independently pinned archive authority. The signed archive context can be checked without decrypting the contents. A successful archive read does not imply that a separate original business transfer occurred over the network.
 
@@ -102,9 +109,9 @@ Each processing service runs in its corresponding container. TLS delivery uses t
 
 ## 4. Scope and custody · 范围与保管
 
-The runner does not launch a discovery collector, execute binaries from the observed Windows directory or invoke a model. Original Windows private keys and signing secrets are not transferred. Windows-specific DLL execution, operating-system runtime captures and actual hardware security module operations remain outside the Linux evidence. Copied source files are for inspection, not for execution as services.
+The runner does not launch a discovery collector, execute binaries from the observed source directory or invoke a model. Original source-environment private keys and signing secrets are not transferred. Windows-specific DLL execution, operating-system runtime captures and actual hardware security module operations remain outside the Linux evidence. Copied source files are for inspection, not for execution as services.
 
-运行器不启动资产发现采集器、不执行被观察的 Windows 目录中的二进制文件，也不调用模型。Windows 原有私钥及签名秘密不转移至容器。Windows 专属 DLL 执行、操作系统运行采集及真实硬件安全模块操作不属于 Linux 证据范围。复制的源文件仅用于检查，不作为服务执行。
+运行器不启动资产发现采集器、不执行来源观察目录中的二进制文件，也不调用模型。来源环境的原有私钥及签名秘密不转移至容器。Windows 专属 DLL 执行、操作系统运行采集及真实硬件安全模块操作不属于 Linux 证据范围。复制的源文件仅用于检查，不作为服务执行。
 
 A single-case `run` writes `receipt.json` to the evidence directory; a multi-case run writes it under the corresponding institution's subdirectory. Keep full receipts and prepared artifacts outside the source checkout and separate from independent collector results. See the [institution directory](../DIRECTORY.md) and [offline evaluation guide](../evaluation/README.md) for the separate collection and assessment paths.
 

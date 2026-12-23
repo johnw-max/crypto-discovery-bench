@@ -1,5 +1,9 @@
 # F02 · Merchant acquiring / 多渠道收单
 
+For the default institution run, use the [benchmark runtime](../../portable/README.md). This guide covers an optional specialist workflow with its own prerequisites.
+
+常规机构运行请使用[统一运行环境](../../portable/README.md)。本指南描述可选专项业务流程及其独立前置条件。
+
 This exercise connects two checkout services to one authorization ledger. A separate return path links a signed notice to a wallet capture and reconciliation. The two observation windows span a change of route. All payment data is fictional.
 
 两套收银服务共用一个授权账。另一条回传链把签名通知、钱包交易和对账连接起来。两轮观察覆盖一次路由变化。付款数据均为虚构。

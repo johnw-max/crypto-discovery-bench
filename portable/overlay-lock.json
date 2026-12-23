@@ -1,0 +1,72 @@
+{
+  "files": {
+    "binaries/kit/client.go": {
+      "after_sha256": "664fddd7996734bf2822218d5c01bd8fbb7f50421f536f63c5a9337f53059d85",
+      "before_sha256": "39bc967df8ee835bf3638f00ff177a07cb97674fe53ca87db4fba68a64782792"
+    },
+    "binaries/kit/engine.c": {
+      "after_sha256": "b8f67e43a99d26f6564acb6e80d6fa4216fe22c39d635b3d0c7459214179b903",
+      "before_sha256": "80f293e17e8469aca3eae022cfdef3144ec73b07270df97b8323a4a4846dc477"
+    },
+    "binaries/kit/native_binary.py": {
+      "after_sha256": "6aab96c8f3f3d0ed21bbc6c9e925ab4501106a7526c893db8cb050b9552891c0",
+      "before_sha256": "3e9f1596ffd57337fa4cba2bd99f85a5c73f37115bbd937d1ad5e77a0f5733f8"
+    },
+    "build_local.py": {
+      "after_sha256": "5fb9dc5a931288200a7e1a8a34564f5cae23d8b69b78783b1e2ede3dc2a562a3",
+      "before_sha256": "e4a1ae0dc07a9c1ce3e0d753c87e908060d4789909ca371d661729775d1e3804"
+    },
+    "extras.py": {
+      "after_sha256": "9829f28bb95d17aa558887def5262f6784ba483843b5a54f9285885a2cf661a7",
+      "before_sha256": "1c4f78349cee8a519a84a1ff2577a20fa701d8906592446b459503851f44bab1"
+    },
+    "fleet.py": {
+      "after_sha256": "d3aa51e52a9ffce3d958a05c544a5a3b146d6a0a251ed72856fd8dc5de844f5c",
+      "before_sha256": "d772d2c8889170a244927cc53e92f8914223b09633d5262aff38d016f13eb850"
+    },
+    "host.py": {
+      "after_sha256": "ead800b7652896cfa82173ce2a30519fa3797f6cf19e017eff62abc3e113e83d",
+      "before_sha256": "c1bd7e32a6682501d1c9594da3f21fb43241c3e37bac8601811144074da6436a"
+    },
+    "journal.c": {
+      "after_sha256": "f7184e44e24ad544ec0804b4529f30a14528eac72cbbeb162983a80a518cefff",
+      "before_sha256": "91cab28748ea2bd6a67202653c5d3b3ee39a391215710ff3683effb57f1d3a5d"
+    },
+    "launch.py": {
+      "after_sha256": "967c1a6b3ef138d645f87bac078868f17af33f5f01e1baf9c6fee1dc886418be",
+      "before_sha256": "f54f12c2a8b7809c389ab2e5970d20e2892f8bbf984dfcfaf005d883dad1f23f"
+    },
+    "plant.py": {
+      "after_sha256": "6b7f4305d7dfc3d3836cc1b73a530814f19a82b958f36629050375430fba97f5",
+      "before_sha256": "b57519f6fe5d8808a7d7ff34724e53ae7c9c0998bfb52079d6c3e161109987ab"
+    },
+    "routes.py": {
+      "after_sha256": "52a19c251c96e94276de16adf6cde3a01d6bec90314bb6a36c450fc974c90176",
+      "before_sha256": "8f480cd8d72f5da5351cf07b21fa69cfa4e544f5d1764277801496abcb9c59f3"
+    },
+    "runtime.py": {
+      "after_sha256": "4dfb47fbb17bf2bb4660908627ed76aad5bed48b507ab46652413a41b8097187",
+      "before_sha256": "522e06dc0e03b18a753a666fc19a16acf19170ce489d8d4540fd544e748787d0"
+    },
+    "trust/kit/native_trust.py": {
+      "after_sha256": "8966cb851766e079b61e554d92cd927322e6d95bfd5ddb2a95c451e5fe74ede9",
+      "before_sha256": "ede4f2860a5583e5d2f6a90f5cfd9c6a730d8073c692a171fccb6ad3404d3744"
+    },
+    "validate_layer.py": {
+      "after_sha256": "cd503e2834729dc821ed15fd4fa98c402fb4c784b73f7618e680b07a1eeba22e",
+      "before_sha256": "199a944894484384d08c493953c35e0067dc502510de431a602092a55718cef9"
+    },
+    "verify.py": {
+      "after_sha256": "232974e5bfcffff07465c866ee91c10e9a9a82e96ec5e00bbe13f1356ed1bd0f",
+      "before_sha256": "807c023553bdff7e99e422eeec9b50dab233723b9f0c810ac748ee8185af98f6"
+    }
+  },
+  "gcc_binary_sha256": "a23ecab8ff08f09ad8c80602c2c5df7f49e09c25905cb8975902e101bf72635f",
+  "go_archive_sha256": "d0f743b33e8d8945e6b1f432edd15785c70507121d6e2a723b21285eddf8b57b",
+  "go_binary_sha256": "d9a2fa19c7ef8b57f420012c21f49f235c46f08a68c12077d9c753dbb6ccdc34",
+  "platform_profile": "linux-amd64-v1",
+  "schema": 1,
+  "source_environment_commit": "876752f4ff5988e3c7bca38363d68c67f185c199",
+  "source_manifest_content_sha256": "fdc5522a8a748a9ffa8116c481b1dd904b87c297261c0b9b6197dad0e80ec977",
+  "source_manifest_sha256": "d70df744cf6d0de962b42071d72faec520d578bc81ca029fadd3274f7dd5e50b"
+}

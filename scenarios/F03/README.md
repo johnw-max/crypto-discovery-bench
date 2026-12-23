@@ -1,5 +1,9 @@
 # F03 · Securities settlement / 证券交收
 
+For the default institution run, use the [benchmark runtime](../../portable/README.md). This guide covers an optional specialist workflow with its own prerequisites.
+
+常规机构运行请使用[统一运行环境](../../portable/README.md)。本指南描述可选专项业务流程及其独立前置条件。
+
 Follow an instruction across the cash and securities records. Match the member identity and mandate to each leg, then check which receipt was available at the time of release. Review the recovery exercise separately.
 
 沿一份交割指令核对现金与证券两条记录。将会员身份和授权与资金及证券两边的回执对应起来，再检查放行时已有的证据，并与恢复演练分开记录。

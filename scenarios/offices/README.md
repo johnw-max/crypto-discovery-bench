@@ -1,5 +1,9 @@
 # Signed office workflows · 业务岗位签件演练
 
+For the default institution run, use the [benchmark runtime](../../portable/README.md). This guide covers an optional specialist workflow with its own prerequisites.
+
+常规机构运行请使用[统一运行环境](../../portable/README.md)。本指南描述可选专项业务流程及其独立前置条件。
+
 Run a fictional institution twice within one local session. Each round verifies the signed source message and passes it through three successive short-lived office processes, each with its own temporary Ed25519 signing identity. Follow the evidence from an installed program to a business event and its downstream receipt. This extension does not run a scanner or issue a grade.
 
 每次启动一家虚构机构，连续运行两轮。每轮核验源系统签件，再由三个短时业务进程依次处理，各自使用临时 Ed25519 签名身份。沿安装件、业务事件和下游回执核对实际证据。扩展本身不启动扫描器，也不给测试结果打分。

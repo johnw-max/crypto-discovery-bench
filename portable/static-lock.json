@@ -1,0 +1,9 @@
+{
+  "zig_archive_sha256": "24aeeec8af16c381934a6cd7d95c807a8cb2cf7df9fa40d359aa884195c4716c",
+  "zig_binary_sha256": "9df4f1d2eaa7c6ee7649d0e13853ad40deed5d94e643e9ff2a2bab52ffd9feee",
+  "sources": {
+    "binaries/kit/client.go": "39bc967df8ee835bf3638f00ff177a07cb97674fe53ca87db4fba68a64782792",
+    "binaries/kit/engine.c": "80f293e17e8469aca3eae022cfdef3144ec73b07270df97b8323a4a4846dc477",
+    "journal.c": "91cab28748ea2bd6a67202653c5d3b3ee39a391215710ff3683effb57f1d3a5d"
+  }
+}

@@ -1,5 +1,9 @@
 # F04 · Insurance underwriting and claims / 保险承保与理赔
 
+For the default institution run, use the [benchmark runtime](../../portable/README.md). This guide covers an optional specialist workflow with its own prerequisites.
+
+常规机构运行请使用[统一运行环境](../../portable/README.md)。本指南描述可选专项业务流程及其独立前置条件。
+
 Follow a broker submission through underwriting and policy issuance. Compare a claim, its instruction queue and its archive receipt across two observation windows. This local simulation handles synthetic records only. It cannot send a payment.
 
 在两轮观察中，跟踪经纪交件、核保与保单签发，核对理赔记录、指令队列和归档回执。演练只处理本机生成的合成记录，无实际付款功能。

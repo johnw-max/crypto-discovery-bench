@@ -4,7 +4,7 @@
 
 Evaluate decisions about 254 systems across 32 fictional institutions in eight sectors. Each institution has six questions. The exhibits and public review guides are in Chinese. The data contract and command line are in English.
 
-For live collection, follow the [environment guide](../README.md). This scorer uses only the fixed exhibits in this directory.
+For live collection, follow the [environment guide](../environments/README.md). This scorer uses only the fixed exhibits in this directory.
 
 ## Try one case
 

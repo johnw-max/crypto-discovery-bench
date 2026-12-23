@@ -417,7 +417,7 @@
     },
     {
       "path": "GUIDE.zh.md",
-      "sha256": "962e7909b5defe5df02e0d5cc55fec609343d1d22e78149e3e7a80be2772e71c",
+      "sha256": "bd7845041258625e90cb22cf863a44eeff72e54208f0c2b85cd6416833db4790",
       "origin": "Original project documentation, licensing and index",
       "license": "CC-BY-4.0"
     },
@@ -441,7 +441,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "f8234322bf62120b63072393c533275b4996b908ec04ed5f6465b054370f54b1",
+      "sha256": "53daa5d720f7c8ba8bb5bcfdef1a69e0d8d9ebdada5f87d86fbe676d408fc269",
       "origin": "Original project documentation, licensing and index",
       "license": "CC-BY-4.0"
     },

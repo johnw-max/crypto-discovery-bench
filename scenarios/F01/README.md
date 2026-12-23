@@ -1,5 +1,9 @@
 # F01 · Bank operations / 银行业务
 
+For the default institution run, use the [benchmark runtime](../../portable/README.md). This guide covers an optional specialist workflow with its own prerequisites.
+
+常规机构运行请使用[统一运行环境](../../portable/README.md)。本指南描述可选专项业务流程及其独立前置条件。
+
 Follow a loan amendment from the branch to the archive. Compare the document, its signer and the previous receipt. Then trace how a deposit adjustment reaches the account check, the day-end controller and the staff signature. Rate publication and recovery use separate roles.
 
 沿贷款修订追踪网点交件、归档、签名者与原回执，再看存款调整如何进入独立核账、日终关账和员工签署。利率发布和恢复演练由其他岗位承担。

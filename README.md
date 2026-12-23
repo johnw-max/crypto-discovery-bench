@@ -1,6 +1,6 @@
 # Crypto Discovery Benchmark
 
-[Browse institution guides](#institution-guides-by-sector) · [Run an environment](environments/README.md) · [Fixed assessment](evaluation/README.md) · [Sample Bank](docs/reference/SampleBank.EN.md) · [简体中文](README.zh-CN.md)
+[Browse institution guides](#institution-guides-by-sector) · [Run an environment](portable/README.md) · [Fixed assessment](evaluation/README.md) · [Sample Bank](docs/reference/SampleBank.EN.md) · [简体中文](README.zh-CN.md)
 
 The benchmark provides locally runnable fictional environments modeled on the business structures of different types of institutions. It is intended for teams preparing for post-quantum cryptography (PQC) migration: first identify where cryptography is used and which business activities it protects, then understand the systems, constraints and verification steps involved in changing algorithms, certificates, keys and protocols.
 
@@ -25,7 +25,7 @@ Each institution's guide begins with the business relationships and describes sy
 
 These materials reflect the design of each synthetic environment. HSM records are simulated inventories, not evidence of actual hardware deployment. Hosting two services on the same machine, sharing a certificate and making a request from one service to another are three distinct relationships; an algorithm named in a configuration file is not by itself evidence of active business use. An online service may still present a certificate after its file is removed, and the same public key may appear in certificates from different issuers. Check certificate identity, public-key identity and actual usage separately. For signed handoffs, verify what the signature covers and whether the recipient completed the corresponding business operation.
 
-For example, the Collaborative document platform with regional partitions (C02) has two service names that share a TLS endpoint. Record the certificate presented by each service and compare the observations across the two rounds. Whether the receiving party accepted a particular document version requires a separate check of its business records.
+For example, the Regional Collaborative Document Platform (C02) has two service names that share a TLS endpoint. Record the certificate presented by each service and compare the observations across the two rounds. Whether the receiving party accepted a particular document version requires a separate check of its business records.
 
 ## Two ways to use the benchmark
 
@@ -33,7 +33,7 @@ For example, the Collaborative document platform with regional partitions (C02) 
 
 Each institution provides two observation points for investigating changes in asset inventories, certificates, application configuration and business handoffs. Choose an institution with a relevant business context, read its guide, and follow its setup instructions to launch the local environment. Collect files and local service information within the authorised scope for each round. Record the round, node, port and hostname requested through the TLS Server Name Indication (SNI) extension; the same address and port may present different certificates for different requested hostnames. Preserve the two sets of observations separately, and compare differences alongside the business materials.
 
-The repository distributes the institution environments and scenario runner as source, without generated executables, private keys, or run histories. Each of the 32 institutions can be run independently with the documented reference toolchain. Consult the [local environment guide](environments/README.md) for the validated host requirements and tools before running. A separate [container runner](containers/README.md) supports isolated network delivery exercises; the four finance and payments cross-system workflows also require a local Linux container engine.
+The repository distributes the institution environments and scenario runner as source, without generated executables or private keys. All 32 institutions run independently through the [benchmark runtime](portable/README.md), a common Linux amd64 container for hosts with a compatible Docker Linux engine. The container workflow has been verified on a Windows x64 host; Apple Silicon requires compatible amd64 emulation and has not been independently tested. The [multi-container delivery guide](containers/README.md) describes optional isolated-network exercises; platform-specific native controls and case-specific workflow prerequisites are documented separately.
 
 Collect only from the authorized local nodes, files and loopback endpoints in the current observation window; do not follow other addresses in configuration files. Preserve observations before consulting the organizer's materials. The public benchmark provides simulated environments and exercise materials but does not include a cryptographic discovery tool. Use your own collector; environment self-checks and runtime receipts help validate the simulation.
 
@@ -111,6 +111,6 @@ The institution guides below are grouped by sector for exploring business contex
 - [Interstation Ticket Clearing Agency (L03)](docs/institutions/L03/L03.EN.md)
 - [Two-Zone Parcel Transit and Daily Settlement Center (L04)](docs/institutions/L04/L04.EN.md)
 
-[Sample Bank reference](docs/reference/SampleBank.EN.md) · [Find an environment or assessment case](DIRECTORY.md) · [Scenario guide](scenarios/README.md) · [Local environments](environments/README.md) · [Fixed questions](evaluation/README.md) · [简体中文](README.zh-CN.md)
+[Sample Bank reference](docs/reference/SampleBank.EN.md) · [Find an environment or assessment case](DIRECTORY.md) · [Optional scenario exercises](scenarios/README.md) · [Benchmark runtime](portable/README.md) · [Fixed questions](evaluation/README.md) · [简体中文](README.zh-CN.md)
 
 [Code license](LICENSE-CODE) · [Data and documentation license](LICENSE-DATA.md)

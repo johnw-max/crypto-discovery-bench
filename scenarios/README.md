@@ -1,12 +1,16 @@
-# Two-round scenarios / 跨系统双轮演练
+# Specialist two-round workflows / 专项跨系统双轮演练
 
-[Institution directory / 机构目录](../DIRECTORY.md) · [Toolchain / 工具链](../environments/README.md) · [Fixed questions / 固定题](../evaluation/README.md)
+[Institution directory / 机构目录](../DIRECTORY.md) · [Benchmark runtime / 统一运行环境](../portable/README.md) · [Native toolchain / 原生专项工具链](../environments/README.md) · [Fixed questions / 固定题](../evaluation/README.md)
 
-Follow one transaction across roles. Record what was available to your collector, what it actually observed and which evidence supports each conclusion. These sessions add industry workflows to the [base institutions](../environments/README.md). Use the separate fixed questions to compare answers against published scoring guides. Generated sessions have no automatic grade.
+Follow one transaction across roles. Record what was available to your collector, what it actually observed and which evidence supports each conclusion. These optional sessions add industry workflows to the [base institutions](../portable/README.md). Use the separate fixed questions to compare answers against published scoring guides. Generated sessions have no automatic grade.
 
-选择一家机构，沿一笔业务追踪不同岗位，分别记录采集范围、实际采集结果和支持结论的证据。这里在[基础环境](../environments/README.md)上加入行业流程。若要按公开标准评分，请使用独立的固定题。现场运行不自动计分。
+选择一家机构，沿一笔业务追踪不同岗位，分别记录采集范围、实际采集结果和支持结论的证据。这些可选专项演练在[基础环境](../portable/README.md)上增加行业流程。若要按公开标准评分，请使用独立的固定题。现场运行不自动计分。
 
-## First run / 首次运行
+The normal institution run uses the common [container runtime](../portable/README.md). The commands below are for specialist native workflow exercises and use their own prerequisites.
+
+常规机构运行使用统一[容器运行环境](../portable/README.md)。以下命令用于原生专项业务流程，需满足对应前置条件。
+
+## Specialist workflow setup / 专项流程准备
 
 Start at the repository root in PowerShell. Use Windows x64, Python 3.14, Node.js 24.19, OpenSSL 3.5.7, Go 1.26.8 and Zig 0.14.1. The [build guide](../environments/README.md) explains the pinned compilers. Use trusted local tools and new, short output paths outside the checkout. Leave files in their original byte encoding, including line endings.
 

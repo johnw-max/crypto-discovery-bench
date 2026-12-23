@@ -1,6 +1,6 @@
 # Verify signed business handoffs · 签名业务交接复核
 
-[English overview](../README.md) · [中文总览](../README.zh-CN.md) · [Local environments / 本地运行](../environments/README.md) · [Linux containers / Linux 容器](../containers/README.md)
+[English overview](../README.md) · [中文总览](../README.zh-CN.md) · [Benchmark runtime / 统一运行环境](../portable/README.md) · [Linux containers / Linux 容器](../containers/README.md)
 
 ## 1. Recalculate a business processing chain · 复算业务处理链
 
@@ -8,9 +8,9 @@ After completing a local institution run, use Node.js 24 to verify its signed bu
 
 完成机构的本地运行后，可使用 Node.js 24 核验业务签名记录并独立复算处理结果。复核工具从可信源码检出目录加载应用模块，按照依赖顺序处理提供的原始输入字节。它利用登记的公钥核验 Ed25519 签名，重建各步骤声明的输入，将复算结果及上游引用与原始签名记录对照。
 
-Complete the [local C02 exercise](../environments/README.md) including `accept` and `verify` first. Run the following from the repository root, passing the parent directory containing `C02/` rather than the institution directory itself.
+Complete the [C02 runtime exercise](../portable/README.md) including `accept` and `verify` first. Run the following from the repository root, passing the parent directory containing `C02/` rather than the institution directory itself.
 
-先按[本地运行指南](../environments/README.md)完成 C02 的 `accept` 和 `verify`。在仓库根目录执行以下命令，传入包含 `C02/` 的父目录，而非机构子目录本身。
+先按[统一运行环境](../portable/README.md)完成 C02 的 `accept` 和 `verify`。在仓库根目录执行以下命令，传入包含 `C02/` 的父目录，而非机构子目录本身。
 
 ```powershell
 node review/recompute.mjs C02 ../document-run
@@ -36,9 +36,9 @@ Physical delivery, a valid signature and a business decision are separate observ
 
 ## 3. Additional exercises for conflicting records · 冲突记录的补充实验
 
-Run the appointment service (H01) and flexible capacity aggregator (M04) in a fresh output root. The last command requires a Node.js 24 build with `node:sqlite`.
+Run the appointment service (H01) and flexible capacity aggregator (M04) in a fresh output root using the [benchmark runtime](../portable/README.md). The commands below show the optional Windows-native controls if those platform-specific observations are required. The last command requires a Node.js 24 build with `node:sqlite`.
 
-在新的输出目录中运行预约服务（H01）与灵活容量聚合机构（M04），最后一条命令需要包含 `node:sqlite` 的 Node.js 24 构建。
+通过[统一运行环境](../portable/README.md)在新的输出目录中运行预约服务（H01）与灵活容量聚合机构（M04）。若需要 Windows 平台的专项运行证据，以下演示可选原生控制；最后一条命令需要包含 `node:sqlite` 的 Node.js 24 构建。
 
 ```powershell
 python -I -B -X utf8 environments/launch.py accept H01 --out ../pair-run
