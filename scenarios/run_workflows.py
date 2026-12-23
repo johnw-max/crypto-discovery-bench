@@ -14,7 +14,7 @@ ROOT = SCENARIOS.parent
 NATIVE = ROOT / "environments"
 CASES = ("M01", "M02", "M03", "M04", "R01", "L01")
 TOOLS = ("node", "go", "zig", "openssl")
-BASE_SHA256 = "d64944959819bc7921ab4eee0d7545a854749d34cf1804b6e85a0a8734c3212a"
+BASE_SHA256 = "d70df744cf6d0de962b42071d72faec520d578bc81ca029fadd3274f7dd5e50b"
 
 
 def require(ok, message):

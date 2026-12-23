@@ -170,7 +170,7 @@ def main():
     native = out / "native" / case
     pins = read(src / "files.json")
     require(snapshot(src) == {**pins, "files.json": digest(src / "files.json")}, "scenario changed")
-    require(digest(ENV / "manifest.json") == "d64944959819bc7921ab4eee0d7545a854749d34cf1804b6e85a0a8734c3212a",
+    require(digest(ENV / "manifest.json") == "d70df744cf6d0de962b42071d72faec520d578bc81ca029fadd3274f7dd5e50b",
             "environment version mismatch")
     out.mkdir(parents=True)
     tmp = out / "tmp"

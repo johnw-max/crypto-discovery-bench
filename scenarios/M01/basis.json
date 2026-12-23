@@ -26,7 +26,7 @@
   "institutions/M01/services/quality-ticket.mjs": "0c31daad294bea2dcc4b98837645d4d7024339160d072a5044dfb61bd6d67607",
   "institutions/M01/services/tool-identity.mjs": "454362e1566556a58f585232b1ec693612c9aa3f5acb08a7af416c65017d6327",
   "institutions/M01/systems.csv": "b934e67b65f2b53e05702865bfb2f750ed7178f68b598fd04727b8aed29958bd",
-  "manifest.json": "d64944959819bc7921ab4eee0d7545a854749d34cf1804b6e85a0a8734c3212a",
+  "manifest.json": "d70df744cf6d0de962b42071d72faec520d578bc81ca029fadd3274f7dd5e50b",
   "launch.py": "f54f12c2a8b7809c389ab2e5970d20e2892f8bbf984dfcfaf005d883dad1f23f",
   "chain.py": "18d03fdb800affe3e81f63e32862a655034e540b0c445b5b81b1985184068718",
   "runtime.py": "522e06dc0e03b18a753a666fc19a16acf19170ce489d8d4540fd544e748787d0",

@@ -9466,7 +9466,7 @@
       "path": "scenarios/F01/assemble.py",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "7f49c6704ebd620f92e65733ca90f9becd3c481edbb648f55104da29b6802658"
+      "sha256": "b69223f508e016b7218bd026d9f1cbbc9487a92879bba0c1672aeb0e7124dce5"
     },
     {
       "path": "scenarios/F01/checks.py",
@@ -9964,7 +9964,7 @@
       "path": "scenarios/F02/assemble.py",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "9f79d63cdcb6651a09875e10a5c95a281be64ac20da9066bda95b2ae90139fdc"
+      "sha256": "256f5fdae72a0a86b6590b0064494ac80e91450a95d8772d7dae855da1980c7c"
     },
     {
       "path": "scenarios/F02/field.py",
@@ -10252,7 +10252,7 @@
       "path": "scenarios/F03/run.py",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "e055391ae8339811a96ec95deb96b4ef5d764d2d8f6adbb4ceabdfeee566c60a"
+      "sha256": "9a331865f11f1718bfe821c032dcec711bdda9fa0a9b172c1b447d0783fdaa7d"
     },
     {
       "path": "scenarios/F04/README.md",
@@ -10516,7 +10516,7 @@
       "path": "scenarios/F04/run.py",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "e73c725711971bcadb1212e3d491b79f8810ca7b3cfa6c59ca63d6c36de4a5d6"
+      "sha256": "12ff1d9829eb7e9e8df46e6921795afec862633f50d57e9aba4606f62d8db650"
     },
     {
       "path": "scenarios/H01/admission.mjs",
@@ -10684,7 +10684,7 @@
       "path": "scenarios/L01/basis.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "501be5375102ae526824e0278b7fee22957b0b3d84032205a2bf21ffab974056"
+      "sha256": "ed449f27f3269cce5fc5dffe64781a285b7ab114b70d783ab60a0584f579ad73"
     },
     {
       "path": "scenarios/L01/evidence.mjs",
@@ -10696,7 +10696,7 @@
       "path": "scenarios/L01/kit.lock.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "d7d4b9834dc404c42d5eadf4f7d47f69b0f2e4d3c7f869666af235b0bd7a749b"
+      "sha256": "690e1e7e04a75dd877f4dd735510c612242433de2fdb69415f59aa9b6e445019"
     },
     {
       "path": "scenarios/L01/office.mjs",
@@ -10804,13 +10804,13 @@
       "path": "scenarios/M01/basis.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "beb5a9515018cb26de645ff0401b344bcc75f095fe310f23fa690dac44d80f7f"
+      "sha256": "6eb3c497b62b3495f213439576afd556d388287aee4e3982d7b534812754ea9b"
     },
     {
       "path": "scenarios/M01/kit.lock.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "62637fd2b5f54be5db6e2f5ba92e8e16fc3d55bafe632e7ab682fd4261910720"
+      "sha256": "a810feed5f5ef609a9bdf50e728899d612de4319879e90bdfdb7e40d4d920325"
     },
     {
       "path": "scenarios/M01/material/drawing.json",
@@ -10936,7 +10936,7 @@
       "path": "scenarios/M02/basis.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "3f84a433307d7cd8e988f598c0fd7947ad1efa6ea53601c75c71745a8347ce75"
+      "sha256": "85c81724fe80138e1c9f495e604ad2053a586253155827aa08db8c56007db572"
     },
     {
       "path": "scenarios/M02/input.mjs",
@@ -10948,7 +10948,7 @@
       "path": "scenarios/M02/kit.lock.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "8fe6369df8d9bc273de21c1bf46731df36101c7cad617e41df15f956d99eba1d"
+      "sha256": "87f9346f0c3655f5f5fe3d335927ee3aa6ee7fd9af7251ec97f237a42c6cd247"
     },
     {
       "path": "scenarios/M02/office.mjs",
@@ -11020,7 +11020,7 @@
       "path": "scenarios/M03/basis.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "81d47d4288bbef3a6cd69a02c9d35d48d21bd45ed9bbf331f5ec65c0ff191804"
+      "sha256": "bde2754434f009d64d8a173342ceade98b43eacd21e4de873a51674b81005606"
     },
     {
       "path": "scenarios/M03/desks.mjs",
@@ -11038,7 +11038,7 @@
       "path": "scenarios/M03/kit.lock.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "38f5ea52f6a9ad7307c399a3f9727d9727bd8df90b2b73dc3284ebc542d737e3"
+      "sha256": "ae17fe7e634b262ad99226bcd1a15dc094d0971a89f4c38555df02d431ad5a0b"
     },
     {
       "path": "scenarios/M03/run.mjs",
@@ -11104,7 +11104,7 @@
       "path": "scenarios/M04/basis.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "4f036473f498010320b5a73bf5fbec143e074b5b01e5cce687d4414364117a41"
+      "sha256": "a1b6bc2e65bfa7e38583848126eb35f0b4d7993db979785183ed374a15c7ccb1"
     },
     {
       "path": "scenarios/M04/business.json",
@@ -11122,7 +11122,7 @@
       "path": "scenarios/M04/kit.lock.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "88c1d735ad492b3c2de016964dadcad10e16ef68c56cd3042f9aaeb680d3fa78"
+      "sha256": "40cb70bf14db50b3d1adbe15d67a43cc7e4f9b94fab7051ef13f401b7731399d"
     },
     {
       "path": "scenarios/M04/native.mjs",
@@ -11368,7 +11368,7 @@
       "path": "scenarios/R01/basis.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "37032f3fb6eb001634f7abef3e1f558e9cf7a5046ca550c8ad8866ec1d000e8c"
+      "sha256": "5f9cc1ff8d95fb525a14c4901a2ff2989afb11b7299498b211ab90b6bf5d607a"
     },
     {
       "path": "scenarios/R01/evidence.mjs",
@@ -11380,7 +11380,7 @@
       "path": "scenarios/R01/kit.lock.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "1db8125b91c1e49397aba691e87c5afeb4cad46cc588b35964e0e98009800683"
+      "sha256": "e47ec6eccef4a3f160b81cba94651caca74bf3ee40f3e8468ad058c3fa394bb8"
     },
     {
       "path": "scenarios/R01/office.mjs",
@@ -12046,13 +12046,13 @@
       "path": "scenarios/run_services.py",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "0ffb242506a02b2bfe5ac5ff558adfd2df845961fb1e14b42c5726a18bf36945"
+      "sha256": "a9a7c29ebef1c345a6daad84afdfec8a04e29f01251351e849a1df27f840611b"
     },
     {
       "path": "scenarios/run_workflows.py",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "2d850ac6f15f62af190dd7bab1077da18307fc60b2e02ed8bc8a29a58a5125d0"
+      "sha256": "fd3ada3bdbecc58f68a39a08399988227d2f436b8d2ca00d77d826997875354b"
     },
     {
       "path": "scenarios/suppliers/.gitattributes",
