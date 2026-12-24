@@ -1,32 +1,32 @@
 [
   {
     "id": "b01",
-    "source": "交接约定",
-    "fact": "分别按承运方、提单号、当前版次与清单标识核对出件和正式接管。收到不等于接管。首轮取02时10分之前。"
+    "source": "Handover agreement",
+    "fact": "Check issuance and formal custody by carrier, bill number, current edition and manifest ID. Receipt alone does not establish custody. Use events before 02:10 for the first comparison."
   },
   {
     "id": "b02",
-    "source": "江运交接簿",
-    "fact": "BX-77 于01时10分签出首版 A，01时30分改二版 B。01时36分收到 A 接管记录，01时39分 B 状态为收到。"
+    "source": "River carrier journal",
+    "fact": "For the river carrier, BX-77 was issued at 01:10 as the first edition with manifest A and amended at 01:30 to the second edition with manifest B. A custody entry for A arrived at 01:36. At 01:39 the entry for B recorded receipt."
   },
   {
     "id": "b03",
-    "source": "海运交接簿",
-    "fact": "同号首版 C 于01时40分签出，01时45分正式接管。"
+    "source": "Sea carrier journal",
+    "fact": "For the sea carrier, the first edition with manifest C was issued under the same bill number at 01:40. The carrier took formal custody at 01:45."
   },
   {
     "id": "b04",
-    "source": "接入复核",
-    "fact": "派单岗先报内网，协调岗核名册后更正为两家承运端直达收件。核对服务只收内网请求，停用会中断责任登记和清算。"
+    "source": "Access review",
+    "fact": "Dispatch first reported internal access. After checking the register, the coordinator corrected the entry to direct intake from two carrier endpoints. The reconciliation service takes internal requests only. An outage interrupts custody registration and settlement."
   },
   {
     "id": "b05",
-    "source": "保障访谈",
-    "fact": "收件中断可凭预签纸件走双柜，40分钟完成，业务可等两小时。该预案只涵盖接件。"
+    "source": "Continuity interview",
+    "fact": "During an intake outage, two counters can process presigned paper copies in 40 minutes. The business can wait two hours. This fallback covers intake only."
   },
   {
     "id": "b06",
-    "source": "合同复核",
-    "fact": "出单岗撤回按下载期90天填报的年限。原文的货主和货值保密八年，修订件相同，原签需验到2036年。"
+    "source": "Contract review",
+    "fact": "The issuing desk withdrew its estimate based on the 90-day download period. The original and amended documents require eight years of confidentiality for cargo ownership and value. The original signatures must remain verifiable through 2036."
   }
 ]

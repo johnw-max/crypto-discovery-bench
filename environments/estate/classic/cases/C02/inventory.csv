@@ -1,12 +1,12 @@
 system,function,nodes,declared_listeners
-s01,北区正文事务,n121|n156,a456@443
-s02,南区正文事务,n650,a217@443
-s03,实验文档,n580,
-s04,北区托管包装,n626,a828@9443
-s05,南区托管包装,n527,
-s06,客户密钥连接,n637,a883@7443
-s07,北区搜索,n906,
-s08,索引处理,n337,a265@8443
-s09,北区备份恢复,n488|n571,
-s10,账单导出,n676,
-s11,发票签名,n469,
+s01,North Region Document Transactions,n121|n156,a456@443
+s02,South Region Document Transactions,n650,a217@443
+s03,Document Sandbox,n580,
+s04,North Region Managed Wrapping,n626,a828@9443
+s05,South Region Managed Wrapping,n527,
+s06,Customer Key Connector,n637,a883@7443
+s07,North Region Search,n906,
+s08,Index Processing,n337,a265@8443
+s09,North Region Backup and Recovery,n488|n571,
+s10,Billing Export,n676,
+s11,Invoice Signing,n469,

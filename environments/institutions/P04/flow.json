@@ -1,9 +1,9 @@
 {
   "sender": "n694",
   "receiver": "n432",
-  "from": "时间回单登记",
-  "to": "材料封存",
-  "relation": "时间回单岗向封存岗交接登记记录，封存岗对本域材料与公告窗口复核并区分独立核签范围",
+  "from": "Bid Receipt Journal",
+  "to": "Sealed Bid Repository",
+  "relation": "The receipt journal sends entries to the repository. The repository checks the matching domain, documents and notice window, and records which fields were independently verified.",
   "origin": [
     "business/input.json",
     "notes-1.json",

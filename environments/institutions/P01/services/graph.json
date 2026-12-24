@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "bulletin",
-      "title": "南区状态表发布",
+      "title": "Permit Bulletin Intake Service",
       "parents": [],
       "mode": "tls",
       "inputs": [
@@ -11,7 +11,7 @@
     },
     {
       "id": "permit-copy",
-      "title": "街道离线许可原件",
+      "title": "District Permit Repository",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -20,7 +20,7 @@
     },
     {
       "id": "desk-rules",
-      "title": "区划与最低状态批次",
+      "title": "Counter Verification Rule Register",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -29,7 +29,7 @@
     },
     {
       "id": "snapshot-frame",
-      "title": "撤销表空值和序列化核验",
+      "title": "Bulletin Index Verification Service",
       "parents": [
         "bulletin"
       ],
@@ -40,7 +40,7 @@
     },
     {
       "id": "ward-scope",
-      "title": "验照范围和双表资质",
+      "title": "District Eligibility Service",
       "parents": [
         "permit-copy",
         "desk-rules",
@@ -51,7 +51,7 @@
     },
     {
       "id": "status-lookup",
-      "title": "同证号同版次查撤销",
+      "title": "Permit Status Lookup Service",
       "parents": [
         "bulletin",
         "permit-copy"
@@ -61,7 +61,7 @@
     },
     {
       "id": "offline-cache",
-      "title": "只核当前主机有效表",
+      "title": "Offline Directory Service",
       "parents": [
         "snapshot-frame",
         "ward-scope",
@@ -72,7 +72,7 @@
     },
     {
       "id": "ward-review",
-      "title": "街道核照出件",
+      "title": "District Verification Receipt Service",
       "parents": [
         "offline-cache",
         "status-lookup"

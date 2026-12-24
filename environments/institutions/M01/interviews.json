@@ -1,10 +1,10 @@
 [
   {
-    "system": "二线联签复核",
+    "system": "Line 2 Joint Review",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "二线联签复核 · 接入维护",
+      "answered_by": "Line 2 Joint Review / Connectivity Operations",
       "answers": {
         "reach": "internal"
       }
@@ -12,11 +12,11 @@
     "after_collection": 1
   },
   {
-    "system": "批次放行追溯",
-    "function": "批号与签字齐套检查",
+    "system": "Lot Release Records",
+    "function": "Check lot numbers and required signatures",
     "body": {
       "subject": "function",
-      "answered_by": "批次放行追溯 · 连续性管理",
+      "answered_by": "Lot Release Records / Business Continuity",
       "answers": {
         "critical": "yes"
       }
@@ -24,11 +24,11 @@
     "after_collection": 1
   },
   {
-    "system": "批次放行追溯",
+    "system": "Lot Release Records",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "批次放行追溯 · 接入维护",
+      "answered_by": "Lot Release Records / Connectivity Operations",
       "answers": {
         "reach": "partners"
       }
@@ -36,11 +36,11 @@
     "after_collection": 1
   },
   {
-    "system": "批次放行追溯",
+    "system": "Lot Release Records",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "批次放行追溯 · 接入维护",
+      "answered_by": "Lot Release Records / Connectivity Operations",
       "answers": {
         "reach": "internal"
       }
@@ -48,11 +48,11 @@
     "after_collection": 2
   },
   {
-    "system": "批次放行追溯",
-    "function": "批号与签字齐套检查",
+    "system": "Lot Release Records",
+    "function": "Check lot numbers and required signatures",
     "body": {
       "subject": "function",
-      "answered_by": "批次放行追溯 · 连续性管理",
+      "answered_by": "Lot Release Records / Business Continuity",
       "answers": {
         "consequence": "medium"
       }
@@ -60,11 +60,11 @@
     "after_collection": 2
   },
   {
-    "system": "批次放行追溯",
-    "function": "批号与签字齐套检查",
+    "system": "Lot Release Records",
+    "function": "Check lot numbers and required signatures",
     "body": {
       "subject": "function",
-      "answered_by": "批次放行追溯 · 连续性管理",
+      "answered_by": "Lot Release Records / Business Continuity",
       "answers": {
         "irreversible": "no"
       }
@@ -72,11 +72,11 @@
     "after_collection": 2
   },
   {
-    "system": "批次放行追溯",
-    "function": "批号与签字齐套检查",
+    "system": "Lot Release Records",
+    "function": "Check lot numbers and required signatures",
     "body": {
       "subject": "function",
-      "answered_by": "批次放行追溯 · 档案岗",
+      "answered_by": "Lot Release Records / Records Management",
       "answers": {
         "sensitive": "1-5"
       }
@@ -84,7 +84,7 @@
     "after_collection": 2
   },
   {
-    "system": "备用参考工位",
+    "system": "Standby Reference Station",
     "function": null,
     "body": {
       "subject": "system",
@@ -96,11 +96,11 @@
     "after_collection": 2
   },
   {
-    "system": "量具重连记录字节核验",
+    "system": "Reconnection Record Integrity Check",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "量具重连记录字节核验值班组",
+      "answered_by": "Reconnection Record Integrity Check Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -108,11 +108,11 @@
     "after_collection": 1
   },
   {
-    "system": "本线许可工票与批号",
+    "system": "Line Permit and Lot Details",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "本线许可工票与批号值班组",
+      "answered_by": "Line Permit and Lot Details Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -120,11 +120,11 @@
     "after_collection": 2
   },
   {
-    "system": "质量岗独立首件签认",
+    "system": "Quality Sign-Off Register",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "质量岗独立首件签认值班组",
+      "answered_by": "Quality Sign-Off Register Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -132,11 +132,11 @@
     "after_collection": 1
   },
   {
-    "system": "重连量具与准用包核对",
+    "system": "Gauge and Trust Package Check",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "重连量具与准用包核对值班组",
+      "answered_by": "Gauge and Trust Package Check Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -144,11 +144,11 @@
     "after_collection": 2
   },
   {
-    "system": "首件审签按工位角色配对",
+    "system": "First Article Sign-Off Check",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "首件审签按工位角色配对值班组",
+      "answered_by": "First Article Sign-Off Check Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -156,11 +156,11 @@
     "after_collection": 2
   },
   {
-    "system": "恢复与批次释放分离",
+    "system": "Lot and Reconnection Status",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "恢复与批次释放分离值班组",
+      "answered_by": "Lot and Reconnection Status Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -168,11 +168,11 @@
     "after_collection": 1
   },
   {
-    "system": "产线继续加工前的证据分流",
+    "system": "Quality Hold Review",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "产线继续加工前的证据分流值班组",
+      "answered_by": "Quality Hold Review Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -180,11 +180,11 @@
     "after_collection": 2
   },
   {
-    "system": "首件复核结果登记",
+    "system": "First Article Review Record",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "首件复核结果登记值班组",
+      "answered_by": "First Article Review Record Duty Team",
       "answers": {
         "reach": "internal"
       }

@@ -1,22 +1,22 @@
 [
   {
     "id": "b01",
-    "source": "联营规约",
-    "fact": "H、T 两网分别提供入境签章和结算文件。消息换版需接收方认同，新关系需另批。结算按批次、合同与登记币种核总额并取得认可。已付款的原话单仍须能检查完整性及签章。"
+    "source": "Roaming agreement",
+    "fact": "Networks H and T each supply signatures for inbound messages and send settlement files. The recipient must agree to any change of message version. A new relationship needs separate approval. Settlement requires matching totals by batch, contract and registered currency, with approval from the counterparty. Staff must still be able to check the integrity and signatures of original call detail records after payment."
   },
   {
     "id": "b02",
-    "source": "互联许可",
-    "fact": "H 只批准 01:55 至 02:15 的入境请求 H8，T 在 02:00 至 02:20 批准模拟器测试。T 正式换版和 H 结算封套更新仍待批。托管岗获准验证历史原件。"
+    "source": "Interconnection authorisations",
+    "fact": "H approved only inbound request H8 from 01:55 to 02:15. T approved simulator testing from 02:00 to 02:20. The production version change for T and the settlement envelope update for H are still awaiting approval. The archive team may verify historical originals."
   },
   {
     "id": "b03",
-    "source": "通话抽样",
-    "fact": "02:00 H8 验证通过，消息 H42 用 ECDSA-P256，协商 X25519MLKEM768。02:05 T8 采用 T18 的 RSA-PSS-SHA256 与 X25519 通过。02:10 T 实验件用 ML-DSA-65、X25519MLKEM768 通过。"
+    "source": "Sampled calls",
+    "fact": "At 02:00 H8 passed validation. Message H42 used ECDSA-P256 and negotiated X25519MLKEM768. At 02:05 T8 passed using RSA-PSS-SHA256 and X25519 under T18. At 02:10 the T test message passed using ML-DSA-65 and X25519MLKEM768."
   },
   {
     "id": "b05",
-    "source": "接续主管",
-    "fact": "仅协议伙伴可用 s01，错误准入会波及全区，属重大风险。全区入口签章失信会停办新接续，合约只留十分钟，双方再认证最少三十分钟，无获批代接入口。"
+    "source": "Interconnection supervisor",
+    "fact": "Only contracted partners may use s01. Admitting the wrong party would pose a serious risk across the region. Loss of trust in inbound signatures across the region would halt new connections. The contract allows only ten minutes. Reauthentication by both parties takes at least thirty minutes. No alternative entry point has been approved."
   }
 ]

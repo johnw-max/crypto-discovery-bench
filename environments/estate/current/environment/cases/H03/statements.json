@@ -1,82 +1,82 @@
 [
   {
     "role": "Exercise duty s01",
-    "system": "机构申报入口",
-    "function": "合作单位资格查询",
+    "system": "Partner Submission Portal",
+    "function": "Check eligibility for partner organizations",
     "after": 1,
-    "note": "信息保密期，本次申报为不足一年",
+    "note": "The team reported a confidentiality period of less than one year.",
     "record": 1
   },
   {
     "role": "Exercise duty s01",
-    "system": "机构申报入口",
-    "function": "合作单位资格查询",
+    "system": "Partner Submission Portal",
+    "function": "Check eligibility for partner organizations",
     "after": 1,
-    "note": "撤回上次关于信息保密期的申报",
+    "note": "The team withdrew its previous statement about the confidentiality period.",
     "record": 2
   },
   {
     "role": "Exercise duty s01",
-    "system": "机构申报入口",
-    "function": "合作单位资格查询",
+    "system": "Partner Submission Portal",
+    "function": "Check eligibility for partner organizations",
     "after": 1,
-    "note": "信息保密期，本次申报为超过五年",
+    "note": "The team reported a confidentiality period of more than five years.",
     "record": 3
   },
   {
     "role": "Exercise duty s01",
-    "system": "机构申报入口",
+    "system": "Partner Submission Portal",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为合作方",
+    "note": "The team reported that partners have network access.",
     "record": 4
   },
   {
     "role": "Exercise duty s01",
-    "system": "机构申报入口",
-    "function": "合作单位资格查询",
+    "system": "Partner Submission Portal",
+    "function": "Check eligibility for partner organizations",
     "after": 1,
-    "note": "关键业务，本次申报为是",
+    "note": "The team classified this function as critical.",
     "record": 5
   },
   {
     "role": "Exercise duty s01",
-    "system": "机构申报入口",
-    "function": "合作单位资格查询",
+    "system": "Partner Submission Portal",
+    "function": "Check eligibility for partner organizations",
     "after": 1,
-    "note": "不可逆后果，本次申报为是",
+    "note": "The team reported irreversible consequences.",
     "record": 6
   },
   {
     "role": "Exercise duty s01",
-    "system": "机构申报入口",
-    "function": "合作单位资格查询",
+    "system": "Partner Submission Portal",
+    "function": "Check eligibility for partner organizations",
     "after": 1,
-    "note": "中断影响，本次申报为严重",
+    "note": "The team rated the impact of an interruption as severe.",
     "record": 7
   },
   {
     "role": "Exercise duty s02",
-    "system": "本地参保月表",
-    "function": "按月发布参保快照",
+    "system": "Monthly Enrollment Roster",
+    "function": "Publish monthly enrollment snapshots",
     "after": 1,
-    "note": "核验截止年，本次申报为2032",
+    "note": "The team reported that verification must remain possible through 2032.",
     "record": 8
   },
   {
     "role": "Exercise duty s02",
-    "system": "本地参保月表",
+    "system": "Monthly Enrollment Roster",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为内部",
+    "note": "The team reported internal network access only.",
     "record": 9
   },
   {
     "role": "Exercise duty s04",
-    "system": "离线查册",
-    "function": "离线名册比对",
+    "system": "Offline Roster Lookup",
+    "function": "Check the roster offline",
     "after": 1,
-    "note": "中断影响，本次申报为中等",
+    "note": "The team rated the impact of an interruption as moderate.",
     "record": 10
   }
 ]

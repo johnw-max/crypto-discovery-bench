@@ -1,12 +1,12 @@
 [
   {
     "id": "b07",
-    "source": "签发及状态单",
-    "fact": "南区批次33列有 L29 第1版，10:12 状态为撤销。10:18 同号第2版签出。状态清单和签发单分签。"
+    "source": "Issuance and status records",
+    "fact": "South district batch 33 lists L29 edition 1 as revoked at 10:12. Edition 2 with the same number was issued at 10:18. The status list and the issuance record were signed separately."
   },
   {
     "id": "b08",
-    "source": "验照回报",
-    "fact": "s04 在10:25 查 L29 第1版为撤销，10:26 查第2版为有效。街道主机11:00 查第2版为有效。三笔均用批次33，备用设备没有同步回报。"
+    "source": "Verification report",
+    "fact": "For L29, s04 found edition 1 revoked at 10:25 and edition 2 valid at 10:26. The primary district workstation found edition 2 valid at 11:00. All three checks used batch 33. There was no synchronisation report from the backup device."
   }
 ]

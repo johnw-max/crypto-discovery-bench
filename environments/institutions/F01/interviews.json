@@ -1,10 +1,10 @@
 [
   {
-    "system": "乙社企业渠道",
+    "system": "Credit Union B Merchant Statements",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "乙社企业渠道 · 接入维护",
+      "answered_by": "Credit Union B Merchant Statements - Access Operations",
       "answers": {
         "reach": "internal"
       }
@@ -12,11 +12,11 @@
     "after_collection": 1
   },
   {
-    "system": "乙社企业渠道",
+    "system": "Credit Union B Merchant Statements",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "乙社企业渠道 · 接入维护",
+      "answered_by": "Credit Union B Merchant Statements - Access Operations",
       "answers": {
         "reach": "partners"
       }
@@ -24,11 +24,11 @@
     "after_collection": 1
   },
   {
-    "system": "乙社企业渠道",
+    "system": "Credit Union B Merchant Statements",
     "function": "Acquired-bank merchant statement push",
     "body": {
       "subject": "function",
-      "answered_by": "乙社企业渠道 · 档案岗",
+      "answered_by": "Credit Union B Merchant Statements - Records Management",
       "answers": {
         "sensitive": "1-5"
       }
@@ -36,11 +36,11 @@
     "after_collection": 1
   },
   {
-    "system": "甲行企业渠道",
+    "system": "Bank A Corporate Payments",
     "function": "Corporate payment files",
     "body": {
       "subject": "function",
-      "answered_by": "甲行企业渠道 · 档案岗",
+      "answered_by": "Bank A Corporate Payments - Records Management",
       "answers": {
         "sensitive": ">5"
       }
@@ -48,11 +48,11 @@
     "after_collection": 1
   },
   {
-    "system": "甲行企业渠道",
+    "system": "Bank A Corporate Payments",
     "function": "Corporate payment files",
     "body": {
       "subject": "function",
-      "answered_by": "甲行企业渠道 · 连续性管理",
+      "answered_by": "Bank A Corporate Payments - Business Continuity",
       "answers": {
         "irreversible": "no"
       }
@@ -60,11 +60,11 @@
     "after_collection": 1
   },
   {
-    "system": "甲行企业渠道",
+    "system": "Bank A Corporate Payments",
     "function": "Corporate payment files",
     "body": {
       "subject": "function",
-      "answered_by": "甲行企业渠道 · 连续性管理",
+      "answered_by": "Bank A Corporate Payments - Business Continuity",
       "answers": {
         "consequence": "high"
       }
@@ -72,11 +72,11 @@
     "after_collection": 1
   },
   {
-    "system": "利率公示",
+    "system": "Public Rate Sheets",
     "function": "Anonymous rate sheets",
     "body": {
       "subject": "function",
-      "answered_by": "利率公示 · 连续性管理",
+      "answered_by": "Public Rate Sheets - Business Continuity",
       "answers": {
         "consequence": "minor"
       }
@@ -84,11 +84,11 @@
     "after_collection": 1
   },
   {
-    "system": "利率公示",
+    "system": "Public Rate Sheets",
     "function": "Anonymous rate sheets",
     "body": {
       "subject": "function",
-      "answered_by": "利率公示 · 连续性管理",
+      "answered_by": "Public Rate Sheets - Business Continuity",
       "answers": {
         "irreversible": "no"
       }
@@ -96,11 +96,11 @@
     "after_collection": 1
   },
   {
-    "system": "契据保管",
+    "system": "Loan Document Custody",
     "function": "Retained loan evidence and historical verification",
     "body": {
       "subject": "function",
-      "answered_by": "契据保管 · 档案岗",
+      "answered_by": "Loan Document Custody - Records Management",
       "answers": {
         "sensitive": ">5"
       }
@@ -108,11 +108,11 @@
     "after_collection": 1
   },
   {
-    "system": "日结控制",
+    "system": "End-of-Day Reconciliation",
     "function": "End-of-day reconciliation and acceptance",
     "body": {
       "subject": "function",
-      "answered_by": "日结控制 · 连续性管理",
+      "answered_by": "End-of-Day Reconciliation - Business Continuity",
       "answers": {
         "consequence": "medium"
       }
@@ -120,11 +120,11 @@
     "after_collection": 1
   },
   {
-    "system": "网点利息调整",
+    "system": "Branch Interest Adjustments",
     "function": "Regional funding adjustment exports",
     "body": {
       "subject": "function",
-      "answered_by": "网点利息调整 · 连续性管理",
+      "answered_by": "Branch Interest Adjustments - Business Continuity",
       "answers": {
         "critical": "yes"
       }
@@ -132,11 +132,11 @@
     "after_collection": 1
   },
   {
-    "system": "关账原始日记账",
+    "system": "Closing Journal",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "关账原始日记账值班组",
+      "answered_by": "Closing Journal Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -144,11 +144,11 @@
     "after_collection": 1
   },
   {
-    "system": "报送批号与应答控制",
+    "system": "Reporting Batch Control",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "报送批号与应答控制值班组",
+      "answered_by": "Reporting Batch Control Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -156,11 +156,11 @@
     "after_collection": 2
   },
   {
-    "system": "清算核验号码登记",
+    "system": "Station Verification Register",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "清算核验号码登记值班组",
+      "answered_by": "Station Verification Register Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -168,11 +168,11 @@
     "after_collection": 2
   },
   {
-    "system": "清算应答查收",
+    "system": "Settlement Response Intake",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "清算应答查收值班组",
+      "answered_by": "Settlement Response Intake Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -180,11 +180,11 @@
     "after_collection": 2
   },
   {
-    "system": "应答重复登记",
+    "system": "Duplicate Response Register",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "应答重复登记值班组",
+      "answered_by": "Duplicate Response Register Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -192,11 +192,11 @@
     "after_collection": 1
   },
   {
-    "system": "报表发送前置校验",
+    "system": "Submission Validation",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "报表发送前置校验值班组",
+      "answered_by": "Submission Validation Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -204,11 +204,11 @@
     "after_collection": 2
   },
   {
-    "system": "报送岗实际结果读回",
+    "system": "Reporting Status Journal",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "报送岗实际结果读回值班组",
+      "answered_by": "Reporting Status Journal Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -216,11 +216,11 @@
     "after_collection": 1
   },
   {
-    "system": "关账应答与报送交接封签",
+    "system": "Closing Handoff Record",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "关账应答与报送交接封签值班组",
+      "answered_by": "Closing Handoff Record Duty Team",
       "answers": {
         "reach": "internal"
       }

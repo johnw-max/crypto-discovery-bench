@@ -1,106 +1,106 @@
 [
   {
     "role": "Exercise duty s01",
-    "system": "供应凭单验收",
+    "system": "Supplier Capacity Voucher System",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为内部",
+    "note": "The stated network scope is internal.",
     "record": 1
   },
   {
     "role": "Exercise duty s01",
-    "system": "供应凭单验收",
+    "system": "Supplier Capacity Voucher System",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为合作方",
+    "note": "The stated network scope covers partners.",
     "record": 2
   },
   {
     "role": "Exercise duty s01",
-    "system": "供应凭单验收",
-    "function": "供应容量凭单核验",
+    "system": "Supplier Capacity Voucher System",
+    "function": "Verify supplier capacity vouchers",
     "after": 1,
-    "note": "信息保密期，本次申报为不足一年",
+    "note": "The stated confidentiality period is less than one year.",
     "record": 3
   },
   {
     "role": "Exercise duty s01",
-    "system": "供应凭单验收",
-    "function": "供应容量凭单核验",
+    "system": "Supplier Capacity Voucher System",
+    "function": "Verify supplier capacity vouchers",
     "after": 2,
-    "note": "信息保密期，本次申报为一至五年",
+    "note": "The stated confidentiality period is one to five years.",
     "record": 4
   },
   {
     "role": "Exercise duty s02",
-    "system": "分时申报与中标登记",
-    "function": "时段申报与中标签回",
+    "system": "Interval Capacity Trading System",
+    "function": "Submit interval offers and record award confirmations",
     "after": 2,
-    "note": "关键业务，本次申报为是",
+    "note": "The respondent identifies this function as critical.",
     "record": 5
   },
   {
     "role": "Exercise duty s02",
-    "system": "分时申报与中标登记",
-    "function": "时段申报与中标签回",
+    "system": "Interval Capacity Trading System",
+    "function": "Submit interval offers and record award confirmations",
     "after": 2,
-    "note": "中断影响，本次申报为中等",
+    "note": "The reported impact of interruption is moderate.",
     "record": 6
   },
   {
     "role": "Exercise duty s02",
-    "system": "分时申报与中标登记",
-    "function": "时段申报与中标签回",
+    "system": "Interval Capacity Trading System",
+    "function": "Submit interval offers and record award confirmations",
     "after": 2,
-    "note": "核验截止年，本次申报为2033",
+    "note": "Verification is required through 2033.",
     "record": 7
   },
   {
     "role": "Exercise duty s03",
-    "system": "中标账及索引恢复",
+    "system": "Award Recovery Verification System",
     "function": null,
     "after": 2,
-    "note": "网络可达范围，本次申报为内部",
+    "note": "The stated network scope is internal.",
     "record": 8
   },
   {
     "role": "Exercise duty s03",
-    "system": "中标账及索引恢复",
-    "function": "中标与去重簿恢复",
+    "system": "Award Recovery Verification System",
+    "function": "Recover the award register and duplicate index",
     "after": 2,
-    "note": "关键业务，本次申报为是",
+    "note": "The respondent identifies this function as critical.",
     "record": 9
   },
   {
     "role": "Exercise duty s04",
-    "system": "小时容量估算",
-    "function": "小时容量估计",
+    "system": "Hourly Capacity Forecast Service",
+    "function": "Estimate hourly capacity",
     "after": 2,
-    "note": "关键业务，本次申报为否",
+    "note": "The respondent identifies this function as noncritical.",
     "record": 10
   },
   {
     "role": "Exercise duty s04",
-    "system": "小时容量估算",
-    "function": "小时容量估计",
+    "system": "Hourly Capacity Forecast Service",
+    "function": "Estimate hourly capacity",
     "after": 2,
-    "note": "中断影响，本次申报为轻微",
+    "note": "The reported impact of interruption is minor.",
     "record": 11
   },
   {
     "role": "Exercise duty s02",
-    "system": "分时申报与中标登记",
-    "function": "时段申报与中标签回",
+    "system": "Interval Capacity Trading System",
+    "function": "Submit interval offers and record award confirmations",
     "after": 2,
-    "note": "不可逆后果，本次申报为是",
+    "note": "The respondent reports irreversible consequences.",
     "record": 12
   },
   {
-    "role": "交易复核岗",
-    "system": "分时申报与中标登记",
-    "function": "核对中标重复申报",
+    "role": "Trade Review Desk",
+    "system": "Interval Capacity Trading System",
+    "function": "Review duplicate submissions for awarded offers",
     "after": 2,
-    "note": "中标终局后发现重复，人工复核来不及阻止该时段结算，不能事后撤单补救。",
+    "note": "If a duplicate is found after the award becomes final, manual review comes too late to prevent settlement for that interval. The trade cannot be remedied by cancelling the offer afterwards.",
     "record": "additional"
   }
 ]

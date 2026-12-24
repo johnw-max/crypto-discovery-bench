@@ -1,58 +1,58 @@
 [
   {
     "role": "Exercise duty s01",
-    "system": "客诉登记",
+    "system": "Customer Complaint Intake",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为是",
+    "note": "Reported public network access: yes.",
     "record": 1
   },
   {
     "role": "Exercise duty s02",
-    "system": "鉴定收件",
+    "system": "Appraisal Intake",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为合作方",
+    "note": "Reported network access: partners.",
     "record": 2
   },
   {
     "role": "Exercise duty s04",
-    "system": "争议裁决",
+    "system": "Dispute Adjudication",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为内部",
+    "note": "Reported network access: internal.",
     "record": 3
   },
   {
     "role": "Exercise duty s04",
-    "system": "争议裁决",
+    "system": "Dispute Adjudication",
     "function": "adjudicate item condition",
     "after": 1,
-    "note": "关键业务，本次申报为否",
+    "note": "Reported as a critical business function: no.",
     "record": 4
   },
   {
     "role": "Exercise duty s04",
-    "system": "争议裁决",
+    "system": "Dispute Adjudication",
     "function": "adjudicate item condition",
     "after": 1,
-    "note": "中断影响，本次申报为严重",
+    "note": "Reported impact of an interruption: high.",
     "record": 5
   },
   {
     "role": "Exercise duty s03",
-    "system": "保全库",
+    "system": "Evidence Repository",
     "function": "seal return photographs",
     "after": 1,
-    "note": "信息保密期，本次申报为超过五年",
+    "note": "Reported confidentiality period: more than five years.",
     "record": 6
   },
   {
     "role": "Exercise duty s04",
-    "system": "争议裁决",
+    "system": "Dispute Adjudication",
     "function": "adjudicate item condition",
     "after": 1,
-    "note": "不可逆后果，本次申报为否",
+    "note": "Reported irreversible consequences: no.",
     "record": 7
   }
 ]

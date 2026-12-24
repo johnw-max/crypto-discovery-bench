@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "offer-control",
-      "title": "P区存量会话交接令",
+      "title": "Region P Handover Service",
       "parents": [],
       "mode": "tls",
       "inputs": [
@@ -12,7 +12,7 @@
     },
     {
       "id": "receiver-state",
-      "title": "Q区代次与拒收记载",
+      "title": "Region Q Handover Register",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -21,7 +21,7 @@
     },
     {
       "id": "path-tests",
-      "title": "接管探测记录",
+      "title": "Bearer Path Observation Store",
       "parents": [],
       "mode": "tls",
       "inputs": [
@@ -30,7 +30,7 @@
     },
     {
       "id": "charge-archive",
-      "title": "独立计费及双岗签认",
+      "title": "Charging Record Archive",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -39,7 +39,7 @@
     },
     {
       "id": "epoch-check",
-      "title": "归属与代次双重校验",
+      "title": "Session Epoch Check Service",
       "parents": [
         "offer-control",
         "receiver-state"
@@ -49,7 +49,7 @@
     },
     {
       "id": "probe-scope",
-      "title": "演练探测移出真实接管",
+      "title": "Bearer Path Correlation Service",
       "parents": [
         "offer-control",
         "path-tests"
@@ -59,7 +59,7 @@
     },
     {
       "id": "billing-hold",
-      "title": "有效收费与冲销申请分列",
+      "title": "Charging Reconciliation Service",
       "parents": [
         "offer-control",
         "charge-archive"
@@ -69,7 +69,7 @@
     },
     {
       "id": "handoff-hold",
-      "title": "保留源会话与接管结论",
+      "title": "Cross-Region Handover Coordinator",
       "parents": [
         "offer-control",
         "epoch-check",

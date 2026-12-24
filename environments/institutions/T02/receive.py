@@ -1,4 +1,4 @@
-'''按合同、币种和批号结算；单纯收件不能核销。'''
+'''Match contract, currency and batch number. Receipt alone cannot clear a batch.'''
 
 
 def receive(message, context):

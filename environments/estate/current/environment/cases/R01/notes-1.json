@@ -1,32 +1,32 @@
 [
   {
     "id": "b01",
-    "source": "账房规程",
-    "fact": "内网按商户分别结算，负数结转。签批前逐一核批号、正数之和与两人审批。"
+    "source": "Accounting procedures",
+    "fact": "The internal service settles separately for each merchant and carries negative balances forward. Before signing, check the batch ID, the sum of positive balances and the approval of two reviewers."
   },
   {
     "id": "b02",
-    "source": "渠道约定",
-    "fact": "签名件经送件台交外部清算行。行方另持额度单并独立核验，未纳入本机构登记。"
+    "source": "Channel agreement",
+    "fact": "The submission desk forwards signed items to the external clearing bank. The bank checks them independently against a separate limit sheet. It is outside this organisation’s register."
   },
   {
     "id": "b03",
-    "source": "连续性调查",
-    "fact": "内网签批属关键环节，保护失效属重大事件，失信须停签。窗口只容许停半小时，备印最快九十分钟可用。"
+    "source": "Continuity survey",
+    "fact": "Internal approval is critical. Loss of protection is a major incident. Suspend signing if trust is lost. The window allows only 30 minutes of downtime and the backup seal takes at least 90 minutes to become available."
   },
   {
     "id": "b04",
-    "source": "保存安排",
-    "fact": "签单原签争议核验至2033年末，分成金额保密三年。工作台限签约商户专线，公开店铺另设。"
+    "source": "Retention schedule",
+    "fact": "Keep the original signatures available for dispute checks through the end of 2033. Allocation amounts are confidential for three years. Only contracted merchants use the dedicated connections to the workbench. The public storefront is separate."
   },
   {
     "id": "b05",
-    "source": "日切摘录",
-    "fact": "14日02时，B71三项分别为7300、1900、负80。两人复核后用 Violet 签批，02时11分渠道仅回传输确认。"
+    "source": "Day-end log",
+    "fact": "At 02:00 on day 14, the three entries in B71 were 7300, 1900 and -80. Two reviewers checked the batch before it was signed with Violet. At 02:11 the channel returned only a transport acknowledgement."
   },
   {
     "id": "b07",
-    "source": "变更单47",
-    "fact": "财务与渠道只许联调使用新格式，生产继续用 Violet。正式改签须另有银行书面许可。"
+    "source": "Change order 47",
+    "fact": "Finance and channel operations allow the new format for integration testing only. Production continues to use Violet. A production signing change requires separate written permission from the bank."
   }
 ]

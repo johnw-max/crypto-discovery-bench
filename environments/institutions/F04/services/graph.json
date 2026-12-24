@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "signing-feed",
-      "title": "签章完成带核验",
+      "title": "Signing Activity Check",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -11,7 +11,7 @@
     },
     {
       "id": "claim-requests",
-      "title": "理赔岗待结证明请求",
+      "title": "Pending Claim Certificate Requests",
       "parents": [],
       "mode": "tls",
       "inputs": [
@@ -20,7 +20,7 @@
     },
     {
       "id": "caller-split",
-      "title": "理赔与其他业务隔离",
+      "title": "Signing Caller Classification",
       "parents": [
         "signing-feed",
         "claim-requests"
@@ -30,7 +30,7 @@
     },
     {
       "id": "proof-index",
-      "title": "理赔试算证明索引",
+      "title": "Claim Certificate Index",
       "parents": [
         "caller-split"
       ],
@@ -39,7 +39,7 @@
     },
     {
       "id": "claim-match",
-      "title": "待结与完成唯一匹配",
+      "title": "Claim Certificate Matching",
       "parents": [
         "claim-requests",
         "proof-index"
@@ -49,7 +49,7 @@
     },
     {
       "id": "unmatched-claims",
-      "title": "缺件或多件案件篮",
+      "title": "Claim Certificate Exceptions",
       "parents": [
         "claim-match"
       ],
@@ -58,7 +58,7 @@
     },
     {
       "id": "proof-report",
-      "title": "完成证明类型登记",
+      "title": "Matched Certificate Register",
       "parents": [
         "claim-match",
         "caller-split"
@@ -68,7 +68,7 @@
     },
     {
       "id": "claim-close",
-      "title": "理赔证明流转回读",
+      "title": "Claim Receipt Reconciliation",
       "parents": [
         "proof-report",
         "unmatched-claims",

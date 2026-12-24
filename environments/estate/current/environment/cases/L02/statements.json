@@ -1,106 +1,106 @@
 [
   {
     "role": "Exercise duty s04",
-    "system": "门店签收",
+    "system": "Store Delivery Receipts",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为合作方",
+    "note": "The team reported that partners have network access.",
     "record": 1
   },
   {
     "role": "Exercise duty s04",
-    "system": "门店签收",
-    "function": "受理门店回签",
+    "system": "Store Delivery Receipts",
+    "function": "Accept signed store receipts",
     "after": 1,
-    "note": "关键业务，本次申报为是",
+    "note": "The team classified this function as critical.",
     "record": 2
   },
   {
     "role": "Exercise duty s04",
-    "system": "门店签收",
-    "function": "受理门店回签",
+    "system": "Store Delivery Receipts",
+    "function": "Accept signed store receipts",
     "after": 1,
-    "note": "不可逆后果，本次申报为否",
+    "note": "The team reported no irreversible consequences.",
     "record": 3
   },
   {
     "role": "Exercise duty s04",
-    "system": "门店签收",
-    "function": "受理门店回签",
+    "system": "Store Delivery Receipts",
+    "function": "Accept signed store receipts",
     "after": 1,
-    "note": "中断影响，本次申报为中等",
+    "note": "The team rated the impact of an interruption as moderate.",
     "record": 4
   },
   {
     "role": "Exercise duty s04",
-    "system": "门店签收",
-    "function": "受理门店回签",
+    "system": "Store Delivery Receipts",
+    "function": "Accept signed store receipts",
     "after": 1,
-    "note": "信息保密期，本次申报为一至五年",
+    "note": "The team reported a confidentiality period of one to five years.",
     "record": 5
   },
   {
     "role": "Exercise duty s06",
-    "system": "临时补传",
+    "system": "Late Reading Intake",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为合作方",
+    "note": "The team reported that partners have network access.",
     "record": 6
   },
   {
     "role": "Exercise duty s06",
-    "system": "临时补传",
+    "system": "Late Reading Intake",
     "function": null,
     "after": 1,
-    "note": "撤回上次关于网络可达范围的申报",
+    "note": "The team withdrew its previous statement about network access.",
     "record": 7
   },
   {
     "role": "Exercise duty s06",
-    "system": "临时补传",
+    "system": "Late Reading Intake",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为内部",
+    "note": "The team reported internal network access only.",
     "record": 8
   },
   {
     "role": "Exercise duty s06",
-    "system": "临时补传",
-    "function": "补录延误序号",
+    "system": "Late Reading Intake",
+    "function": "Record late readings by sequence number",
     "after": 1,
-    "note": "关键业务，本次申报为否",
+    "note": "The team classified this function as noncritical.",
     "record": 9
   },
   {
     "role": "Exercise duty s06",
-    "system": "临时补传",
-    "function": "补录延误序号",
+    "system": "Late Reading Intake",
+    "function": "Record late readings by sequence number",
     "after": 1,
-    "note": "中断影响，本次申报为中等",
+    "note": "The team rated the impact of an interruption as moderate.",
     "record": 10
   },
   {
     "role": "Exercise duty s03",
-    "system": "收件验核",
+    "system": "Shipment Intake Verification",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为内部",
+    "note": "The team reported internal network access only.",
     "record": 11
   },
   {
     "role": "Exercise duty s03",
-    "system": "收件验核",
-    "function": "核准交接数据",
+    "system": "Shipment Intake Verification",
+    "function": "Verify shipment handover records",
     "after": 1,
-    "note": "关键业务，本次申报为是",
+    "note": "The team classified this function as critical.",
     "record": 12
   },
   {
     "role": "Exercise duty s03",
-    "system": "收件验核",
-    "function": "核准交接数据",
+    "system": "Shipment Intake Verification",
+    "function": "Verify shipment handover records",
     "after": 1,
-    "note": "不可逆后果，本次申报为是",
+    "note": "The team reported irreversible consequences.",
     "record": 13
   }
 ]

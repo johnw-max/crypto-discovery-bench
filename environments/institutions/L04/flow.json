@@ -1,9 +1,9 @@
 {
   "sender": "n290",
   "receiver": "n800",
-  "from": "西区受理",
-  "to": "分件合票",
-  "relation": "西区交本区分件，合票岗用本地东区账和登记中心回单两边对照。",
+  "from": "West Zone Parcel Intake",
+  "to": "Parcel Consolidation System",
+  "relation": "The west zone submits its parcel lines. The consolidation desk checks them against its local eastern ledger and the hub receipt register.",
   "origin": [
     "business/units.csv",
     "business/receipts.csv",
@@ -14,7 +14,7 @@
   ],
   "steps": [
     {
-      "at": "12:19 两票首轮日结核对",
+      "at": "12:19 First closing check for both bills",
       "input": {
         "zone": "west",
         "pieces": [
@@ -83,7 +83,7 @@
       }
     },
     {
-      "at": "13:14 正式回单续到",
+      "at": "13:14 Further formal receipts received",
       "input": {
         "zone": "west",
         "pieces": [

@@ -1,90 +1,90 @@
 [
   {
     "role": "Exercise duty s01",
-    "system": "预约申请入口",
+    "system": "Outpatient Appointment Request System",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为是",
+    "note": "Internet-facing service reported.",
     "record": 1
   },
   {
     "role": "Exercise duty s01",
-    "system": "预约申请入口",
-    "function": "院区班次申领",
+    "system": "Outpatient Appointment Request System",
+    "function": "Request a clinic appointment by campus and session",
     "after": 1,
-    "note": "关键业务，本次申报为是",
+    "note": "Reported as a critical service.",
     "record": 2
   },
   {
     "role": "Exercise duty s01",
-    "system": "预约申请入口",
-    "function": "院区班次申领",
+    "system": "Outpatient Appointment Request System",
+    "function": "Request a clinic appointment by campus and session",
     "after": 1,
-    "note": "信息保密期，本次申报为不足一年",
+    "note": "Reported confidentiality period of less than one year.",
     "record": 3
   },
   {
     "role": "Exercise duty s01",
-    "system": "预约申请入口",
-    "function": "院区班次申领",
+    "system": "Outpatient Appointment Request System",
+    "function": "Request a clinic appointment by campus and session",
     "after": 1,
-    "note": "撤回上次关于信息保密期的申报",
+    "note": "Withdraw the previous declaration of the confidentiality period.",
     "record": 4
   },
   {
     "role": "Exercise duty s01",
-    "system": "预约申请入口",
-    "function": "院区班次申领",
+    "system": "Outpatient Appointment Request System",
+    "function": "Request a clinic appointment by campus and session",
     "after": 1,
-    "note": "信息保密期，本次申报为超过五年",
+    "note": "Reported confidentiality period of more than five years.",
     "record": 5
   },
   {
     "role": "Exercise duty s01",
-    "system": "预约申请入口",
-    "function": "院区班次申领",
+    "system": "Outpatient Appointment Request System",
+    "function": "Request a clinic appointment by campus and session",
     "after": 1,
-    "note": "中断影响，本次申报为严重",
+    "note": "Severe disruption impact reported.",
     "record": 6
   },
   {
     "role": "Exercise duty s01",
-    "system": "预约申请入口",
-    "function": "院区班次申领",
+    "system": "Outpatient Appointment Request System",
+    "function": "Request a clinic appointment by campus and session",
     "after": 1,
-    "note": "不可逆后果，本次申报为是",
+    "note": "Irreversible consequences reported.",
     "record": 7
   },
   {
     "role": "Exercise duty s03",
-    "system": "电子票签发",
-    "function": "出具班次凭条",
+    "system": "Electronic Appointment Ticket Service",
+    "function": "Issue electronic appointment tickets",
     "after": 1,
-    "note": "核验截止年，本次申报为2030",
+    "note": "Reported verification deadline in 2030.",
     "record": 8
   },
   {
     "role": "Exercise duty s03",
-    "system": "电子票签发",
+    "system": "Electronic Appointment Ticket Service",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为内部",
+    "note": "Internal access only.",
     "record": 9
   },
   {
     "role": "Exercise duty s06",
-    "system": "空位看板",
-    "function": "发布剩余名额",
+    "system": "Appointment Availability Display",
+    "function": "Publish remaining appointment slots",
     "after": 1,
-    "note": "中断影响，本次申报为轻微",
+    "note": "Minor disruption impact reported.",
     "record": 10
   },
   {
-    "role": "退号值班员",
-    "system": "班次容量登记",
-    "function": "退号释放核对",
+    "role": "Cancellation Duty Officer",
+    "system": "Outpatient Capacity Management System",
+    "function": "Check the release of cancelled slots",
     "after": 2,
-    "note": "退号失败先冻结余量，护士站复核后当班释放。现在的人工时限够用。",
+    "note": "If cancellation fails, freeze the remaining capacity. Release it during the same shift once the nursing station has checked it. The current manual deadline is sufficient.",
     "record": "additional"
   }
 ]

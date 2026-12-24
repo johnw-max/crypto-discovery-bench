@@ -1,80 +1,80 @@
 {
   "case": "industry03",
-  "title": "双线化验与交付登记工厂",
-  "context": "12 月 16 日 11:00 UTC 复核连续线 A 与客户见证线 B 的报告换版、交货登记及历史抽检。生产控制另管。",
+  "title": "Dual-Line Materials Testing Plant",
+  "context": "At 11:00 UTC on 16 December, review report version changes, delivery registration and historical sampling for continuous line A and customer-witnessed line B. Production control is managed separately.",
   "mechanism": "assays",
   "statements": [
     {
       "id": "b01",
       "round": 1,
-      "source": "质量流程",
-      "fact": "A 由连续线化验室交样，B 按客户见证流程交样。s03 按 s01、s02 的样本摘要签署。s04 匹配同生产批号、同摘要的独立时间回执及原签，B 另需客户实验室签收。s05 接收放行原件和时间凭据，s06 只抽样读，s07 用模拟接收方。"
+      "source": "Quality procedure",
+      "fact": "Line A submits samples through the continuous line laboratory. Line B follows the customer witness procedure. s03 signs the sample digests from s01 and s02. For each production lot, s04 matches the original signature to an independent time receipt for the same digest. B also requires acknowledgement by the customer laboratory. s05 receives the released originals and time evidence. s06 reads samples only. s07 uses a simulated recipient."
     },
     {
       "id": "b02",
       "round": 1,
-      "source": "材料登记",
-      "fact": "A 旧件 A1 用 RSA-PSS-SHA256，新件 A2 试用 ML-DSA-65。B 生产 B1 用 ECDSA-P256，实验 B2 用 ML-DSA-65。时间室 TS-08 用 ECDSA-P256。客户备用信任设置未报。"
+      "source": "Materials register",
+      "fact": "For A, the earlier A1 uses RSA-PSS-SHA256 and the trial A2 uses ML-DSA-65. Production B1 uses ECDSA-P256 and experimental B2 uses ML-DSA-65. The time office uses ECDSA-P256 for TS-08. The customer has not reported its fallback trust settings."
     },
     {
       "id": "b03",
       "round": 1,
-      "source": "许可单",
-      "fact": "A61 获质量与化验双签，限 01:00 至 01:40 使用 A2，须先对齐化验及时间证明。A62 仅预审。B9 仅准 00:30 至 01:00 实验。客户切换与旧验证器退用均未批准。"
+      "source": "Authorization",
+      "fact": "Quality and the laboratory authorized A2 for A61 from 01:00 to 01:40 only, subject to alignment of test results and time evidence. A62 has preliminary review only. B9 is approved for testing only, from 00:30 to 01:00. Neither a customer cutover nor retirement of the previous verifier has been approved."
     },
     {
       "id": "b04",
       "round": 1,
-      "source": "签署流水",
-      "fact": "化验表按签署开始记时。00:42 实验 B9 摘要 T9 用 B2。01:02 A61 摘要 D61 用 A2，01:08 A62 摘要 D62 用 A2。02:10 B72 摘要 D72 用 B1。表内 A61、B72 的时间状态后补为已登记，未列修改时点。"
+      "source": "Signing log",
+      "fact": "The laboratory records the start of signing. At 00:42 test batch B9 with digest T9 used B2. A61 with D61 used A2 at 01:02 and A62 with D62 used A2 at 01:08. B72 with D72 used B1 at 02:10. A61 and B72 were later marked as registered in the time column. Edit times are unavailable."
     },
     {
       "id": "b05",
       "round": 1,
-      "source": "独立时间簿",
-      "fact": "TS-08 在 01:04 为生产 A61 的 D61 入簿。01:11 生产 A62 的 D62 仍待服务。01:12 实验 A62 的 D62 修订稿已入簿。02:12 为生产 B72 的 D72 入簿。"
+      "source": "Independent time ledger",
+      "fact": "TS-08 recorded D61 for production A61 at 01:04. At 01:11 D62 for production A62 was still waiting for service. A revised test copy of D62 for A62 was logged at 01:12. D72 for production B72 was logged at 02:12."
     },
     {
       "id": "b06",
       "round": 1,
-      "source": "交付台账",
-      "fact": "00:48 仅在测试账标记 B9 完成。01:15 A61 放行。01:18 A62 等时间证明。02:20 B72 仍走原流程，缺客户回单。04:00 未收到 A62 例外批准。"
+      "source": "Delivery register",
+      "fact": "At 00:48 B9 was marked complete in the test ledger only. A61 was released at 01:15. A62 awaited time evidence at 01:18. At 02:20 B72 remained on the existing process without a customer receipt. No exception approval for A62 had arrived by 04:00."
     },
     {
       "id": "b07",
       "round": 1,
-      "source": "签发值守",
-      "fact": "签发与时间登记限内部网络。任一缺一整班都会影响交货。样品岗最初按样品编号保存年限把报告保密期填为三年。"
+      "source": "Issuance team",
+      "fact": "Issuance and time registration are internal only. Losing either for a full shift would affect deliveries. The sample team originally entered three years of report confidentiality based on the retention period for sample numbers."
     },
     {
       "id": "b08",
       "round": 2,
-      "source": "合同复核",
-      "fact": "撤回三年，客户要求两线报告从签发起保密八年。新报告原签须可验至 2038 年，旧档另定。配方含量一旦泄露即为重大事件。"
+      "source": "Contract review",
+      "fact": "Withdraw the three-year entry. The customer requires eight years of confidentiality from issue for both lines. Original signatures on new reports must remain verifiable through 2038. Earlier records have a separate schedule. Disclosure of formulation concentrations is a major incident."
     },
     {
       "id": "b09",
       "round": 2,
-      "source": "值班替代",
-      "fact": "正式报告签发限三小时。身份失信后只准下一班的备用签发人接手，至少六小时。质量岗和时间室仍独立拦错，单批登记可纠正。冷库取样可改约，读头故障可在复核期内调备件。"
+      "source": "Shift coverage",
+      "fact": "Official reports must be issued within three hours. If trust in the issuer is lost, only the alternate on the next shift may take over, at least six hours later. Quality and the time office independently check for errors. A single lot registration can be corrected. Cold archive sampling can be rescheduled. A replacement reader is available within the review period."
     },
     {
       "id": "b10",
       "round": 2,
-      "source": "冷库记录",
-      "fact": "03:20 复核历史 D191 的 A1 原签有效。03:24 演练 2019-A 用 215 秒，原文相符，时间有效。05:30 演练 2021-B 的 D212 用 163 秒，原文相符，读头无法解析时间证明。均不含客户验收。"
+      "source": "Cold archive log",
+      "fact": "At 03:20 the original A1 signature on D191 verified. At 03:24 the 2019-A exercise took 215 seconds. The text matched and the time evidence was valid. At 05:30 the 2021-B exercise for D212 took 163 seconds. The text matched but the reader could not parse the time evidence. Neither exercise included customer acceptance."
     },
     {
       "id": "b11",
       "round": 2,
-      "source": "材料对照",
-      "fact": "06:10 签发岗看 A2、B1，时间岗看 TS-08，交货岗核这三项，实验岗另看 B2。06:25 登记冷库机位，06:35 冷库与历史库各抽 A1、TS-08 的公有比对件。"
+      "source": "Materials cross-check",
+      "fact": "At 06:10 the issuing desk checked A2 and B1, the time office checked TS-08 and the delivery desk checked all three. The test desk also checked B2. At 06:25 the cold archive host was registered. At 06:35 both the cold archive and historical repository sampled public reference copies of A1 and TS-08."
     },
     {
       "id": "b12",
       "round": 3,
-      "source": "质量通知",
-      "fact": "缺时间证据先隔离原报告、保存原签，请时间室按原摘要核对后另办放行。模板复原要已签工单，禁改签原件。各格式恢复须在 240 秒内同时核过原文与时间。B 换版要客户在生产验证并联签。"
+      "source": "Quality notice",
+      "fact": "If time evidence is missing, isolate the report, preserve its original signature and ask the time office to check the original digest before a separate release. Template restoration requires a signed work order. Do not sign an original again. For each format, recovery must verify both content and time evidence within 240 seconds. A version change for B requires production validation and joint approval by the customer."
     }
   ]
 }

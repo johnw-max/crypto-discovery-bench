@@ -1,32 +1,32 @@
 [
   {
     "id": "b01",
-    "source": "履约规程",
-    "fact": "下单入口公开，路由位于内网。一个订单只能占一个区的位，从北到南须先拿撤位号。占位响应与拣货分开登记。"
+    "source": "Fulfillment procedure",
+    "fact": "The order entry point is public. Inventory Routing runs on the internal network. Each order can hold a slot in only one zone. A move from north to south requires a release reference first. Record the reservation response and the picking activity separately."
   },
   {
     "id": "b02",
-    "source": "恢复演练",
-    "fact": "路由失信会停接关键生鲜单，按重大处理。容忍15分钟，重建需40分钟。封闭运力池只接拒单，不能恢复占位。"
+    "source": "Recovery exercise",
+    "fact": "If staff can no longer trust the routing system, they must stop accepting critical fresh grocery orders. This counts as a major incident. The maximum tolerable interruption is 15 minutes. Rebuilding takes 40 minutes. The restricted capacity pool takes only rejected orders and cannot restore reservations."
   },
   {
     "id": "b03",
-    "source": "仓区调查",
-    "fact": "南仓错配会引起改单和区域赔付，影响中等。临时跨区凭证不授权补位池进入南仓。"
+    "source": "Warehouse survey",
+    "fact": "An allocation error at the Southern Warehouse can require order changes and regional compensation payments. The impact is moderate. Temporary credentials for transfers between zones do not grant the Supplemental Capacity Pool access to the Southern Warehouse."
   },
   {
     "id": "b04",
-    "source": "留存通知",
-    "fact": "签收原件复验到2030年末，收件电话在路由处保密两年。"
+    "source": "Retention notice",
+    "fact": "Original receipts must remain verifiable through the end of 2030. Inventory Routing must keep recipient phone numbers confidential for two years."
   },
   {
     "id": "b05",
-    "source": "订单流水",
-    "fact": "14日 Z82 在北仓占 N51，南仓因无撤位号拒绝。北区撤位 C51 返回后南区才给 S52，随后出拣货单 P52，东柜回 E52。"
+    "source": "Order log",
+    "fact": "On day 14, Z82 held N51 at the Northern Warehouse. The Southern Warehouse declined the transfer because there was no release reference. It assigned S52 only after the north returned C51. The Pick Queue then issued P52 and the east locker returned E52."
   },
   {
     "id": "b06",
-    "source": "分区批准",
-    "fact": "14日批准以下安排。15日只准试验台对照两仓。16日计划将路由改指南仓，只验新入口占位响应，应用内旧连接另存。异常恢复北向配置，仍须核撤位号。"
+    "source": "Zone change approval",
+    "fact": "The following plan was approved on day 14. On day 15, only the Regional Test Bench may compare the two warehouses. On day 16, the plan is to route orders to the Southern Warehouse. Check only the reservation response at the new entry point. Keep the old application connections separately. If a problem arises, restore the northbound configuration and still check the release reference."
   }
 ]

@@ -1,106 +1,106 @@
 [
   {
     "role": "Exercise duty s01",
-    "system": "联程自助",
+    "system": "Self-Service Ticket Changes",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为是",
+    "note": "The team reported public network access.",
     "record": 1
   },
   {
     "role": "Exercise duty s01",
-    "system": "联程自助",
-    "function": "网上改签",
+    "system": "Self-Service Ticket Changes",
+    "function": "Change a connecting ticket online",
     "after": 1,
-    "note": "关键业务，本次申报为是",
+    "note": "The team classified this function as critical.",
     "record": 2
   },
   {
     "role": "Exercise duty s01",
-    "system": "联程自助",
-    "function": "网上改签",
+    "system": "Self-Service Ticket Changes",
+    "function": "Change a connecting ticket online",
     "after": 1,
-    "note": "信息保密期，本次申报为一至五年",
+    "note": "The team reported a confidentiality period of one to five years.",
     "record": 3
   },
   {
     "role": "Exercise duty s01",
-    "system": "联程自助",
-    "function": "网上改签",
+    "system": "Self-Service Ticket Changes",
+    "function": "Change a connecting ticket online",
     "after": 1,
-    "note": "中断影响，本次申报为严重",
+    "note": "The team rated the impact of an interruption as severe.",
     "record": 4
   },
   {
     "role": "Exercise duty s02",
-    "system": "电子出票",
+    "system": "Electronic Ticket Issuance",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为内部",
+    "note": "The team reported internal network access only.",
     "record": 5
   },
   {
     "role": "Initial report s02",
-    "system": "电子出票",
-    "function": "签发当日电子凭证",
+    "system": "Electronic Ticket Issuance",
+    "function": "Issue an electronic ticket for the current service day",
     "after": 1,
-    "note": "核验截止年，本次申报为2027",
+    "note": "The initial report gave 2027 as the last year in which verification is required.",
     "record": 6
   },
   {
     "role": "Exercise duty s02",
-    "system": "电子出票",
-    "function": "签发当日电子凭证",
+    "system": "Electronic Ticket Issuance",
+    "function": "Issue an electronic ticket for the current service day",
     "after": 1,
-    "note": "撤回上次关于核验截止年的申报",
+    "note": "The team withdrew the previous statement about the verification deadline.",
     "record": 7
   },
   {
     "role": "Exercise duty s02",
-    "system": "电子出票",
-    "function": "签发当日电子凭证",
+    "system": "Electronic Ticket Issuance",
+    "function": "Issue an electronic ticket for the current service day",
     "after": 1,
-    "note": "核验截止年，本次申报为2032",
+    "note": "The team reported that verification must remain possible through 2032.",
     "record": 8
   },
   {
     "role": "Exercise duty s02",
-    "system": "电子出票",
-    "function": "签发当日电子凭证",
+    "system": "Electronic Ticket Issuance",
+    "function": "Issue an electronic ticket for the current service day",
     "after": 1,
-    "note": "不可逆后果，本次申报为是",
+    "note": "The team reported irreversible consequences.",
     "record": 9
   },
   {
     "role": "Exercise duty s05",
-    "system": "退票初核",
+    "system": "Preliminary Refund Review",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为内部",
+    "note": "The team reported internal network access only.",
     "record": 10
   },
   {
     "role": "Exercise duty s05",
-    "system": "退票初核",
-    "function": "核查可退资格",
+    "system": "Preliminary Refund Review",
+    "function": "Check eligibility for a refund",
     "after": 1,
-    "note": "不可逆后果，本次申报为否",
+    "note": "The team reported no irreversible consequences.",
     "record": 11
   },
   {
     "role": "Exercise duty s05",
-    "system": "退票初核",
-    "function": "核查可退资格",
+    "system": "Preliminary Refund Review",
+    "function": "Check eligibility for a refund",
     "after": 1,
-    "note": "中断影响，本次申报为中等",
+    "note": "The team rated the impact of an interruption as moderate.",
     "record": 12
   },
   {
     "role": "Exercise duty s06",
-    "system": "乘次账簿",
-    "function": "合并晚到乘次",
+    "system": "Boarding Ledger",
+    "function": "Consolidate late boarding records",
     "after": 1,
-    "note": "信息保密期，本次申报为超过五年",
+    "note": "The team reported a confidentiality period of more than five years.",
     "record": 13
   }
 ]

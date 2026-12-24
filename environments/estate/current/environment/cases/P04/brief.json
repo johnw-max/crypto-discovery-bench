@@ -2,46 +2,46 @@
   "systems": [
     {
       "id": "s01",
-      "name": "标段版本公示"
+      "name": "Tender Notice Register"
     },
     {
       "id": "s02",
-      "name": "递件窗口"
+      "name": "Bid Submission Portal"
     },
     {
       "id": "s03",
-      "name": "时间回单登记"
+      "name": "Bid Receipt Journal"
     },
     {
       "id": "s04",
-      "name": "材料封存"
+      "name": "Sealed Bid Repository"
     },
     {
       "id": "s05",
-      "name": "资格名单复核"
+      "name": "Bidder Eligibility Review"
     },
     {
       "id": "s06",
-      "name": "只读离线复查"
+      "name": "Offline Evidence Review"
     },
     {
       "id": "s07",
-      "name": "公告排版"
+      "name": "Notice Editor"
     },
     {
       "id": "s08",
-      "name": "模拟柜台"
+      "name": "Submission Training Desk"
     }
   ],
-  "context": "一场正式递交与演习使用相同的窗口编号。公告有镜像延迟，服务台还收到一份接入证书试行批件。",
+  "context": "The live tender and the training exercise use the same submission window number. The notice mirror updates late. The service desk has received approval for a limited trial of a replacement access certificate.",
   "functions": {
-    "s01": "公示版本及截止时刻",
-    "s02": "出具投递时间凭据",
-    "s03": "按轮次固化签收顺序",
-    "s04": "截止后交付封存文件",
-    "s05": "按截止版本对名单",
-    "s06": "按批次恢复只读副本",
-    "s07": "编辑预览",
-    "s08": "模拟受理"
+    "s01": "Publish lot revisions and submission deadlines",
+    "s02": "Issue proof of submission time",
+    "s03": "Record the order of receipt for each round",
+    "s04": "Transfer sealed files after the deadline",
+    "s05": "Check the bidder list against the revision in effect at the deadline",
+    "s06": "Restore a read-only copy of a batch",
+    "s07": "Preview public notices",
+    "s08": "Rehearse the submission process"
   }
 }

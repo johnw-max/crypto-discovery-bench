@@ -1,17 +1,17 @@
 [
   {
     "id": "b07",
-    "source": "江运续簿",
-    "fact": "二版 B 的接管回执分别在02时22分和02时48分到达，前一份标为实验，后一份在正式账。"
+    "source": "River carrier journal update",
+    "fact": "Two custody receipts for the second edition with manifest B arrived at 02:22 and 02:48. The earlier one was marked as a test. The later one was entered in the official register."
   },
   {
     "id": "b08",
-    "source": "交接班批准",
-    "fact": "双签窗口02时15分至35分仅供伙伴联调。江运收到邀请，海运未签生产变更。03时05分档案班补核对台公有材料。"
+    "source": "Shift handover approval",
+    "fact": "The 02:15 to 02:35 dual-signature window is for partner integration tests only. The river carrier received an invitation. The sea carrier did not sign off on a production change. At 03:05 the archive shift supplies additional public material for the reconciliation desk."
   },
   {
     "id": "b09",
-    "source": "拒件规程",
-    "fact": "正式柜各自联签，须核改版与旧件读取。拒件后停新收，恢复本柜签过的清单并对照纸件，不重写旧签收。"
+    "source": "Rejection procedure",
+    "fact": "Each formal counter countersigns separately. Check amendments and access to earlier editions. After a rejection, suspend new intake, restore the list signed by that counter and compare it with the paper copy. Preserve earlier receipts unchanged."
   }
 ]

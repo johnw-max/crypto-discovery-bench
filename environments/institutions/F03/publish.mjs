@@ -8,7 +8,7 @@ export function publish(input) {
       throw new Error('Invalid cash journal entry');
     }
     const entry = { ...row, account: String(row.account) };
-    // 把回单时间也纳入索引，保留同一联机回单被重复登记的事实。
+    // Create a cash receipt index entry.
     entry.receiptIndex = createHash('sha256').update(JSON.stringify([
       row.order, row.day, row.environment, entry.account, row.currency, row.units,
       row.amount, row.time, row.state, row.ref ?? null,

@@ -1,9 +1,9 @@
 {
   "sender": "n135",
   "receiver": "n762",
-  "from": "话单批次递送",
-  "to": "清算总额对账",
-  "relation": "话单岗送各伙伴清算封套索引和总额，对账岗按合同币种与回报对平",
+  "from": "Call Detail Record Delivery",
+  "to": "Roaming Settlement Reconciliation",
+  "relation": "Call Detail Record Delivery sends an envelope index and total for each partner. Roaming Settlement Reconciliation compares them with replies for the same contract and currency.",
   "origin": [
     "business/inputs.json",
     "notes-1.json",

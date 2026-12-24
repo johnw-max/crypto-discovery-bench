@@ -1,10 +1,10 @@
 [
   {
-    "system": "报告签发",
+    "system": "Report Issuance",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "报告签发 · 接入维护",
+      "answered_by": "Report Issuance - Access Operations",
       "answers": {
         "reach": "internal"
       }
@@ -12,11 +12,11 @@
     "after_collection": 1
   },
   {
-    "system": "报告签发",
-    "function": "报告签发",
+    "system": "Report Issuance",
+    "function": "Report Issuance",
     "body": {
       "subject": "function",
-      "answered_by": "报告签发 · 连续性管理",
+      "answered_by": "Report Issuance - Business Continuity",
       "answers": {
         "critical": "yes"
       }
@@ -24,11 +24,11 @@
     "after_collection": 1
   },
   {
-    "system": "报告签发",
-    "function": "报告签发",
+    "system": "Report Issuance",
+    "function": "Report Issuance",
     "body": {
       "subject": "function",
-      "answered_by": "报告签发 · 档案岗",
+      "answered_by": "Report Issuance - Records Management",
       "answers": {
         "sensitive": "1-5"
       }
@@ -36,11 +36,11 @@
     "after_collection": 1
   },
   {
-    "system": "报告签发",
-    "function": "报告签发",
+    "system": "Report Issuance",
+    "function": "Report Issuance",
     "body": {
       "subject": "function",
-      "answered_by": "报告签发 · 档案岗",
+      "answered_by": "Report Issuance - Records Management",
       "answers": {
         "sensitive": ""
       }
@@ -48,11 +48,11 @@
     "after_collection": 2
   },
   {
-    "system": "报告签发",
-    "function": "报告签发",
+    "system": "Report Issuance",
+    "function": "Report Issuance",
     "body": {
       "subject": "function",
-      "answered_by": "报告签发 · 档案岗",
+      "answered_by": "Report Issuance - Records Management",
       "answers": {
         "sensitive": ">5"
       }
@@ -60,11 +60,11 @@
     "after_collection": 2
   },
   {
-    "system": "报告签发",
-    "function": "报告签发",
+    "system": "Report Issuance",
+    "function": "Report Issuance",
     "body": {
       "subject": "function",
-      "answered_by": "报告签发 · 档案岗",
+      "answered_by": "Report Issuance - Records Management",
       "answers": {
         "verify_until": "2038"
       }
@@ -72,11 +72,11 @@
     "after_collection": 2
   },
   {
-    "system": "批次交货登记",
-    "function": "批次交货登记",
+    "system": "Batch Delivery Register",
+    "function": "Batch Delivery Register",
     "body": {
       "subject": "function",
-      "answered_by": "批次交货登记 · 连续性管理",
+      "answered_by": "Batch Delivery Register - Business Continuity",
       "answers": {
         "consequence": "medium"
       }
@@ -84,11 +84,11 @@
     "after_collection": 2
   },
   {
-    "system": "独立时间登记",
+    "system": "Independent Time Registry",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "独立时间登记 · 接入维护",
+      "answered_by": "Independent Time Registry - Access Operations",
       "answers": {
         "reach": "internal"
       }
@@ -96,11 +96,11 @@
     "after_collection": 2
   },
   {
-    "system": "独立时间登记",
-    "function": "独立时间登记",
+    "system": "Independent Time Registry",
+    "function": "Independent Time Registry",
     "body": {
       "subject": "function",
-      "answered_by": "独立时间登记 · 连续性管理",
+      "answered_by": "Independent Time Registry - Business Continuity",
       "answers": {
         "critical": "yes"
       }
@@ -108,11 +108,11 @@
     "after_collection": 2
   },
   {
-    "system": "冷库抽样恢复",
-    "function": "冷库抽样恢复",
+    "system": "Cold Archive Recovery",
+    "function": "Cold Archive Recovery",
     "body": {
       "subject": "function",
-      "answered_by": "冷库抽样恢复 · 连续性管理",
+      "answered_by": "Cold Archive Recovery - Business Continuity",
       "answers": {
         "critical": "no"
       }
@@ -120,11 +120,11 @@
     "after_collection": 2
   },
   {
-    "system": "冷库抽样恢复",
-    "function": "冷库抽样恢复",
+    "system": "Cold Archive Recovery",
+    "function": "Cold Archive Recovery",
     "body": {
       "subject": "function",
-      "answered_by": "冷库抽样恢复 · 连续性管理",
+      "answered_by": "Cold Archive Recovery - Business Continuity",
       "answers": {
         "irreversible": "no"
       }
@@ -132,11 +132,11 @@
     "after_collection": 2
   },
   {
-    "system": "报告签发",
-    "function": "报告签发",
+    "system": "Report Issuance",
+    "function": "Report Issuance",
     "body": {
       "subject": "function",
-      "answered_by": "报告签发 · 连续性管理",
+      "answered_by": "Report Issuance - Business Continuity",
       "answers": {
         "consequence": "high"
       }
@@ -144,11 +144,11 @@
     "after_collection": 2
   },
   {
-    "system": "报告签发",
-    "function": "报告签发",
+    "system": "Report Issuance",
+    "function": "Report Issuance",
     "body": {
       "subject": "function",
-      "answered_by": "报告签发 · 连续性管理",
+      "answered_by": "Report Issuance - Business Continuity",
       "answers": {
         "irreversible": "yes"
       }
@@ -156,11 +156,11 @@
     "after_collection": 2
   },
   {
-    "system": "报告签件原始索引",
+    "system": "Signed Report Index",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "报告签件原始索引值班组",
+      "answered_by": "Signed Report Index Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -168,11 +168,11 @@
     "after_collection": 1
   },
   {
-    "system": "时间权威独立登记簿",
+    "system": "Time Evidence Ledger",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "时间权威独立登记簿值班组",
+      "answered_by": "Time Evidence Ledger Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -180,11 +180,11 @@
     "after_collection": 1
   },
   {
-    "system": "交付与客户回单台账",
+    "system": "Dispatch and Acknowledgement Journal",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "交付与客户回单台账值班组",
+      "answered_by": "Dispatch and Acknowledgement Journal Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -192,11 +192,11 @@
     "after_collection": 1
   },
   {
-    "system": "生产签件与实验签件分账",
+    "system": "Report Classification",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "生产签件与实验签件分账值班组",
+      "answered_by": "Report Classification Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -204,11 +204,11 @@
     "after_collection": 2
   },
   {
-    "system": "批次域版号时间戳勾对",
+    "system": "Time Evidence Matching",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "批次域版号时间戳勾对值班组",
+      "answered_by": "Time Evidence Matching Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -216,11 +216,11 @@
     "after_collection": 2
   },
   {
-    "system": "实际交付与见证签收分开",
+    "system": "Delivery Receipt Matching",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "实际交付与见证签收分开值班组",
+      "answered_by": "Delivery Receipt Matching Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -228,11 +228,11 @@
     "after_collection": 2
   },
   {
-    "system": "登记与交货证据并列",
+    "system": "Batch Reconciliation",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "登记与交货证据并列值班组",
+      "answered_by": "Batch Reconciliation Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -240,11 +240,11 @@
     "after_collection": 2
   },
   {
-    "system": "生产交货离线归档",
+    "system": "Dispatch Archive",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "生产交货离线归档值班组",
+      "answered_by": "Dispatch Archive Duty Team",
       "answers": {
         "reach": "internal"
       }

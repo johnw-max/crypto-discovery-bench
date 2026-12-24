@@ -1,7 +1,7 @@
 Name,Business functions,Hosts,Endpoints
-馆际收包,馆际收包,n863,a298.test:9443
-分卷清册签发,分卷清册签发,n277,
-副本索引,副本索引,n262,
-隔离介质核读（北库、南库）,隔离介质核读（北库、南库）,n307;n700,
-调阅受理,调阅受理,n638,a683.test:8443
-卷次公示,卷次公示,n119,a349.test:8443
+Inter-Archive Transfer Gateway,Accept deposits from partner archives,n863,a298.test:9443
+Volume Manifest Issuer,Issue and sign manifests for archived volumes,n277,
+Archive Copy Catalogue,Index retained copies by site and revision,n262,
+Offline Media Reading System,Read removable media in the North and South repositories,n307;n700,
+Records Access Desk,Receive requests to consult archived records,n638,a683.test:8443
+Public Volume Directory,Publish volume listings,n119,a349.test:8443

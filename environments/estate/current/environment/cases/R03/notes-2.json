@@ -1,17 +1,17 @@
 [
   {
     "id": "b07",
-    "source": "订单流水",
-    "fact": "Z91 是试验，Z92 于16日出拣货单 P63，随后西柜回 W63。"
+    "source": "Order log",
+    "fact": "Z91 was a test. On day 16, the Pick Queue issued P63 for Z92. The west locker then returned W63."
   },
   {
     "id": "b08",
-    "source": "交接验收",
-    "fact": "s07 登记先东后西。16日只批西柜加验签材料并保留旧件，W63 复验通过。东柜未见许可。"
+    "source": "Handover review",
+    "fact": "The register lists the east locker first and the west locker second for s07. On day 16, only the west locker received approval to add verification material while retaining the older material. W63 passed verification again. No approval was observed for the east locker."
   },
   {
     "id": "b09",
-    "source": "传输验收",
-    "fact": "南仓独立轮换传输证书，本次未验补位方。"
+    "source": "Transport review",
+    "fact": "The Southern Warehouse rotates its transport certificate independently. This review did not cover the supplemental capacity provider."
   }
 ]

@@ -1,10 +1,10 @@
 [
   {
-    "system": "预约占位",
+    "system": "Library Holds",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "预约占位 · 接入维护",
+      "answered_by": "Library Holds / Connectivity Operations",
       "answers": {
         "reach": "internal"
       }
@@ -12,11 +12,11 @@
     "after_collection": 1
   },
   {
-    "system": "公共书目检索",
+    "system": "Public Library Catalogue",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "公共书目检索 · 接入维护",
+      "answered_by": "Public Library Catalogue / Connectivity Operations",
       "answers": {
         "reach": "yes"
       }
@@ -24,11 +24,11 @@
     "after_collection": 1
   },
   {
-    "system": "调拨凭条签发",
-    "function": "签发指定馆借调凭条",
+    "system": "Transfer Pass Issuance",
+    "function": "Issue a transfer pass for a designated library",
     "body": {
       "subject": "function",
-      "answered_by": "调拨凭条签发 · 连续性管理",
+      "answered_by": "Transfer Pass Issuance / Business Continuity",
       "answers": {
         "critical": "yes"
       }
@@ -36,11 +36,11 @@
     "after_collection": 1
   },
   {
-    "system": "预约占位",
+    "system": "Library Holds",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "预约占位 · 接入维护",
+      "answered_by": "Library Holds / Connectivity Operations",
       "answers": {
         "reach": "partners"
       }
@@ -48,11 +48,11 @@
     "after_collection": 1
   },
   {
-    "system": "调拨凭条签发",
-    "function": "签发指定馆借调凭条",
+    "system": "Transfer Pass Issuance",
+    "function": "Issue a transfer pass for a designated library",
     "body": {
       "subject": "function",
-      "answered_by": "调拨凭条签发 · 档案岗",
+      "answered_by": "Transfer Pass Issuance / Records Management",
       "answers": {
         "sensitive": ">5"
       }
@@ -60,11 +60,11 @@
     "after_collection": 1
   },
   {
-    "system": "调拨凭条签发",
-    "function": "签发指定馆借调凭条",
+    "system": "Transfer Pass Issuance",
+    "function": "Issue a transfer pass for a designated library",
     "body": {
       "subject": "function",
-      "answered_by": "调拨凭条签发 · 档案岗",
+      "answered_by": "Transfer Pass Issuance / Records Management",
       "answers": {
         "verify_until": "2032"
       }
@@ -72,11 +72,11 @@
     "after_collection": 1
   },
   {
-    "system": "调拨凭条签发",
-    "function": "签发指定馆借调凭条",
+    "system": "Transfer Pass Issuance",
+    "function": "Issue a transfer pass for a designated library",
     "body": {
       "subject": "function",
-      "answered_by": "调拨凭条签发 · 连续性管理",
+      "answered_by": "Transfer Pass Issuance / Business Continuity",
       "answers": {
         "irreversible": "no"
       }
@@ -84,11 +84,11 @@
     "after_collection": 1
   },
   {
-    "system": "调拨凭条签发",
-    "function": "签发指定馆借调凭条",
+    "system": "Transfer Pass Issuance",
+    "function": "Issue a transfer pass for a designated library",
     "body": {
       "subject": "function",
-      "answered_by": "调拨凭条签发 · 连续性管理",
+      "answered_by": "Transfer Pass Issuance / Business Continuity",
       "answers": {
         "consequence": "high"
       }
@@ -96,11 +96,11 @@
     "after_collection": 1
   },
   {
-    "system": "公共书目检索",
-    "function": "查询可借馆藏",
+    "system": "Public Library Catalogue",
+    "function": "Find copies available for loan",
     "body": {
       "subject": "function",
-      "answered_by": "公共书目检索 · 连续性管理",
+      "answered_by": "Public Library Catalogue / Business Continuity",
       "answers": {
         "consequence": "minor"
       }
@@ -108,11 +108,11 @@
     "after_collection": 1
   },
   {
-    "system": "预约占位",
-    "function": "预约占位与到期释放",
+    "system": "Library Holds",
+    "function": "Place holds and release them at expiry",
     "body": {
       "subject": "function",
-      "answered_by": "预约占位 · 连续性管理",
+      "answered_by": "Library Holds / Business Continuity",
       "answers": {
         "consequence": "medium"
       }
@@ -120,11 +120,11 @@
     "after_collection": 1
   },
   {
-    "system": "调拨签发凭条",
+    "system": "Transfer Pass Register",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "调拨签发凭条值班组",
+      "answered_by": "Transfer Pass Register Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -132,11 +132,11 @@
     "after_collection": 2
   },
   {
-    "system": "目的馆现有占位",
+    "system": "Destination Holds Register",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "目的馆现有占位值班组",
+      "answered_by": "Destination Holds Register Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -144,11 +144,11 @@
     "after_collection": 1
   },
   {
-    "system": "原占位正式撤销回条",
+    "system": "Cancellation Receipt Intake",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "原占位正式撤销回条值班组",
+      "answered_by": "Cancellation Receipt Intake Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -156,11 +156,11 @@
     "after_collection": 1
   },
   {
-    "system": "核凭条时区和索引帧",
+    "system": "Pass Expiry Index",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "核凭条时区和索引帧值班组",
+      "answered_by": "Pass Expiry Index Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -168,11 +168,11 @@
     "after_collection": 2
   },
   {
-    "system": "目的馆和有效期审批核对",
+    "system": "Destination and Validity Check",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "目的馆和有效期审批核对值班组",
+      "answered_by": "Destination and Validity Check Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -180,11 +180,11 @@
     "after_collection": 2
   },
   {
-    "system": "同册原占位和序号对单",
+    "system": "Hold Sequence Check",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "同册原占位和序号对单值班组",
+      "answered_by": "Hold Sequence Check Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -192,11 +192,11 @@
     "after_collection": 2
   },
   {
-    "system": "撤销来源与原位合并",
+    "system": "Cancellation Matching",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "撤销来源与原位合并值班组",
+      "answered_by": "Cancellation Matching Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -204,11 +204,11 @@
     "after_collection": 2
   },
   {
-    "system": "馆际占位台",
+    "system": "Interlibrary Hold Processing",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "馆际占位台值班组",
+      "answered_by": "Interlibrary Hold Processing Duty Team",
       "answers": {
         "reach": "internal"
       }

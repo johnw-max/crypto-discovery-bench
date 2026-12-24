@@ -1,9 +1,9 @@
 {
   "sender": "n450",
   "receiver": "n531",
-  "from": "P区二代会话",
-  "to": "Q区二代接管",
-  "relation": "P区将存量会话上下文交Q区，接收岗另查自身代次、探测、计费和双岗签收。",
+  "from": "Region P Session Control System",
+  "to": "Region Q Session Intake System",
+  "relation": "Region P transfers existing session context to region Q. The receiving desk checks its own epoch, probe results, charging records and sign-offs from both desks.",
   "origin": [
     "inventory.csv",
     "amendment.json",
@@ -17,7 +17,7 @@
   ],
   "steps": [
     {
-      "at": "01:15 正式 X99 接管",
+      "at": "01:15 live X99 handover",
       "input": {
         "transfer": "X99",
         "session": "D19",
@@ -54,7 +54,7 @@
       }
     },
     {
-      "at": "02:03 正式冲销请求已登记",
+      "at": "02:03 live reversal request logged",
       "input": {
         "transfer": "X99",
         "session": "D19",

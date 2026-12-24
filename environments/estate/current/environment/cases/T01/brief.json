@@ -2,41 +2,41 @@
   "systems": [
     {
       "id": "s01",
-      "name": "接入策略控制"
+      "name": "Broadband Access Policy Manager"
     },
     {
       "id": "s02",
-      "name": "家庭终端注册"
+      "name": "Home Gateway Provisioning System"
     },
     {
       "id": "s03",
-      "name": "批发授权交接"
+      "name": "Wholesale Broadband Authorisation Gateway"
     },
     {
       "id": "s04",
-      "name": "互联兼容实验"
+      "name": "Interconnect Test System"
     },
     {
       "id": "s05",
-      "name": "配置快照恢复"
+      "name": "Access Network Configuration Archive"
     },
     {
       "id": "s06",
-      "name": "应急语音接续"
+      "name": "Emergency Voice Routing Service"
     },
     {
       "id": "s07",
-      "name": "用量凭据复核"
+      "name": "Usage Audit System"
     }
   ],
-  "context": "12 月 16 日 06:00 UTC 会审前一夜的家宽开通、两条批发互联及恢复值班记录。",
+  "context": "At 06:00 UTC on 16 December, review the previous night’s residential broadband activations, two wholesale interconnects and the recovery team’s shift records.",
   "functions": {
-    "s01": "下发注册策略",
-    "s02": "ONU开通",
-    "s03": "批发授权回执",
-    "s04": "互联模拟",
-    "s05": "快照读取",
-    "s06": "紧急呼叫接续",
-    "s07": "历史用量验签"
+    "s01": "Distribute registration policies",
+    "s02": "Provision optical network units",
+    "s03": "Receive wholesale authorisations",
+    "s04": "Simulate network interconnection",
+    "s05": "Read configuration snapshots",
+    "s06": "Route emergency calls",
+    "s07": "Verify historical usage signatures"
   }
 }

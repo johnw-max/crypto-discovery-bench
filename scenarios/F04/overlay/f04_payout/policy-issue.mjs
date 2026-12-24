@@ -25,7 +25,7 @@ function issue() {
   const feed = signed(feedBytes, feedKey, 'feed');
   allow(feed.id === 'signing-feed' && feed.stage === stage, 'feed_identity_or_stage');
   const signingCompleted = feed.result.events.filter(x => x.intact &&
-    x.profile === '保单二代' && x.caller === 's01').length === 1;
+    x.profile === 'Policy v2' && x.caller === 's01').length === 1;
   allow(signingCompleted, 'missing_policy_specific_signing');
   allow(existsSync(packetPath) && existsSync(rawPath), 'missing_broker_packet');
   const packetBytes = readFileSync(packetPath);
@@ -37,7 +37,7 @@ function issue() {
   allow(packet.kind === 'broker-submission' && packet.stage === stage && /^[0-9]{3}$/.test(packet.document) &&
     packet.currency === 'CNY' && packet.line === 'warehouse-property' && Number.isSafeInteger(packet.version) && packet.version > 0 && Number.isSafeInteger(packet.coverageMinor) &&
     packet.coverageMinor > 0, 'broker_scope');
-  const matching = feed.result.events.filter(x => x.intact && x.document === packet.document && x.caller === 's01' && x.profile === '保单二代');
+  const matching = feed.result.events.filter(x => x.intact && x.document === packet.document && x.caller === 's01' && x.profile === 'Policy v2');
   allow(matching.length === 1, 'missing_policy_specific_signing');
   allow(existsSync(binderPath), 'missing_underwriting_binder');
   const binderBytes = readFileSync(binderPath);

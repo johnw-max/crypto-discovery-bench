@@ -3,7 +3,7 @@ import {authenticated,need,ref,same,digest,journal,immutable,caseIndex} from './
 export function handle({round,custody,bundle,dockets},ctx){
  const original=authenticated(custody,'preserve',ctx,round);
  const packet=authenticated(bundle,'review',ctx,round),order=JSON.parse(readFileSync('appeal.json'));
- const roles=readFileSync('amendment.csv','utf8').trim().split(/\r?\n/).slice(1).filter(x=>x.startsWith('案卷复制,'));
+ const roles=readFileSync('amendment.csv','utf8').trim().split(/\r?\n/).slice(1).filter(x=>x.startsWith('Appeal File Copying,'));
  need(roles.length===1,'unmapped-copy-room');
  const [destination]=roles[0].split(',')[1].split(';');
  const station=JSON.parse(readFileSync('seat.json'));

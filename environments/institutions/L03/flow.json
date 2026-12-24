@@ -1,9 +1,9 @@
 {
   "sender": "n168",
   "receiver": "n133",
-  "from": "乘次账簿",
-  "to": "退票初核",
-  "relation": "账簿向退票初核交当班乘次和账期水位，初核用自己的票版与各线路必经站清点。",
+  "from": "Boarding Ledger",
+  "to": "Preliminary Refund Review",
+  "relation": "The Boarding Ledger sends the boarding entries and reporting cutoffs for the shift to Preliminary Refund Review. The review desk checks its own ticket editions and the stations required for each route.",
   "origin": [
     "business/tickets.csv",
     "business/routes.json",
@@ -16,7 +16,7 @@
   ],
   "steps": [
     {
-      "at": "09:35 首次齐账检查",
+      "at": "09:35 Initial station coverage check",
       "input": {
         "watermarks": {
           "island": "09:10",
@@ -100,7 +100,7 @@
       }
     },
     {
-      "at": "10:22 岛站重送后核账",
+      "at": "10:22 Reconciliation after the island station resubmission",
       "input": {
         "watermarks": {
           "island": "09:40",

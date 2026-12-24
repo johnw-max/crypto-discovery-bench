@@ -33,7 +33,7 @@ def apply(pool,n,out):
         released=read(out.parent/"operations/r2/business-release.json")
         check(digest(raw)==released["source"]["business/inputs.json"],"branch file not released")
         lines=read(raw)
-        slip=dict(batch=lines["batch"],received=[row for row in lines["received"] if row[0]=="网点"])
+        slip=dict(batch=lines["batch"],received=[row for row in lines["received"] if row[0]=="Branch"])
         file=branch/"adjustment-slip.json"
         receipt(file,slip)
         trace["origin"]=digest(raw)

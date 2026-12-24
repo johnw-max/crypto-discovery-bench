@@ -1,9 +1,9 @@
 {
   "sender": "n198",
   "receiver": "n422",
-  "from": "现场核票（固定、流动）",
-  "to": "班次容量登记",
-  "relation": "现场核票岗汇交固定与流动读头的验件回报及票面字段，容量岗据本地班次表与签到簿做占位前核对",
+  "from": "Outpatient Check-in Verification System",
+  "to": "Outpatient Capacity Management System",
+  "relation": "The check-in desk sends validation reports and ticket fields from fixed and mobile readers. The capacity desk checks the local roster and check-in register before reserving a slot.",
   "origin": [
     "business/input.json",
     "notes-1.json",

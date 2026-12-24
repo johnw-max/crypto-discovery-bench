@@ -42,7 +42,7 @@ class NewBusiness:
             reader=csv.DictReader(stream)
             keys=reader.fieldnames
             rows=list(reader)
-        pairs={"保单签发":("n281","policy-issue"),"经纪交件":("n839","broker-intake")}
+        pairs={"Policy Issuance":("n281","policy-issue"),"Broker Submissions":("n839","broker-intake")}
         for name,(host,app) in pairs.items():
             matching=[r for r in rows if r["Name"]==name]
             require(len(matching)==1 and matching[0]["Hosts"]==host and not matching[0]["Repositories"],"original role binding changed")

@@ -1,37 +1,37 @@
 [
   {
     "id": "b01",
-    "source": "门店手册",
-    "fact": "单券200分，本机验券、登记券号。顾客只出示纸码，柜台无网络监听，管理网仅供维护，培训台不出货。"
+    "source": "Store handbook",
+    "fact": "Each voucher is worth 200 cents. The till checks the paper code and records the serial locally. It has no network listener. The management network is for maintenance only. The training till never releases goods."
   },
   {
     "id": "b02",
-    "source": "中心规程",
-    "fact": "门店间无实时去重，复网按券号留第一单，其余计入差额复核。中心仅收店网数据，客服查询面向公网。"
+    "source": "Reconciliation procedure",
+    "fact": "There is no real-time check across stores. On reconnection, retain the first submission for each serial and send later submissions for reconciliation. Only the store network feeds the central office. The customer enquiry service is public."
   },
   {
     "id": "b03",
-    "source": "门店影响调查",
-    "fact": "柜台核销保护失效评为中等，仍可用现金；累计损失没有估算。"
+    "source": "Store impact assessment",
+    "fact": "Loss of voucher validation at checkout would have a moderate impact. Cash sales can continue. Cumulative losses have not been estimated."
   },
   {
     "id": "b04",
-    "source": "中心影响调查",
-    "fact": "合并非关键，可转纸票，差额双签入账。纸账演练两小时恢复，经营能等一天。"
+    "source": "Central impact assessment",
+    "fact": "Reconciliation is not critical. Paper vouchers are a fallback. Two approvals are required to post a discrepancy. The paper ledger drill restored service in two hours. Operations can wait a day."
   },
   {
     "id": "b05",
-    "source": "保存单",
-    "fact": "对账明细只有券号，保密半年。活动后原签须可验到2028年末。"
+    "source": "Retention schedule",
+    "fact": "Reconciliation records contain only voucher serials. Keep them confidential for six months. Original signatures must remain verifiable through the end of 2028."
   },
   {
     "id": "b06",
-    "source": "柜台日记",
-    "fact": "山店对应 d03，码头店对应 d04。14日03时起，S18在山店 H1 放行，H2 被本机拦下，两分钟后码头店 P1 也放行。"
+    "source": "Till journal",
+    "fact": "Hill is d03 and Pier is d04. On day 14 at 03:00, Hill accepted S18 for H1 and blocked H2 locally. Two minutes after H1, Pier accepted S18 for P1."
   },
   {
     "id": "b08",
-    "source": "变更许可 W6",
-    "fact": "计划安排如下。15日培训台先试 S22，16日仅准山店加载新版本，旧券照验。"
+    "source": "Change authorization W6",
+    "fact": "Test S22 on the training till on day 15. On day 16, only Hill may load the new version. Continue to honor existing vouchers."
   }
 ]

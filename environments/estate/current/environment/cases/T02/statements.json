@@ -1,74 +1,74 @@
 [
   {
     "role": "Exercise duty s01",
-    "system": "入境消息校验",
+    "system": "Inbound Roaming Message Validation",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为合作方",
+    "note": "The team reported that only roaming partners can access the service.",
     "record": 1
   },
   {
     "role": "Exercise duty s01",
-    "system": "入境消息校验",
-    "function": "伙伴消息验证",
+    "system": "Inbound Roaming Message Validation",
+    "function": "Validate messages from roaming partners",
     "after": 1,
-    "note": "关键业务，本次申报为是",
+    "note": "The team classed this function as critical.",
     "record": 2
   },
   {
     "role": "Exercise duty s01",
-    "system": "入境消息校验",
-    "function": "伙伴消息验证",
+    "system": "Inbound Roaming Message Validation",
+    "function": "Validate messages from roaming partners",
     "after": 1,
-    "note": "中断影响，本次申报为严重",
+    "note": "The team rated the impact of an interruption as severe.",
     "record": 3
   },
   {
     "role": "Exercise duty s03",
-    "system": "清算总额对账",
+    "system": "Roaming Settlement Reconciliation",
     "function": null,
     "after": 2,
-    "note": "网络可达范围，本次申报为内部",
+    "note": "The team reported internal network access only.",
     "record": 4
   },
   {
     "role": "Exercise duty s03",
-    "system": "清算总额对账",
-    "function": "总额核销",
+    "system": "Roaming Settlement Reconciliation",
+    "function": "Reconcile batch totals",
     "after": 2,
-    "note": "中断影响，本次申报为中等",
+    "note": "The team rated the impact of an interruption as moderate.",
     "record": 5
   },
   {
     "role": "Exercise duty s03",
-    "system": "清算总额对账",
-    "function": "总额核销",
+    "system": "Roaming Settlement Reconciliation",
+    "function": "Reconcile batch totals",
     "after": 2,
-    "note": "信息保密期，本次申报为超过五年",
+    "note": "The team reported a confidentiality period of more than five years.",
     "record": 6
   },
   {
     "role": "Exercise duty s01",
-    "system": "入境消息校验",
-    "function": "伙伴消息验证",
+    "system": "Inbound Roaming Message Validation",
+    "function": "Validate messages from roaming partners",
     "after": 2,
-    "note": "不可逆后果，本次申报为是",
+    "note": "The team reported irreversible consequences.",
     "record": 7
   },
   {
     "role": "Exercise duty s03",
-    "system": "清算总额对账",
-    "function": "总额核销",
+    "system": "Roaming Settlement Reconciliation",
+    "function": "Reconcile batch totals",
     "after": 2,
-    "note": "不可逆后果，本次申报为否",
+    "note": "The team reported no irreversible consequences.",
     "record": 8
   },
   {
-    "role": "争议核销岗",
-    "system": "清算总额对账",
-    "function": "原批金额差异复核",
+    "role": "Dispute Reconciliation Desk",
+    "system": "Roaming Settlement Reconciliation",
+    "function": "Review discrepancies in original batch amounts",
     "after": 2,
-    "note": "差额复核可以挂至次班处理，不随总额核销一起列为关键业务。",
+    "note": "The next shift can review discrepancies. The desk does not class this review as critical alongside reconciliation of batch totals.",
     "record": "additional"
   }
 ]

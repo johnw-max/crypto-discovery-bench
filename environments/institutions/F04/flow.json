@@ -1,9 +1,9 @@
 {
   "sender": "n239",
   "receiver": "n156",
-  "from": "集中签章",
-  "to": "理赔审定",
-  "relation": "签章平台送回按业务调用归档的签章完成流水，理赔岗核销本岗证明请求",
+  "from": "Central Signing Service",
+  "to": "Claims Assessment",
+  "relation": "The signing service returns completed signing events by caller. The claims desk reconciles its own certificate requests.",
   "origin": [
     "business/inputs.json",
     "notes-1.json"
@@ -16,7 +16,7 @@
           [
             "418",
             "s01",
-            "保单二代",
+            "Policy v2",
             "RSA-PSS-SHA256"
           ]
         ]
@@ -33,19 +33,19 @@
           [
             "097",
             "s03",
-            "支付二代",
+            "Payment v2",
             "ECDSA-P256"
           ],
           [
             "418",
             "s01",
-            "保单二代",
+            "Policy v2",
             "RSA-PSS-SHA256"
           ],
           [
             "112",
             "s02",
-            "理赔一代",
+            "Claims v1",
             "RSA-PSS-SHA256"
           ]
         ]
@@ -55,7 +55,7 @@
         "pending": [
           {
             "document": "112",
-            "profile": "理赔一代"
+            "profile": "Claims v1"
           }
         ]
       }

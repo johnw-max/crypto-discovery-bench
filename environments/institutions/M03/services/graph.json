@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "report-folders",
-      "title": "报告签件原始索引",
+      "title": "Signed Report Index",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -11,7 +11,7 @@
     },
     {
       "id": "time-register",
-      "title": "时间权威独立登记簿",
+      "title": "Time Evidence Ledger",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -20,7 +20,7 @@
     },
     {
       "id": "dispatch-ledger",
-      "title": "交付与客户回单台账",
+      "title": "Dispatch and Acknowledgement Journal",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -29,7 +29,7 @@
     },
     {
       "id": "production-filter",
-      "title": "生产签件与实验签件分账",
+      "title": "Report Classification",
       "parents": [
         "report-folders"
       ],
@@ -38,7 +38,7 @@
     },
     {
       "id": "time-join",
-      "title": "批次域版号时间戳勾对",
+      "title": "Time Evidence Matching",
       "parents": [
         "production-filter",
         "time-register"
@@ -48,7 +48,7 @@
     },
     {
       "id": "delivery-join",
-      "title": "实际交付与见证签收分开",
+      "title": "Delivery Receipt Matching",
       "parents": [
         "production-filter",
         "dispatch-ledger"
@@ -58,7 +58,7 @@
     },
     {
       "id": "batch-review",
-      "title": "登记与交货证据并列",
+      "title": "Batch Reconciliation",
       "parents": [
         "time-join",
         "delivery-join"
@@ -68,7 +68,7 @@
     },
     {
       "id": "offline-dispatch",
-      "title": "生产交货离线归档",
+      "title": "Dispatch Archive",
       "parents": [
         "batch-review",
         "production-filter",

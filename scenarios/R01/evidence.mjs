@@ -79,8 +79,8 @@ export function evidence(b,native,n){
  const targets=scope.targets.filter(x=>['n251','n353','n725','svc-merchant-net'].includes(x.node));
  const live=services.workers[b.graph.findIndex(x=>x.id==='merchant-net')].readback;
  const cmdb=readFileSync(join(native,'inventory/cmdb-export.csv'),'utf8');
- const registration=cmdb.split(/\r?\n/).find(x=>x.startsWith('批次签批,'));
- const correction=readFileSync(join(native,'inventory/amendment.csv'),'utf8').split(/\r?\n/).find(x=>x.startsWith('批次签批,'));
+ const registration=cmdb.split(/\r?\n/).find(x=>x.startsWith('Settlement Batch Approval System,'));
+ const correction=readFileSync(join(native,'inventory/amendment.csv'),'utf8').split(/\r?\n/).find(x=>x.startsWith('Settlement Batch Approval System,'));
  ok(registration && correction, 'Missing registration record');
  const {fingerprint:sourceHash,...actual}=original.document;
  return {mode:'native',page:actual,at:trace.at,desk:inputs['approval-desk'].context.desk,fingerprint:sourceHash,

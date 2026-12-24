@@ -2,41 +2,41 @@
   "systems": [
     {
       "id": "s01",
-      "name": "西区受理"
+      "name": "West Zone Parcel Intake"
     },
     {
       "id": "s02",
-      "name": "东区受理"
+      "name": "East Zone Parcel Intake"
     },
     {
       "id": "s03",
-      "name": "分件合票"
+      "name": "Parcel Consolidation System"
     },
     {
       "id": "s04",
-      "name": "回执登记"
+      "name": "Hub Receipt Register"
     },
     {
       "id": "s05",
-      "name": "原件柜"
+      "name": "Parcel Evidence Archive"
     },
     {
       "id": "s06",
-      "name": "补录台"
+      "name": "Late Entry Review System"
     },
     {
       "id": "s07",
-      "name": "隔离演习"
+      "name": "Manifest Integration Lab"
     }
   ],
-  "context": "平行分区向合票台交件，分拨方独立回单，日终组另做关账复核。",
+  "context": "Both zones submit their own rows to the consolidation desk. The hub issues receipts independently. The end-of-day team handles closing reviews separately.",
   "functions": {
-    "s01": "西区件数登记",
-    "s02": "东区件数登记",
-    "s03": "合并分区交单",
-    "s04": "分拨中心回单核对",
-    "s05": "保留原版件数凭据",
-    "s06": "日终登记回查",
-    "s07": "新格式接收联测"
+    "s01": "Log parcel counts for the west zone",
+    "s02": "Log parcel counts for the east zone",
+    "s03": "Consolidate zone submissions",
+    "s04": "Reconcile sorting hub receipts",
+    "s05": "Retain original parcel count records",
+    "s06": "Review end-of-day entries",
+    "s07": "Test receipt of the new manifest format"
   }
 }

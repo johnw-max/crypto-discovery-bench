@@ -1,32 +1,32 @@
 [
   {
     "id": "b01",
-    "source": "运维分工",
-    "fact": "s02 的南北终端分别按 s01 下发的策略办理注册，两地保存控制端公有证书供校对。s05 和 s01 共用管理机。s03 仅经专线对接签约伙伴。s06 须独立申请变更。"
+    "source": "Operations handover",
+    "fact": "South and North terminals in s02 register under policies distributed by s01. Each region keeps a copy of the controller’s public certificate for comparison. Systems s05 and s01 share an administration host. Service s03 uses private lines to reach contracted partners only. Changes to s06 require separate requests."
   },
   {
     "id": "b02",
-    "source": "开通合同",
-    "fact": "完成家庭恢复须核终端配置到达、授权受理及抽户业务探测。批发 A、B 各自需要对端授权流水、业务抽测和两方签收。"
+    "source": "Activation agreement",
+    "fact": "Residential restoration requires evidence of terminal configuration delivery, approval and service tests at sampled households. Wholesale links A and B each require a partner authorisation record, a service sample and receipts from both parties."
   },
   {
     "id": "b03",
-    "source": "许可台账",
-    "fact": "15 日 23:00 至次日零点，N-41 准南区名单分批下发，N-42 限 A 线保持现网。N-43 仅 22:00 至 22:30 的 B 线实验获双方许可。语音 N-44 未定期，审批中。"
+    "source": "Authorisation log",
+    "fact": "From 23:00 on the 15th to midnight, N-41 allows phased deployment to the South list and N-42 keeps link A on its current settings. Both parties approved N-43 only for the link B lab trial from 22:00 to 22:30. Voice request N-44 awaits approval and has no scheduled date."
   },
   {
     "id": "b04",
-    "source": "策略清册",
-    "fact": "南、北、A、B 分配 G-11、G-12、G-21、G-22，均列 X25519MLKEM768 及 X25519。前三份启用，B 暂存。北区继续原策略。语音 G-31 只列 X25519。"
+    "source": "Policy register",
+    "fact": "South, North, A and B use G-11, G-12, G-21 and G-22 respectively. Each lists X25519MLKEM768 and X25519. The first three are active. B is staged. North retains its existing policy. Voice policy G-31 lists only X25519."
   },
   {
     "id": "b05",
-    "source": "网关流水",
-    "fact": "15 日 22:00 实验 S22L 和 23:09 南区 S11 均选 X25519MLKEM768。23:10 北区 S12、23:20 A 线 S21 和 23:23 语音 S31 均选 X25519。五笔隧道已通。"
+    "source": "Gateway journal",
+    "fact": "On the 15th the lab session S22L at 22:00 and South session S11 at 23:09 selected X25519MLKEM768. North session S12 at 23:10, link A session S21 at 23:20 and voice session S31 at 23:23 selected X25519. All five tunnels came up."
   },
   {
     "id": "b06",
-    "source": "家庭值班",
-    "fact": "开通台仅内网使用。批量错开须同时停办两个区的安装，按重大事件处理，开通为关键功能。住址保密三年。恢复库夜间短暂停机可顺延，拖过换班会在一个片区积单，定为中等影响。"
+    "source": "Residential operations log",
+    "fact": "The activation desk is internal. A batch provisioning error would halt installations in both regions and trigger a major incident. Provisioning is critical. Addresses must stay confidential for three years. A short overnight outage of the recovery archive can wait. An outage beyond shift change would create a backlog in one area, a moderate impact."
   }
 ]

@@ -1,7 +1,7 @@
 [
   {
     "id": "b10",
-    "source": "质量复核单",
-    "fact": "备用考核需重连、耗时至多 360 秒且偏差至多 0.003 毫米。生产失联或超差则冻结该批，按本线已批准复原单回到前版，复测首件并重取质量签字。二线量产和恢复单均待会签，档案验证停用须档案岗同意。"
+    "source": "Quality review procedure",
+    "fact": "The standby test requires reconnection in no more than 360 seconds and a deviation no greater than 0.003 mm. If a production line loses connectivity or exceeds tolerance, hold the lot, restore the previous version under the approved recovery order for that line, remeasure the first article and obtain a new Quality sign-off. Line 2 production and its recovery order both await joint approval. Discontinuing archive verification requires approval from Records Management."
   }
 ]

@@ -1,27 +1,27 @@
 [
   {
     "id": "b03",
-    "source": "托管交付簿",
-    "fact": "401至408均与委托簿同环境、同日、同字段，依次在14:20:05、14:28:04、14:35:00、14:39:00、14:41:19、14:56:00、14:46:00、14:48:15登记可交付。"
+    "source": "Custody register",
+    "fact": "Instructions 401 to 408 were recorded as available for delivery at 14:20:05, 14:28:04, 14:35:00, 14:39:00, 14:41:19, 14:56:00, 14:46:00 and 14:48:15 respectively. The environment, business date and other fields match the instruction register."
   },
   {
     "id": "b04",
-    "source": "资金簿",
-    "fact": "未注明差异的字段与委托一致。401于14:23:31、402于14:31:40、408于14:49:05最终入账。404于14:48:06仅登记受理。405的12月4日终账回单76分别在14:43:03及14:43:29登记。406于15:02:11终账，407于14:47:01终账，后者金额445400，账户为备用户。资金簿交付至此。"
+    "source": "Cash ledger",
+    "fact": "Unless stated otherwise the details match the instructions. Final postings for 401, 402 and 408 occurred at 14:23:31, 14:31:40 and 14:49:05 respectively. Only acceptance was recorded for 404 at 14:48:06. For 405, final posting receipt 76 dated December 4 was logged at 14:43:03 and again at 14:43:29. The final postings for 406 and 407 occurred at 15:02:11 and 14:47:01 respectively. For 407 the amount was 445400 and the account was ALTERNATE. This is the end of the supplied cash ledger."
   },
   {
     "id": "b05",
-    "source": "日终交割流水补录，凭据记载时间按业务发生时点，后交的独立档案按交接记录收件",
-    "fact": "14:24:30记录试点最终凭据401，14:32:09为验收报表402，14:49:11为常规凭据408。"
+    "source": "End-of-day settlement addendum. Receipt times reflect business events. Use the handover log for the arrival of independent files supplied later.",
+    "fact": "The final pilot receipt for 401 was recorded at 14:24:30, the acceptance test report for 402 at 14:32:09 and the regular receipt for 408 at 14:49:11."
   },
   {
     "id": "b09",
-    "source": "留存审议",
-    "fact": "试点签出的最终凭据要可验到2034年。2019年档案55保留原件、摘录和证明，允许另附独立证明。退役冷介质3的读取依赖前须隔离迁入并验证。"
+    "source": "Retention review",
+    "fact": "Final pilot receipts must remain verifiable through 2034. Retain the original, extract and supporting proof for the 2019 archive record 55. Independent proof may be attached. Migrate the contents of cold storage medium 3 in isolation and verify them before retiring its reader dependencies."
   },
   {
     "id": "b10",
-    "source": "交接员",
-    "fact": "14:25交门户公开材料，14:27补成员入口。15:32与15:34分别收到试点出凭台、证券台文件。当班未交门户会话。 两腿截面取至15:03。15:32以后补交的材料只作当班存档复核。"
+    "source": "Handover officer",
+    "fact": "The public portal materials arrived at 14:25 and the member endpoint was added at 14:27. The pilot receipt desk files arrived at 15:32 and the securities desk files at 15:34. No portal session was supplied during the shift. The snapshot of both legs runs through 15:03. Use supplementary materials from 15:32 onward only for archive review during this shift."
   }
 ]

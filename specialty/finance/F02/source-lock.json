@@ -1,5 +1,5 @@
 {
-  "base_manifest_sha256": "d70df744cf6d0de962b42071d72faec520d578bc81ca029fadd3274f7dd5e50b",
+  "base_manifest_sha256": "47dab681b8fde54bad37e77cd48ecfc99db7a2869befb8625947f256f530e1bd",
   "case": "F02",
   "files": {
     "docker-proxy.py": "2de1e88d4cd6f71879fc36f4d06fb924880bcce299dea015d63d9363fa28d323",
@@ -75,5 +75,5 @@
     "runtime_preflight.py": "f8a3c8f93497128814135df1087d5eb324dfe4c23c91a7a8b44e406e360a2f6f",
     "supervise.py": "60a0fefc4d67efa2779ec544a917b8deae0ef8c6757b4a2263ea35170ba93f42"
   },
-  "portable_overlay_sha256": "34611962dbeed421cfeb9905bab56554c93c17b126d98fb9ff5f7b6617e2e59b"
+  "portable_overlay_sha256": "4b04ef7bc1c2885b810661151f4cec01214a7f6e18ac69a4b5346e8c6dfd4e37"
 }

@@ -1,32 +1,32 @@
 [
   {
     "id": "b01",
-    "source": "编目更正",
-    "fact": "新管理员据公众能搜标题把 s02 报为公开，保管岗撤回。机房确认原档物理隔离，未公开内容保密二十年，泄露属重大。s05 只展示标题，可从离线索引重建。"
+    "source": "Catalogue correction",
+    "fact": "A new administrator listed s02 as public because anyone could search for titles. The custody team withdrew that statement. Data centre staff confirmed that the originals are physically isolated. Unreleased content must remain confidential for 20 years. Disclosure would have a serious impact. Only titles are visible through s05, which can be rebuilt from the offline index."
   },
   {
     "id": "b02",
-    "source": "服务班记录",
-    "fact": "阅览仅在馆内，研究席未复查。s04 的新证明须验至2036年，错版逐件补办。停签可登记后由两人核对纸件，半天可出，时限两天。签章本身不授予开放权。"
+    "source": "Service desk shift log",
+    "fact": "Reading is restricted to the premises. The research desk has not been checked again. New certificates from s04 must remain verifiable through 2036. Staff reissue certificates individually if they cite the wrong edition. If signing stops, staff can register the request and have two people check the paper copy. A certificate can be issued within half a day. The deadline is two days. A signature alone does not grant access."
   },
   {
     "id": "b03",
-    "source": "证明岗配置说明",
-    "fact": "s04 只从审核过的衍生件制证，从 s07 的8443取暂停信息，签证明与验通告各有材料。"
+    "source": "Certification desk configuration",
+    "fact": "The s04 desk certifies copies only from reviewed derivatives. It retrieves suspension information from s07 on port 8443. The desk uses separate materials to sign certificates and to verify notices."
   },
   {
     "id": "b04",
-    "source": "阅览授权规程",
-    "fact": "2026-12-16 UTC，以查询时刻为界，按全宗、件号和开放版次取已签决定中最大整数序号。开放须有至少两名不同审批人。允许复制与仅馆内阅读分开记录。"
+    "source": "Reading room access procedure",
+    "fact": "All times are UTC on 16 December 2026. At each query time, select the highest integer sequence number among signed decisions received by then for the same fonds, item number and access edition. Releasing an item for consultation requires at least two distinct approvers. Record permission to copy separately from permission to read on site."
   },
   {
     "id": "b05",
-    "source": "装载规则",
-    "fact": "审批人逐名去空白去重，签署与复制许可只认小写 true 或 false 并转换为布尔值，记录缺项或无法解析转人工。查核时点为12:22、13:05、14:30。"
+    "source": "Import rules",
+    "fact": "Trim each approver ID and remove duplicates. For the signature and copy permission fields, accept only the lowercase strings true and false and convert them to booleans. Refer incomplete or unreadable records for manual review. Check at 12:22, 13:05 and 14:30."
   },
   {
     "id": "b06",
-    "source": "批准记录",
-    "fact": "下列决定均已签署。11:30 R21 第014件开放版一，40号同意开放，甲乙两人，不许复制。"
+    "source": "Decision register",
+    "fact": "All decisions below were signed. At 11:30 decision 40 opened edition 1 of item 014 in fonds R21 for consultation. Approvers a and b signed. Copying was not permitted."
   }
 ]

@@ -1,9 +1,9 @@
 {
   "sender": "n517",
   "receiver": "n433",
-  "from": "旧版存档",
-  "to": "冷备安装与回退",
-  "relation": "冷备乙预取旧版存档交付件，与本地恢复清单及时间证明对照",
+  "from": "Software Release Archive",
+  "to": "Disaster Recovery Installation System",
+  "relation": "Recovery site B prefetches the archived release and checks it against its local recovery manifest and signing time evidence.",
   "origin": [
     "business/inputs.json",
     "notes-1.json",

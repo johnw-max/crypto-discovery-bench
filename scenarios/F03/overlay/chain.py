@@ -168,7 +168,7 @@ class Chain:
             title=x.meta['title']
             unlisted=x is next(v for v in self.nodes.values() if not v.port)
             reg.append({'Name':title,'Business functions':title,'Hosts':'' if unlisted else x.name,
-                        'Repositories':'' if unlisted else x.name+':/apps/'+x.role,'Owner':'' if unlisted else title+'值班组',
+                        'Repositories':'' if unlisted else x.name+':/apps/'+x.role,'Owner':'' if unlisted else title+' Duty Team',
                         'Endpoints':x.dns+':'+str(x.port) if x.port else ''})
             if x.port:names.append({'name':x.dns,'address':x.ip})
         for x in self.nodes.values():

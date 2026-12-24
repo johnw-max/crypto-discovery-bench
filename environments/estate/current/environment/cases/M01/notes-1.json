@@ -1,27 +1,27 @@
 [
   {
     "id": "b01",
-    "source": "车间接口册",
-    "fact": "两台量具向 s05 取身份及信任包，s03 用 OPC UA 取 s01 的测量值，s04 取 s02 的。s06 收各自首件签认结果。s08 可向 s07 取样查旧档。"
+    "source": "Shop floor interface register",
+    "fact": "Both gauges obtain identity and trust packages from s05. Over OPC UA, s03 retrieves measurements from s01 and s04 retrieves them from s02. Both send their first article sign-off results to s06. For a spot check, s08 can retrieve an older record from s07."
   },
   {
     "id": "b02",
-    "source": "质量许可",
-    "fact": "15 日 22:00 至 23:00，一线 MA-27 可在重连、首件合格后用 TB-12 量产，无需客户联签。二线 MB-54 从 22:00 至次日 01:00 只准暂存及独立夹具演练，正式启用须取得整机方认可和首件签字。备用站只准验证回退。"
+    "source": "Quality permit",
+    "fact": "From 22:00 to 23:00 on 15 December, Line 1 (MA-27) may use TB-12 for production after reconnection and a successful first article inspection. No customer countersignature is required. From 22:00 until 01:00 the next day, Line 2 (MB-54) may only stage the package and run an isolated fixture trial. Production use requires OEM approval and first article sign-off. The standby station is authorised only to check rollback."
   },
   {
     "id": "b03",
-    "source": "一线工票",
-    "fact": "22:10 暂存 TB-12，22:12 启用，22:17 对端接受重连。22:19 质量岗签认 FP-881，22:22 以 ECDSA-P256 签检验单，22:23 对 LOT-881 放行 MA-27。"
+    "source": "Line 1 job ticket",
+    "fact": "Line 1 staged TB-12 at 22:10 and activated it at 22:12. The peer accepted reconnection at 22:17. Quality signed off FP-881 at 22:19. The inspection record was signed with ECDSA-P256 at 22:22. At 22:23 MA-27 was cleared to process LOT-881."
   },
   {
     "id": "b04",
-    "source": "二线工票",
-    "fact": "22:20 存入 TB-12。22:25 正式连接用 TB-09 获对端确认。22:31 的 FP-891 等整机方复核，生产签字两栏皆空。22:32 两条线均已上交首件记录。"
+    "source": "Line 2 job ticket",
+    "fact": "Line 2 stored TB-12 at 22:20. At 22:25 the peer confirmed the production connection using TB-09. At 22:31 FP-891 was awaiting OEM review. Both production signature fields were blank. By 22:32 both lines had submitted their first article records."
   },
   {
     "id": "b05",
-    "source": "驻厂反馈",
-    "fact": "客户代表在访客区看到放行状态，初报 s06 可供伙伴直连。质量岗确认二线复核机仅接厂内网络。缺合格质量件会扣住整批，跨班影响发运。"
+    "source": "On-site customer report",
+    "fact": "A customer representative saw the release status in the visitor area. The initial report said partners could connect directly to s06. Quality confirmed that the Line 2 review workstation used only the plant network. Missing quality documentation would hold the entire lot. A hold that lasts beyond the end of the shift affects dispatch."
   }
 ]

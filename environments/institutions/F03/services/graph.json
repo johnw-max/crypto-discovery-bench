@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "cash-wire",
-      "title": "现金腿回单校验",
+      "title": "Cash Receipt Verification",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -11,7 +11,7 @@
     },
     {
       "id": "custody-desk",
-      "title": "托管腿独立交付簿",
+      "title": "Independent Custody Register",
       "parents": [],
       "mode": "tls",
       "inputs": [
@@ -20,7 +20,7 @@
     },
     {
       "id": "daily-cutoff",
-      "title": "日批观察与放行窗口",
+      "title": "Settlement Cutoff Schedule",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -29,7 +29,7 @@
     },
     {
       "id": "cash-timing",
-      "title": "现金腿日切与终态分类",
+      "title": "Cash Posting Status and Cutoff Check",
       "parents": [
         "cash-wire",
         "daily-cutoff"
@@ -41,7 +41,7 @@
     },
     {
       "id": "leg-match",
-      "title": "金额账户币种匹配",
+      "title": "Settlement Terms Matching",
       "parents": [
         "cash-timing",
         "custody-desk",
@@ -52,7 +52,7 @@
     },
     {
       "id": "exceptions",
-      "title": "重复及迟到例外分账",
+      "title": "Duplicate and Late Receipt Log",
       "parents": [
         "leg-match"
       ],
@@ -61,7 +61,7 @@
     },
     {
       "id": "pair-desk",
-      "title": "正式与演练放行分类",
+      "title": "Production and Test Release Review",
       "parents": [
         "leg-match",
         "exceptions"
@@ -71,7 +71,7 @@
     },
     {
       "id": "dvp-book",
-      "title": "双腿复核登记",
+      "title": "Two-Leg Review Register",
       "parents": [
         "pair-desk",
         "exceptions",

@@ -1,10 +1,10 @@
 [
   {
-    "system": "P区新会话分流",
+    "system": "Region P Session Routing Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "P区新会话分流 · 接入维护",
+      "answered_by": "Region P Session Routing Service - Access Operations",
       "answers": {
         "reach": "internal"
       }
@@ -12,11 +12,11 @@
     "after_collection": 1
   },
   {
-    "system": "Q区二代接管",
+    "system": "Region Q Session Intake System",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "Q区二代接管 · 接入维护",
+      "answered_by": "Region Q Session Intake System - Access Operations",
       "answers": {
         "reach": "internal"
       }
@@ -24,11 +24,11 @@
     "after_collection": 1
   },
   {
-    "system": "Q区二代接管",
-    "function": "Q区二代接管",
+    "system": "Region Q Session Intake System",
+    "function": "Region Q Session Intake System",
     "body": {
       "subject": "function",
-      "answered_by": "Q区二代接管 · 连续性管理",
+      "answered_by": "Region Q Session Intake System - Continuity Management",
       "answers": {
         "critical": "yes"
       }
@@ -36,11 +36,11 @@
     "after_collection": 1
   },
   {
-    "system": "Q区二代接管",
-    "function": "Q区二代接管",
+    "system": "Region Q Session Intake System",
+    "function": "Region Q Session Intake System",
     "body": {
       "subject": "function",
-      "answered_by": "Q区二代接管 · 连续性管理",
+      "answered_by": "Region Q Session Intake System - Continuity Management",
       "answers": {
         "consequence": "high"
       }
@@ -48,11 +48,11 @@
     "after_collection": 1
   },
   {
-    "system": "账务冲销复核",
-    "function": "账务冲销复核",
+    "system": "Charge Reversal Review System",
+    "function": "Charge Reversal Review System",
     "body": {
       "subject": "function",
-      "answered_by": "账务冲销复核 · 连续性管理",
+      "answered_by": "Charge Reversal Review System - Continuity Management",
       "answers": {
         "consequence": "medium"
       }
@@ -60,11 +60,11 @@
     "after_collection": 2
   },
   {
-    "system": "账务冲销复核",
-    "function": "账务冲销复核",
+    "system": "Charge Reversal Review System",
+    "function": "Charge Reversal Review System",
     "body": {
       "subject": "function",
-      "answered_by": "账务冲销复核 · 档案岗",
+      "answered_by": "Charge Reversal Review System - Records Management",
       "answers": {
         "sensitive": ">5"
       }
@@ -72,11 +72,11 @@
     "after_collection": 2
   },
   {
-    "system": "Q区二代接管",
-    "function": "Q区二代接管",
+    "system": "Region Q Session Intake System",
+    "function": "Region Q Session Intake System",
     "body": {
       "subject": "function",
-      "answered_by": "Q区二代接管 · 连续性管理",
+      "answered_by": "Region Q Session Intake System - Continuity Management",
       "answers": {
         "irreversible": "yes"
       }
@@ -84,11 +84,11 @@
     "after_collection": 2
   },
   {
-    "system": "账务冲销复核",
-    "function": "账务冲销复核",
+    "system": "Charge Reversal Review System",
+    "function": "Charge Reversal Review System",
     "body": {
       "subject": "function",
-      "answered_by": "账务冲销复核 · 连续性管理",
+      "answered_by": "Charge Reversal Review System - Continuity Management",
       "answers": {
         "irreversible": "no"
       }
@@ -96,11 +96,11 @@
     "after_collection": 2
   },
   {
-    "system": "P区存量会话交接令",
+    "system": "Region P Handover Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "P区存量会话交接令值班组",
+      "answered_by": "Session Control Operations",
       "answers": {
         "reach": "internal"
       }
@@ -108,11 +108,11 @@
     "after_collection": 2
   },
   {
-    "system": "Q区代次与拒收记载",
+    "system": "Region Q Handover Register",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "Q区代次与拒收记载值班组",
+      "answered_by": "Handover Operations",
       "answers": {
         "reach": "internal"
       }
@@ -120,11 +120,11 @@
     "after_collection": 1
   },
   {
-    "system": "接管探测记录",
+    "system": "Bearer Path Observation Store",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "接管探测记录值班组",
+      "answered_by": "Transport Operations",
       "answers": {
         "reach": "internal"
       }
@@ -132,11 +132,11 @@
     "after_collection": 2
   },
   {
-    "system": "独立计费及双岗签认",
+    "system": "Charging Record Archive",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "独立计费及双岗签认值班组",
+      "answered_by": "Billing Operations",
       "answers": {
         "reach": "internal"
       }
@@ -144,11 +144,11 @@
     "after_collection": 1
   },
   {
-    "system": "归属与代次双重校验",
+    "system": "Session Epoch Check Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "归属与代次双重校验值班组",
+      "answered_by": "Session Control Operations",
       "answers": {
         "reach": "internal"
       }
@@ -156,11 +156,11 @@
     "after_collection": 2
   },
   {
-    "system": "演练探测移出真实接管",
+    "system": "Bearer Path Correlation Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "演练探测移出真实接管值班组",
+      "answered_by": "Transport Operations",
       "answers": {
         "reach": "internal"
       }
@@ -168,11 +168,11 @@
     "after_collection": 2
   },
   {
-    "system": "有效收费与冲销申请分列",
+    "system": "Charging Reconciliation Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "有效收费与冲销申请分列值班组",
+      "answered_by": "Billing Operations",
       "answers": {
         "reach": "internal"
       }
@@ -180,11 +180,11 @@
     "after_collection": 2
   },
   {
-    "system": "保留源会话与接管结论",
+    "system": "Cross-Region Handover Coordinator",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "保留源会话与接管结论值班组",
+      "answered_by": "Handover Operations",
       "answers": {
         "reach": "internal"
       }

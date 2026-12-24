@@ -1,9 +1,9 @@
 {
   "sender": "n572",
   "receiver": "n355",
-  "from": "委托出单",
-  "to": "单据核对",
-  "relation": "出单岗通报每家承运方的当前提单，核对岗用独立接管台回执核实。",
+  "from": "Intermodal Bill of Lading Issuance System",
+  "to": "Bill of Lading Reconciliation System",
+  "relation": "The issuing desk reports each carrier’s current bill. The reconciliation desk checks it against independent custody receipts.",
   "origin": [
     "business/consignment.csv",
     "notes-1.json",
@@ -12,7 +12,7 @@
   ],
   "steps": [
     {
-      "at": "02:10 首轮对照",
+      "at": "02:10 Initial reconciliation",
       "input": {
         "issued": [
           [
@@ -68,7 +68,7 @@
       }
     },
     {
-      "at": "02:48 正式续簿到达",
+      "at": "02:48 Updated official journal received",
       "input": {
         "issued": [
           [

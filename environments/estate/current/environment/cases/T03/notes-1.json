@@ -1,27 +1,27 @@
 [
   {
     "id": "b01",
-    "source": "客户规则",
-    "fact": "s01 根据 s02 对应的站点台账核绑定。客户签回设备号，运营方复测入网，二者匹配才可扩围。s04 取已准入设备记录，库存业务计量还须库存侧确认。运营方没有完整客户台账。"
+    "source": "Customer operating rules",
+    "fact": "s01 checks each binding against the site register referenced by s02. Expansion requires a customer-confirmed device identifier and a matching admission retest by the operator. s04 takes records for admitted devices. Metering of inventory activity also requires confirmation from the warehouse. The operator does not hold the full customer register."
   },
   {
     "id": "b02",
-    "source": "签批摘要",
-    "fact": "甲站 01:15 至 02:00 仅准 A-11、A-12 并允许恢复旧配置。乙站更换待客户签收。00:30 至 01:00 只准实验回放。访客由客服另办。"
+    "source": "Change approval summary",
+    "fact": "At Site A, approval covers only A-11 and A-12 between 01:15 and 02:00 and permits rollback. The change at Site B awaits customer sign-off. Only lab replay is approved from 00:30 to 01:00. Customer Support handles guest access separately."
   },
   {
     "id": "b03",
-    "source": "策略核对",
-    "fact": "甲站名单启用 T-26，乙站已装 T-26 但只暂存，现行兼容 T-19。T-19 为 RSA-PSS-SHA256，T-26 与实验 T-26L 均为 ECDSA-P256。访客 T-G1 的机制未报。"
+    "source": "Profile review",
+    "fact": "The Site A roster uses T-26. Site B has staged T-26 but still supports T-19. T-19 uses RSA-PSS-SHA256. T-26 and the lab profile T-26L use ECDSA-P256. The mechanism for guest profile T-G1 was not reported."
   },
   {
     "id": "b04",
-    "source": "设备回报",
-    "fact": "00:45 实验 L-99 用 T-26L 通过模拟入网及库存检查。甲台账 01:20、01:21 先后将 A-11、A-12 绑定 T-26。01:23 A-11 入网并查库成功，01:25 A-12 入网成功，未记录查库结果。"
+    "source": "Device activity log",
+    "fact": "At 00:45 the lab terminal L-99 passed simulated admission and an inventory check using T-26L. Site A bound A-11 and A-12 to T-26 at 01:20 and 01:21 respectively. A-11 connected and queried inventory at 01:23. A-12 connected at 01:25. No inventory result was recorded for that session."
   },
   {
     "id": "b05",
-    "source": "仓库值守",
-    "fact": "甲仓仅客户专网手持机可进，接驳失信会停止所有提货核查，容忍一小时，重登需两小时，访客无权代办。停一班就不能发货，按重大影响管理。"
+    "source": "Warehouse shift report",
+    "fact": "Warehouse A accepts only customer handhelds on the private network. Loss of trust in the connection stops all pickup checks. The warehouse can tolerate an hour of disruption. Re-enrolment takes two hours and guest devices cannot substitute. Losing a shift stops dispatch and is classed as a severe impact."
   }
 ]

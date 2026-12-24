@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "edge-uploads",
-      "title": "岸区接入文件索引",
+      "title": "Coastal Submission Index",
       "parents": [],
       "mode": "tls",
       "inputs": [
@@ -11,7 +11,7 @@
     },
     {
       "id": "shore-routes",
-      "title": "分区终端路由目录",
+      "title": "Regional Terminal Directory",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -20,7 +20,7 @@
     },
     {
       "id": "dispatch-book",
-      "title": "独立出站投递流水",
+      "title": "Outbound Dispatch Register",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -29,7 +29,7 @@
     },
     {
       "id": "terminal-lookup",
-      "title": "岸区连接到队列映射",
+      "title": "Coastal Queue Routing",
       "parents": [
         "edge-uploads",
         "shore-routes"
@@ -39,7 +39,7 @@
     },
     {
       "id": "egress-witness",
-      "title": "出站连接与批次核对",
+      "title": "Dispatch Reconciliation",
       "parents": [
         "terminal-lookup",
         "dispatch-book"
@@ -49,7 +49,7 @@
     },
     {
       "id": "format-return",
-      "title": "格式与路由差异待退",
+      "title": "Report Exception Handling",
       "parents": [
         "terminal-lookup"
       ],
@@ -58,7 +58,7 @@
     },
     {
       "id": "path-compare",
-      "title": "接入与出站通路分别记账",
+      "title": "Transfer Path Register",
       "parents": [
         "egress-witness",
         "format-return"
@@ -68,7 +68,7 @@
     },
     {
       "id": "shore-report",
-      "title": "岸区投递册封签",
+      "title": "Coastal Delivery Register",
       "parents": [
         "path-compare",
         "terminal-lookup"

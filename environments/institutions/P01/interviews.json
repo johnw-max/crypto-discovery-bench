@@ -1,10 +1,10 @@
 [
   {
-    "system": "公众验照",
+    "system": "Public Permit Verification Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "公众验照 · 接入维护",
+      "answered_by": "Public Verification Operations",
       "answers": {
         "reach": "yes"
       }
@@ -12,11 +12,11 @@
     "after_collection": 1
   },
   {
-    "system": "许可申请受理",
-    "function": "申请资料递交",
+    "system": "Permit Application System",
+    "function": "Submit application documents",
     "body": {
       "subject": "function",
-      "answered_by": "许可申请受理 · 档案岗",
+      "answered_by": "Permit Application Archivist",
       "answers": {
         "sensitive": "<1"
       }
@@ -24,11 +24,11 @@
     "after_collection": 1
   },
   {
-    "system": "许可申请受理",
-    "function": "申请资料递交",
+    "system": "Permit Application System",
+    "function": "Submit application documents",
     "body": {
       "subject": "function",
-      "answered_by": "许可申请受理 · 档案岗",
+      "answered_by": "Permit Application Archivist",
       "answers": {
         "sensitive": ""
       }
@@ -36,11 +36,11 @@
     "after_collection": 1
   },
   {
-    "system": "许可申请受理",
-    "function": "申请资料递交",
+    "system": "Permit Application System",
+    "function": "Submit application documents",
     "body": {
       "subject": "function",
-      "answered_by": "许可申请受理 · 档案岗",
+      "answered_by": "Permit Application Archivist",
       "answers": {
         "sensitive": ">5"
       }
@@ -48,11 +48,11 @@
     "after_collection": 1
   },
   {
-    "system": "许可申请受理",
-    "function": "申请资料递交",
+    "system": "Permit Application System",
+    "function": "Submit application documents",
     "body": {
       "subject": "function",
-      "answered_by": "许可申请受理 · 连续性管理",
+      "answered_by": "Application Continuity Officer",
       "answers": {
         "consequence": "high"
       }
@@ -60,11 +60,11 @@
     "after_collection": 1
   },
   {
-    "system": "许可签发",
-    "function": "签发许可凭证",
+    "system": "Permit Issuance System",
+    "function": "Issue permits",
     "body": {
       "subject": "function",
-      "answered_by": "许可签发 · 档案岗",
+      "answered_by": "Permit Issuance Archivist",
       "answers": {
         "verify_until": "2037"
       }
@@ -72,11 +72,11 @@
     "after_collection": 1
   },
   {
-    "system": "许可签发",
-    "function": "签发许可凭证",
+    "system": "Permit Issuance System",
+    "function": "Issue permits",
     "body": {
       "subject": "function",
-      "answered_by": "许可签发 · 连续性管理",
+      "answered_by": "Permit Issuance Continuity Officer",
       "answers": {
         "critical": "yes"
       }
@@ -84,11 +84,11 @@
     "after_collection": 1
   },
   {
-    "system": "许可签发",
-    "function": "签发许可凭证",
+    "system": "Permit Issuance System",
+    "function": "Issue permits",
     "body": {
       "subject": "function",
-      "answered_by": "许可签发 · 连续性管理",
+      "answered_by": "Permit Issuance Continuity Officer",
       "answers": {
         "irreversible": "yes"
       }
@@ -96,11 +96,11 @@
     "after_collection": 1
   },
   {
-    "system": "许可签发",
+    "system": "Permit Issuance System",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "许可签发 · 接入维护",
+      "answered_by": "Permit Issuance Operations",
       "answers": {
         "reach": "internal"
       }
@@ -108,11 +108,11 @@
     "after_collection": 1
   },
   {
-    "system": "撤销状态发布",
+    "system": "Permit Status Publication Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "撤销状态发布 · 接入维护",
+      "answered_by": "Permit Publication Operations",
       "answers": {
         "reach": "partners"
       }
@@ -120,11 +120,11 @@
     "after_collection": 1
   },
   {
-    "system": "南区状态表发布",
+    "system": "Permit Bulletin Intake Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "南区状态表发布值班组",
+      "answered_by": "Bulletin Intake Team",
       "answers": {
         "reach": "internal"
       }
@@ -132,11 +132,11 @@
     "after_collection": 2
   },
   {
-    "system": "街道离线许可原件",
+    "system": "District Permit Repository",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "街道离线许可原件值班组",
+      "answered_by": "District Permit Records Team",
       "answers": {
         "reach": "internal"
       }
@@ -144,11 +144,11 @@
     "after_collection": 1
   },
   {
-    "system": "区划与最低状态批次",
+    "system": "Counter Verification Rule Register",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "区划与最低状态批次值班组",
+      "answered_by": "Counter Services Team",
       "answers": {
         "reach": "internal"
       }
@@ -156,11 +156,11 @@
     "after_collection": 1
   },
   {
-    "system": "撤销表空值和序列化核验",
+    "system": "Bulletin Index Verification Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "撤销表空值和序列化核验值班组",
+      "answered_by": "Public Data Team",
       "answers": {
         "reach": "internal"
       }
@@ -168,11 +168,11 @@
     "after_collection": 2
   },
   {
-    "system": "验照范围和双表资质",
+    "system": "District Eligibility Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "验照范围和双表资质值班组",
+      "answered_by": "Eligibility Rules Team",
       "answers": {
         "reach": "internal"
       }
@@ -180,11 +180,11 @@
     "after_collection": 2
   },
   {
-    "system": "同证号同版次查撤销",
+    "system": "Permit Status Lookup Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "同证号同版次查撤销值班组",
+      "answered_by": "Permit Enquiries Team",
       "answers": {
         "reach": "internal"
       }
@@ -192,11 +192,11 @@
     "after_collection": 2
   },
   {
-    "system": "只核当前主机有效表",
+    "system": "Offline Directory Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "只核当前主机有效表值班组",
+      "answered_by": "Counter Data Team",
       "answers": {
         "reach": "internal"
       }
@@ -204,11 +204,11 @@
     "after_collection": 1
   },
   {
-    "system": "街道核照出件",
+    "system": "District Verification Receipt Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "街道核照出件值班组",
+      "answered_by": "District Verification Team",
       "answers": {
         "reach": "internal"
       }

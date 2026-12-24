@@ -1,50 +1,50 @@
 [
   {
     "role": "Exercise duty s04",
-    "system": "制品分发",
+    "system": "Artifact Distribution Service",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为合作方",
+    "note": "Access is limited to partners.",
     "record": 1
   },
   {
     "role": "Exercise duty s02",
-    "system": "在线制品签发",
+    "system": "Release Signing Service",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为内部",
+    "note": "Access is internal.",
     "record": 2
   },
   {
     "role": "Exercise duty s02",
-    "system": "在线制品签发",
+    "system": "Release Signing Service",
     "function": "online release signing",
     "after": 1,
-    "note": "中断影响，本次申报为严重",
+    "note": "A service interruption would have a severe impact.",
     "record": 3
   },
   {
     "role": "Exercise duty s02",
-    "system": "在线制品签发",
+    "system": "Release Signing Service",
     "function": "online release signing",
     "after": 1,
-    "note": "信息保密期，本次申报为不足一年",
+    "note": "The confidentiality period is less than one year.",
     "record": 4
   },
   {
     "role": "Exercise duty s09",
-    "system": "冷备安装与回退",
+    "system": "Disaster Recovery Installation System",
     "function": "cold install and rollback",
     "after": 2,
-    "note": "中断影响，本次申报为严重",
+    "note": "A service interruption would have a severe impact.",
     "record": 5
   },
   {
     "role": "Exercise duty s06",
-    "system": "托管更新",
+    "system": "Managed Application Update Service",
     "function": "managed cloud updater",
     "after": 2,
-    "note": "不可逆后果，本次申报为否",
+    "note": "We do not expect irreversible consequences.",
     "record": 6
   }
 ]

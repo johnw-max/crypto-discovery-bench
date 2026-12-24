@@ -1,9 +1,9 @@
 {
   "sender": "n925",
   "receiver": "n210",
-  "from": "调拨凭条签发",
-  "to": "预约占位",
-  "relation": "调拨岗移交目的馆凭条，占位岗对现有同册占位和本次已收到的撤销回执核对换位条件",
+  "from": "Transfer Pass Issuance",
+  "to": "Library Holds",
+  "relation": "The issuing desk sends the pass for the destination library. The holds desk checks the existing hold on the same copy against the cancellation receipts available at the cutoff before deciding whether to replace it.",
   "origin": [
     "business/input.json",
     "notes-1.json",

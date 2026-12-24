@@ -2,36 +2,36 @@
   "systems": [
     {
       "id": "s01",
-      "name": "机构转介发件"
+      "name": "Referral Submission Gateway"
     },
     {
       "id": "s02",
-      "name": "待签收队列"
+      "name": "Pending Referral Queue"
     },
     {
       "id": "s03",
-      "name": "东区电子收件"
+      "name": "East District Referral Intake"
     },
     {
       "id": "s04",
-      "name": "西区预约登记"
+      "name": "West District Appointment Register"
     },
     {
       "id": "s05",
-      "name": "回单比对"
+      "name": "Referral Receipt Reconciliation"
     },
     {
       "id": "s06",
-      "name": "状态通知"
+      "name": "Appointment Status Notifications"
     }
   ],
-  "context": "两区共用转介编号空间。区域岗汇集预约状态和收件回单，并安排西区副本启用。",
+  "context": "Both districts use the same referral numbering scheme. The regional office collects appointment status updates and intake receipts and schedules activation of the West District replica.",
   "functions": {
-    "s01": "转介预约单投递",
-    "s02": "保管未签收预约单",
-    "s03": "东城电子签收",
-    "s04": "西城预约登记",
-    "s05": "核对撤回与签收",
-    "s06": "预约状态提示"
+    "s01": "Submit appointment referrals",
+    "s02": "Hold referrals awaiting acknowledgement",
+    "s03": "Acknowledge East District referrals electronically",
+    "s04": "Register West District appointments",
+    "s05": "Reconcile withdrawals and acknowledgements",
+    "s06": "Notify users of appointment status"
   }
 }

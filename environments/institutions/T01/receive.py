@@ -1,4 +1,4 @@
-'''配置已发、终端回执、业务能用各需自己的记录。'''
+'''Policy dispatch, terminal receipt and service availability each require their own record.'''
 
 
 def receive(message, context):

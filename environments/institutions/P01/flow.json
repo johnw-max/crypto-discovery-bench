@@ -1,9 +1,9 @@
 {
   "sender": "n320",
   "receiver": "n782",
-  "from": "撤销状态发布",
-  "to": "街道离线验照（主机、备机）",
-  "relation": "发布岗送达南区撤销批次，街道主机用本地验过的许可用地区、编号与版次查询",
+  "from": "Permit Status Publication Service",
+  "to": "District Offline Permit Verification System",
+  "relation": "The publisher sends the revocation batch for the south district. The primary district workstation looks up a locally verified permit by district, number and edition.",
   "origin": [
     "business/input.json",
     "notes-1.json",

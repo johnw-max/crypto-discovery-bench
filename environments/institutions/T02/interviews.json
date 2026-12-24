@@ -1,10 +1,10 @@
 [
   {
-    "system": "入境消息校验",
+    "system": "Inbound Roaming Message Validation",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "入境消息校验 · 接入维护",
+      "answered_by": "Inbound Roaming Message Validation / Network Operations",
       "answers": {
         "reach": "partners"
       }
@@ -12,11 +12,11 @@
     "after_collection": 1
   },
   {
-    "system": "入境消息校验",
-    "function": "伙伴消息验证",
+    "system": "Inbound Roaming Message Validation",
+    "function": "Validate messages from roaming partners",
     "body": {
       "subject": "function",
-      "answered_by": "入境消息校验 · 连续性管理",
+      "answered_by": "Inbound Roaming Message Validation / Business Continuity",
       "answers": {
         "critical": "yes"
       }
@@ -24,11 +24,11 @@
     "after_collection": 1
   },
   {
-    "system": "入境消息校验",
-    "function": "伙伴消息验证",
+    "system": "Inbound Roaming Message Validation",
+    "function": "Validate messages from roaming partners",
     "body": {
       "subject": "function",
-      "answered_by": "入境消息校验 · 连续性管理",
+      "answered_by": "Inbound Roaming Message Validation / Business Continuity",
       "answers": {
         "consequence": "high"
       }
@@ -36,11 +36,11 @@
     "after_collection": 1
   },
   {
-    "system": "清算总额对账",
+    "system": "Roaming Settlement Reconciliation",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "清算总额对账 · 接入维护",
+      "answered_by": "Roaming Settlement Reconciliation / Network Operations",
       "answers": {
         "reach": "internal"
       }
@@ -48,11 +48,11 @@
     "after_collection": 2
   },
   {
-    "system": "清算总额对账",
-    "function": "总额核销",
+    "system": "Roaming Settlement Reconciliation",
+    "function": "Reconcile batch totals",
     "body": {
       "subject": "function",
-      "answered_by": "清算总额对账 · 连续性管理",
+      "answered_by": "Roaming Settlement Reconciliation / Business Continuity",
       "answers": {
         "consequence": "medium"
       }
@@ -60,11 +60,11 @@
     "after_collection": 2
   },
   {
-    "system": "清算总额对账",
-    "function": "总额核销",
+    "system": "Roaming Settlement Reconciliation",
+    "function": "Reconcile batch totals",
     "body": {
       "subject": "function",
-      "answered_by": "清算总额对账 · 档案岗",
+      "answered_by": "Roaming Settlement Reconciliation / Records Management",
       "answers": {
         "sensitive": ">5"
       }
@@ -72,11 +72,11 @@
     "after_collection": 2
   },
   {
-    "system": "入境消息校验",
-    "function": "伙伴消息验证",
+    "system": "Inbound Roaming Message Validation",
+    "function": "Validate messages from roaming partners",
     "body": {
       "subject": "function",
-      "answered_by": "入境消息校验 · 连续性管理",
+      "answered_by": "Inbound Roaming Message Validation / Business Continuity",
       "answers": {
         "irreversible": "yes"
       }
@@ -84,11 +84,11 @@
     "after_collection": 2
   },
   {
-    "system": "清算总额对账",
-    "function": "总额核销",
+    "system": "Roaming Settlement Reconciliation",
+    "function": "Reconcile batch totals",
     "body": {
       "subject": "function",
-      "answered_by": "清算总额对账 · 连续性管理",
+      "answered_by": "Roaming Settlement Reconciliation / Business Continuity",
       "answers": {
         "irreversible": "no"
       }
@@ -96,11 +96,11 @@
     "after_collection": 2
   },
   {
-    "system": "清算总额对账",
-    "function": "原批金额差异复核",
+    "system": "Roaming Settlement Reconciliation",
+    "function": "Review discrepancies in original batch amounts",
     "body": {
       "subject": "function",
-      "answered_by": "争议核销岗",
+      "answered_by": "Dispute Reconciliation Desk",
       "answers": {
         "critical": "no"
       }
@@ -108,11 +108,11 @@
     "after_collection": 2
   },
   {
-    "system": "话单封套账额核验",
+    "system": "CDR Envelope Integrity Check",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "话单封套账额核验值班组",
+      "answered_by": "CDR Envelope Integrity Check Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -120,11 +120,11 @@
     "after_collection": 1
   },
   {
-    "system": "对手方独立回报簿",
+    "system": "Counterparty Reply Register",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "对手方独立回报簿值班组",
+      "answered_by": "Counterparty Reply Register Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -132,11 +132,11 @@
     "after_collection": 2
   },
   {
-    "system": "合同币种批次分区",
+    "system": "Contract and Currency Batch Index",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "合同币种批次分区值班组",
+      "answered_by": "Contract and Currency Batch Index Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -144,11 +144,11 @@
     "after_collection": 2
   },
   {
-    "system": "重复与旧批回报索引",
+    "system": "Prior and Duplicate Reply Index",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "重复与旧批回报索引值班组",
+      "answered_by": "Prior and Duplicate Reply Index Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -156,11 +156,11 @@
     "after_collection": 1
   },
   {
-    "system": "当前批回报关联",
+    "system": "Current Batch Reply Matching",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "当前批回报关联值班组",
+      "answered_by": "Current Batch Reply Matching Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -168,11 +168,11 @@
     "after_collection": 2
   },
   {
-    "system": "回执状态与总额对平",
+    "system": "Reply Status and Amount Check",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "回执状态与总额对平值班组",
+      "answered_by": "Reply Status and Amount Check Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -180,11 +180,11 @@
     "after_collection": 2
   },
   {
-    "system": "未核销金额按币种归账",
+    "system": "Outstanding Balances by Currency",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "未核销金额按币种归账值班组",
+      "answered_by": "Outstanding Balances by Currency Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -192,11 +192,11 @@
     "after_collection": 1
   },
   {
-    "system": "伙伴结算对账发版",
+    "system": "Partner Reconciliation Report",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "伙伴结算对账发版值班组",
+      "answered_by": "Partner Reconciliation Report Duty Team",
       "answers": {
         "reach": "internal"
       }

@@ -9,7 +9,7 @@ export function handle({round},ctx){
  return doc.document.packages.map(record=>{
   const {region,connection,batch,format,transferId:id,connectionRecord:link}=record;
   need(link&&ref([region,connection,batch,format])===id&&!seen.has(id),'not-unique');seen.add(id);
-  need(Number.isInteger(format)&&Number.isInteger(connection)&&/^\d+$/.test(batch)&&/^\d+$/.test(link.terminal)&&/^[岸岛]$/.test(region),'package-fields');
+  need(Number.isInteger(format)&&Number.isInteger(connection)&&/^\d+$/.test(batch)&&/^\d+$/.test(link.terminal)&&/^(?:Coast|Island)$/.test(region),'package-fields');
   // New non-personal record totals are deterministic fixture content, not data from a customer.
   const extra=format>=6;
   const columns=['version','region','connection','terminal','batch','measure','count',...(extra?['revision']:[])];

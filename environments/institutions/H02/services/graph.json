@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "manifest",
-      "title": "分卷清册版本",
+      "title": "Manifest Register",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -11,7 +11,7 @@
     },
     {
       "id": "policy",
-      "title": "北库批准范围和核签",
+      "title": "North Repository Access Register",
       "parents": [],
       "mode": "tls",
       "inputs": [
@@ -20,7 +20,7 @@
     },
     {
       "id": "read-journal",
-      "title": "两库实读记录",
+      "title": "Media Read Journal",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -29,7 +29,7 @@
     },
     {
       "id": "catalog-index",
-      "title": "分卷索引完整性",
+      "title": "Volume Index Validator",
       "parents": [
         "manifest"
       ],
@@ -40,7 +40,7 @@
     },
     {
       "id": "scope",
-      "title": "批准时段及清册核签",
+      "title": "Reading Authorisation Service",
       "parents": [
         "manifest",
         "policy"
@@ -50,7 +50,7 @@
     },
     {
       "id": "copy-isolation",
-      "title": "同版同库实读提取",
+      "title": "Repository Read Selector",
       "parents": [
         "read-journal",
         "manifest",
@@ -61,7 +61,7 @@
     },
     {
       "id": "part-audit",
-      "title": "分件覆盖和摘要复点",
+      "title": "Volume Reconciliation Service",
       "parents": [
         "catalog-index",
         "copy-isolation"
@@ -71,7 +71,7 @@
     },
     {
       "id": "archive-lane",
-      "title": "北库复点移交",
+      "title": "North Repository Review Queue",
       "parents": [
         "scope",
         "catalog-index",

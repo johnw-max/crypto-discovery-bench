@@ -1,10 +1,10 @@
 [
   {
-    "system": "机构申报入口",
-    "function": "合作单位资格查询",
+    "system": "Partner Submission Portal",
+    "function": "Check eligibility for partner organizations",
     "body": {
       "subject": "function",
-      "answered_by": "机构申报入口 · 档案岗",
+      "answered_by": "Partner Submission Portal / Records Management",
       "answers": {
         "sensitive": "<1"
       }
@@ -12,11 +12,11 @@
     "after_collection": 1
   },
   {
-    "system": "机构申报入口",
-    "function": "合作单位资格查询",
+    "system": "Partner Submission Portal",
+    "function": "Check eligibility for partner organizations",
     "body": {
       "subject": "function",
-      "answered_by": "机构申报入口 · 档案岗",
+      "answered_by": "Partner Submission Portal / Records Management",
       "answers": {
         "sensitive": ""
       }
@@ -24,11 +24,11 @@
     "after_collection": 1
   },
   {
-    "system": "机构申报入口",
-    "function": "合作单位资格查询",
+    "system": "Partner Submission Portal",
+    "function": "Check eligibility for partner organizations",
     "body": {
       "subject": "function",
-      "answered_by": "机构申报入口 · 档案岗",
+      "answered_by": "Partner Submission Portal / Records Management",
       "answers": {
         "sensitive": ">5"
       }
@@ -36,11 +36,11 @@
     "after_collection": 1
   },
   {
-    "system": "机构申报入口",
+    "system": "Partner Submission Portal",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "机构申报入口 · 接入维护",
+      "answered_by": "Partner Submission Portal / Connectivity Operations",
       "answers": {
         "reach": "partners"
       }
@@ -48,11 +48,11 @@
     "after_collection": 1
   },
   {
-    "system": "机构申报入口",
-    "function": "合作单位资格查询",
+    "system": "Partner Submission Portal",
+    "function": "Check eligibility for partner organizations",
     "body": {
       "subject": "function",
-      "answered_by": "机构申报入口 · 连续性管理",
+      "answered_by": "Partner Submission Portal / Business Continuity",
       "answers": {
         "critical": "yes"
       }
@@ -60,11 +60,11 @@
     "after_collection": 1
   },
   {
-    "system": "机构申报入口",
-    "function": "合作单位资格查询",
+    "system": "Partner Submission Portal",
+    "function": "Check eligibility for partner organizations",
     "body": {
       "subject": "function",
-      "answered_by": "机构申报入口 · 连续性管理",
+      "answered_by": "Partner Submission Portal / Business Continuity",
       "answers": {
         "irreversible": "yes"
       }
@@ -72,11 +72,11 @@
     "after_collection": 1
   },
   {
-    "system": "机构申报入口",
-    "function": "合作单位资格查询",
+    "system": "Partner Submission Portal",
+    "function": "Check eligibility for partner organizations",
     "body": {
       "subject": "function",
-      "answered_by": "机构申报入口 · 连续性管理",
+      "answered_by": "Partner Submission Portal / Business Continuity",
       "answers": {
         "consequence": "high"
       }
@@ -84,11 +84,11 @@
     "after_collection": 1
   },
   {
-    "system": "本地参保月表",
-    "function": "按月发布参保快照",
+    "system": "Monthly Enrollment Roster",
+    "function": "Publish monthly enrollment snapshots",
     "body": {
       "subject": "function",
-      "answered_by": "本地参保月表 · 档案岗",
+      "answered_by": "Monthly Enrollment Roster / Records Management",
       "answers": {
         "verify_until": "2032"
       }
@@ -96,11 +96,11 @@
     "after_collection": 1
   },
   {
-    "system": "本地参保月表",
+    "system": "Monthly Enrollment Roster",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "本地参保月表 · 接入维护",
+      "answered_by": "Monthly Enrollment Roster / Connectivity Operations",
       "answers": {
         "reach": "internal"
       }
@@ -108,11 +108,11 @@
     "after_collection": 1
   },
   {
-    "system": "离线查册",
-    "function": "离线名册比对",
+    "system": "Offline Roster Lookup",
+    "function": "Check the roster offline",
     "body": {
       "subject": "function",
-      "answered_by": "离线查册 · 连续性管理",
+      "answered_by": "Offline Roster Lookup / Business Continuity",
       "answers": {
         "consequence": "medium"
       }
@@ -120,11 +120,11 @@
     "after_collection": 1
   },
   {
-    "system": "异地查询回传",
+    "system": "Relay Status Feed",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "异地查询回传值班组",
+      "answered_by": "Relay Status Feed Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -132,11 +132,11 @@
     "after_collection": 2
   },
   {
-    "system": "属地批准月表",
+    "system": "Approved Monthly Roster",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "属地批准月表值班组",
+      "answered_by": "Approved Monthly Roster Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -144,11 +144,11 @@
     "after_collection": 1
   },
   {
-    "system": "异地独立回条档案",
+    "system": "External Reply Archive",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "异地独立回条档案值班组",
+      "answered_by": "External Reply Archive Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -156,11 +156,11 @@
     "after_collection": 1
   },
   {
-    "system": "交接时段和路由标识",
+    "system": "Handover Routing",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "交接时段和路由标识值班组",
+      "answered_by": "Handover Routing Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -168,11 +168,11 @@
     "after_collection": 2
   },
   {
-    "system": "属地和月份授权核查",
+    "system": "District and Month Authorization",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "属地和月份授权核查值班组",
+      "answered_by": "District and Month Authorization Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -180,11 +180,11 @@
     "after_collection": 2
   },
   {
-    "system": "外区回条精确匹配",
+    "system": "Reply Matching",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "外区回条精确匹配值班组",
+      "answered_by": "Reply Matching Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -192,11 +192,11 @@
     "after_collection": 2
   },
   {
-    "system": "传输与资格来源读回",
+    "system": "Transport and Eligibility Evidence",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "传输与资格来源读回值班组",
+      "answered_by": "Transport and Eligibility Evidence Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -204,11 +204,11 @@
     "after_collection": 2
   },
   {
-    "system": "只读资格查询答复",
+    "system": "Read-Only Eligibility Response",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "只读资格查询答复值班组",
+      "answered_by": "Read-Only Eligibility Response Duty Team",
       "answers": {
         "reach": "internal"
       }

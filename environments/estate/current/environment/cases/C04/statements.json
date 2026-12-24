@@ -1,58 +1,58 @@
 [
   {
     "role": "Exercise duty s01",
-    "system": "岸区接入",
+    "system": "Coastal Report Gateway",
     "function": null,
     "after": 2,
-    "note": "网络可达范围，本次申报为内部",
+    "note": "The team reported access from the internal network only.",
     "record": 1
   },
   {
     "role": "Exercise duty s01",
-    "system": "岸区接入",
+    "system": "Coastal Report Gateway",
     "function": null,
     "after": 2,
-    "note": "网络可达范围，本次申报为合作方",
+    "note": "The team reported access for business partners.",
     "record": 2
   },
   {
     "role": "Exercise duty s01",
-    "system": "岸区接入",
-    "function": "岸区监管件提交",
+    "system": "Coastal Report Gateway",
+    "function": "Submit regulatory reports in the coastal region",
     "after": 2,
-    "note": "信息保密期，本次申报为超过五年",
+    "note": "The team reported a confidentiality period of more than five years.",
     "record": 3
   },
   {
     "role": "Exercise duty s02",
-    "system": "岸区投递桥",
-    "function": "岸区待投递件处理",
+    "system": "Coastal Delivery Bridge",
+    "function": "Process queued coastal reports",
     "after": 2,
-    "note": "信息保密期，本次申报为超过五年",
+    "note": "The team reported a confidentiality period of more than five years.",
     "record": 4
   },
   {
     "role": "Exercise duty s02",
-    "system": "岸区投递桥",
+    "system": "Coastal Delivery Bridge",
     "function": null,
     "after": 2,
-    "note": "网络可达范围，本次申报为内部",
+    "note": "The team reported access from the internal network only.",
     "record": 5
   },
   {
     "role": "Exercise duty s01",
-    "system": "岸区接入",
-    "function": "岸区监管件提交",
+    "system": "Coastal Report Gateway",
+    "function": "Submit regulatory reports in the coastal region",
     "after": 2,
-    "note": "关键业务，本次申报为是",
+    "note": "The team classified this function as business critical.",
     "record": 6
   },
   {
     "role": "Exercise duty s04",
-    "system": "岛区接入",
+    "system": "Island Access Gateway",
     "function": null,
     "after": 2,
-    "note": "网络可达范围，本次申报为合作方",
+    "note": "The team reported access for business partners.",
     "record": 7
   }
 ]

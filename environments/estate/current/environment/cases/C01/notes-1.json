@@ -1,27 +1,27 @@
 [
   {
     "id": "b01",
-    "source": "版本台账",
-    "fact": "9.17制品17于10月26日10:15以RSA-PSS-SHA256签发，链6。旧签发11月29日关闭。9.18候选18乙于12月14日12:15、正式18丙于次日03:10以同一新身份ECDSA-P256签发，链9。三个独立时间证明分别为41、42、43。"
+    "source": "Release register",
+    "fact": "Artifact 17 (9.17) was signed on October 26 at 10:15 with RSA-PSS-SHA256 under chain 6. The previous signing service closed on November 29. Release candidate 18B (9.18-rc) and final artifact 18C (9.18) were signed on December 14 at 12:15 and December 15 at 03:10, respectively. Both used the same new ECDSA-P256 identity under chain 9. The three independent signing time records are 41, 42 and 43, respectively."
   },
   {
     "id": "b02",
-    "source": "访问与影响",
-    "fact": "签发只开放给构建网，镜像接受登记的托管更新方及企业伙伴。制品发布前限制查阅最长四个月，发布后公开。错签可能让自动更新带入错误程序，须停发整批并通知客户。"
+    "source": "Access and impact",
+    "fact": "Only the build network can reach the signing service. The mirror serves registered managed updaters and enterprise partners. Artifacts are restricted for up to four months before release and public afterwards. Signing the wrong program could distribute it through automatic updates. Suspend the entire batch and notify customers if that happens."
   },
   {
     "id": "b03",
-    "source": "分发记录",
-    "fact": "12月14日15:00候选18乙送到企业实验组，15:20验签通过。15日04:00正式18丙送托管更新，04:10企业正式发布挂起，04:12离线包准备完毕。04:22托管早期组启用18丙，04:25默认组仍运行17。"
+    "source": "Distribution log",
+    "fact": "On December 14, the enterprise lab received 18B at 15:00 and verified its signature at 15:20. On December 15, managed delivery received 18C at 04:00. Enterprise rollout went on hold at 04:10. The offline package was ready at 04:12. The early ring activated 18C at 04:22. The default ring was still running 17 at 04:25."
   },
   {
     "id": "b04",
-    "source": "发布签认",
-    "fact": "12月15日04:00至05:00只批托管早期组用18丙，默认组保持原版。企业只批实验组验证18乙，正式组需部署代表用现场信任包验18丙，离线组须有独立离线验证包及签认。"
+    "source": "Release authorisation",
+    "fact": "The December 15 approval covers 18C only in the managed early ring from 04:00 to 05:00. The default ring stays on its previous release. Enterprise approval covers only verification of 18B in the lab. Enterprise rollout requires a deployment representative to verify 18C using the on-site trust bundle. Offline delivery requires a separate verification kit and sign-off."
   },
   {
     "id": "b05",
-    "source": "值班答复",
-    "fact": "更新器拒收一次仍可运行旧版，允许推迟两天，双人四小时可复查纠正。签发身份整体失信的恢复能力没有演练结论。"
+    "source": "On-call update",
+    "fact": "After a single rejected update the client can still run its previous release. A delay of two days is acceptable. Two staff can review and correct the issue in four hours. No exercise has established whether recovery would succeed if the signing identity were no longer trusted."
   }
 ]

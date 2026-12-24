@@ -1,10 +1,10 @@
 [
   {
-    "system": "门店签收",
+    "system": "Store Delivery Receipts",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "门店签收 · 接入维护",
+      "answered_by": "Store Delivery Receipts / Connectivity Operations",
       "answers": {
         "reach": "partners"
       }
@@ -12,11 +12,11 @@
     "after_collection": 1
   },
   {
-    "system": "门店签收",
-    "function": "受理门店回签",
+    "system": "Store Delivery Receipts",
+    "function": "Accept signed store receipts",
     "body": {
       "subject": "function",
-      "answered_by": "门店签收 · 连续性管理",
+      "answered_by": "Store Delivery Receipts / Business Continuity",
       "answers": {
         "critical": "yes"
       }
@@ -24,11 +24,11 @@
     "after_collection": 1
   },
   {
-    "system": "门店签收",
-    "function": "受理门店回签",
+    "system": "Store Delivery Receipts",
+    "function": "Accept signed store receipts",
     "body": {
       "subject": "function",
-      "answered_by": "门店签收 · 连续性管理",
+      "answered_by": "Store Delivery Receipts / Business Continuity",
       "answers": {
         "irreversible": "no"
       }
@@ -36,11 +36,11 @@
     "after_collection": 1
   },
   {
-    "system": "门店签收",
-    "function": "受理门店回签",
+    "system": "Store Delivery Receipts",
+    "function": "Accept signed store receipts",
     "body": {
       "subject": "function",
-      "answered_by": "门店签收 · 连续性管理",
+      "answered_by": "Store Delivery Receipts / Business Continuity",
       "answers": {
         "consequence": "medium"
       }
@@ -48,11 +48,11 @@
     "after_collection": 1
   },
   {
-    "system": "门店签收",
-    "function": "受理门店回签",
+    "system": "Store Delivery Receipts",
+    "function": "Accept signed store receipts",
     "body": {
       "subject": "function",
-      "answered_by": "门店签收 · 档案岗",
+      "answered_by": "Store Delivery Receipts / Records Management",
       "answers": {
         "sensitive": "1-5"
       }
@@ -60,11 +60,11 @@
     "after_collection": 1
   },
   {
-    "system": "临时补传",
+    "system": "Late Reading Intake",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "临时补传 · 接入维护",
+      "answered_by": "Late Reading Intake / Connectivity Operations",
       "answers": {
         "reach": "partners"
       }
@@ -72,11 +72,11 @@
     "after_collection": 1
   },
   {
-    "system": "临时补传",
+    "system": "Late Reading Intake",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "临时补传 · 接入维护",
+      "answered_by": "Late Reading Intake / Connectivity Operations",
       "answers": {
         "reach": ""
       }
@@ -84,11 +84,11 @@
     "after_collection": 1
   },
   {
-    "system": "临时补传",
+    "system": "Late Reading Intake",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "临时补传 · 接入维护",
+      "answered_by": "Late Reading Intake / Connectivity Operations",
       "answers": {
         "reach": "internal"
       }
@@ -96,11 +96,11 @@
     "after_collection": 1
   },
   {
-    "system": "临时补传",
-    "function": "补录延误序号",
+    "system": "Late Reading Intake",
+    "function": "Record late readings by sequence number",
     "body": {
       "subject": "function",
-      "answered_by": "临时补传 · 连续性管理",
+      "answered_by": "Late Reading Intake / Business Continuity",
       "answers": {
         "critical": "no"
       }
@@ -108,11 +108,11 @@
     "after_collection": 1
   },
   {
-    "system": "临时补传",
-    "function": "补录延误序号",
+    "system": "Late Reading Intake",
+    "function": "Record late readings by sequence number",
     "body": {
       "subject": "function",
-      "answered_by": "临时补传 · 连续性管理",
+      "answered_by": "Late Reading Intake / Business Continuity",
       "answers": {
         "consequence": "medium"
       }
@@ -120,11 +120,11 @@
     "after_collection": 1
   },
   {
-    "system": "收件验核",
+    "system": "Shipment Intake Verification",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "收件验核 · 接入维护",
+      "answered_by": "Shipment Intake Verification / Connectivity Operations",
       "answers": {
         "reach": "internal"
       }
@@ -132,11 +132,11 @@
     "after_collection": 1
   },
   {
-    "system": "收件验核",
-    "function": "核准交接数据",
+    "system": "Shipment Intake Verification",
+    "function": "Verify shipment handover records",
     "body": {
       "subject": "function",
-      "answered_by": "收件验核 · 连续性管理",
+      "answered_by": "Shipment Intake Verification / Business Continuity",
       "answers": {
         "critical": "yes"
       }
@@ -144,11 +144,11 @@
     "after_collection": 1
   },
   {
-    "system": "收件验核",
-    "function": "核准交接数据",
+    "system": "Shipment Intake Verification",
+    "function": "Verify shipment handover records",
     "body": {
       "subject": "function",
-      "answered_by": "收件验核 · 连续性管理",
+      "answered_by": "Shipment Intake Verification / Business Continuity",
       "answers": {
         "irreversible": "yes"
       }
@@ -156,11 +156,11 @@
     "after_collection": 1
   },
   {
-    "system": "北库记录器读数补传",
+    "system": "Logger Upload Queue",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "北库记录器读数补传值班组",
+      "answered_by": "Logger Upload Queue Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -168,11 +168,11 @@
     "after_collection": 1
   },
   {
-    "system": "本封条序列和温区约束",
+    "system": "Shipment Limits Register",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "本封条序列和温区约束值班组",
+      "answered_by": "Shipment Limits Register Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -180,11 +180,11 @@
     "after_collection": 1
   },
   {
-    "system": "独立门店回单管道",
+    "system": "Store Receipt Feed",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "独立门店回单管道值班组",
+      "answered_by": "Store Receipt Feed Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -192,11 +192,11 @@
     "after_collection": 2
   },
   {
-    "system": "序号差分及重复读数核验",
+    "system": "Reading Sequence Check",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "序号差分及重复读数核验值班组",
+      "answered_by": "Reading Sequence Check Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -204,11 +204,11 @@
     "after_collection": 2
   },
   {
-    "system": "连续序列、差温和签名检查",
+    "system": "Temperature and Signature Check",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "连续序列、差温和签名检查值班组",
+      "answered_by": "Temperature and Signature Check Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -216,11 +216,11 @@
     "after_collection": 2
   },
   {
-    "system": "按站箱封条核独立回单",
+    "system": "Seal and Receipt Matching",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "按站箱封条核独立回单值班组",
+      "answered_by": "Seal and Receipt Matching Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -228,11 +228,11 @@
     "after_collection": 2
   },
   {
-    "system": "待核区是否继续留箱",
+    "system": "Cold Storage Hold Register",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "待核区是否继续留箱值班组",
+      "answered_by": "Cold Storage Hold Register Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -240,11 +240,11 @@
     "after_collection": 2
   },
   {
-    "system": "验核岗对当班复核交接",
+    "system": "Shift Handover",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "验核岗对当班复核交接值班组",
+      "answered_by": "Shift Handover Duty Team",
       "answers": {
         "reach": "internal"
       }

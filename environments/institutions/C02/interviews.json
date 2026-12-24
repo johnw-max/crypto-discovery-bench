@@ -1,10 +1,10 @@
 [
   {
-    "system": "北区正文事务",
-    "function": "北区正文事务",
+    "system": "North Region Document Transactions",
+    "function": "North Region Document Transactions",
     "body": {
       "subject": "function",
-      "answered_by": "北区正文事务 · 档案岗",
+      "answered_by": "North Region Document Transactions / Records Management",
       "answers": {
         "sensitive": "<1"
       }
@@ -12,11 +12,11 @@
     "after_collection": 1
   },
   {
-    "system": "北区正文事务",
-    "function": "北区正文事务",
+    "system": "North Region Document Transactions",
+    "function": "North Region Document Transactions",
     "body": {
       "subject": "function",
-      "answered_by": "北区正文事务 · 档案岗",
+      "answered_by": "North Region Document Transactions / Records Management",
       "answers": {
         "sensitive": ">5"
       }
@@ -24,11 +24,11 @@
     "after_collection": 2
   },
   {
-    "system": "北区正文事务",
+    "system": "North Region Document Transactions",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "北区正文事务 · 接入维护",
+      "answered_by": "North Region Document Transactions / Access Operations",
       "answers": {
         "reach": "partners"
       }
@@ -36,11 +36,11 @@
     "after_collection": 2
   },
   {
-    "system": "北区正文事务",
-    "function": "北区正文事务",
+    "system": "North Region Document Transactions",
+    "function": "North Region Document Transactions",
     "body": {
       "subject": "function",
-      "answered_by": "北区正文事务 · 连续性管理",
+      "answered_by": "North Region Document Transactions / Business Continuity",
       "answers": {
         "consequence": "high"
       }
@@ -48,11 +48,11 @@
     "after_collection": 2
   },
   {
-    "system": "北区搜索",
-    "function": "北区搜索",
+    "system": "North Region Search",
+    "function": "North Region Search",
     "body": {
       "subject": "function",
-      "answered_by": "北区搜索 · 档案岗",
+      "answered_by": "North Region Search / Records Management",
       "answers": {
         "sensitive": "1-5"
       }
@@ -60,11 +60,11 @@
     "after_collection": 2
   },
   {
-    "system": "北区搜索",
-    "function": "北区搜索",
+    "system": "North Region Search",
+    "function": "North Region Search",
     "body": {
       "subject": "function",
-      "answered_by": "北区搜索 · 连续性管理",
+      "answered_by": "North Region Search / Business Continuity",
       "answers": {
         "consequence": "medium"
       }
@@ -72,11 +72,11 @@
     "after_collection": 2
   },
   {
-    "system": "北区搜索",
-    "function": "北区搜索",
+    "system": "North Region Search",
+    "function": "North Region Search",
     "body": {
       "subject": "function",
-      "answered_by": "北区搜索 · 连续性管理",
+      "answered_by": "North Region Search / Business Continuity",
       "answers": {
         "irreversible": "no"
       }
@@ -84,11 +84,11 @@
     "after_collection": 2
   },
   {
-    "system": "北区备份恢复",
-    "function": "北区备份恢复",
+    "system": "North Region Backup and Recovery",
+    "function": "North Region Backup and Recovery",
     "body": {
       "subject": "function",
-      "answered_by": "北区备份恢复 · 连续性管理",
+      "answered_by": "North Region Backup and Recovery / Business Continuity",
       "answers": {
         "consequence": "high"
       }
@@ -96,11 +96,11 @@
     "after_collection": 2
   },
   {
-    "system": "托管包装暂存变更",
+    "system": "Managed Wrapping Change Notice",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "托管包装暂存变更值班组",
+      "answered_by": "Managed Wrapping Change Notice Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -108,11 +108,11 @@
     "after_collection": 2
   },
   {
-    "system": "租户生产授权窗口",
+    "system": "Tenant Production Grant Window",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "租户生产授权窗口值班组",
+      "answered_by": "Tenant Production Grant Window Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -120,11 +120,11 @@
     "after_collection": 1
   },
   {
-    "system": "隔离存储读回记录",
+    "system": "Isolated Storage Readback",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "隔离存储读回记录值班组",
+      "answered_by": "Isolated Storage Readback Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -132,11 +132,11 @@
     "after_collection": 2
   },
   {
-    "system": "租户端确认记录",
+    "system": "Tenant Acknowledgments",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "租户端确认记录值班组",
+      "answered_by": "Tenant Acknowledgments Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -144,11 +144,11 @@
     "after_collection": 1
   },
   {
-    "system": "原指针与租户授权校验",
+    "system": "Pointer and Grant Check",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "原指针与租户授权校验值班组",
+      "answered_by": "Pointer and Grant Check Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -156,11 +156,11 @@
     "after_collection": 2
   },
   {
-    "system": "暂存目标版本读回勾对",
+    "system": "Staged Version Readback Check",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "暂存目标版本读回勾对值班组",
+      "answered_by": "Staged Version Readback Check Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -168,11 +168,11 @@
     "after_collection": 2
   },
   {
-    "system": "读回到签收的因果次序",
+    "system": "Readback and Receipt Sequence",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "读回到签收的因果次序值班组",
+      "answered_by": "Readback and Receipt Sequence Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -180,11 +180,11 @@
     "after_collection": 2
   },
   {
-    "system": "正文指针提交待办",
+    "system": "Document Pointer Commit Queue",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "正文指针提交待办值班组",
+      "answered_by": "Document Pointer Commit Queue Duty Team",
       "answers": {
         "reach": "internal"
       }

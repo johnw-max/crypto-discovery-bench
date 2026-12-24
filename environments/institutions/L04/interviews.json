@@ -1,10 +1,10 @@
 [
   {
-    "system": "回执登记",
+    "system": "Hub Receipt Register",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "回执登记 · 接入维护",
+      "answered_by": "Hub Receipt Register - Access Operations",
       "answers": {
         "reach": "partners"
       }
@@ -12,11 +12,11 @@
     "after_collection": 1
   },
   {
-    "system": "回执登记",
-    "function": "分拨中心回单核对",
+    "system": "Hub Receipt Register",
+    "function": "Reconcile sorting hub receipts",
     "body": {
       "subject": "function",
-      "answered_by": "回执登记 · 连续性管理",
+      "answered_by": "Hub Receipt Register - Continuity Management",
       "answers": {
         "critical": "yes"
       }
@@ -24,11 +24,11 @@
     "after_collection": 1
   },
   {
-    "system": "回执登记",
-    "function": "分拨中心回单核对",
+    "system": "Hub Receipt Register",
+    "function": "Reconcile sorting hub receipts",
     "body": {
       "subject": "function",
-      "answered_by": "回执登记 · 连续性管理",
+      "answered_by": "Hub Receipt Register - Continuity Management",
       "answers": {
         "irreversible": "no"
       }
@@ -36,11 +36,11 @@
     "after_collection": 1
   },
   {
-    "system": "回执登记",
-    "function": "分拨中心回单核对",
+    "system": "Hub Receipt Register",
+    "function": "Reconcile sorting hub receipts",
     "body": {
       "subject": "function",
-      "answered_by": "回执登记 · 档案岗",
+      "answered_by": "Hub Receipt Register - Records Management",
       "answers": {
         "sensitive": "1-5"
       }
@@ -48,7 +48,7 @@
     "after_collection": 1
   },
   {
-    "system": "分件合票",
+    "system": "Parcel Consolidation System",
     "function": null,
     "body": {
       "subject": "system",
@@ -60,11 +60,11 @@
     "after_collection": 1
   },
   {
-    "system": "分件合票",
+    "system": "Parcel Consolidation System",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "分件合票 · 接入维护",
+      "answered_by": "Parcel Consolidation System - Access Operations",
       "answers": {
         "reach": "internal"
       }
@@ -72,11 +72,11 @@
     "after_collection": 1
   },
   {
-    "system": "分件合票",
-    "function": "合并分区交单",
+    "system": "Parcel Consolidation System",
+    "function": "Consolidate zone submissions",
     "body": {
       "subject": "function",
-      "answered_by": "分件合票 · 连续性管理",
+      "answered_by": "Parcel Consolidation System - Continuity Management",
       "answers": {
         "critical": "yes"
       }
@@ -84,11 +84,11 @@
     "after_collection": 1
   },
   {
-    "system": "分件合票",
-    "function": "合并分区交单",
+    "system": "Parcel Consolidation System",
+    "function": "Consolidate zone submissions",
     "body": {
       "subject": "function",
-      "answered_by": "分件合票 · 连续性管理",
+      "answered_by": "Parcel Consolidation System - Continuity Management",
       "answers": {
         "irreversible": "no"
       }
@@ -96,11 +96,11 @@
     "after_collection": 1
   },
   {
-    "system": "分件合票",
-    "function": "合并分区交单",
+    "system": "Parcel Consolidation System",
+    "function": "Consolidate zone submissions",
     "body": {
       "subject": "function",
-      "answered_by": "分件合票 · 连续性管理",
+      "answered_by": "Parcel Consolidation System - Continuity Management",
       "answers": {
         "consequence": "medium"
       }
@@ -108,11 +108,11 @@
     "after_collection": 1
   },
   {
-    "system": "原件柜",
-    "function": "保留原版件数凭据",
+    "system": "Parcel Evidence Archive",
+    "function": "Retain original parcel count records",
     "body": {
       "subject": "function",
-      "answered_by": "原件柜 · 档案岗",
+      "answered_by": "Parcel Evidence Archive - Records Management",
       "answers": {
         "sensitive": ">5"
       }
@@ -120,11 +120,11 @@
     "after_collection": 1
   },
   {
-    "system": "原件柜",
-    "function": "保留原版件数凭据",
+    "system": "Parcel Evidence Archive",
+    "function": "Retain original parcel count records",
     "body": {
       "subject": "function",
-      "answered_by": "原件柜 · 档案岗",
+      "answered_by": "Parcel Evidence Archive - Records Management",
       "answers": {
         "sensitive": ""
       }
@@ -132,11 +132,11 @@
     "after_collection": 1
   },
   {
-    "system": "原件柜",
-    "function": "保留原版件数凭据",
+    "system": "Parcel Evidence Archive",
+    "function": "Retain original parcel count records",
     "body": {
       "subject": "function",
-      "answered_by": "原件柜 · 档案岗",
+      "answered_by": "Parcel Evidence Archive - Records Management",
       "answers": {
         "sensitive": "1-5"
       }
@@ -144,11 +144,11 @@
     "after_collection": 1
   },
   {
-    "system": "原件柜",
+    "system": "Parcel Evidence Archive",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "原件柜 · 接入维护",
+      "answered_by": "Parcel Evidence Archive - Access Operations",
       "answers": {
         "reach": "internal"
       }
@@ -156,11 +156,11 @@
     "after_collection": 1
   },
   {
-    "system": "西区交单分件簿",
+    "system": "West Zone Parcel Register",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "西区交单分件簿值班组",
+      "answered_by": "West Zone Handover Team",
       "answers": {
         "reach": "internal"
       }
@@ -168,11 +168,11 @@
     "after_collection": 1
   },
   {
-    "system": "东区件数与同号重复",
+    "system": "East Zone Parcel Ledger",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "东区件数与同号重复值班组",
+      "answered_by": "East Zone Handover Team",
       "answers": {
         "reach": "internal"
       }
@@ -180,11 +180,11 @@
     "after_collection": 1
   },
   {
-    "system": "日结预报清单",
+    "system": "Advance Manifest Register",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "日结预报清单值班组",
+      "answered_by": "Dispatch Planning",
       "answers": {
         "reach": "internal"
       }
@@ -192,11 +192,11 @@
     "after_collection": 2
   },
   {
-    "system": "登记中心正式和演习回单",
+    "system": "Hub Receipt Intake Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "登记中心正式和演习回单值班组",
+      "answered_by": "Hub Handover Team",
       "answers": {
         "reach": "internal"
       }
@@ -204,11 +204,11 @@
     "after_collection": 2
   },
   {
-    "system": "西区标签编码与分件总数",
+    "system": "Parcel Label Validation Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "西区标签编码与分件总数值班组",
+      "answered_by": "West Zone Operations",
       "answers": {
         "reach": "internal"
       }
@@ -216,11 +216,11 @@
     "after_collection": 2
   },
   {
-    "system": "两区同流水分开计件",
+    "system": "Zone Consolidation Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "两区同流水分开计件值班组",
+      "answered_by": "Consolidation Operations",
       "answers": {
         "reach": "internal"
       }
@@ -228,11 +228,11 @@
     "after_collection": 2
   },
   {
-    "system": "日结清单、计数和正式回单",
+    "system": "Parcel Reconciliation System",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "日结清单、计数和正式回单值班组",
+      "answered_by": "Settlement Reconciliation",
       "answers": {
         "reach": "internal"
       }
@@ -240,11 +240,11 @@
     "after_collection": 2
   },
   {
-    "system": "分件合票复核交班",
+    "system": "Closing Review Register",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "分件合票复核交班值班组",
+      "answered_by": "Hub Settlement Team",
       "answers": {
         "reach": "internal"
       }

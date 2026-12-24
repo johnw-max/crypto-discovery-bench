@@ -6,7 +6,7 @@
     "active": "TB-12",
     "stored": "TB-12",
     "required": [
-      "质量岗"
+      "Quality"
     ]
   },
   "MB-54": {
@@ -16,8 +16,8 @@
     "active": "TB-09",
     "stored": "TB-12",
     "required": [
-      "质量岗",
-      "整机方"
+      "Quality",
+      "OEM"
     ]
   }
 }

@@ -1,22 +1,22 @@
 [
   {
     "id": "b06",
-    "source": "接收方回执",
-    "fact": "00:57实验接受L41，01:08员工应用接受E41，01:12合作代理接受P41，01:17作业入口接受71。01:24以RSA-15核过2018年一份原报表。所交回执仅此五条，外部代理缓存和手机日志未交。"
+    "source": "Recipient receipts",
+    "fact": "Integration-Test accepted L41 at 00:57. The employee application accepted E41 at 01:08. The Partner broker accepted P41 at 01:12. Batch access accepted 71 at 01:17. At 01:24 RSA-15 verified one original report from 2018. Only these five receipts were supplied. Neither the Partner cache nor mobile logs were provided."
   },
   {
     "id": "b07",
-    "source": "业务复会",
-    "fact": "值班员初评员工中断影响一般，主管核实人工登记只能排队，误登涉及人事资料披露，后果重大。资料保密四年。独立应急桌面四十分钟可接管，允许中断两小时。敏感操作还需复核。客户误登会引发重大合同争议，对方离线承受期未报。"
+    "source": "Business follow-up",
+    "fact": "The duty officer initially rated the impact of employee disruption as moderate. The supervisor confirmed that manual registration only queues requests and that an incorrect sign-in can expose personnel data with severe consequences. Keep the data confidential for four years. A separate emergency workstation can take over in forty minutes. Two hours of disruption are allowed. Sensitive actions require additional review. Incorrect customer sign-in would cause a major contract dispute. The partner has not reported its downtime tolerance."
   },
   {
     "id": "b08",
-    "source": "回切卡",
-    "fact": "试点遇签名拒绝先停新流量，身份和工作台双方签字恢复已验证旧路由，刷新接收缓存并追实际回调。扩大前核接收缓存、登录回单和回退演练。外部代理须亲验新登录、旧缓存与回切。"
+    "source": "Rollback instructions",
+    "fact": "If a signature is rejected during the pilot, first suspend new traffic. The identity and workstation teams must both sign off before restoring the previously verified route. Refresh the receiving cache and trace the actual callback. Before expansion, check the receiving cache, sign-in receipt and rollback exercise. The Partner broker must independently verify the new sign-in, old cache and rollback."
   },
   {
     "id": "b09",
-    "source": "档案岗",
-    "fact": "报表保密十二年，旧签验证至2034年底。2017至2021每年抽件交档案岗签收，验收前保留原验证功能。"
+    "source": "Records desk",
+    "fact": "Keep reports confidential for twelve years. Historical signatures must remain verifiable through the end of 2034. Obtain records desk sign-off on a sample from each year from 2017 through 2021. Retain the original verification capability pending acceptance."
   }
 ]

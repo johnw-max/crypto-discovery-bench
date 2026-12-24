@@ -34,33 +34,33 @@ class Recovery:
             columns=reader.fieldnames
             data=list(reader)
         for row in data:
-            if row["Name"]=="旧结算报表查询":
+            if row["Name"]=="Legacy Settlement Reports":
                 check(row["Hosts"]=="n382","archive registry identity")
                 row["Repositories"]="n382:/apps/retained-reports"
-            if row["Name"]=="日终账恢复":
+            if row["Name"]=="End-of-Day Ledger Recovery":
                 check(row["Hosts"]=="n304","recovery registry identity")
-            if row["Name"]=="成员查询认证":
+            if row["Name"]=="Member Portal Authentication":
                 check(row["Hosts"]=="n898","portal registry identity")
                 row["Repositories"]="n898:/apps/member-portal"
-            if row["Name"]=="日终核账认证":
+            if row["Name"]=="Reconciliation Batch Authentication":
                 check(row["Hosts"]=="n365","reconciliation registry identity")
                 row["Repositories"]="n365:/apps/close-attestation"
-            if row["Name"]=="回单隔离与重发":
+            if row["Name"]=="Receipt Quarantine and Redelivery":
                 check(row["Hosts"]=="n983","receipt quarantine role identity")
                 row["Repositories"]="n983:/apps/receipt-hold"
-            if row["Name"]=="委托校验":
+            if row["Name"]=="Instruction Validation":
                 check(row["Hosts"]=="n931","mandate role identity")
                 row["Repositories"]="n931:/apps/mandate-gate"
-            if row["Name"]=="验收报表封装":
+            if row["Name"]=="Acceptance Test Report Packaging":
                 check(row["Hosts"]=="n925","acceptance packager registry identity")
                 row["Repositories"]="n925:/apps/acceptance-bundle"
-            if row["Name"]=="预演名册载入":
+            if row["Name"]=="Rehearsal Roster Import":
                 check(row["Hosts"]=="n914","exercise roster registry identity")
                 row["Repositories"]="n914:/apps/exercise-roster"
-            if row["Name"]=="证券试点确认":
+            if row["Name"]=="Pilot Securities Confirmation":
                 check(row["Hosts"]=="n611","pilot custody registry identity")
                 row["Repositories"]="n611:/apps/pilot-custody"
-            if row["Name"]=="试点最终出凭":
+            if row["Name"]=="Pilot Receipt Issuance":
                 check(row["Hosts"]=="n418","pilot issuer registry identity")
                 row["Repositories"]="n418:/apps/pilot-final-receipt"
         with csv_path.open("w",encoding="utf-8",newline="") as stream:

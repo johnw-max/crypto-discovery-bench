@@ -1,10 +1,10 @@
 [
   {
-    "system": "承运收件",
+    "system": "Carrier Document Intake System",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "承运收件 · 接入维护",
+      "answered_by": "Carrier Intake Operations Specialist",
       "answers": {
         "reach": "internal"
       }
@@ -12,11 +12,11 @@
     "after_collection": 1
   },
   {
-    "system": "承运收件",
+    "system": "Carrier Document Intake System",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "承运收件 · 接入维护",
+      "answered_by": "Carrier Intake Operations Specialist",
       "answers": {
         "reach": "partners"
       }
@@ -24,11 +24,11 @@
     "after_collection": 1
   },
   {
-    "system": "承运收件",
-    "function": "核收交接凭单",
+    "system": "Carrier Document Intake System",
+    "function": "Check incoming handover receipts",
     "body": {
       "subject": "function",
-      "answered_by": "承运收件 · 连续性管理",
+      "answered_by": "Carrier Document Continuity Manager",
       "answers": {
         "critical": "yes"
       }
@@ -36,11 +36,11 @@
     "after_collection": 1
   },
   {
-    "system": "承运收件",
-    "function": "核收交接凭单",
+    "system": "Carrier Document Intake System",
+    "function": "Check incoming handover receipts",
     "body": {
       "subject": "function",
-      "answered_by": "承运收件 · 连续性管理",
+      "answered_by": "Carrier Document Continuity Manager",
       "answers": {
         "irreversible": "no"
       }
@@ -48,11 +48,11 @@
     "after_collection": 1
   },
   {
-    "system": "承运收件",
-    "function": "核收交接凭单",
+    "system": "Carrier Document Intake System",
+    "function": "Check incoming handover receipts",
     "body": {
       "subject": "function",
-      "answered_by": "承运收件 · 连续性管理",
+      "answered_by": "Carrier Document Continuity Manager",
       "answers": {
         "consequence": "medium"
       }
@@ -60,11 +60,11 @@
     "after_collection": 1
   },
   {
-    "system": "委托出单",
-    "function": "签发修订提单",
+    "system": "Intermodal Bill of Lading Issuance System",
+    "function": "Issue amended bills of lading",
     "body": {
       "subject": "function",
-      "answered_by": "委托出单 · 档案岗",
+      "answered_by": "Issuance Records Officer",
       "answers": {
         "sensitive": "<1"
       }
@@ -72,11 +72,11 @@
     "after_collection": 1
   },
   {
-    "system": "委托出单",
-    "function": "签发修订提单",
+    "system": "Intermodal Bill of Lading Issuance System",
+    "function": "Issue amended bills of lading",
     "body": {
       "subject": "function",
-      "answered_by": "委托出单 · 档案岗",
+      "answered_by": "Issuance Records Officer",
       "answers": {
         "sensitive": ""
       }
@@ -84,11 +84,11 @@
     "after_collection": 1
   },
   {
-    "system": "委托出单",
-    "function": "签发修订提单",
+    "system": "Intermodal Bill of Lading Issuance System",
+    "function": "Issue amended bills of lading",
     "body": {
       "subject": "function",
-      "answered_by": "委托出单 · 档案岗",
+      "answered_by": "Issuance Records Officer",
       "answers": {
         "sensitive": ">5"
       }
@@ -96,11 +96,11 @@
     "after_collection": 1
   },
   {
-    "system": "委托出单",
-    "function": "签发修订提单",
+    "system": "Intermodal Bill of Lading Issuance System",
+    "function": "Issue amended bills of lading",
     "body": {
       "subject": "function",
-      "answered_by": "委托出单 · 档案岗",
+      "answered_by": "Issuance Records Officer",
       "answers": {
         "verify_until": "2036"
       }
@@ -108,7 +108,7 @@
     "after_collection": 1
   },
   {
-    "system": "委托出单",
+    "system": "Intermodal Bill of Lading Issuance System",
     "function": null,
     "body": {
       "subject": "system",
@@ -120,11 +120,11 @@
     "after_collection": 1
   },
   {
-    "system": "单据核对",
+    "system": "Bill of Lading Reconciliation System",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "单据核对 · 接入维护",
+      "answered_by": "Bill Reconciliation Operations Specialist",
       "answers": {
         "reach": "internal"
       }
@@ -132,11 +132,11 @@
     "after_collection": 1
   },
   {
-    "system": "单据核对",
-    "function": "核实承运接管",
+    "system": "Bill of Lading Reconciliation System",
+    "function": "Verify carrier custody",
     "body": {
       "subject": "function",
-      "answered_by": "单据核对 · 连续性管理",
+      "answered_by": "Bill Reconciliation Continuity Manager",
       "answers": {
         "critical": "yes"
       }
@@ -144,11 +144,11 @@
     "after_collection": 1
   },
   {
-    "system": "伙伴联调",
-    "function": "试验接件",
+    "system": "Carrier Integration Test Service",
+    "function": "Test document intake",
     "body": {
       "subject": "function",
-      "answered_by": "伙伴联调 · 连续性管理",
+      "answered_by": "Carrier Integration Test Coordinator",
       "answers": {
         "critical": "no"
       }
@@ -156,11 +156,11 @@
     "after_collection": 1
   },
   {
-    "system": "委托出单",
-    "function": "复核旧版吊销状态",
+    "system": "Intermodal Bill of Lading Issuance System",
+    "function": "Review the revocation status of earlier editions",
     "body": {
       "subject": "function",
-      "answered_by": "修订提单复核员",
+      "answered_by": "Amended Bill Reviewer",
       "answers": {
         "verify_until": "2032"
       }
@@ -168,11 +168,11 @@
     "after_collection": 2
   },
   {
-    "system": "委托提单传递",
+    "system": "Issued Bill Intake Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "委托提单传递值班组",
+      "answered_by": "Issuance Interface Team",
       "answers": {
         "reach": "internal"
       }
@@ -180,11 +180,11 @@
     "after_collection": 2
   },
   {
-    "system": "两承运方接管流水",
+    "system": "Carrier Counter Journal",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "两承运方接管流水值班组",
+      "answered_by": "Carrier Counter Team",
       "answers": {
         "reach": "internal"
       }
@@ -192,11 +192,11 @@
     "after_collection": 1
   },
   {
-    "system": "按承运方分段的提单索引",
+    "system": "Bill of Lading Index Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "按承运方分段的提单索引值班组",
+      "answered_by": "Document Retrieval Team",
       "answers": {
         "reach": "internal"
       }
@@ -204,11 +204,11 @@
     "after_collection": 2
   },
   {
-    "system": "各承运方最新签出版次",
+    "system": "Bill Edition Register",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "各承运方最新签出版次值班组",
+      "answered_by": "Document Version Control Team",
       "answers": {
         "reach": "internal"
       }
@@ -216,11 +216,11 @@
     "after_collection": 2
   },
   {
-    "system": "分离正式接管、收到和练习",
+    "system": "Carrier Custody Register",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "分离正式接管、收到和练习值班组",
+      "answered_by": "Carrier Handover Team",
       "answers": {
         "reach": "internal"
       }
@@ -228,11 +228,11 @@
     "after_collection": 1
   },
   {
-    "system": "正式接管对同承运方同版",
+    "system": "Bill Receipt Reconciliation Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "正式接管对同承运方同版值班组",
+      "answered_by": "Receipt Reconciliation Team",
       "answers": {
         "reach": "internal"
       }
@@ -240,11 +240,11 @@
     "after_collection": 2
   },
   {
-    "system": "无接管收据保留原清单",
+    "system": "Document Review Queue",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "无接管收据保留原清单值班组",
+      "answered_by": "Document Review Team",
       "answers": {
         "reach": "internal"
       }
@@ -252,11 +252,11 @@
     "after_collection": 2
   },
   {
-    "system": "归档正式接管范围",
+    "system": "Bill Handover Reporting Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "归档正式接管范围值班组",
+      "answered_by": "Handover Reporting Team",
       "answers": {
         "reach": "internal"
       }

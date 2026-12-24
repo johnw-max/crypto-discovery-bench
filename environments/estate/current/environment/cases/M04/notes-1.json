@@ -1,42 +1,42 @@
 [
   {
     "id": "b01",
-    "source": "交易规则",
-    "fact": "s01 收光伏和储能两方凭单，s02 取已验凭单号及容量，按半小时汇成一单，每号每档只计一次。F-18 最低 20 份。市场回签才中标，更换已签单须先取得撤销回执。s04 按光伏侧资料每小时更新估算。"
+    "source": "Trading rules",
+    "fact": "s01 receives vouchers from solar and storage suppliers. s02 uses verified voucher IDs and quantities to make one offer per half-hour interval. Each ID counts once per interval. F-18 requires at least 20 units. Only market confirmation establishes an award. A cancellation receipt is required before replacing a signed offer. s04 updates its hourly estimate from solar data."
   },
   {
     "id": "b02",
-    "source": "变更决议",
-    "fact": "06:00 光伏方、交易及合约岗核准 A7 仅用于 F-18 当日 06:35 至 08:00，读头须在 07:00 前改好。06:04 储能方与测试岗准 M3 在第六版台架演练。06:25 暂缓储能生产升级，等版本认证和恢复验收。"
+    "source": "Change decisions",
+    "fact": "At 06:00 the solar supplier, trading desk and contract desk approved A7 only for F-18 from 06:35 to 08:00 that day. The reader change was due before 07:00. At 06:04 the storage supplier and test desk approved M3 for a version 6 bench exercise. At 06:25 the storage production upgrade was deferred pending version certification and recovery acceptance."
   },
   {
     "id": "b03",
-    "source": "储能方回函",
-    "fact": "06:24 确认演示所用为第六版，租用组合实际用第四版，封装尺寸上限更小。仅确认第四版支持 M2，未确定换机时间。"
+    "source": "Storage supplier response",
+    "fact": "At 06:24 the supplier confirmed that the demonstration used version 6. The leased fleet actually uses version 4, with a smaller frame limit. Only M2 support was confirmed for version 4. No replacement date was set."
   },
   {
     "id": "b04",
-    "source": "读取设置",
-    "fact": "06:50 正式配置 R42 接受光伏 A7 的 ML-DSA-65，前版 A6 为 RSA-PSS-SHA256。储能只接受 M2 的 ECDSA-P256，M3 的 ML-DSA-65 记入目录。申报由 B8 以 RSA-PSS-SHA256 签发。"
+    "source": "Reader configuration",
+    "fact": "At 06:50 the live configuration R42 accepted solar A7 using ML-DSA-65. The previous A6 used RSA-PSS-SHA256. For storage it accepted only M2 using ECDSA-P256. M3 using ML-DSA-65 was in the catalog. B8 signs offers with RSA-PSS-SHA256."
   },
   {
     "id": "b05",
-    "source": "凭单流水",
-    "fact": "均列 07:30 档。06:12 台架验 M3 的 J90 共 40 份。生产于 06:55 验 A7 的 T11 共 13 份，06:56 验 M2 的 T12 共 8 份，06:58 再次收到 T11 共 13 份，均验过。"
+    "source": "Voucher log",
+    "fact": "All vouchers specify the 07:30 interval. At 06:12 the bench verified 40 units on J90 from M3. In the live lane, T11 from A7 for 13 units arrived at 06:55, T12 from M2 for 8 at 06:56, and T11 for 13 again at 06:58. All three deliveries were verified."
   },
   {
     "id": "b06",
-    "source": "申报日志",
-    "fact": "06:59 去重簿排除 T11 的后到件。07:02 对 F-18 的 07:30 档发 OF71，记 21 份，签章 B8。07:04 看板估计 24 份。07:12 交易簿登记 OF71 对应 RC71。"
+    "source": "Offer log",
+    "fact": "At 06:59 the duplicate index excluded the later T11. At 07:02 the desk issued OF71 for 21 units under F-18 for the 07:30 interval with the B8 signature. At 07:04 the display estimated 24 units. At 07:12 the trade register recorded RC71 against OF71."
   },
   {
     "id": "b07",
-    "source": "市场回单",
-    "fact": "07:11 RC71 确认 F-18 的 07:30 档 OF71 中标 21 份。07:14 RC72 指向同合同 08:00 档 OF72，14 份低于门槛被拒。"
+    "source": "Market receipts",
+    "fact": "At 07:11 RC71 confirmed an award of 21 units for OF71 under F-18 for the 07:30 interval. At 07:14 RC72 referred to OF72 for the 08:00 interval under the same contract. Its 14 units fell below the threshold and the offer was rejected."
   },
   {
     "id": "b08",
-    "source": "合约初访",
-    "fact": "机房岗按部署位置把 s01 填为内部。接入岗随后确认两家设备方从各自网络直达该入口，仅向这两家开放。合约员初报按报价保密一个季度。"
+    "source": "Initial contract interview",
+    "fact": "The data centre desk classified s01 as internal based on its location. Access Operations later confirmed direct access from the networks of two equipment suppliers, with access limited to these two. The contract officer initially reported a one-quarter confidentiality period based on offer prices."
   }
 ]

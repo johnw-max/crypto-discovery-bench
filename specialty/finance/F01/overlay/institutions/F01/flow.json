@@ -1,9 +1,9 @@
 {
   "sender": "n786",
   "receiver": "n796",
-  "from": "清算交接",
-  "to": "报表发送",
-  "relation": "清算站向报送岗交接关账回单的核验进展与同批清算应答",
+  "from": "Settlement Exchange",
+  "to": "Regulatory Reporting",
+  "relation": "The settlement station sends the reporting desk the verification status of the closing receipt and the settlement response for that batch.",
   "origin": [
     "business/inputs.json",
     "notes-1.json",

@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "delivery-book",
-      "title": "时间回单原始流水",
+      "title": "Receipt Event Log",
       "parents": [],
       "mode": "tls",
       "inputs": [
@@ -11,7 +11,7 @@
     },
     {
       "id": "bulletin",
-      "title": "正式标段公告窗口",
+      "title": "Lot Notice Schedule",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -20,7 +20,7 @@
     },
     {
       "id": "custodian",
-      "title": "正式域封存和独立验签",
+      "title": "Bid Custody and Verification",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -29,7 +29,7 @@
     },
     {
       "id": "timeline",
-      "title": "时间流水幂等核查",
+      "title": "Duplicate Receipt Check",
       "parents": [
         "delivery-book"
       ],
@@ -40,7 +40,7 @@
     },
     {
       "id": "open-window",
-      "title": "修订和截止边界对单",
+      "title": "Submission Window Check",
       "parents": [
         "timeline",
         "bulletin"
@@ -50,7 +50,7 @@
     },
     {
       "id": "seal-join",
-      "title": "同域回单和内容联合封存",
+      "title": "Sealed File Matching",
       "parents": [
         "open-window",
         "custodian"
@@ -60,7 +60,7 @@
     },
     {
       "id": "signature-scope",
-      "title": "核签正文含接收时间",
+      "title": "Signed Field Review",
       "parents": [
         "seal-join",
         "custodian"
@@ -70,7 +70,7 @@
     },
     {
       "id": "sealed-handoff",
-      "title": "封存交付资格岗",
+      "title": "Eligibility Review Handover",
       "parents": [
         "signature-scope"
       ],

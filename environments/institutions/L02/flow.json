@@ -1,9 +1,9 @@
 {
   "sender": "n274",
   "receiver": "n966",
-  "from": "北库回传",
-  "to": "收件验核",
-  "relation": "北库把箱内读数和补录上送，验核岗从另一个渠道收到门店回单。",
+  "from": "North Warehouse Logger Upload",
+  "to": "Shipment Intake Verification",
+  "relation": "The North warehouse sends readings from the logger inside each box, including late entries. The verification desk receives signed store receipts through a separate channel.",
   "origin": [
     "business/arrivals.csv",
     "business/seals.json",
@@ -13,7 +13,7 @@
   ],
   "steps": [
     {
-      "at": "06:10 首轮封条与读数核对",
+      "at": "06:10 First check of the seal and readings",
       "input": {
         "site": "north",
         "box": "X3",
@@ -59,7 +59,7 @@
       }
     },
     {
-      "at": "06:44 本封条回单到件",
+      "at": "06:44 Receipt for the current seal arrives",
       "input": {
         "site": "north",
         "box": "X3",

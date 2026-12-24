@@ -1,10 +1,10 @@
 [
   {
-    "system": "制品分发",
+    "system": "Artifact Distribution Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "制品分发 · 接入维护",
+      "answered_by": "Distribution Operations",
       "answers": {
         "reach": "partners"
       }
@@ -12,11 +12,11 @@
     "after_collection": 1
   },
   {
-    "system": "在线制品签发",
+    "system": "Release Signing Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "在线制品签发 · 接入维护",
+      "answered_by": "Release Signing Operations",
       "answers": {
         "reach": "internal"
       }
@@ -24,11 +24,11 @@
     "after_collection": 1
   },
   {
-    "system": "在线制品签发",
+    "system": "Release Signing Service",
     "function": "online release signing",
     "body": {
       "subject": "function",
-      "answered_by": "在线制品签发 · 连续性管理",
+      "answered_by": "Release Signing Continuity Officer",
       "answers": {
         "consequence": "high"
       }
@@ -36,11 +36,11 @@
     "after_collection": 1
   },
   {
-    "system": "在线制品签发",
+    "system": "Release Signing Service",
     "function": "online release signing",
     "body": {
       "subject": "function",
-      "answered_by": "在线制品签发 · 档案岗",
+      "answered_by": "Signing Records Custodian",
       "answers": {
         "sensitive": "<1"
       }
@@ -48,11 +48,11 @@
     "after_collection": 1
   },
   {
-    "system": "冷备安装与回退",
+    "system": "Disaster Recovery Installation System",
     "function": "cold install and rollback",
     "body": {
       "subject": "function",
-      "answered_by": "冷备安装与回退 · 连续性管理",
+      "answered_by": "Disaster Recovery Manager",
       "answers": {
         "consequence": "high"
       }
@@ -60,11 +60,11 @@
     "after_collection": 2
   },
   {
-    "system": "托管更新",
+    "system": "Managed Application Update Service",
     "function": "managed cloud updater",
     "body": {
       "subject": "function",
-      "answered_by": "托管更新 · 连续性管理",
+      "answered_by": "Managed Application Continuity Officer",
       "answers": {
         "irreversible": "no"
       }
@@ -72,11 +72,11 @@
     "after_collection": 2
   },
   {
-    "system": "旧版交付件接收",
+    "system": "Artifact Intake Register",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "旧版交付件接收值班组",
+      "answered_by": "Artifact Intake Team",
       "answers": {
         "reach": "internal"
       }
@@ -84,11 +84,11 @@
     "after_collection": 2
   },
   {
-    "system": "乙站恢复清单",
+    "system": "Recovery Site Manifest Repository",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "乙站恢复清单值班组",
+      "answered_by": "Recovery Planning Team",
       "answers": {
         "reach": "internal"
       }
@@ -96,11 +96,11 @@
     "after_collection": 1
   },
   {
-    "system": "站内签发链台账",
+    "system": "Recovery Site Issuer Directory",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "站内签发链台账值班组",
+      "answered_by": "Recovery Site Trust Team",
       "answers": {
         "reach": "internal"
       }
@@ -108,11 +108,11 @@
     "after_collection": 1
   },
   {
-    "system": "时间见证本地保管",
+    "system": "Recovery Site Signing Time Index",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "时间见证本地保管值班组",
+      "answered_by": "Recovery Site Records Team",
       "answers": {
         "reach": "internal"
       }
@@ -120,11 +120,11 @@
     "after_collection": 2
   },
   {
-    "system": "制品唯一交付归档",
+    "system": "Recovery Copy Selection Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "制品唯一交付归档值班组",
+      "answered_by": "Recovery Copy Management Team",
       "answers": {
         "reach": "internal"
       }
@@ -132,11 +132,11 @@
     "after_collection": 2
   },
   {
-    "system": "交付链与恢复信任勾对",
+    "system": "Issuer Chain Reconciliation Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "交付链与恢复信任勾对值班组",
+      "answered_by": "Recovery Chain Review Team",
       "answers": {
         "reach": "internal"
       }
@@ -144,11 +144,11 @@
     "after_collection": 2
   },
   {
-    "system": "制品与本地见证匹配",
+    "system": "Signing Time Reconciliation Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "制品与本地见证匹配值班组",
+      "answered_by": "Signing Time Review Team",
       "answers": {
         "reach": "internal"
       }
@@ -156,11 +156,11 @@
     "after_collection": 1
   },
   {
-    "system": "恢复前原件验核交接",
+    "system": "Recovery Readiness Review Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "恢复前原件验核交接值班组",
+      "answered_by": "Recovery Review Team",
       "answers": {
         "reach": "internal"
       }

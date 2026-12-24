@@ -1,32 +1,32 @@
 [
   {
     "id": "b01",
-    "source": "渠道说明",
-    "fact": "网页公开，鉴定收件仅签约方可用。鉴定机构自行签发，平台收签名件并另做封存，不接管鉴定方签署设备。"
+    "source": "Channel guide",
+    "fact": "The website is public. Only contracted partners can use Appraisal Intake. Appraisers sign their own reports. The platform receives signed reports and seals them separately. Appraisers retain control of their signing devices."
   },
   {
     "id": "b02",
-    "source": "裁决规程",
-    "fact": "鉴定件必须同时匹配案件与实物。退款还须仓库和账房各自确认。"
+    "source": "Adjudication procedure",
+    "fact": "The appraisal must match both the case and the item. A refund also requires separate confirmations from the warehouse and the accounts desk."
   },
   {
     "id": "b03",
-    "source": "影响问卷",
-    "fact": "内网裁决失信会造成批量错判与重大赔付，但可转纸审，6小时内恢复，允许24小时。网页可转电话，登记延迟较轻。裁决不属关键连续服务。"
+    "source": "Impact questionnaire",
+    "fact": "If internal adjudication becomes unreliable, many cases could be decided incorrectly and lead to substantial compensation claims. Staff can switch to paper review and restore service within 6 hours. The maximum tolerable interruption is 24 hours. Staff can take complaints by phone if the website is unavailable, with little impact from delayed registration. Adjudication does not require continuous service."
   },
   {
     "id": "b04",
-    "source": "保全规程",
-    "fact": "照片及归属资料保密八年，上诉原签复验至2036年末。归档副本不用于当班付款。"
+    "source": "Evidence preservation procedure",
+    "fact": "Keep photographs and ownership records confidential for eight years. Original signatures must remain verifiable for appeals through the end of 2036. Staff do not use archive copies for payments during the shift."
   },
   {
     "id": "b05",
-    "source": "取证日记",
-    "fact": "14日 D21 以 OBJ5 立案并封存 P5。A21 对应 OBJ6，验签通过，裁决台挂起。"
+    "source": "Evidence log",
+    "fact": "On day 14, staff opened D21 for OBJ5 and sealed P5. A21 concerned OBJ6. Its signature verified and the adjudication desk put the case on hold."
   },
   {
     "id": "b06",
-    "source": "联合审批",
-    "fact": "保全和法务准许15日起两版鉴定公证书并用。新格式异常时隔离新单、恢复原目录，封存照不动。"
+    "source": "Joint approval",
+    "fact": "The evidence and legal teams approved both versions of the appraisal certificate for use from day 15. If the new format causes problems, isolate new submissions and restore the previous directory. Leave the sealed photographs intact."
   }
 ]

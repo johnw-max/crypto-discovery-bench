@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "cdr-envelope",
-      "title": "话单封套账额核验",
+      "title": "CDR Envelope Integrity Check",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -11,7 +11,7 @@
     },
     {
       "id": "reply-book",
-      "title": "对手方独立回报簿",
+      "title": "Counterparty Reply Register",
       "parents": [],
       "mode": "tls",
       "inputs": [
@@ -20,7 +20,7 @@
     },
     {
       "id": "contract-seal",
-      "title": "合同币种批次分区",
+      "title": "Contract and Currency Batch Index",
       "parents": [
         "cdr-envelope"
       ],
@@ -29,7 +29,7 @@
     },
     {
       "id": "reply-history",
-      "title": "重复与旧批回报索引",
+      "title": "Prior and Duplicate Reply Index",
       "parents": [
         "reply-book"
       ],
@@ -38,7 +38,7 @@
     },
     {
       "id": "match-current",
-      "title": "当前批回报关联",
+      "title": "Current Batch Reply Matching",
       "parents": [
         "contract-seal",
         "reply-history"
@@ -48,7 +48,7 @@
     },
     {
       "id": "amount-check",
-      "title": "回执状态与总额对平",
+      "title": "Reply Status and Amount Check",
       "parents": [
         "match-current"
       ],
@@ -57,7 +57,7 @@
     },
     {
       "id": "unsettled-book",
-      "title": "未核销金额按币种归账",
+      "title": "Outstanding Balances by Currency",
       "parents": [
         "amount-check"
       ],
@@ -66,7 +66,7 @@
     },
     {
       "id": "batch-reconcile",
-      "title": "伙伴结算对账发版",
+      "title": "Partner Reconciliation Report",
       "parents": [
         "amount-check",
         "unsettled-book"

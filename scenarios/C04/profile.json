@@ -1,20 +1,20 @@
 {
   "first": {
-    "region": "岸",
+    "region": "Coast",
     "terminal": "17",
     "queue": 7,
-    "tenant": "甲"
+    "tenant": "A"
   },
   "second": {
-    "region": "岸",
+    "region": "Coast",
     "terminal": "04",
     "queue": 8,
-    "tenant": "乙"
+    "tenant": "B"
   },
   "island": {
-    "region": "岛",
+    "region": "Island",
     "terminal": "17",
     "queue": 7,
-    "tenant": "丙"
+    "tenant": "C"
   }
 }

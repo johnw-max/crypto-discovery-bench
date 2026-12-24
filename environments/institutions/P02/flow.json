@@ -1,9 +1,9 @@
 {
   "sender": "n493",
   "receiver": "n779",
-  "from": "开放审核",
-  "to": "复制件证明",
-  "relation": "开放审核岗移交按原次保留的决定，制证岗在当前查询时点合并本地复制登记",
+  "from": "Access Review",
+  "to": "Copy Certification",
+  "relation": "Access Review sends the decisions in their original order of arrival. Copy Certification checks them against the local copy register as of the query time.",
   "origin": [
     "business/input.json",
     "notes-1.json",

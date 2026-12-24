@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "route-move",
-      "title": "库存路由换区申请",
+      "title": "Zone Transfer Request",
       "parents": [],
       "mode": "tls",
       "inputs": [
@@ -11,7 +11,7 @@
     },
     {
       "id": "former-holds",
-      "title": "北库原占位与撤位簿",
+      "title": "Northern Reservations and Releases",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -20,7 +20,7 @@
     },
     {
       "id": "south-capacity",
-      "title": "南仓候选空位记录",
+      "title": "Southern Slot Availability",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -29,7 +29,7 @@
     },
     {
       "id": "route-key",
-      "title": "核路由编码和可选撤位字段",
+      "title": "Routing Code and Optional Release Check",
       "parents": [
         "route-move"
       ],
@@ -40,7 +40,7 @@
     },
     {
       "id": "prior-lock",
-      "title": "按订单核北仓旧位",
+      "title": "Northern Reservation Lookup by Order",
       "parents": [
         "route-move",
         "former-holds"
@@ -50,7 +50,7 @@
     },
     {
       "id": "release-line",
-      "title": "验证撤位归属",
+      "title": "Release and Reservation Matching",
       "parents": [
         "prior-lock",
         "former-holds"
@@ -60,7 +60,7 @@
     },
     {
       "id": "allocate",
-      "title": "南仓空位分配复核",
+      "title": "Southern Slot Allocation Review",
       "parents": [
         "release-line",
         "south-capacity",
@@ -71,7 +71,7 @@
     },
     {
       "id": "pick-handoff",
-      "title": "占位后的拣货交班",
+      "title": "Pick Handover After Reservation",
       "parents": [
         "allocate",
         "prior-lock"

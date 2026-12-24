@@ -1,22 +1,22 @@
 [
   {
     "id": "b06",
-    "source": "现场复核",
-    "fact": "01:42 甲台账给 A-12 恢复 T-19，01:46 网络和库存查询均通过。乙站 02:07 B-20 以 T-19 接通，02:08 B-22 用 T-26 无对应绑定，02:09 客户台账复核仍未绑。"
+    "source": "Site follow-up",
+    "fact": "Site A restored T-19 for A-12 at 01:42. The connection and inventory query both succeeded at 01:46. At Site B, B-20 connected with T-19 at 02:07. B-22 had no matching binding for T-26 at 02:08. A check of the customer register at 02:09 still showed no binding."
   },
   {
     "id": "b07",
-    "source": "计量底单",
-    "fact": "04:00 统计时，甲仓计入 01:23 那笔，01:25 那笔仍在核对，乙站计入 02:07 的存量服务。"
+    "source": "Metering worksheet",
+    "fact": "At the 04:00 cut-off, Warehouse A included the 01:23 session and was still checking the 01:25 session. Site B included the existing service session at 02:07."
   },
   {
     "id": "b08",
-    "source": "月结主管",
-    "fact": "用量出口仅内网。明细与设备的关联保密两年。单仓迟报属中等影响。月结另须签认，出账前可冲回，报表保护服务中断时双签底稿三小时内续报，允许等待一天。"
+    "source": "Monthly reporting lead",
+    "fact": "Usage reports are submitted over the internal network only. The link from detailed records to devices is confidential for two years. A late submission from one warehouse has moderate impact. Month-end close requires separate sign-off. Entries can be reversed before billing. If report protection is unavailable, a working copy with two signatures allows reporting to resume within three hours. A delay of one day is acceptable."
   },
   {
     "id": "b09",
-    "source": "合同保管",
-    "fact": "V1 的 Q-21 与 V2 的 Q-31 均采用 T-19。V1 须可验到 2033 年。05:00 复验 Q-21 原签有效，05:15 演练恢复该件成功，Q-31 等待取样。"
+    "source": "Contract records custodian",
+    "fact": "Q-21 under V1 and Q-31 under V2 both use T-19. V1 must remain verifiable through 2033. At 05:00 the original signature on Q-21 was verified. A recovery drill for that record succeeded at 05:15. Q-31 awaits sampling."
   }
 ]

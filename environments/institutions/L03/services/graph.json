@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "station-merge",
-      "title": "乘次账簿和两站齐账时点",
+      "title": "Station Returns and Reporting Cutoffs",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -11,7 +11,7 @@
     },
     {
       "id": "issued-tickets",
-      "title": "电子票及退票受理本",
+      "title": "Electronic Tickets and Refund Requests",
       "parents": [],
       "mode": "tls",
       "inputs": [
@@ -20,7 +20,7 @@
     },
     {
       "id": "station-policy",
-      "title": "线路各必经账站",
+      "title": "Required Stations by Route",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -29,7 +29,7 @@
     },
     {
       "id": "coverage-digest",
-      "title": "账期和去重索引核对",
+      "title": "Station Cutoff and Deduplication Check",
       "parents": [
         "station-merge"
       ],
@@ -40,7 +40,7 @@
     },
     {
       "id": "edition-book",
-      "title": "票版替代验核",
+      "title": "Ticket Edition Check",
       "parents": [
         "issued-tickets"
       ],
@@ -49,7 +49,7 @@
     },
     {
       "id": "watermark",
-      "title": "缺站范围定位",
+      "title": "Station Coverage Review",
       "parents": [
         "edition-book",
         "coverage-digest",
@@ -60,7 +60,7 @@
     },
     {
       "id": "actual-ride",
-      "title": "同次正式乘次及重复到达",
+      "title": "Boarding Record Matching",
       "parents": [
         "watermark",
         "coverage-digest"
@@ -70,7 +70,7 @@
     },
     {
       "id": "refund-desk",
-      "title": "退票初核交班",
+      "title": "Refund Review Handoff",
       "parents": [
         "actual-ride"
       ],

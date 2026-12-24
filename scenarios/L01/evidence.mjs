@@ -87,8 +87,8 @@ export function evidence(b,native,n){
  const targets=scope.targets.filter(x=>['n572','n919','n355','n485','svc-offset-index'].includes(x.node));
  const live=services.workers[b.graph.findIndex(x=>x.id==='offset-index')].readback;
  const cmdb=text(join(native,'inventory/cmdb-export.csv'));
- const registration=cmdb.split(/\r?\n/).find(x=>x.startsWith('承运收件,'));
- const correction=text(join(native,'inventory/amendment.csv')).split(/\r?\n/).find(x=>x.startsWith('承运收件,'));
+ const registration=cmdb.split(/\r?\n/).find(x=>x.startsWith('Carrier Document Intake System,'));
+ const correction=text(join(native,'inventory/amendment.csv')).split(/\r?\n/).find(x=>x.startsWith('Carrier Document Intake System,'));
  ok(registration && correction, 'Missing registration record');
  const channels=mirrors.items.map((item,i)=>{
    const route=mirrors.routes[i],doc=i?'exchange/result.json':'exchange/document.json';

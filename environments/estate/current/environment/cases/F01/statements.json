@@ -1,90 +1,90 @@
 [
   {
     "role": "Exercise duty s02",
-    "system": "乙社企业渠道",
+    "system": "Credit Union B Merchant Statements",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为内部",
+    "note": "Reported network reach: internal",
     "record": 1
   },
   {
     "role": "Exercise duty s02",
-    "system": "乙社企业渠道",
+    "system": "Credit Union B Merchant Statements",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为合作方",
+    "note": "Reported network reach: partners",
     "record": 2
   },
   {
     "role": "Exercise duty s02",
-    "system": "乙社企业渠道",
+    "system": "Credit Union B Merchant Statements",
     "function": "Acquired-bank merchant statement push",
     "after": 1,
-    "note": "信息保密期，本次申报为一至五年",
+    "note": "Reported confidentiality period: one to five years",
     "record": 3
   },
   {
     "role": "Exercise duty s01",
-    "system": "甲行企业渠道",
+    "system": "Bank A Corporate Payments",
     "function": "Corporate payment files",
     "after": 1,
-    "note": "信息保密期，本次申报为超过五年",
+    "note": "Reported confidentiality period: more than five years",
     "record": 4
   },
   {
     "role": "Exercise duty s01",
-    "system": "甲行企业渠道",
+    "system": "Bank A Corporate Payments",
     "function": "Corporate payment files",
     "after": 1,
-    "note": "不可逆后果，本次申报为否",
+    "note": "Reported irreversible consequences: no",
     "record": 5
   },
   {
     "role": "Exercise duty s01",
-    "system": "甲行企业渠道",
+    "system": "Bank A Corporate Payments",
     "function": "Corporate payment files",
     "after": 1,
-    "note": "中断影响，本次申报为严重",
+    "note": "Reported outage impact: severe",
     "record": 6
   },
   {
     "role": "Exercise duty s04",
-    "system": "利率公示",
+    "system": "Public Rate Sheets",
     "function": "Anonymous rate sheets",
     "after": 1,
-    "note": "中断影响，本次申报为轻微",
+    "note": "Reported outage impact: minor",
     "record": 7
   },
   {
     "role": "Exercise duty s04",
-    "system": "利率公示",
+    "system": "Public Rate Sheets",
     "function": "Anonymous rate sheets",
     "after": 1,
-    "note": "不可逆后果，本次申报为否",
+    "note": "Reported irreversible consequences: no",
     "record": 8
   },
   {
     "role": "Exercise duty s10",
-    "system": "契据保管",
+    "system": "Loan Document Custody",
     "function": "Retained loan evidence and historical verification",
     "after": 1,
-    "note": "信息保密期，本次申报为超过五年",
+    "note": "Reported confidentiality period: more than five years",
     "record": 9
   },
   {
     "role": "Exercise duty s07",
-    "system": "日结控制",
+    "system": "End-of-Day Reconciliation",
     "function": "End-of-day reconciliation and acceptance",
     "after": 1,
-    "note": "中断影响，本次申报为中等",
+    "note": "Reported outage impact: moderate",
     "record": 10
   },
   {
     "role": "Exercise duty s18",
-    "system": "网点利息调整",
+    "system": "Branch Interest Adjustments",
     "function": "Regional funding adjustment exports",
     "after": 1,
-    "note": "关键业务，本次申报为是",
+    "note": "Reported as business critical: yes",
     "record": 11
   }
 ]

@@ -92,7 +92,7 @@ class Payout:
             reader = csv.DictReader(stream)
             fields = reader.fieldnames
             records = list(reader)
-        by_role = {"赔付指令": ("n379", "payout-instruction"), "数字档案": ("n381", "archival-receipt")}
+        by_role = {"Payout Instructions": ("n379", "payout-instruction"), "Digital Archive": ("n381", "archival-receipt")}
         for name, (host, app) in by_role.items():
             rows = [r for r in records if r["Name"] == name]
             require(len(rows) == 1 and rows[0]["Hosts"] == host and not rows[0]["Repositories"], f"unexpected CMDB binding: {name}")
@@ -120,7 +120,7 @@ class Payout:
         shutil.copyfile(stage_signer, claim_key)
         claim_digest = digest(proof)
         grant_data = {"purpose":"prepare-insurance-payout-instruction","stage":n,"claimDigest":claim_digest,
-                      "claim":"112","profile":"理赔一代","reference":"INS-112-Q","amountMinor":450000,"currency":"CNY"}
+                      "claim":"112","profile":"Claims v1","reference":"INS-112-Q","amountMinor":450000,"currency":"CNY"}
         grant_path = self.pay / f"approval-{n}.json"
         self.grant(grant_path, grant_data)
         pay_script = self.root / "repos/n379/apps/payout-instruction/payout-instruction.mjs"
@@ -145,7 +145,7 @@ class Payout:
             self.grant(wrong, dict(grant_data,purpose="policy-issuance"))
             submit("reject signed but wrong purpose",proof,wrong,"approval_purpose")
             wrong = self.pay / "grant-other-caller.json"
-            self.grant(wrong, dict(grant_data,claim="097",profile="支付二代",reference="INS-097-Q"))
+            self.grant(wrong, dict(grant_data,claim="097",profile="Payment v2",reference="INS-097-Q"))
             submit("reject other caller document",proof,wrong,"claim_not_uniquely_proven")
             submit("reject stale signed grant",proof,self.pay/"approval-1.json","approval_stage_or_evidence")
             tampered = self.pay / "tampered-claim.json"

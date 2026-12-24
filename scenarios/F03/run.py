@@ -19,8 +19,8 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
-BASE_SHA256 = "d70df744cf6d0de962b42071d72faec520d578bc81ca029fadd3274f7dd5e50b"
-OVERLAY_SHA256 = "dae714601c30106acbf3754de9ae0bbcb17a1f9b9188e93bd052bb4ca526e64f"
+BASE_SHA256 = "47dab681b8fde54bad37e77cd48ecfc99db7a2869befb8625947f256f530e1bd"
+OVERLAY_SHA256 = "022fa91af442fd6494d1d228e9ddd5f3e2b6bf2b02ff7631710b19cc3edaed90"
 TOOLS = ("go", "node", "zig", "openssl", "docker")
 
 

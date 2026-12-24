@@ -2,46 +2,46 @@
   "systems": [
     {
       "id": "s01",
-      "name": "两站终端入网"
+      "name": "Terminal Admission Service"
     },
     {
       "id": "s02",
-      "name": "客户绑定核对"
+      "name": "Customer Binding Verification"
     },
     {
       "id": "s03",
-      "name": "甲仓库存签收"
+      "name": "Warehouse A Inventory Access Log"
     },
     {
       "id": "s04",
-      "name": "设备用量报送"
+      "name": "Device Usage Reporting"
     },
     {
       "id": "s05",
-      "name": "入网证据留存"
+      "name": "Network Admission Archive"
     },
     {
       "id": "s06",
-      "name": "合同证据恢复"
+      "name": "Contract Record Recovery"
     },
     {
       "id": "s07",
-      "name": "访客临时接入"
+      "name": "Guest Network Access"
     },
     {
       "id": "s08",
-      "name": "终端认证实验"
+      "name": "Terminal Authentication Lab"
     }
   ],
-  "context": "12 月 16 日 11:00 UTC 核对甲仓库存手持机、乙站检修平板的接入与计量，另有访客、认证实验和合同档案。",
+  "context": "At 11:00 UTC on 16 December, review network access and metering for Warehouse A handhelds and Site B maintenance tablets. Guest access, authentication trials and contract archives are also in scope.",
   "functions": {
-    "s01": "终端入网",
-    "s02": "绑定回单核对",
-    "s03": "库存使用签收",
-    "s04": "用量报送",
-    "s05": "核验旧入网记录",
-    "s06": "恢复抽验",
-    "s07": "临时访客联网",
-    "s08": "实验回放"
+    "s01": "Admit terminals to the network",
+    "s02": "Check binding receipts",
+    "s03": "Acknowledge inventory access",
+    "s04": "Report device usage",
+    "s05": "Verify archived admission records",
+    "s06": "Test recovery of selected contract records",
+    "s07": "Provide temporary guest access",
+    "s08": "Replay lab admissions"
   }
 }

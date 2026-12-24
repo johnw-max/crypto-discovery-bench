@@ -1,22 +1,22 @@
 [
   {
     "id": "b06",
-    "source": "值守核实",
-    "fact": "访客区展示的是纸面快照。系统岗修正 s06 为厂内直连。单批签字异常可在出门时独立复核，纸面双签预计三十分钟接续，限两小时。首件工艺尺寸自交货起保密三年。"
+    "source": "Duty team follow-up",
+    "fact": "The visitor area displayed a paper snapshot. The systems team corrected the report for s06 to direct access from the plant network only. Staff can review a signature exception for a single lot independently at the gate. Switching to two signatures on paper should take 30 minutes against a two-hour limit. Keep the dimensions recorded at first article inspection confidential for three years from delivery."
   },
   {
     "id": "b07",
-    "source": "夹具与配置",
-    "fact": "16 日 00:01 二线实验重连成功，00:04 实验首件仅尺寸过检，质量签认，整机方未签。02:05 一线现用 TB-12、ECDSA-P256，二线现用 TB-09、RSA-SHA256，TB-12 暂存。"
+    "source": "Fixture trial and configuration log",
+    "fact": "The Line 2 trial reconnected at 00:01 on 16 December. At 00:04 the trial part passed the dimensional check only. Quality signed the trial record. The OEM did not. At 02:05 Line 1 was using TB-12 with ECDSA-P256. Line 2 was using TB-09 with RSA-SHA256 and had TB-12 in storage."
   },
   {
     "id": "b08",
-    "source": "恢复工单",
-    "fact": "15 日 23:50 在备用参考机 SP-11 开始恢复 TB-09，23:55 重新连通，样件差 0.002 毫米。16 日 01:55 仅替换该站临时比对文件。"
+    "source": "Recovery work order",
+    "fact": "At 23:50 on 15 December the standby reference station SP-11 began restoring TB-09. It reconnected at 23:55. The reference part differed from nominal by 0.002 mm. At 01:55 on 16 December only the temporary comparison file on that station was replaced."
   },
   {
     "id": "b09",
-    "source": "历史抽查",
-    "fact": "15 日 19:01 LOT-612 通过 RSA-PSS-SHA256 验证。16 日 01:20 版本 4 读头无法打开 LOT-721 的封装，未进入验签。需借版本 3，目前未获答复。"
+    "source": "Historical inspection spot check",
+    "fact": "At 19:01 on 15 December the signature on LOT-612 verified using RSA-PSS-SHA256. At 01:20 on 16 December the version 4 reader could not open the wrapper for LOT-721. Verification never started. A request to borrow a version 3 reader remains unanswered."
   }
 ]

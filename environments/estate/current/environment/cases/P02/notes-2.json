@@ -1,17 +1,17 @@
 [
   {
     "id": "b07",
-    "source": "批准续记",
-    "fact": "R21 第014件版一12:18收到41号暂停，12:20又收到40号开放，两笔均甲乙双签且不许复制。13:02 同件版二42号同意开放，只有甲签，不许复制。"
+    "source": "Decision register update",
+    "fact": "For item 014 in fonds R21, edition 1, the desk received suspension decision 41 at 12:18 and received opening decision 40 again at 12:20. Both entries bear the signatures of a and b and prohibit copying. At 13:02 decision 42 recorded approval for consultation of edition 2 of the same item. Only approver a signed. Copying was not permitted."
   },
   {
     "id": "b08",
-    "source": "批准续记",
-    "fact": "14:10 R21 第014件版二43号同意开放并允许复制，甲乙签。14:32 R22 第014件版二9号同意开放，丙丁签，不许复制。"
+    "source": "Decision register update",
+    "fact": "At 14:10 decision 43 allowed consultation and copying of edition 2 of item 014 in fonds R21. Approvers a and b signed. At 14:32 decision 9 allowed consultation of edition 2 of item 014 in fonds R22. Approvers c and d signed. Copying was not permitted."
   },
   {
     "id": "b09",
-    "source": "馆审和利用部门会签",
-    "fact": "14:10至14:45仅为双签后的 R21 第014件版二办理证明，须完成登记。14:20该版登记 K88。错版先撤副本编号并冻结阅览缓存，再由两部门重核，原档不改，标题检索继续。"
+    "source": "Joint instructions from access review and reader services",
+    "fact": "From 14:10 to 14:45 the desk may certify only edition 2 of item 014 in fonds R21, after both approvals and registration. The desk registered that edition at 14:20 under K88. For an incorrect edition, first withdraw the copy number and freeze the reading room cache. Both teams must then review the case again. Leave the original unchanged and keep title search available."
   }
 ]

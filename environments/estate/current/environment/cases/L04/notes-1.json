@@ -1,37 +1,37 @@
 [
   {
     "id": "b01",
-    "source": "日结规程",
-    "fact": "按区和流水号去重，再核业务日、票号、版本与各分件及数量。仅正式账同版、分件集合和总数一致的登记回执可送复核。预报均为第三版，D50 应收 W5 六件和 E8 四件，D51 应收 E4 十一件。"
+    "source": "Daily closing procedure",
+    "fact": "Remove duplicate rows by zone and serial. Check the business day, bill, edition, unit labels and quantities. A receipt may enter review only if the formal register has the same edition, the same unit set and the same total. Both manifests use edition 3. D50 calls for six W5 and four E8 parcels. D51 calls for eleven E4 parcels."
   },
   {
     "id": "b02",
-    "source": "分件清单",
-    "fact": "D50 第三版，西区044为 W5 六件，东区044为 E8 四件。东区将044原样再送。12时12分同分件总数十的回单为第二版。"
+    "source": "Parcel manifest",
+    "fact": "On D50 edition 3, west 044 carries six W5 parcels and east 044 carries four E8 parcels. The east zone sent 044 again without changes. The 12:12 receipt covers the same labels and totals ten, under edition 2."
   },
   {
     "id": "b03",
-    "source": "回单比对",
-    "fact": "D51 第三版东区045为 E4 十一件。12时19分演习账为 E4 十一件。"
+    "source": "Receipt comparison",
+    "fact": "East 045 on D51 edition 3 lists eleven E4 parcels. At 12:19 the exercise ledger lists eleven E4 parcels."
   },
   {
     "id": "b04",
-    "source": "接入复核",
-    "fact": "仅登记中心能由专线直达回执登记。驻场代理只交到各自入口，合票只接内网。回单列出的托运件数保密五年。"
+    "source": "Access review",
+    "fact": "Only the registration hub has a dedicated line to the receipt register. Each on-site agent submits only to its own intake point. Consolidation is internal. Keep the parcel counts on receipts confidential for five years."
   },
   {
     "id": "b05",
-    "source": "回执预案访谈",
-    "fact": "整条接件中断可走中心认可的纸联，50分钟完成，时限两小时。回单还要双人核原件。"
+    "source": "Receipt continuity interview",
+    "fact": "If intake fails completely, use hub-approved paper slips. The fallback takes 50 minutes against a two-hour limit. Two people must still check the original receipt."
   },
   {
     "id": "b06",
-    "source": "合票预案访谈",
-    "fact": "两区可用独立纸簿一小时复核，关账允许三小时，须另经对方登记和日终复核。"
+    "source": "Consolidation continuity interview",
+    "fact": "The two zones can review separate paper registers in one hour. Closing allows three hours. The counterparty must also register the submission and the end-of-day team must review it."
   },
   {
     "id": "b07",
-    "source": "档案条款",
-    "fact": "撤销原单保密十年的初填，复核后完整原件保存十年、保密四年。档案只接内网。"
+    "source": "Records policy",
+    "fact": "Withdraw the initial statement that original documents are confidential for ten years. After review, retain complete originals for ten years and keep them confidential for four. The archive is internal only."
   }
 ]

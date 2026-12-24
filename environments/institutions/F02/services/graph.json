@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "relay-inbox",
-      "title": "渠道回调原样登记",
+      "title": "Callback Receipt Register",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -11,7 +11,7 @@
     },
     {
       "id": "clearing-work",
-      "title": "本批待回单工作队列",
+      "title": "Clearing Receipt Queue",
       "parents": [],
       "mode": "tls",
       "inputs": [
@@ -20,7 +20,7 @@
     },
     {
       "id": "queue-sla",
-      "title": "渠道保留政策版本",
+      "title": "Queue Retention Policy Registry",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -29,7 +29,7 @@
     },
     {
       "id": "dedupe",
-      "title": "同渠道同列重投收敛",
+      "title": "Callback Deduplication Service",
       "parents": [
         "relay-inbox"
       ],
@@ -38,7 +38,7 @@
     },
     {
       "id": "expiry-calc",
-      "title": "验真延迟及留存窗口",
+      "title": "Receipt Verification Timing Service",
       "parents": [
         "dedupe",
         "queue-sla"
@@ -48,7 +48,7 @@
     },
     {
       "id": "wait-coverage",
-      "title": "清算待项覆盖",
+      "title": "Clearing Receipt Matching",
       "parents": [
         "clearing-work",
         "expiry-calc"
@@ -58,7 +58,7 @@
     },
     {
       "id": "side-traffic",
-      "title": "回调旁路与数据质检",
+      "title": "Callback Quality Control",
       "parents": [
         "clearing-work",
         "dedupe"
@@ -68,7 +68,7 @@
     },
     {
       "id": "clearing-shift",
-      "title": "清算值班本批交接",
+      "title": "Clearing Shift Handover",
       "parents": [
         "wait-coverage",
         "side-traffic"

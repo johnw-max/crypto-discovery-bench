@@ -1,162 +1,162 @@
 {
   "F01": {
-    "industry": "金融支付",
-    "title": "合并过渡期银行",
+    "industry": "Finance and payments",
+    "title": "Bank Integrating Two Operations After a Merger",
     "entry": "current"
   },
   "F02": {
-    "industry": "金融支付",
-    "title": "多渠道收单机构",
+    "industry": "Finance and payments",
+    "title": "Multichannel Payment Acquirer",
     "entry": "merchant"
   },
   "F03": {
-    "industry": "金融支付",
-    "title": "双腿证券交割机构",
+    "industry": "Finance and payments",
+    "title": "Two-Leg Securities Settlement Institution",
     "entry": "current"
   },
   "F04": {
-    "industry": "金融支付",
-    "title": "保险承保与理赔机构",
+    "industry": "Finance and payments",
+    "title": "Insurance Underwriting and Claims Institution",
     "entry": "current"
   },
   "C01": {
-    "industry": "云与企业软件",
-    "title": "多渠道软件发行方",
+    "industry": "Cloud and enterprise software",
+    "title": "Multichannel Software Publisher",
     "entry": "current"
   },
   "C02": {
-    "industry": "云与企业软件",
-    "title": "分区协作文档平台",
+    "industry": "Cloud and enterprise software",
+    "title": "Regional Collaborative Document Platform",
     "entry": "classic"
   },
   "C03": {
-    "industry": "云与企业软件",
-    "title": "跨机构身份联邦服务",
+    "industry": "Cloud and enterprise software",
+    "title": "Cross-Organization Identity Federation",
     "entry": "current"
   },
   "C04": {
-    "industry": "云与企业软件",
-    "title": "分区监管文件托管服务",
+    "industry": "Cloud and enterprise software",
+    "title": "Regional Regulatory File Custody Service",
     "entry": "current"
   },
   "T01": {
-    "industry": "电信",
-    "title": "光纤接入与批发互联运营商",
+    "industry": "Telecommunications",
+    "title": "Fibre Access and Wholesale Interconnect Operator",
     "entry": "current"
   },
   "T02": {
-    "industry": "电信",
-    "title": "跨网漫游互联结算服务商",
+    "industry": "Telecommunications",
+    "title": "Cross-network Roaming Interconnect and Settlement Provider",
     "entry": "current"
   },
   "T03": {
-    "industry": "电信",
-    "title": "企业专网托管运营商",
+    "industry": "Telecommunications",
+    "title": "Managed Enterprise Private Network Operator",
     "entry": "current"
   },
   "T04": {
-    "industry": "电信",
-    "title": "双区移动数据运营商",
+    "industry": "Telecommunications",
+    "title": "Dual-Region Mobile Data Operator",
     "entry": "classic"
   },
   "M01": {
-    "industry": "制造能源",
-    "title": "双线精密零件制造厂",
+    "industry": "Manufacturing and energy",
+    "title": "Dual-Line Precision Parts Manufacturer",
     "entry": "current"
   },
   "M02": {
-    "industry": "制造能源",
-    "title": "分组电力计量结算机构",
+    "industry": "Manufacturing and energy",
+    "title": "Grouped Electricity Metering and Billing Institution",
     "entry": "current"
   },
   "M03": {
-    "industry": "制造能源",
-    "title": "双线化验与交付登记工厂",
+    "industry": "Manufacturing and energy",
+    "title": "Dual-Line Testing and Delivery Registration Plant",
     "entry": "classic"
   },
   "M04": {
-    "industry": "制造能源",
-    "title": "灵活容量聚合申报机构",
+    "industry": "Manufacturing and energy",
+    "title": "Flexible Capacity Aggregator",
     "entry": "current"
   },
   "H01": {
-    "industry": "医疗",
-    "title": "多院区预约服务中心",
+    "industry": "Healthcare",
+    "title": "Multi-Campus Outpatient Appointment Center",
     "entry": "current"
   },
   "H02": {
-    "industry": "医疗",
-    "title": "医疗数字档案保管机构",
+    "industry": "Healthcare",
+    "title": "Medical Digital Archive Custodian",
     "entry": "classic"
   },
   "H03": {
-    "industry": "医疗",
-    "title": "跨地区参保资格服务处",
+    "industry": "Healthcare",
+    "title": "Interregional Health Coverage Eligibility Office",
     "entry": "current"
   },
   "H04": {
-    "industry": "医疗",
-    "title": "区域医疗转介协作中心",
+    "industry": "Healthcare",
+    "title": "Regional Healthcare Referral Collaboration Center",
     "entry": "current"
   },
   "P01": {
-    "industry": "公共服务",
-    "title": "区域许可服务机构",
+    "industry": "Public services",
+    "title": "Regional Licensing Office",
     "entry": "current"
   },
   "P02": {
-    "industry": "公共服务",
-    "title": "公共档案利用机构",
+    "industry": "Public services",
+    "title": "Public Archives Access Agency",
     "entry": "current"
   },
   "P03": {
-    "industry": "公共服务",
-    "title": "公共图书馆联合调拨中心",
+    "industry": "Public services",
+    "title": "Public Library Transfer Centre",
     "entry": "current"
   },
   "P04": {
-    "industry": "公共服务",
-    "title": "公共交易材料受理中心",
+    "industry": "Public services",
+    "title": "Public Procurement Submission Center",
     "entry": "current"
   },
   "R01": {
-    "industry": "零售平台",
-    "title": "商户分账与渠道清分平台",
+    "industry": "Retail platforms",
+    "title": "Merchant Revenue Sharing and Channel Clearing Platform",
     "entry": "current"
   },
   "R02": {
-    "industry": "零售平台",
-    "title": "离线活动券连锁门店",
+    "industry": "Retail platforms",
+    "title": "Retail Chain Accepting Offline Campaign Vouchers",
     "entry": "current"
   },
   "R03": {
-    "industry": "零售平台",
-    "title": "生鲜跨区履约网络",
+    "industry": "Retail platforms",
+    "title": "Cross-Region Fresh Food Fulfillment Network",
     "entry": "current"
   },
   "R04": {
-    "industry": "零售平台",
-    "title": "藏品售后与第三方鉴定平台",
+    "industry": "Retail platforms",
+    "title": "Collectibles After-Sales and Third-Party Appraisal Platform",
     "entry": "current"
   },
   "L01": {
-    "industry": "物流交通",
-    "title": "多承运人提单交接代理",
+    "industry": "Transport and logistics",
+    "title": "Multi-Carrier Bill of Lading Handover Agency",
     "entry": "current"
   },
   "L02": {
-    "industry": "物流交通",
-    "title": "花材周转箱履约网络",
+    "industry": "Transport and logistics",
+    "title": "Reusable Crate Network for Flower Deliveries",
     "entry": "current"
   },
   "L03": {
-    "industry": "物流交通",
-    "title": "跨站联程客票清分机构",
+    "industry": "Transport and logistics",
+    "title": "Interstation Ticket Clearing Agency",
     "entry": "current"
   },
   "L04": {
-    "industry": "物流交通",
-    "title": "双区转运日结中心",
+    "industry": "Transport and logistics",
+    "title": "Two-Zone Parcel Transit and Daily Settlement Center",
     "entry": "current"
   }
 }

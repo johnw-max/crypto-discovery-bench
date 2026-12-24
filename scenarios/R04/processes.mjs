@@ -83,7 +83,7 @@ export async function connect(feed,out){
   const after=resolve(feed,'after'),round=packet.round;
   for(const name of ['review','copy'])hand(resolve(after,'appeal.json'),path(name,'appeal.json'));
   hand(resolve(after,'amendment.csv'),path('copy','amendment.csv'));
-  const roster=readFileSync(resolve(after,'amendment.csv'),'utf8').trim().split(/\r?\n/).slice(1).filter(row=>row.startsWith('案卷复制,'));
+  const roster=readFileSync(resolve(after,'amendment.csv'),'utf8').trim().split(/\r?\n/).slice(1).filter(row=>row.startsWith('Appeal File Copying,'));
   need(roster.length===1,'copy-role');
   const seats=roster[0].split(',')[1].split(';');
   need(seats.length===2&&seats[0]!==seats[1],'invalid-seats');

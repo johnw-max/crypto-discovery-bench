@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "intake",
-      "title": "鉴定机构收件",
+      "title": "Appraiser Report Intake",
       "parents": [],
       "mode": "tls",
       "inputs": [
@@ -11,7 +11,7 @@
     },
     {
       "id": "custody",
-      "title": "原件与照片封存",
+      "title": "Original Record and Photo Preservation",
       "parents": [],
       "mode": "file",
       "data": [
@@ -31,7 +31,7 @@
     },
     {
       "id": "desk-policy",
-      "title": "争议款复核台账",
+      "title": "Disputed Refund Review Register",
       "parents": [],
       "mode": "file",
       "data": [
@@ -51,7 +51,7 @@
     },
     {
       "id": "wire-export",
-      "title": "鉴定回单导出核验",
+      "title": "Appraisal Receipt Export Check",
       "parents": [
         "intake"
       ],
@@ -62,7 +62,7 @@
     },
     {
       "id": "item-match",
-      "title": "实物与原案照片比对",
+      "title": "Item and Case Photo Matching",
       "parents": [
         "intake",
         "custody"
@@ -72,7 +72,7 @@
     },
     {
       "id": "release-check",
-      "title": "仓库及账房分别确认",
+      "title": "Warehouse and Accounts Confirmations",
       "parents": [
         "item-match",
         "desk-policy"
@@ -82,7 +82,7 @@
     },
     {
       "id": "appeal-copy",
-      "title": "档案副本与纸审连续性",
+      "title": "Archive Copies and Paper Review",
       "parents": [
         "custody",
         "desk-policy"
@@ -92,7 +92,7 @@
     },
     {
       "id": "adjudication",
-      "title": "争议裁决交班",
+      "title": "Adjudication Handover",
       "parents": [
         "wire-export",
         "item-match",

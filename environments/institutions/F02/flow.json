@@ -3,7 +3,7 @@
   "receiver": "clearing",
   "from": "Partner Callback Relay",
   "to": "T+1 Clearing",
-  "relation": "回调中继向清算提供所等回单的核验状态；清算按本批实际等待项、渠道和接收有效期核对。",
+  "relation": "The callback relay reports verification status to clearing. The clearing desk checks the outstanding receipts for this batch against the channel and the time allowed from receipt.",
   "origin": [
     "business.json",
     "estate.json",
@@ -11,7 +11,7 @@
   ],
   "steps": [
     {
-      "at": "12月7日01:40:06 当班清算查缺",
+      "at": "December 7, 01:40:06 - Clearing desk checks outstanding receipts",
       "input": {
         "events": [
           {
@@ -46,7 +46,7 @@
       }
     },
     {
-      "at": "12月7日02:08:11 南区核验后补录",
+      "at": "December 7, 02:08:11 - South queue verification update",
       "input": {
         "events": [
           {

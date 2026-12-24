@@ -1,21 +1,21 @@
 {
   "batch": "11-30",
   "sources": [
-    "甲行",
-    "乙社",
-    "网点"
+    "Bank A",
+    "Credit Union B",
+    "Branch"
   ],
   "received": [
     [
-      "甲行",
+      "Bank A",
       1
     ],
     [
-      "网点",
+      "Branch",
       97
     ],
     [
-      "乙社",
+      "Credit Union B",
       92
     ]
   ],

@@ -24,7 +24,7 @@ class PolicySandbox:
             read=csv.DictReader(stream)
             columns=read.fieldnames
             roles=list(read)
-        selected=[r for r in roles if r["Name"]=="测试沙箱"]
+        selected=[r for r in roles if r["Name"]=="Policy Test Sandbox"]
         require(len(selected)==1 and selected[0]["Hosts"]=="n750" and not selected[0]["Repositories"],"sandbox original role changed")
         selected[0]["Repositories"]="n750:/apps/policy-regression"
         with table.open("w",encoding="utf-8",newline="") as stream:
@@ -46,7 +46,7 @@ class PolicySandbox:
             shutil.copyfile(production_key,self.visible/"policy-issue-trust-public.pem")
             request=self.visible/"regression-order.json"
             genuine={"purpose":"legacy-policy-regression","audience":"f04-test-sandbox","stage":2,
-                     "fixture":"000","profile":"保单一代","productionRelease":False}
+                     "fixture":"000","profile":"Policy v1","productionRelease":False}
             save(request,genuine)
             improper=self.visible/"wrong-lane-order.json"
             save(improper,dict(genuine,purpose="issue-approved-policy",productionRelease=True))

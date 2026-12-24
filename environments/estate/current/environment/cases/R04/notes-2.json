@@ -1,12 +1,12 @@
 [
   {
     "id": "b07",
-    "source": "案件流水",
-    "fact": "15日同案 A22 对应 OBJ5，进入复核队列，仓库待确认。16日制成 C21。"
+    "source": "Case history",
+    "fact": "On day 15, A22 for OBJ5 entered the review queue for the same case. Warehouse confirmation was pending. Staff prepared C21 on day 16."
   },
   {
     "id": "b08",
-    "source": "上诉验收",
-    "fact": "s06 更正后依次为复印间、备用机。16日仅复印间验收 C21，备用未到场。无外部签收回单。"
+    "source": "Appeal acceptance record",
+    "fact": "The corrected s06 entry lists the copy room first and the standby machine second. On day 16, only the copy room accepted C21. The standby machine was absent. There was no receipt from an external recipient."
   }
 ]

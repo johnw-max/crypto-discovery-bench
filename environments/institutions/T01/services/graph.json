@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "policy-notices",
-      "title": "南北开通策略公告",
+      "title": "Access Policy Publication Service",
       "parents": [],
       "mode": "tls",
       "inputs": [
@@ -11,7 +11,7 @@
     },
     {
       "id": "delivery-log",
-      "title": "终端回执底单",
+      "title": "Terminal Activation Receipt Register",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -20,7 +20,7 @@
     },
     {
       "id": "home-probes",
-      "title": "抽户业务可用探测",
+      "title": "Subscriber Line Sampling Service",
       "parents": [],
       "mode": "tls",
       "inputs": [
@@ -29,7 +29,7 @@
     },
     {
       "id": "reg-approval",
-      "title": "恢复操作授权册",
+      "title": "Restoration Authorisation Register",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -38,7 +38,7 @@
     },
     {
       "id": "regional-apply",
-      "title": "跨日终端签收对齐",
+      "title": "Terminal Configuration Reconciliation Service",
       "parents": [
         "policy-notices",
         "delivery-log"
@@ -48,7 +48,7 @@
     },
     {
       "id": "restoration-probe",
-      "title": "登记、测试和恢复授权分离",
+      "title": "Line Retest Service",
       "parents": [
         "home-probes",
         "reg-approval"
@@ -58,7 +58,7 @@
     },
     {
       "id": "household-gate",
-      "title": "区域恢复闸门",
+      "title": "Broadband Restoration Review System",
       "parents": [
         "regional-apply",
         "restoration-probe"
@@ -68,7 +68,7 @@
     },
     {
       "id": "region-rollup",
-      "title": "区域开通恢复日结",
+      "title": "Regional Activation Reporting Service",
       "parents": [
         "household-gate",
         "delivery-log"

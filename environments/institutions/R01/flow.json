@@ -1,9 +1,9 @@
 {
   "sender": "n951",
   "receiver": "n260",
-  "from": "分成日账",
-  "to": "批次签批",
-  "relation": "日账把商户分成和负项送签批台，值守员另在签批台登记复核人和变更指令。",
+  "from": "Merchant Allocation System",
+  "to": "Settlement Batch Approval System",
+  "relation": "The daily ledger sends merchant shares and negative entries to the approval desk. The operator separately enters reviewers and change instructions at the desk.",
   "origin": [
     "business/postings.csv",
     "business/desk.json",
@@ -14,7 +14,7 @@
   ],
   "steps": [
     {
-      "at": "14日02:00 核日切账",
+      "at": "Day 14 02:00 Check closing entries",
       "input": {
         "batch": "B71",
         "lines": [
@@ -47,7 +47,7 @@
       }
     },
     {
-      "at": "15日03:07 补录暂停指令",
+      "at": "Day 15 03:07 Enter the suspension order",
       "input": {
         "batch": "B72",
         "lines": [

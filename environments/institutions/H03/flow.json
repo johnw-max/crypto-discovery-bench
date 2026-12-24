@@ -1,9 +1,9 @@
 {
   "sender": "n702",
   "receiver": "n149",
-  "from": "异地查询转接",
-  "to": "机构申报入口",
-  "relation": "转接岗回传外区查询进展，申报入口在本地受信装载与独立回条之间按属地分流",
+  "from": "Cross-District Inquiry Relay",
+  "to": "Partner Submission Portal",
+  "relation": "The relay reports the progress of cross-district inquiries. The portal routes each inquiry by district, using either a trusted local roster or an independent reply from the other district.",
   "origin": [
     "business/input.json",
     "notes-1.json",

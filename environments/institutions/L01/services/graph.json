@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "issue-register",
-      "title": "委托提单传递",
+      "title": "Issued Bill Intake Service",
       "parents": [],
       "mode": "tls",
       "inputs": [
@@ -11,7 +11,7 @@
     },
     {
       "id": "carrier-books",
-      "title": "两承运方接管流水",
+      "title": "Carrier Counter Journal",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -20,7 +20,7 @@
     },
     {
       "id": "offset-index",
-      "title": "按承运方分段的提单索引",
+      "title": "Bill of Lading Index Service",
       "parents": [
         "issue-register"
       ],
@@ -31,7 +31,7 @@
     },
     {
       "id": "current-edition",
-      "title": "各承运方最新签出版次",
+      "title": "Bill Edition Register",
       "parents": [
         "offset-index"
       ],
@@ -40,7 +40,7 @@
     },
     {
       "id": "formal-take",
-      "title": "分离正式接管、收到和练习",
+      "title": "Carrier Custody Register",
       "parents": [
         "carrier-books"
       ],
@@ -49,7 +49,7 @@
     },
     {
       "id": "receipt-match",
-      "title": "正式接管对同承运方同版",
+      "title": "Bill Receipt Reconciliation Service",
       "parents": [
         "current-edition",
         "formal-take"
@@ -59,7 +59,7 @@
     },
     {
       "id": "paper-condition",
-      "title": "无接管收据保留原清单",
+      "title": "Document Review Queue",
       "parents": [
         "receipt-match"
       ],
@@ -68,7 +68,7 @@
     },
     {
       "id": "dispatch-close",
-      "title": "归档正式接管范围",
+      "title": "Bill Handover Reporting Service",
       "parents": [
         "receipt-match",
         "paper-condition"

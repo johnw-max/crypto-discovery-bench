@@ -1,42 +1,42 @@
 [
   {
     "id": "b01",
-    "source": "交割规则",
-    "fact": "12月7日统一按世界时处理。s02按委托号核对环境、营业日、份数、金额、币种及账户。只取认证通过的指定托管方可交付记录与资金方最终入账记录，各须唯一且赶在15:00前。下列登记均带认证标志，由两家指定方分别提供。"
+    "source": "Settlement rules",
+    "fact": "Use UTC on December 7. For each instruction number, s02 checks the environment, business date, quantity, amount, currency and account. It requires exactly one authenticated record of securities available for delivery from the designated custodian and one authenticated final posting from the designated cash agent. Both must precede 15:00. The records below come from the two designated sources and carry authentication flags."
   },
   {
     "id": "b02",
-    "source": "委托簿",
-    "fact": "以份数、XTS最小货币单位数、合成分户代号登记。401甲试点1200/78500000/101，402甲验收25/105000/试01，403乙普通600/42001800/102，404甲普通110/9375000/103，405乙普通80/675000/104，406乙普通970/30451500/105，407甲普通20/445100/106，408乙普通347/76001300/107。除验收外均为正式环境。"
+    "source": "Instruction register",
+    "fact": "Each entry lists quantity, amount in minor units of XTS and a synthetic subaccount code. 401 A pilot 1200/78500000/101, 402 A acceptance test 25/105000/TST01, 403 B regular 600/42001800/102, 404 A regular 110/9375000/103, 405 B regular 80/675000/104, 406 B regular 970/30451500/105, 407 A regular 20/445100/106, 408 B regular 347/76001300/107. All entries except the acceptance test belong to production."
   },
   {
     "id": "b03",
-    "source": "托管交付簿",
-    "fact": "401至408均与委托簿同环境、同日、同字段，依次在14:20:05、14:28:04、14:35:00、14:39:00、14:41:19、14:56:00、14:46:00、14:48:15登记可交付。"
+    "source": "Custody register",
+    "fact": "Instructions 401 to 408 were recorded as available for delivery at 14:20:05, 14:28:04, 14:35:00, 14:39:00, 14:41:19, 14:56:00, 14:46:00 and 14:48:15 respectively. The environment, business date and other fields match the instruction register."
   },
   {
     "id": "b04",
-    "source": "资金簿",
-    "fact": "未注明差异的字段与委托一致。401于14:23:31、402于14:31:40、408于14:49:05最终入账。404于14:48:06仅登记受理。405的12月4日终账回单76分别在14:43:03及14:43:29登记。406于15:02:11终账，407于14:47:01终账，后者金额445400，账户为备用户。资金簿交付至此。"
+    "source": "Cash ledger",
+    "fact": "Unless stated otherwise the details match the instructions. Final postings for 401, 402 and 408 occurred at 14:23:31, 14:31:40 and 14:49:05 respectively. Only acceptance was recorded for 404 at 14:48:06. For 405, final posting receipt 76 dated December 4 was logged at 14:43:03 and again at 14:43:29. The final postings for 406 and 407 occurred at 15:02:11 and 14:47:01 respectively. For 407 the amount was 445400 and the account was ALTERNATE. This is the end of the supplied cash ledger."
   },
   {
     "id": "b05",
-    "source": "交割流水",
-    "fact": "14:24:30记录试点最终凭据401，14:32:09为验收报表402，14:49:11为常规凭据408。"
+    "source": "Settlement journal",
+    "fact": "The final pilot receipt for 401 was recorded at 14:24:30, the acceptance test report for 402 at 14:32:09 and the regular receipt for 408 at 14:49:11."
   },
   {
     "id": "b06",
-    "source": "试点许可",
-    "fact": "14:00至14:30只放行甲方试点，单笔不超过100万XTS，本卷约定每单位折100个最小单位。保留证券出库、资金终账和s08出凭的审计号。窗口结束回常规通道，资金方的协商变更另报。"
+    "source": "Pilot authorisation",
+    "fact": "Only the Party A pilot may proceed between 14:00 and 14:30. The limit is 1,000,000 XTS per transaction, with 100 minor units per XTS. Retain the audit references for securities release, final cash posting and receipt issuance by s08. Return to the regular route when the pilot window closes. Report any negotiated changes on the cash side separately."
   },
   {
     "id": "b07",
-    "source": "资金与交割岗",
-    "fact": "s04初报内网，接口岗核准登记的外部代理可直达。账户与交割额一起外泄按最高级处理，传输保密七年。单腿误验仍能及时比照托管与双账拦截，s02整班停摆则当日无法交割。"
+    "source": "Cash and settlement operations",
+    "fact": "The initial report for s04 described internal access. The interface team confirmed direct access for registered external agents. Exposure of the account together with the settlement amount carries the highest severity. Keep the transmitted data confidential for seven years. A check against custody and both ledgers can still catch an error on one leg in time. An outage of s02 for the entire shift prevents same-day settlement."
   },
   {
     "id": "b08",
-    "source": "成员服务",
-    "fact": "s11允许登记会员直连。查询内容属普通受限资料，须保密两年，无法发出交易指令。可在约定时限内转席位查询。"
+    "source": "Member services",
+    "fact": "Registered members may access s11 directly. Enquiry data has the standard restricted classification and must remain confidential for two years. The portal cannot submit trading instructions. Enquiries can move to the service desk within the agreed time."
   }
 ]

@@ -2,85 +2,85 @@
   "systems": [
     {
       "id": "s01",
-      "name": "甲行企业渠道"
+      "name": "Bank A Corporate Payments"
     },
     {
       "id": "s02",
-      "name": "乙社企业渠道"
+      "name": "Credit Union B Merchant Statements"
     },
     {
       "id": "s03",
-      "name": "个人银行"
+      "name": "Personal Banking"
     },
     {
       "id": "s04",
-      "name": "利率公示"
+      "name": "Public Rate Sheets"
     },
     {
       "id": "s05",
-      "name": "甲行存款账"
+      "name": "Bank A Deposit Ledger"
     },
     {
       "id": "s06",
-      "name": "乙社存款账"
+      "name": "Credit Union B Deposit Ledger"
     },
     {
       "id": "s07",
-      "name": "日结控制"
+      "name": "End-of-Day Reconciliation"
     },
     {
       "id": "s08",
-      "name": "清算交接"
+      "name": "Settlement Exchange"
     },
     {
       "id": "s09",
-      "name": "信贷作业"
+      "name": "Lending Operations"
     },
     {
       "id": "s10",
-      "name": "契据保管"
+      "name": "Loan Document Custody"
     },
     {
       "id": "s11",
-      "name": "档案索引"
+      "name": "Loan Records Index"
     },
     {
       "id": "s12",
-      "name": "员工认证"
+      "name": "Employee Authentication"
     },
     {
       "id": "s13",
-      "name": "证书管理"
+      "name": "Certificate Management"
     },
     {
       "id": "s14",
-      "name": "密码设备管理"
+      "name": "Cryptographic Device Management"
     },
     {
       "id": "s15",
-      "name": "报表发送"
+      "name": "Regulatory Reporting"
     },
     {
       "id": "s16",
-      "name": "容灾中继"
+      "name": "Disaster Recovery Relay"
     },
     {
       "id": "s17",
-      "name": "整合演练"
+      "name": "Integration Test Environment"
     },
     {
       "id": "s18",
-      "name": "网点利息调整"
+      "name": "Branch Interest Adjustments"
     }
   ],
-  "context": "两套账务和客户渠道同时保留。请复核月末结算、对外报送与旧件读取的切换依据。",
+  "context": "Both banking entities retain their own ledgers and customer channels. Review the basis for changes to month-end settlement, regulatory reporting and access to older records.",
   "functions": {
     "s01": "Corporate payment files",
     "s02": "Acquired-bank merchant statement push",
     "s03": "Customer transfer initiation",
     "s04": "Anonymous rate sheets",
-    "s05": "甲行 bookings and balances",
-    "s06": "乙社 balance inquiry and retained booking route",
+    "s05": "Bank A bookings and balances",
+    "s06": "Credit Union B balance inquiry and retained booking route",
     "s07": "End-of-day reconciliation and acceptance",
     "s08": "Outbound settlement and receipt matching",
     "s09": "Loan origination and amendment",

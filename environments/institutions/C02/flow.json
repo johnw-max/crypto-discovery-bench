@@ -1,9 +1,9 @@
 {
   "sender": "n626",
   "receiver": "n156",
-  "from": "北区托管包装",
-  "to": "北区正文事务",
-  "relation": "北区正文岗先调用北区托管包装；本交接记录托管包装向正文岗回传的暂存进展，正文岗再核本地授权、原指针、隔离读回和租户收讫",
+  "from": "North Region Managed Wrapping",
+  "to": "North Region Document Transactions",
+  "relation": "North Region Document Transactions first calls North Region Managed Wrapping. This handoff reports staging progress back to the document service. The document service then checks its local grant, the original pointer, the isolated readback and the tenant acknowledgment.",
   "origin": [
     "inventory.csv",
     "brief.json",

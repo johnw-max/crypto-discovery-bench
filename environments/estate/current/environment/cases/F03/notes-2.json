@@ -1,12 +1,12 @@
 [
   {
     "id": "b09",
-    "source": "留存审议",
-    "fact": "试点签出的最终凭据要可验到2034年。2019年档案55保留原件、摘录和证明，允许另附独立证明。退役冷介质3的读取依赖前须隔离迁入并验证。"
+    "source": "Retention review",
+    "fact": "Final pilot receipts must remain verifiable through 2034. Retain the original, extract and supporting proof for the 2019 archive record 55. Independent proof may be attached. Migrate the contents of cold storage medium 3 in isolation and verify them before retiring its reader dependencies."
   },
   {
     "id": "b10",
-    "source": "交接员",
-    "fact": "14:25交门户公开材料，14:27补成员入口。15:32与15:34分别收到试点出凭台、证券台文件。当班未交门户会话。"
+    "source": "Handover officer",
+    "fact": "The public portal materials arrived at 14:25 and the member endpoint was added at 14:27. The pilot receipt desk files arrived at 15:32 and the securities desk files at 15:34. No portal session was supplied during the shift."
   }
 ]

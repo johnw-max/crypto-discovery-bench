@@ -1,22 +1,22 @@
 [
   {
     "id": "b06",
-    "source": "本地批准单",
-    "fact": "00:50 至01:20 允许 D 区当月缓存改为第2版。需要退版时先由两岗确认，再回前版，增量交窗口。W 区未获借用许可。"
+    "source": "Local change approval",
+    "fact": "District D may switch the current monthly cache to edition 2 between 00:50 and 01:20. If a rollback is necessary, two desks must confirm it before restoring the previous edition and sending the changes to intake. District W has no permission to use this roster."
   },
   {
     "id": "b07",
-    "source": "窗口续记",
-    "fact": "01:12 D 区本月 X51 第2版返回在册，01:16 人工确认。此处摘录查询轨迹，名册明细另存。"
+    "source": "Intake log update",
+    "fact": "At 01:12 the lookup for X51 in district D for the current month, edition 2, returned an enrollment match. Staff confirmed it at 01:16. This extract records the inquiry history. The roster entries are held separately."
   },
   {
     "id": "b08",
-    "source": "双方联络记录",
-    "fact": "03:30 至04:00 只换 s03 的接入叶证书，03:45生效，连不上就先还原原叶再重验。s04 和 s06 使用同一台设备。"
+    "source": "Coordination log",
+    "fact": "The 03:30 to 04:00 change covers only the access leaf certificate for s03. The change takes effect at 03:45. If the connection fails, restore the previous leaf certificate before checking again. Systems s04 and s06 share one device."
   },
   {
     "id": "b09",
-    "source": "外区值班记录",
-    "fact": "03:48 W 区本月 X51 第2版只记到传输建立，联络员仍未取得资格回条。"
+    "source": "External district duty log",
+    "fact": "At 03:48 the record for X51 in district W for the current month, edition 2, showed only that a transport connection had been established. The liaison still had no eligibility reply."
   }
 ]

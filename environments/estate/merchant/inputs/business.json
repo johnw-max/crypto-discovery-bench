@@ -2,85 +2,85 @@
   {
     "id": "b01",
     "round": 1,
-    "source": "回单配置",
-    "fact": "商户标准回单用RS256，钱包回单用ES256。两者都经同一签发句柄03，使用不同身份。核验目录只给标准回单附了公开材料。预览配置为EdDSA，发放开关关闭。交接时以本批标准回单核验公件的 SHA-256 指纹核对设备登记。"
+    "source": "Receipt profiles",
+    "fact": "Standard merchant receipts use RS256 and wallet receipts use ES256. Both use signing handle 03 with distinct identities. The verification directory includes public material only for standard receipts. The preview profile specifies EdDSA, with issuance disabled. At handover, compare the SHA-256 fingerprint of the public verification material for the standard receipts in this batch with the device register."
   },
   {
     "id": "b02",
     "round": 1,
-    "source": "队列策略",
-    "fact": "标准中继保留半小时，南区中继保留两小时，各自匹配本队列回单配置，尝试上限四次。"
+    "source": "Queue policy",
+    "fact": "The standard relay retains receipts for 30 minutes and the south relay for two hours. Each uses the receipt profile for its own queue and allows up to four attempts."
   },
   {
     "id": "b03",
     "round": 1,
-    "source": "12月7日晨班",
-    "fact": "12月7日。00:33:56南区收钱包482。00:49:00标准队列收商户552，00:58:09标准核验通过。01:40:06清算批1206挂起，注明等钱包482。02:08:11南区核验482通过，02:10:18清算以RSA-PSS封装放行，关联482。"
+    "source": "December 7 morning shift",
+    "fact": "December 7. At 00:33:56 the south queue received wallet receipt 482. The standard queue received merchant receipt 552 at 00:49:00 and verified it at 00:58:09. At 01:40:06 the clearing desk put batch 1206 on hold pending wallet receipt 482. The south queue verified 482 at 02:08:11. At 02:10:18 the desk released the RSA-PSS envelope with a reference to 482."
   },
   {
     "id": "b04",
     "round": 1,
-    "source": "对账岗",
-    "fact": "05:50:00批1206用HMAC-SHA256完成结算单匹配。沿海门店流水422在06:14:03发出，06:24:11到达，超过06:20关口，编入下轮。"
+    "source": "Reconciliation desk",
+    "fact": "At 05:50:00 the desk finished matching the settlement statement for batch 1206 using HMAC-SHA256. Coastal store journal 422 left at 06:14:03 and arrived at 06:24:11. It missed the 06:20 cutoff and went into the next cycle."
   },
   {
     "id": "b05",
     "round": 1,
-    "source": "12月7日晚班汇总",
-    "fact": "21:03:47代号04包装954次，机制AES-256-KWP。21:20:11句柄03标准签发计2893次，21:23:51同句柄钱包计193次，预览0次。21:35:19旧账验证6次。汇总表未列逐单号。"
+    "source": "December 7 evening shift totals",
+    "fact": "At 21:03:47 the total for code 04 was 954 wrapping operations using AES-256-KWP. At 21:20:11 handle 03 showed 2893 standard receipts issued. At 21:23:51 the same handle showed 193 wallet receipts issued and zero previews. At 21:35:19 the count for verification of historical entries was six. The totals do not list individual transaction IDs."
   },
   {
     "id": "b06",
     "round": 1,
-    "source": "收银访谈",
-    "fact": "绿组客服最初按工单结案期填了半年。数据岗要求撤回，核实蓝组承接多数交易、绿组少量，两组购买记录均须保密两年。身份与购物历史合并披露属最高级别。两组都可在约定时间内暂停核查，资金另审。"
+    "source": "Checkout interview",
+    "fact": "Green support initially reported six months, using the ticket closure period. The data steward requested withdrawal of that answer. Blue handles most transactions and green a small share. Purchase histories for both groups are confidential for two years. Combined disclosure of identity and purchase history carries the highest classification. Both groups may pause for review within the agreed time. Funds are reviewed separately."
   },
   {
     "id": "b07",
     "round": 1,
-    "source": "接口访谈",
-    "fact": "值班员见到合作方演练便登记外部直达。运维确认两个格式桥的会话都从自有网络进入，测试亦然。含商户编号与金额的摘录保密十八个月，交货季度待定。重试服务只对内，重发旧回单的要求未列新签核验年限。"
+    "source": "Integration interview",
+    "fact": "The duty officer saw a partner exercise and reported direct external access. Operations confirmed that both format bridges receive sessions from the internal network, including tests. Extracts containing merchant IDs and amounts are confidential for 18 months. The delivery quarter is undecided. The retry service is internal only. The request to resend older receipts does not specify how long new signatures must remain verifiable."
   },
   {
     "id": "b08",
     "round": 1,
-    "source": "清算与保管",
-    "fact": "清算在内网，汇总数据保密三年，本轮签发文件保留验证能力至2033年底。独立平账能在服务时限内拦截并重办。争议资料、库中结算与争议副本保密七年。老读取器标签写至2030年，旧封装没有统一核验期限。"
+    "source": "Clearing and records management",
+    "fact": "Clearing runs on the internal network. Totals are confidential for three years. Files issued this cycle must remain verifiable through the end of 2033. Independent balancing can stop and reprocess an item within the service deadline. Dispute material and stored copies of settlements and disputes are confidential for seven years. An older reader is labelled through 2030. There is no common verification deadline for legacy envelopes."
   },
   {
     "id": "b09",
     "round": 1,
-    "source": "门店与服务台",
-    "fact": "两地门店日记账保密四年。部分沿海门店可延后上送，市区全面停服会中断交易。单店错账能在付款前对照收银记录纠正，延迟该店核对。指南公开，登录后的净额与日期保密十八个月，错显会泄露一般受限资料，热线可按时接替查询。"
+    "source": "Store operations and merchant support",
+    "fact": "Store journals in both regions are confidential for four years. Some coastal stores can upload later. A full metro outage would interrupt sales. A single store can correct an error against checkout records before payout, delaying its reconciliation. The guides are public. Net amounts and dates visible after login are confidential for 18 months. A display error could disclose ordinary restricted information. The hotline can take over enquiries within the service deadline."
   },
   {
     "id": "b10",
     "round": 2,
-    "source": "隔离演练",
-    "fact": "12月8日00:00:05标准核验暂不可用，00:01:10重试成功，00:03:00钱包核验通过，00:05:00登记预览请求。"
+    "source": "Isolated exercise",
+    "fact": "December 8. Standard verification was temporarily unavailable at 00:00:05. The retry succeeded at 00:01:10. Wallet verification succeeded at 00:03:00. A preview request was logged at 00:05:00."
   },
   {
     "id": "b11",
     "round": 2,
-    "source": "前台变更单",
-    "fact": "12月10日02:00至03:00只准撤绿组试用，原配置另存供回退。蓝组12月12日08:00处于冻结期，更换前需登记的应用群验证新信任集合。"
+    "source": "Checkout change order",
+    "fact": "The December 10 window from 02:00 to 03:00 permits only withdrawal of the green pilot. Keep the previous configuration separately for rollback. Blue is under a change freeze at 08:00 on December 12. Registered application groups must validate the new trust set before replacement."
   },
   {
     "id": "b12",
     "round": 2,
-    "source": "变更日历",
-    "fact": "12月9日00:20清算可排变更，要求新旧验法并行覆盖全部未决钱包回单的有效期。06:30对账可排变更，旧流水核验器退出前须走完一个含迟到件的周期。11日07:00路由须有本地值守签收和去重确认，15日03:00旧账验证器须先完成留存日账恢复验收。"
+    "source": "Change calendar",
+    "fact": "Clearing can schedule a change at 00:20 on December 9. Both verification methods must operate in parallel for the full validity period of all outstanding wallet receipts. Reconciliation can schedule a change at 06:30. Before retiring the old journal verifier, complete a cycle that includes a late arrival. Routing requires a local duty acknowledgement and confirmation of deduplication at 07:00 on December 11. Before the December 15 change at 03:00, the historical ledger verifier requires an accepted recovery test of retained daily journals."
   },
   {
     "id": "b13",
     "round": 2,
-    "source": "分组对照",
-    "fact": "两轮核对门店 metro、coast 和收银 blue、green。transfer 节点共同部署争议导入和隔离交换，受理端口由后者维护。"
+    "source": "Cohort comparison",
+    "fact": "Compare metro and coast stores and the blue and green checkout groups across both rounds. The transfer node hosts both dispute intake and isolated exchange. The exchange team maintains the incoming port."
   },
   {
     "id": "b14",
     "round": 2,
-    "source": "部署登记",
-    "fact": "变更单约定绿组撤试并验证蓝配置，回退另验。争议台要保存对端比对副本。独立设备仅存一份颁发机构材料。次轮沿海门店暂停服务，共享位置不复查文件。"
+    "source": "Deployment register",
+    "fact": "The change order calls for withdrawing the green pilot and validating the blue configuration. Check rollback separately. The dispute desk must retain a copy for comparison with its peer. A separate device stores only a copy of the issuer material. Coastal store service pauses in the second round. Files at the shared location are outside the second review."
   }
 ]

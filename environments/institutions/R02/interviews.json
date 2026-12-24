@@ -1,10 +1,10 @@
 [
   {
-    "system": "门店柜台",
+    "system": "Store Checkout",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "门店柜台 · 接入维护",
+      "answered_by": "Store Checkout - Access Operations",
       "answers": {
         "reach": "internal"
       }
@@ -12,11 +12,11 @@
     "after_collection": 1
   },
   {
-    "system": "门店柜台",
+    "system": "Store Checkout",
     "function": "honour coupons without uplink",
     "body": {
       "subject": "function",
-      "answered_by": "门店柜台 · 连续性管理",
+      "answered_by": "Store Checkout - Business Continuity",
       "answers": {
         "consequence": "medium"
       }
@@ -24,11 +24,11 @@
     "after_collection": 1
   },
   {
-    "system": "客服查询",
+    "system": "Customer Voucher Enquiries",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "客服查询 · 接入维护",
+      "answered_by": "Customer Voucher Enquiries - Access Operations",
       "answers": {
         "reach": "yes"
       }
@@ -36,11 +36,11 @@
     "after_collection": 1
   },
   {
-    "system": "中心合并",
+    "system": "Central Voucher Reconciliation",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "中心合并 · 接入维护",
+      "answered_by": "Central Voucher Reconciliation - Access Operations",
       "answers": {
         "reach": "internal"
       }
@@ -48,11 +48,11 @@
     "after_collection": 1
   },
   {
-    "system": "中心合并",
+    "system": "Central Voucher Reconciliation",
     "function": "merge redeemed serials",
     "body": {
       "subject": "function",
-      "answered_by": "中心合并 · 连续性管理",
+      "answered_by": "Central Voucher Reconciliation - Business Continuity",
       "answers": {
         "critical": "no"
       }
@@ -60,11 +60,11 @@
     "after_collection": 1
   },
   {
-    "system": "中心合并",
+    "system": "Central Voucher Reconciliation",
     "function": "merge redeemed serials",
     "body": {
       "subject": "function",
-      "answered_by": "中心合并 · 档案岗",
+      "answered_by": "Central Voucher Reconciliation - Records Management",
       "answers": {
         "sensitive": "<1"
       }
@@ -72,11 +72,11 @@
     "after_collection": 1
   },
   {
-    "system": "制券台",
+    "system": "Voucher Issuance",
     "function": "issue weekend vouchers",
     "body": {
       "subject": "function",
-      "answered_by": "制券台 · 档案岗",
+      "answered_by": "Voucher Issuance - Records Management",
       "answers": {
         "verify_until": "2028"
       }
@@ -84,11 +84,11 @@
     "after_collection": 1
   },
   {
-    "system": "中心合并",
+    "system": "Central Voucher Reconciliation",
     "function": "merge redeemed serials",
     "body": {
       "subject": "function",
-      "answered_by": "中心合并 · 连续性管理",
+      "answered_by": "Central Voucher Reconciliation - Business Continuity",
       "answers": {
         "irreversible": "no"
       }
@@ -96,11 +96,11 @@
     "after_collection": 1
   },
   {
-    "system": "中心合并",
+    "system": "Central Voucher Reconciliation",
     "function": "Resolve duplicate serials",
     "body": {
       "subject": "function",
-      "answered_by": "门店差额会计",
+      "answered_by": "Store Reconciliation Accountant",
       "answers": {
         "sensitive": "<1"
       }
@@ -108,11 +108,11 @@
     "after_collection": 2
   },
   {
-    "system": "山店离线柜台外送",
+    "system": "Hill Store Till Export",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "山店离线柜台外送值班组",
+      "answered_by": "Hill Store Till Export Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -120,11 +120,11 @@
     "after_collection": 1
   },
   {
-    "system": "中心收件时间及码头到件",
+    "system": "Voucher Intake Journal",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "中心收件时间及码头到件值班组",
+      "answered_by": "Voucher Intake Journal Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -132,11 +132,11 @@
     "after_collection": 2
   },
   {
-    "system": "此前已入账券号",
+    "system": "Opening Redemption Ledger",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "此前已入账券号值班组",
+      "answered_by": "Opening Redemption Ledger Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -144,11 +144,11 @@
     "after_collection": 1
   },
   {
-    "system": "分店券号去重和外送检验",
+    "system": "Store Voucher Validation",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "分店券号去重和外送检验值班组",
+      "answered_by": "Store Voucher Validation Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -156,11 +156,11 @@
     "after_collection": 1
   },
   {
-    "system": "不同柜台到件时序",
+    "system": "Receipt Sequencer",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "不同柜台到件时序值班组",
+      "answered_by": "Receipt Sequencer Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -168,11 +168,11 @@
     "after_collection": 2
   },
   {
-    "system": "复网合并首批券号",
+    "system": "Redemption Posting",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "复网合并首批券号值班组",
+      "answered_by": "Redemption Posting Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -180,11 +180,11 @@
     "after_collection": 2
   },
   {
-    "system": "额外券号分类复核",
+    "system": "Voucher Exception Review",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "额外券号分类复核值班组",
+      "answered_by": "Voucher Exception Review Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -192,11 +192,11 @@
     "after_collection": 2
   },
   {
-    "system": "中心合并回执",
+    "system": "Reconciliation Receipts",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "中心合并回执值班组",
+      "answered_by": "Reconciliation Receipts Duty Team",
       "answers": {
         "reach": "internal"
       }

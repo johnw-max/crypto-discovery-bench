@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "case-relay",
-      "title": "异地查询回传",
+      "title": "Relay Status Feed",
       "parents": [],
       "mode": "tls",
       "inputs": [
@@ -11,7 +11,7 @@
     },
     {
       "id": "local-roster",
-      "title": "属地批准月表",
+      "title": "Approved Monthly Roster",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -20,7 +20,7 @@
     },
     {
       "id": "reply-desk",
-      "title": "异地独立回条档案",
+      "title": "External Reply Archive",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -29,7 +29,7 @@
     },
     {
       "id": "route-frame",
-      "title": "交接时段和路由标识",
+      "title": "Handover Routing",
       "parents": [
         "case-relay"
       ],
@@ -40,7 +40,7 @@
     },
     {
       "id": "line-authority",
-      "title": "属地和月份授权核查",
+      "title": "District and Month Authorization",
       "parents": [
         "local-roster",
         "case-relay"
@@ -50,7 +50,7 @@
     },
     {
       "id": "reply-match",
-      "title": "外区回条精确匹配",
+      "title": "Reply Matching",
       "parents": [
         "reply-desk",
         "case-relay"
@@ -60,7 +60,7 @@
     },
     {
       "id": "handoff-evidence",
-      "title": "传输与资格来源读回",
+      "title": "Transport and Eligibility Evidence",
       "parents": [
         "route-frame",
         "reply-desk"
@@ -70,7 +70,7 @@
     },
     {
       "id": "eligibility-desk",
-      "title": "只读资格查询答复",
+      "title": "Read-Only Eligibility Response",
       "parents": [
         "line-authority",
         "reply-match",

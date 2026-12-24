@@ -2,41 +2,41 @@
   "systems": [
     {
       "id": "s01",
-      "name": "联程自助"
+      "name": "Self-Service Ticket Changes"
     },
     {
       "id": "s02",
-      "name": "电子出票"
+      "name": "Electronic Ticket Issuance"
     },
     {
       "id": "s03",
-      "name": "岛站交账"
+      "name": "Island Station Returns"
     },
     {
       "id": "s04",
-      "name": "岸站交账"
+      "name": "Shore Station Returns"
     },
     {
       "id": "s05",
-      "name": "退票初核"
+      "name": "Preliminary Refund Review"
     },
     {
       "id": "s06",
-      "name": "乘次账簿"
+      "name": "Boarding Ledger"
     },
     {
       "id": "s07",
-      "name": "改签预演"
+      "name": "Ticket Change Training"
     }
   ],
-  "context": "联票改签后乘次晚到，岛站与岸站分别交账，同车次和票号可能重复。",
+  "context": "Boarding records can arrive after a connecting ticket is reissued. Island and shore stations file separate returns. Train and ticket numbers can recur across routes.",
   "functions": {
-    "s01": "网上改签",
-    "s02": "签发当日电子凭证",
-    "s03": "补送离岛票据",
-    "s04": "报送岸站乘次",
-    "s05": "核查可退资格",
-    "s06": "合并晚到乘次",
-    "s07": "离线验票演练"
+    "s01": "Change a connecting ticket online",
+    "s02": "Issue an electronic ticket for the current service day",
+    "s03": "Resubmit boarding records for departures from the island",
+    "s04": "Report boardings at the shore station",
+    "s05": "Check eligibility for a refund",
+    "s06": "Consolidate late boarding records",
+    "s07": "Practise offline ticket validation"
   }
 }

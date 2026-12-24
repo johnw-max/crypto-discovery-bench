@@ -1,7 +1,7 @@
 [
   {
     "id": "b11",
-    "source": "联营交接",
-    "fact": "07:00 要求锁定有差额的原批，按原合约及币种复核，期间暂停重投和封套更换。各批留存原签及链，恢复时逐批验签，异常件留原介质重读。"
+    "source": "Joint operations handover",
+    "fact": "At 07:00 the partners called for a hold on original batches with discrepancies. Recheck each under its original contract and currency. Suspend resubmissions and envelope changes during the review. Retain each original signature and its chain. After recovery verify signatures batch by batch, returning to the original medium to recheck any exceptions."
   }
 ]

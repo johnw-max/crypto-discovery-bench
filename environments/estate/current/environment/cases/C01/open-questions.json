@@ -1,6 +1,6 @@
 [
   {
-    "system": "在线制品签发",
+    "system": "Release Signing Service",
     "function": "online release signing",
     "field": "irreversible",
     "received": false

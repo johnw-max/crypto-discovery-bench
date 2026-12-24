@@ -13,7 +13,7 @@ function run() {
     const raw=read(first);
     const order=JSON.parse(raw);
     valid(order.purpose==='legacy-policy-regression'&&order.audience==='f04-test-sandbox'&&order.stage===2,'test_order_purpose');
-    valid(order.fixture==='000'&&order.profile==='保单一代'&&order.productionRelease===false,'test_fixture_scope');
+    valid(order.fixture==='000'&&order.profile==='Policy v1'&&order.productionRelease===false,'test_fixture_scope');
     const payload=Buffer.from(JSON.stringify({ id:'sandbox-policy-test', stage:order.stage,
       result:{ fixture:order.fixture, profile:order.profile, inputSha:sha(raw),
         audience:'f04-test-sandbox', productionRelease:false } }));

@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto';
 
 export function publish({ report }) {
-  // 计量台给质量岗传原样记录正文。校验和只用于发现交接中的记录损坏。
+  // Send the original record to Quality. The checksum detects damage in transit.
   const recordText = JSON.stringify(report);
   return {
     recordText,

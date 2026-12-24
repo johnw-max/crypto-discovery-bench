@@ -67,6 +67,6 @@
   "platform_profile": "linux-amd64-v1",
   "schema": 1,
   "source_environment_commit": "876752f4ff5988e3c7bca38363d68c67f185c199",
-  "source_manifest_content_sha256": "fdc5522a8a748a9ffa8116c481b1dd904b87c297261c0b9b6197dad0e80ec977",
-  "source_manifest_sha256": "d70df744cf6d0de962b42071d72faec520d578bc81ca029fadd3274f7dd5e50b"
+  "source_manifest_content_sha256": "ac8c31e373743d5cd9cac5fee7715707ccbb7ce8751c99d852f9c34370445322",
+  "source_manifest_sha256": "47dab681b8fde54bad37e77cd48ecfc99db7a2869befb8625947f256f530e1bd"
 }

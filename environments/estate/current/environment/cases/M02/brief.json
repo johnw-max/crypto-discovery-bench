@@ -2,46 +2,46 @@
   "systems": [
     {
       "id": "s01",
-      "name": "计量签章导出"
+      "name": "Meter Reading Signing System"
     },
     {
       "id": "s02",
-      "name": "读数与补传受理"
+      "name": "Meter Data Intake System"
     },
     {
       "id": "s03",
-      "name": "周期账单结算"
+      "name": "Electricity Usage Settlement System"
     },
     {
       "id": "s04",
-      "name": "争议原件保全"
+      "name": "Metering Evidence Archive"
     },
     {
       "id": "s05",
-      "name": "隔离恢复核对"
+      "name": "Meter Data Recovery Verification Service"
     },
     {
       "id": "s06",
-      "name": "停供消息网站"
+      "name": "Service Interruption Notice Portal"
     },
     {
       "id": "s07",
-      "name": "分组材料发布"
+      "name": "Meter Verification Material Distribution Service"
     },
     {
       "id": "s08",
-      "name": "计量格式实验"
+      "name": "Meter Data Format Test System"
     }
   ],
-  "context": "12 月 16 日 11:00 UTC 审查跨区计量入口的新旧签章、账单调整、争议保全及停供通知。范围限账单与凭据。",
+  "context": "On 16 December at 11:00 UTC, review legacy and current signatures at the regional intake desk, billing adjustments, dispute records and service interruption notices. The review covers billing and supporting records only.",
   "functions": {
-    "s01": "独立客户组的读数签章",
-    "s02": "按周期与凭据验收补传",
-    "s03": "同周期对账及异常调整",
-    "s04": "客户争议凭据回查",
-    "s05": "隔离重放计量信封",
-    "s06": "通知网站认证",
-    "s07": "按客户组发布验证材料",
-    "s08": "仅实验批验收"
+    "s01": "Sign readings separately for each customer group",
+    "s02": "Validate resubmitted readings against billing cycles and supporting records",
+    "s03": "Reconcile readings within each cycle and adjust exceptions",
+    "s04": "Retrieve original records for customer disputes",
+    "s05": "Replay metering envelopes in isolation",
+    "s06": "Authenticate the public notice site",
+    "s07": "Publish verification material by customer group",
+    "s08": "Accept laboratory batches only"
   }
 }

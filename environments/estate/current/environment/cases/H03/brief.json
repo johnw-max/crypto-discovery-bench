@@ -2,36 +2,36 @@
   "systems": [
     {
       "id": "s01",
-      "name": "机构申报入口"
+      "name": "Partner Submission Portal"
     },
     {
       "id": "s02",
-      "name": "本地参保月表"
+      "name": "Monthly Enrollment Roster"
     },
     {
       "id": "s03",
-      "name": "异地查询转接"
+      "name": "Cross-District Inquiry Relay"
     },
     {
       "id": "s04",
-      "name": "离线查册"
+      "name": "Offline Roster Lookup"
     },
     {
       "id": "s05",
-      "name": "回条复核"
+      "name": "Eligibility Reply Review"
     },
     {
       "id": "s06",
-      "name": "隔日去重"
+      "name": "Next-Day Deduplication"
     }
   ],
-  "context": "同月同号的两份查询分别来自本地和异地。值班人员需要核对缓存更新与外区转接维护的影响。",
+  "context": "A local inquiry and an inquiry from another district use the same identifier for the same month. The duty team needs to check how a cache update and maintenance on the cross-district relay affect each inquiry.",
   "functions": {
-    "s01": "合作单位资格查询",
-    "s02": "按月发布参保快照",
-    "s03": "转送外区查询",
-    "s04": "离线名册比对",
-    "s05": "人工复核回条",
-    "s06": "重复申请合并"
+    "s01": "Check eligibility for partner organizations",
+    "s02": "Publish monthly enrollment snapshots",
+    "s03": "Forward inquiries to other districts",
+    "s04": "Check the roster offline",
+    "s05": "Review eligibility replies manually",
+    "s06": "Merge duplicate applications"
   }
 }

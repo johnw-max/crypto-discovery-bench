@@ -1,82 +1,82 @@
 [
   {
     "role": "Exercise duty s02",
-    "system": "员工工作台",
-    "function": "员工桌面登录",
+    "system": "Employee Workstation",
+    "function": "Employee desktop sign-in",
     "after": 2,
-    "note": "中断影响，本次申报为中等",
+    "note": "The reported impact of interruption is moderate.",
     "record": 1
   },
   {
     "role": "Exercise duty s02",
-    "system": "员工工作台",
-    "function": "员工桌面登录",
+    "system": "Employee Workstation",
+    "function": "Employee desktop sign-in",
     "after": 2,
-    "note": "中断影响，本次申报为严重",
+    "note": "The reported impact of interruption is severe.",
     "record": 2
   },
   {
     "role": "Exercise duty s02",
-    "system": "员工工作台",
-    "function": "员工桌面登录",
+    "system": "Employee Workstation",
+    "function": "Employee desktop sign-in",
     "after": 2,
-    "note": "不可逆后果，本次申报为否",
+    "note": "The respondent reports no irreversible consequences.",
     "record": 3
   },
   {
     "role": "Exercise duty s02",
-    "system": "员工工作台",
-    "function": "员工桌面登录",
+    "system": "Employee Workstation",
+    "function": "Employee desktop sign-in",
     "after": 2,
-    "note": "信息保密期，本次申报为一至五年",
+    "note": "The stated confidentiality period is one to five years.",
     "record": 4
   },
   {
     "role": "Exercise duty s01",
-    "system": "本地身份签发",
+    "system": "Employee Identity Service",
     "function": null,
     "after": 2,
-    "note": "网络可达范围，本次申报为合作方",
+    "note": "The stated network scope covers partners.",
     "record": 5
   },
   {
     "role": "Exercise duty s02",
-    "system": "员工工作台",
+    "system": "Employee Workstation",
     "function": null,
     "after": 2,
-    "note": "网络可达范围，本次申报为内部",
+    "note": "The stated network scope is internal.",
     "record": 6
   },
   {
     "role": "Exercise duty s06",
-    "system": "报表保管",
-    "function": "旧报表原件核验",
+    "system": "Credential Usage Report Archive",
+    "function": "Verify original historical reports",
     "after": 2,
-    "note": "信息保密期，本次申报为超过五年",
+    "note": "The stated confidentiality period exceeds five years.",
     "record": 7
   },
   {
     "role": "Exercise duty s03",
-    "system": "合作代理",
-    "function": "合作方登录交接",
+    "system": "Partner Sign-In Gateway",
+    "function": "Handle partner sign-in handoffs",
     "after": 2,
-    "note": "中断影响，本次申报为严重",
+    "note": "The reported impact of interruption is severe.",
     "record": 8
   },
   {
     "role": "Exercise duty s01",
-    "system": "本地身份签发",
-    "function": "人员断言签发",
+    "system": "Employee Identity Service",
+    "function": "Issue employee assertions",
     "after": 2,
-    "note": "中断影响，本次申报为严重",
+    "note": "The reported impact of interruption is severe.",
     "record": 9
   },
   {
-    "role": "身份撤销岗",
-    "system": "本地身份签发",
-    "function": "撤销原断言",
+    "role": "Identity Revocation Desk",
+    "system": "Employee Identity Service",
+    "function": "Revoke existing assertions",
     "after": 2,
-    "note": "撤销错了会让离职账号保留客户访问权限，合同争议按严重事故处理。",
+    "note": "An incorrect revocation can leave a former employee account with customer access. Treat the resulting contract dispute as a serious incident.",
     "record": "additional"
   }
 ]

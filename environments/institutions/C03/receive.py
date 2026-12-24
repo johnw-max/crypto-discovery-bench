@@ -1,4 +1,4 @@
-'''工作台要求同一台桌面有缓存材料和应用回执。'''
+'''The workstation requires cached material and an application receipt on the same desktop.'''
 
 
 def receive(message, context):

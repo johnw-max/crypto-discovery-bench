@@ -1,9 +1,9 @@
 {
   "sender": "n358",
   "receiver": "n347",
-  "from": "鉴定收件",
-  "to": "争议裁决",
-  "relation": "鉴定收件把机构来件索引送争议裁决，裁决用自己保管的案件和实物编号交叉复核。",
+  "from": "Appraisal Intake",
+  "to": "Dispute Adjudication",
+  "relation": "Appraisal Intake sends an index of incoming reports to Dispute Adjudication. The adjudication desk checks the case and item identifiers against its own records.",
   "origin": [
     "business/opinions.csv",
     "business/intake.json",
@@ -13,7 +13,7 @@
   ],
   "steps": [
     {
-      "at": "14日 A21 来件",
+      "at": "Day 14, A21 received",
       "input": {
         "report": "A21",
         "case": "D21",
@@ -31,7 +31,7 @@
       }
     },
     {
-      "at": "15日 A22 来件及复核",
+      "at": "Day 15, A22 received and reviewed",
       "input": {
         "report": "A22",
         "case": "D21",

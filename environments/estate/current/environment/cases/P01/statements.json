@@ -1,82 +1,82 @@
 [
   {
     "role": "Exercise duty s04",
-    "system": "公众验照",
+    "system": "Public Permit Verification Service",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为是",
+    "note": "Reported as accessible from the internet.",
     "record": 1
   },
   {
     "role": "Exercise duty s01",
-    "system": "许可申请受理",
-    "function": "申请资料递交",
+    "system": "Permit Application System",
+    "function": "Submit application documents",
     "after": 1,
-    "note": "信息保密期，本次申报为不足一年",
+    "note": "Reported confidentiality period of less than one year.",
     "record": 2
   },
   {
     "role": "Exercise duty s01",
-    "system": "许可申请受理",
-    "function": "申请资料递交",
+    "system": "Permit Application System",
+    "function": "Submit application documents",
     "after": 1,
-    "note": "撤回上次关于信息保密期的申报",
+    "note": "Withdraw the previous declaration of the confidentiality period.",
     "record": 3
   },
   {
     "role": "Exercise duty s01",
-    "system": "许可申请受理",
-    "function": "申请资料递交",
+    "system": "Permit Application System",
+    "function": "Submit application documents",
     "after": 1,
-    "note": "信息保密期，本次申报为超过五年",
+    "note": "Reported confidentiality period of more than five years.",
     "record": 4
   },
   {
     "role": "Exercise duty s01",
-    "system": "许可申请受理",
-    "function": "申请资料递交",
+    "system": "Permit Application System",
+    "function": "Submit application documents",
     "after": 1,
-    "note": "中断影响，本次申报为严重",
+    "note": "Severe disruption impact reported.",
     "record": 5
   },
   {
     "role": "Exercise duty s02",
-    "system": "许可签发",
-    "function": "签发许可凭证",
+    "system": "Permit Issuance System",
+    "function": "Issue permits",
     "after": 1,
-    "note": "核验截止年，本次申报为2037",
+    "note": "Reported verification deadline in 2037.",
     "record": 6
   },
   {
     "role": "Exercise duty s02",
-    "system": "许可签发",
-    "function": "签发许可凭证",
+    "system": "Permit Issuance System",
+    "function": "Issue permits",
     "after": 1,
-    "note": "关键业务，本次申报为是",
+    "note": "Reported as a critical service.",
     "record": 7
   },
   {
     "role": "Exercise duty s02",
-    "system": "许可签发",
-    "function": "签发许可凭证",
+    "system": "Permit Issuance System",
+    "function": "Issue permits",
     "after": 1,
-    "note": "不可逆后果，本次申报为是",
+    "note": "Irreversible consequences reported.",
     "record": 8
   },
   {
     "role": "Exercise duty s02",
-    "system": "许可签发",
+    "system": "Permit Issuance System",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为内部",
+    "note": "Internal access only.",
     "record": 9
   },
   {
     "role": "Exercise duty s03",
-    "system": "撤销状态发布",
+    "system": "Permit Status Publication Service",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为合作方",
+    "note": "Access for partner institutions.",
     "record": 10
   }
 ]

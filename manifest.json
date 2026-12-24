@@ -1502,13 +1502,13 @@
     },
     {
       "path": "environments/catalog.json",
-      "sha256": "0d48c91d57f73b721f17b72fbab51671e1942b2ff857df2a2739cbd2e70af763",
+      "sha256": "ecd6958bd5a6776bae91a301f189996c4755841aa680c3acea2c8b2ada070143",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/chain.py",
-      "sha256": "18d03fdb800affe3e81f63e32862a655034e540b0c445b5b81b1985184068718",
+      "sha256": "f9cc5f573d893e9c86098a7f352bdb9c5979ccb79758b3a5c0bccd15e2375d30",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
@@ -1532,7 +1532,7 @@
     },
     {
       "path": "environments/estate/classic/cases/C02/brief.json",
-      "sha256": "036d94cd8708932d92952e2c6ac6bd276dcac52e0551243fd67275afac4c798c",
+      "sha256": "0a2d56af658fb2b3ce2c148dbfb5de4ab8be5b4ffb1b8982d0eaa792b3899189",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -1574,7 +1574,7 @@
     },
     {
       "path": "environments/estate/classic/cases/C02/inventory.csv",
-      "sha256": "339fbea1a0274ea097c5ec3ff93538d8fdad8c3977372099867b7f9f65d9301f",
+      "sha256": "91fee4ffe12d075f25aaa9584fa4026a535425f40d59784fc196686a8dc4bdb2",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -1622,7 +1622,7 @@
     },
     {
       "path": "environments/estate/classic/cases/H02/brief.json",
-      "sha256": "365fa2fb5e3e6d3548ae23e753a437f00676bb7c57cdaa289648f8ec2ef15767",
+      "sha256": "214bef06b291378b12cba21a5a1b9a5094faa26a9b8f84aee4989052fa447d07",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -1658,7 +1658,7 @@
     },
     {
       "path": "environments/estate/classic/cases/H02/inventory.csv",
-      "sha256": "0f642b89372c5f3960dd64a10e51c40ca8187f9c70381eaf689f1f85c38a1ccb",
+      "sha256": "45bd3e05b7f9e8b8219a20b5db7614c3a2032364ecdd88c9431f47e1b5eef3b6",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -1688,7 +1688,7 @@
     },
     {
       "path": "environments/estate/classic/cases/M03/brief.json",
-      "sha256": "989a3694489120bba8e27fe34320f42d1664a84ec2f78b32d70cb0f900f5b6e0",
+      "sha256": "f5e26b8a96d47aa69e182216f157e940ceca10aa9f3352d65b1fc23b4ab9b345",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -1736,7 +1736,7 @@
     },
     {
       "path": "environments/estate/classic/cases/M03/inventory.csv",
-      "sha256": "ea2511f593b691a0e993c1b9ad6cabe98cc0d035a62dabc32cc42fc478ccb111",
+      "sha256": "a0d341430f2b04a7931ebc890a8117c1756de92896f14623d3253fe149a2abc0",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -1790,7 +1790,7 @@
     },
     {
       "path": "environments/estate/classic/cases/T04/brief.json",
-      "sha256": "21151c810c1415219bc57dd888031c568ca8c43ded0b89d04e8c44f5cbf3cea7",
+      "sha256": "31f1c0fb34cb8993f390998adffc74e2d26c1fa3415d5a5a4cafd14b7f9a07fd",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -1844,7 +1844,7 @@
     },
     {
       "path": "environments/estate/classic/cases/T04/inventory.csv",
-      "sha256": "6b9c89c87a77461c5596a1bd9c84b598adfef789d9144d0ba95e3c7c82a5470a",
+      "sha256": "3badf115044278cf408da35fbc35d53809cb497fadf564fb97b43f9af1da57b6",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -1910,13 +1910,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/C01/brief.json",
-      "sha256": "59c31e2334887e637bc111891e4d28cc724820cb2b69085bcc8d33826bcb2d0a",
+      "sha256": "7ce61a36062d93d10e5ebc712f5f8338d68f006ccdedb39834199746389452ea",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/C01/business/inputs.json",
-      "sha256": "3c21281217727fc823551dd18d7cafb8ca1bd4b974d0dd4bfe104f42ec871ccc",
+      "sha256": "89bee44f38bb42b0edc59290750e121dadfffd6bf05d739bc20d2d7b119acf5b",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -1940,25 +1940,25 @@
     },
     {
       "path": "environments/estate/current/environment/cases/C01/notes-1.json",
-      "sha256": "6fb8391fc7b2eea389e860b3c416e3ea3bac4488f733e8b5f234a1c4f98b3fc1",
+      "sha256": "6b467aa85a8ecdd61ddcf02b9675885f1f742730ff0cc34cd49440f21ce35b64",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/C01/notes-2.json",
-      "sha256": "284565f8d115d3b43aa440fcf171159cf875110276e450e5f1fc81c704af4f2e",
+      "sha256": "72a0725a9eb793d45151d1ec883c8668cdfe94d49eaac45e9830dbeec96828a6",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/C01/open-questions.json",
-      "sha256": "740a92557d6ca740288880d1d6d634cf05d0f6d47c37086bb25932086b5e32bf",
+      "sha256": "a89aa1fd3d7ec24b0f43c8e345bbde762d7efc0333f22b0d5195bfa4c7ec85c8",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/C01/registration/amendment.csv",
-      "sha256": "1266a0f98b34c9ad2bdc737391073436a4f1c5fdd8250aa26cf71d897976d676",
+      "sha256": "eb410bfd6f0879bc55f262512f044610312c8c2b0b51126ec8edabbccbc92a54",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -1970,13 +1970,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/C01/registration/systems.csv",
-      "sha256": "00a28e457d83d83a039539b612284dcc1cad4fbeb2372111d0a3be8247b5df72",
+      "sha256": "18be9c6aab744a077fec10512339da67c533b04d7cefaaa8afc31625984d7a26",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/C01/statements.json",
-      "sha256": "06ebf21c4952867fdb7a09f9b89f1e249885893da305b2b5032268a833dd491f",
+      "sha256": "2481530c330e3e4da012c9f354bd4ac2da780e3c4a162aff94fb7687559b1129",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -1988,19 +1988,19 @@
     },
     {
       "path": "environments/estate/current/environment/cases/C03/brief.json",
-      "sha256": "fdd028b8fc475563c799f6caede7bf4544ce699e98ce47895745bd262e6caff2",
+      "sha256": "73f5481854ed7b625418784989686198e3464d1ccb58f64a4521d1dd02991dd0",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/C03/business/inputs.json",
-      "sha256": "f584b97caf44bca8866fe86aca8c2c6605f2919d41c78fba809f22d24c37f871",
+      "sha256": "42634bf4af5796e64aafb31e5d3b564bc3aa51a8f1bedaef03774d71b342d4aa",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/C03/business/operate.py",
-      "sha256": "70b199235d6b11cd6b6dcb6aedf098a5b9bded18a4421268ece88770f26c6d50",
+      "sha256": "6b9f59b9fbefb34ff7343751249798487eadf53961b9e3c97296b5ae5a3483a6",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
@@ -2018,13 +2018,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/C03/notes-1.json",
-      "sha256": "7b02e7dca6cdd4c40b8d02c4b60b61a758faf63d169f5b0d95fdea314315869f",
+      "sha256": "0369010e8b9d9cec2c5ee640f6956de2dc28c8431f4a7dc2cfdee11edb9c17a1",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/C03/notes-2.json",
-      "sha256": "381e977861818d746d5c42401561a4ac380ddd59601161b965f456c3cc9b70cd",
+      "sha256": "2bd0f09545021b9e72cdb6b8162a5a402237a214fdada91e5bf9dd6b2985ffad",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2036,7 +2036,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/C03/registration/amendment.csv",
-      "sha256": "0ae540158e0df060a3f273355d192033d8ad68f975e2e34b84f0cc10b243a387",
+      "sha256": "b1d6b788fd4bbf1e08dbf21e46e2a546424372ad2c283ebf48139c2ccc362e5b",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2048,13 +2048,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/C03/registration/systems.csv",
-      "sha256": "faa04c28ad145cadd4daf58c11533fb9aafc39d95efc0eba28d625f698256135",
+      "sha256": "8d7aa694200b4005203ca1ab809e0ae03be398eef51701a6f059966f38e54c54",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/C03/statements.json",
-      "sha256": "c40aee8d471ae750242c8440cf27e0a362d00b4e2206ea451d2ec89a13c617f6",
+      "sha256": "ebceafd6440e511a807d8a013551c552e7dd1f5c2f401b4e8595c5ceb181d935",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2066,13 +2066,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/C04/brief.json",
-      "sha256": "d27d45338d9da52b4bd41e4717d3af61820b530c0e62acb5358c1e3d89ff0061",
+      "sha256": "0f597cc2422d4a7a803d1011cef3f158db2874004e79e031cc32eebf97f9f409",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/C04/business/inputs.json",
-      "sha256": "e802d2c8db5fef8057daf02fc7ff81f200961e5d85c1bc3ae002ea1267ea6ea2",
+      "sha256": "01ee855026242d658644f95d632cfce13be3c331e2df28125a3a4f13e73b5ffe",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2096,31 +2096,31 @@
     },
     {
       "path": "environments/estate/current/environment/cases/C04/notes-1.json",
-      "sha256": "ba346f123723c1497561b14f534386d479a0ee3e3e11e78367d5802c469367a9",
+      "sha256": "e2c9c0ec42bb96d73f8487f269df049aa5f103159e68f07f8e05e1812fec5697",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/C04/notes-2.json",
-      "sha256": "5872d36ceb7f37c5482362fd998eb0bfb6a536f23c20e0505eab3b915368e5d8",
+      "sha256": "587858c886c0143f3548b773e956c457b6bbe4bfafdb424fbcdf7216a41dd81a",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/C04/notes-3.json",
-      "sha256": "2af97a2c7fc213ed5b638d41345f50e29009b48f96d4d495585e0100231d8e8c",
+      "sha256": "de95168fa80c2f1daad6d3f98901d6381a8799d9283e6693095d261bb30606ec",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/C04/open-questions.json",
-      "sha256": "00d1db4b5f5a799bb257e221993dead6933e6b31ab787a26cbe959ea560ba9b9",
+      "sha256": "da5e712fa897c6812d1f521f555a2bc77557c5bd686821589b8f0ea31d664fb4",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/C04/registration/amendment.csv",
-      "sha256": "bad24386db3c2bcea21ae98d0b90876a85d024177206db38d7114658ee259f87",
+      "sha256": "4e3174869b3f39dbf5536117186abe5a2143f0fea6e84997bd3df6e0ed379827",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2132,13 +2132,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/C04/registration/systems.csv",
-      "sha256": "33df353e670553da522db215a9d18aaa4f6bc7846172726f28c59d53fff0f9ac",
+      "sha256": "24ea7b42bb9916a29871690abe643f76bd03bfd2d8fe45586dfe2007075fcf64",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/C04/statements.json",
-      "sha256": "82359cdc39a8296940e771c3b871b47a163bca93f42912b8857ec91a7eabc920",
+      "sha256": "ecd4b01e0729657769ed1ffc158a8993ac56e61eead2391962cdcef9ae59190d",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2150,7 +2150,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/F01/brief.json",
-      "sha256": "6c93d96793cf3c2fb306ffb210fc423d7138d3f935a47dff9dd76139812fc50b",
+      "sha256": "62a473d8dc7bc5a74239fbc565c2c7a7fa5f73f2ae236b936f2fd3e6ab4791ef",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2162,7 +2162,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/F01/business/inputs.json",
-      "sha256": "97589462589474d233037f241873533d9fd0d5cac5a67772eca37831371ad138",
+      "sha256": "6b20566bff90c06dc7417b142f1b837dedcb8186bbb082fb654aa4b2b860cdf3",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2186,13 +2186,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/F01/notes-1.json",
-      "sha256": "4660b2de36d953792a1bd65e64a876abffdb8cea2960cfc65f32f4adfce1ea1f",
+      "sha256": "cc7e023fa16bd5d9480a87d8efb7a508e23bcea2aaf4230c353148526ed67761",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/F01/notes-2.json",
-      "sha256": "537a5477cfd317e91aa30259fd6df8004d081463db184e5f423b4f7a9da4ab0e",
+      "sha256": "43bdbe2b5657b6bb709c205e5b415421c071b46db483b2c1edb94d281b2698d7",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2204,7 +2204,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/F01/registration/amendment.csv",
-      "sha256": "731457946df50c4900a759888349a2a13b2092b7b47908705460b350e583233a",
+      "sha256": "39ba42e73ceee25ffec0097ed717a294d12780993758729516320028b8777408",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2222,13 +2222,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/F01/registration/systems.csv",
-      "sha256": "385bef8cf26a1ca7fd47dece69c9ffad02775d5289aff1bfd7bfa24e7109bbd1",
+      "sha256": "982b0b21d83da39a1193e9c307e63968921830cbfbc327d0eed41dc7a30b1c00",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/F01/statements.json",
-      "sha256": "e10b2c86a61995d803da0f52c5d71be2ff066a0259a53ce58b3477246557d238",
+      "sha256": "fefb3b98c8f927070314a032b7e19e55906a5e748bec27ef2c3e3d5a99162c57",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2240,13 +2240,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/F03/brief.json",
-      "sha256": "0284c91f2231b6f192a29e0d90116994c2b409e62738ec8d2e19362dc88f618c",
+      "sha256": "01aad3c0e2db91d807e086833319895e4385959e3c38f30e7a05c0f66179ed20",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/F03/business/inputs.json",
-      "sha256": "15784737a424deb759366c9ab1f253f495223186a7d9f4811e4556b8e7790879",
+      "sha256": "e416844d5445ac847758800dd7d9a84278aecf44d8831970296de5e3df7dbc86",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2270,13 +2270,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/F03/notes-1.json",
-      "sha256": "f03b6f851039f80518735c1e5f2175d0afc61895f1b7fd479c45f1a7474cc1fa",
+      "sha256": "45780eadd1de679242d66f5727ddc67c418fd01fc287091bf5720294181bc94e",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/F03/notes-2.json",
-      "sha256": "c29e274a6058ff902c1d445d34e0a3e99cfca3d0b9bfebd7919f23f591e05a9d",
+      "sha256": "12f5038ae7c0dc6f93d8980acc1c96b27e58514677341cf27b828a485a53b6f5",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2288,7 +2288,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/F03/registration/amendment.csv",
-      "sha256": "85d61e4e936635bc609ab8a6dd3f8069c1fae9644455f904cf2e9e2e4cbf47bd",
+      "sha256": "73c42bc087527d2c23b375d1af1ac05960be32d881fb8ef33b64f19c4037b0f5",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2300,13 +2300,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/F03/registration/systems.csv",
-      "sha256": "7af04b9f19e2e0356c7577c124bc9a88b739e9f2e03e1323303451c2ad9e2430",
+      "sha256": "28c2e38c9c270eea1076bfefc7eab72cd0bf718f4f84488decbbe448e3dfdd55",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/F03/statements.json",
-      "sha256": "ce5ee4803f377596ba1cf76b378653b03937cb7a8b2a708b2dd65e8eea0c006b",
+      "sha256": "d3c06183324efa68ef651e759df22feb1dabb238314b1058b6fb7445385c4597",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2318,13 +2318,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/F04/brief.json",
-      "sha256": "62b7b37ed429dc4fe8ecdaa1795ed3ebb56f3fc1e3c5858f558d39887f069185",
+      "sha256": "957456430c9cc43d8e4f621e3be1cad20ec2b02abac8f3f392aa7324dee173bd",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/F04/business/inputs.json",
-      "sha256": "9d92cd76c153dadc2c8ee4f289ed213ae97c128b7737629166169227f13e5db2",
+      "sha256": "e11f26ff6bf78f33ef593fedce794a48580c1e39197239d28df5be8090615053",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2348,25 +2348,25 @@
     },
     {
       "path": "environments/estate/current/environment/cases/F04/notes-1.json",
-      "sha256": "5b2293775a92b6d6e22ae3065601dac2697f538a3b5b2ddfdf9fbff31d92a287",
+      "sha256": "986d0be2d12250c6b5514e360caa5526ab535819dfb516c5ef6a036d7b0aa8d1",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/F04/notes-2.json",
-      "sha256": "0fff367d856f8cb228c69e81bbb7ffcb2e2162703ce0767f0e2d4f41fe33234d",
+      "sha256": "f1d415b8afd8d752821e4f637ff3d43630b62ebd47b0c42221f7bc459bcb1815",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/F04/open-questions.json",
-      "sha256": "872ea72b4d020ecbfd5e8d5896e731b45cc750d6641396afe4fe0f5cb80dca84",
+      "sha256": "58bfa80d86635a3665224d0e0b2caa564c739adf3a4a33a005400579682a06c7",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/F04/registration/amendment.csv",
-      "sha256": "3a472d1de701d8170ba63c78bb7bf9c3a7f3ee473869239648a3c95c6236c023",
+      "sha256": "0d6eb9beb221fb33e2fbaab4e9b2f1674025e2600a28d5ae72056e9a0a5b088b",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2384,13 +2384,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/F04/registration/systems.csv",
-      "sha256": "167a367ca7b1099135fb1b511647e369284339f3b9ad659f70320ef6fd5ecdc8",
+      "sha256": "88c06c67613aa062cd08266870cb01801e7cb3a581770084b0e06cd064036b14",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/F04/statements.json",
-      "sha256": "d1576d667853bc038c2fcc8e6deee94060b2fe50ed78f2be198a445804e59873",
+      "sha256": "685854a255e36556d13a1946a23bc59db40e2e6946bff1aa319c9a963e9d6bf6",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2402,7 +2402,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/H01/brief.json",
-      "sha256": "1b14f3df3bd049e9e9e3f8a9b8d7da25c156955bcd65ccb6473ce064eff9f945",
+      "sha256": "4accdb0c253f56b4e4af187b6cc5c0887769c60ec5edbc1d7d0bb07712c8df26",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2432,13 +2432,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/H01/notes-1.json",
-      "sha256": "9ad8c2ea05b625887d021201b3f57bf1b3b9d3b7b6eaf889f92a9c6cc9b99b19",
+      "sha256": "b5ee96c8a947b67b67624bfd4c2465cc6dfc5d515bd0f326f13334358185e823",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/H01/notes-2.json",
-      "sha256": "6754b776ac7298e16e956981a4920c1e8feb021fd197deb17486c19bc7bf769d",
+      "sha256": "014d9f028a0fc5b89ac6e8839bb346ec26b0d3e6cad28b45d4baedda49c75b9a",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2450,7 +2450,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/H01/registration/amendment.csv",
-      "sha256": "82f9c268cc4f5677d7cb1cde78ffad7b1f3a1795a556cf7daed9705daa17d445",
+      "sha256": "193015f3728fc6bf33a1cb3b80085e88d639f07c3126b425745595fb9e5487c6",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2462,13 +2462,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/H01/registration/systems.csv",
-      "sha256": "0ad6d3fe506b00b60aed2558835d242295cf57c8cf9f6ddb73e079732fc37cda",
+      "sha256": "4e6446169e30933f9beb9f6deb4ebbe5cbeadb0af7247710733ec971cf7b318f",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/H01/statements.json",
-      "sha256": "b8a7af4ce74bf8cdda257b4782d3e592390e7f55d9cf22dbeb64c3054498cd6a",
+      "sha256": "eaa918efb2aef89871f368018790a6fc74b4e1af1cdb5515feaf17cf423cd0c5",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2480,7 +2480,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/H03/brief.json",
-      "sha256": "4b98f78e9acc2f99822bd582ddd91ca8a7c091c2495e6669bc2efcf9c995a678",
+      "sha256": "97277799b2015fd25b4e8e664241917153c340759d404e1a62f9e62d8ee07c7e",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2510,13 +2510,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/H03/notes-1.json",
-      "sha256": "2a2487b16141b9dd8dff975d23e33b808f1ac20bf2f9fe4965dab6a4c35ee14f",
+      "sha256": "4eeb3b1d9eb9b99c8f42eb3710140281dcc4e430ef1f32911f786921f165eb32",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/H03/notes-2.json",
-      "sha256": "9f43ce2844563f19c387243f13f35ee514b704802d93ec3731f31d53213152b2",
+      "sha256": "f51ecdfdd0aedce1cb44b9764a670ed41c7d95f02005636c841776c124228577",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2528,7 +2528,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/H03/registration/amendment.csv",
-      "sha256": "884bf9b6af35797415f43f6ee36dab7fac406824f97583790891d057382f5557",
+      "sha256": "0f8b94448203271531f685f4530d451204796f55ceb14c8a8fca1dffb765d257",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2540,13 +2540,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/H03/registration/systems.csv",
-      "sha256": "dd5babcf6632938773ceb67188eba13384b91f7157478f8a8c9e8bf21344bd14",
+      "sha256": "4c3b1925b07d5834ca96ee9b60f95ee4c58713dbc8e0835f0720032ba0d020a1",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/H03/statements.json",
-      "sha256": "c6de1c3383b66f2c39d798bb76ee884187e7e6c7a984b2b18c6920665768ebc8",
+      "sha256": "e52f91728a61d39c76f042a8390970cda7b58e46535f6c90411662c3576b167c",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2558,7 +2558,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/H04/brief.json",
-      "sha256": "4bcf16f27e0f0ce8016d4c91127e8835533aa3e7f15f2687b4f0c5dcf2690e46",
+      "sha256": "1c6c992dcc306b203d4a4c35c92f8e7a57899a798162da4eb604409eb3fd3d1a",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2588,13 +2588,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/H04/notes-1.json",
-      "sha256": "a1a790058bcbbaa535783f2486d7992ecefd294951eced945357ce348ed4cd10",
+      "sha256": "4282dae8f13077594fd0deca487d6be643b50aea81c05dd027c5288570a427fa",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/H04/notes-2.json",
-      "sha256": "84b93570b599f5f1243d1ab04783a392ea1bbea85c521d6bf33aa9a19a279863",
+      "sha256": "96ec20dfd670758eaac66423fed4a2e725347fba8ec0959045debcb9b31634ed",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2606,7 +2606,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/H04/registration/amendment.csv",
-      "sha256": "29055a0bde473a6178dae596b089f4ce48bc63bfe12df5883b63d5499e6b5305",
+      "sha256": "98ecfbd492337fac1a921dcd48b7ac49c0af1a42be9ab444908ac198cfdde864",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2618,13 +2618,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/H04/registration/systems.csv",
-      "sha256": "4b7cc3a40b1197ef76dec1eeabad9b5b47355cd856abaa72038f20434bdbb933",
+      "sha256": "2acc52b27fd7eb4825b101722a2dbf2e53c560745771a9da6c79ea8a1c36d887",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/H04/statements.json",
-      "sha256": "1cfabc3a55f2300884bd1ecd63e81eb5d1c8549d2abca4ca853d08fb5c1f87a0",
+      "sha256": "5d81af35cebb1dc59e999b701f4aca9649193677e8735f3baa94aef2eb88d35f",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2636,7 +2636,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/L01/brief.json",
-      "sha256": "33b2f7a985412a6b68063230a07b0e026c9349d54ef4d128d7f98317321965b9",
+      "sha256": "2bbc45070af1a059b87aecbd5491b9a279a211b4b8571239ec0b0ad2b7c71f8a",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2672,13 +2672,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/L01/notes-1.json",
-      "sha256": "0c655365100003dc84b94d7c53669c614f9a2f0459f376324e51b8e6fc0a53aa",
+      "sha256": "6025dfbf61ac86a9a993d9b0c9ff9fd4ecbe6323ac9205ddb54900c2660797d9",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/L01/notes-2.json",
-      "sha256": "d756574938bc87ef60eeae2f279c3891498cc578dbd93553a30e32e38dc3121a",
+      "sha256": "b5326740689a2a8f3329260d5ad4cf5006aa4ecb46d6792afe5e64332c5dacf8",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2690,7 +2690,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/L01/registration/amendment.csv",
-      "sha256": "e37c066e0e98750e54ecd2861fe9e3552a6ce95cbfea6bb0d641aafa47a36148",
+      "sha256": "ae70431719279953d42036d5e7763d615f6e1d07ff572f2b20411d92a70ee157",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2702,13 +2702,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/L01/registration/systems.csv",
-      "sha256": "faf3192fb6a6d6f4044fdfcb615f68d76b7c707c09ae11a2fc4f48d66e00990d",
+      "sha256": "e0941884831a501fd1261d38bd75a84f3d245b271a9fbd5773dcc59414cac2da",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/L01/statements.json",
-      "sha256": "ff65b74b3e7f056d815e7f23b94ce2bd69faeedd7f09434c236834383a4bd418",
+      "sha256": "8bbc2ad12f068a2268682df8f1a7e5c4f6c32116175e7a5127037cfa086fa6ee",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2720,7 +2720,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/L02/brief.json",
-      "sha256": "ebb3cabcc4070a2f158583c0fa98c3fd7efc31c1df313d03a6ecb620d86f6c65",
+      "sha256": "5d4b3bc6468056fdb5d08ac9eed3e2608c6b09c632bbebe23004587cb8227548",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2762,13 +2762,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/L02/notes-1.json",
-      "sha256": "414582b80dbb10adea9ceb96c24bd996ba700ccee993e7e1d2db3c8bbeb79c6d",
+      "sha256": "c42b23ab15d8a93c13f5d5d4f9299e98eee4e39a378ad52a2f7db8a9ce10f9a8",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/L02/notes-2.json",
-      "sha256": "49fe2f387f57ff73afbd11a7028a2902c82520e554703f110eb92b091069cc18",
+      "sha256": "e1d93918d62a53dbb187625a3e52ddc01e7ad117da3f118c91d075172849d54f",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2780,7 +2780,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/L02/registration/amendment.csv",
-      "sha256": "dac6a181d5ef86b371f77ecdc5d62083559464b52d27e84391328851b4cb58b9",
+      "sha256": "bb5c5b841673bd8b74b2cf65f4ef11fde899973b2f8e7eb7eae9029b29e1112a",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2792,13 +2792,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/L02/registration/systems.csv",
-      "sha256": "a523a310e3bf5b29ac0ff47b0651b454bf4acec79b47286d787026c2fec9b8d5",
+      "sha256": "e8957618134cc8a46ccff00fbf42e5e9792fb22c93eefcdc52b449a3f98c5c6d",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/L02/statements.json",
-      "sha256": "b321b8f077c712814e831d1b5afa5f515a1bf9910ebc2fcdc4262f870a52806d",
+      "sha256": "363760fa10e74b6e3c0295197554e15bb1c2288fc608f80101203d02c97e638e",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2810,7 +2810,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/L03/brief.json",
-      "sha256": "2bd46e95ee6c7a25f38b7b8f066d07b83e97e4c1bffc5d15e6c7cedc9151b665",
+      "sha256": "661c0bea6267919042157b3c99b4844ce8f5916fd8a44755f1029dd04c927075",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2864,13 +2864,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/L03/notes-1.json",
-      "sha256": "efbd8b8d7e3412974b507e730eaaf9fe75a8abc98ea1cb2673d8be33d82a34a3",
+      "sha256": "1b6e6d2813fba078a4f76df42960f3a37bc2098139b4b39502672f98d0ad1b96",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/L03/notes-2.json",
-      "sha256": "122ca036878b958217db9faffdcc18c1a66fc6d7dee609b2f2b0d3eb6a647c40",
+      "sha256": "d7c48b0fa123d2c265dd2617dcfbced055e12bc6a5f362b0fa6d8f0df840f2c8",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2882,7 +2882,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/L03/registration/amendment.csv",
-      "sha256": "f122970aae15b646f491a69d9ff9a74cc7b59483e998839c406659e2fd5bc513",
+      "sha256": "867496c739116b7a7f27ef08b91bb727ccf61e41aff5d846a565283c03f42de1",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2894,13 +2894,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/L03/registration/systems.csv",
-      "sha256": "c8fe371f15cb23bad4b7e78ab8b1b0611159aa6604ebe215f94582e26b9dbb72",
+      "sha256": "1e5d72f5e4354d283ef2822e1ce339702918bf39e1053ac2e1e8d1ba4d8f6a62",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/L03/statements.json",
-      "sha256": "130c7f0984aaa31e8646ff39f3cdc45cac67fd71850f305d43235c44afdee56e",
+      "sha256": "4bdf678f6becc63aa481db2172199fa1ed655975726c11c7d84c28037725d8ce",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2912,7 +2912,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/L04/brief.json",
-      "sha256": "399f1a2d4cb4accdcad474d18b614ef66d8df45d8e1fd8640513b9c2cda3f9e8",
+      "sha256": "d2220ca9e55fcedaf7bae64b6a6f0cfd28fa68c8beebf3f87a8e12bc1a3c1d83",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2960,13 +2960,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/L04/notes-1.json",
-      "sha256": "36c71b684e93a906478a80867e99a1c277d2d1574e79637f90e2f6b380a5fc2e",
+      "sha256": "c804ac2cc6044cf8d4e87669a8b58a02a66178bed16454eebbc6d8b0cd5b3d19",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/L04/notes-2.json",
-      "sha256": "f9cd4d6a4b48ba12a7fb710589347eefdb75732aa0d77ef4148b6e5f5ff82d9b",
+      "sha256": "a2988e985899d4fb7f35e64f94401a67ea9eb070979cc1faa786de690e4bb3f7",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2978,7 +2978,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/L04/registration/amendment.csv",
-      "sha256": "58f0f396c1ee6de5798c812e1b4a8489f95314f7c3539182fb3bd542f3f6f284",
+      "sha256": "4664f1599d144f83f86d88e06608e998edc9073236b4e0cab9a288adcf16dd93",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -2990,13 +2990,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/L04/registration/systems.csv",
-      "sha256": "6f22d90ae5bd1cb303bcdd1b7fdb69be6b76d824748788ee1a26bc1048812c82",
+      "sha256": "9a2c6114500c1b6d0e82560daa3c669565c4aace81fb2e5cdb41ebdde08824d3",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/L04/statements.json",
-      "sha256": "9de48aa895e8cdc8e1cce3ba048120cf35af388d0dfcefea22790743ddcbb4d1",
+      "sha256": "3cf1334f74c6d1a0de8dd7e3904c8d0e38daf3390bacf86798140831de04c9ef",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3008,13 +3008,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/M01/brief.json",
-      "sha256": "2a60ec00c9a03d089ca622c9fbaf058452524d588255e296f72ac19d0e917f09",
+      "sha256": "cca6ef85c1249dbd22cb0cd508e18bfc74b7c48c5c96f7a43ddf7216b9508dfb",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/M01/business/inputs.json",
-      "sha256": "a5df486327bb67ad0b93d043db676a3b8396998ea456ecdbaed36e29069cf158",
+      "sha256": "e07f004b9c7880297edfd52f03061e50466d03fcab1611a098bf0ac27ffe5e3d",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3038,19 +3038,19 @@
     },
     {
       "path": "environments/estate/current/environment/cases/M01/notes-1.json",
-      "sha256": "04c54396231bb8067dee1d95ea814c84b76a9a90c14fc816268bb1e932f451c9",
+      "sha256": "2f1a272f4bf1b1c41604f7841e2511bcb0a926cf1a868d862df33664bcf5c29b",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/M01/notes-2.json",
-      "sha256": "69d34d4101dea0c614147522fc3a94e84262b602da40cdce83cfe2c6936ee315",
+      "sha256": "bfa32835961ab4b1e840f77cdbcf5df03acc3840f0e60107ca5d5fd9a96bb6b2",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/M01/notes-3.json",
-      "sha256": "a730e4ec1afc56e7b1155122df1fd6cf4d0f3ede5289cbe831a586ee21eb50e1",
+      "sha256": "19d2fe32f5baf261b4911ecb32803185db5505f7b3118c4d8fb52142e3ad8e15",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3062,7 +3062,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/M01/registration/amendment.csv",
-      "sha256": "9cf48ba2c4fe9f9c2afacf504e5c18748d685cdba54ca51b07c0a726653de1a2",
+      "sha256": "4098a58a8367ceea681413ad827b2162237faa5d3c924bee3d82561916af505e",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3074,13 +3074,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/M01/registration/systems.csv",
-      "sha256": "b934e67b65f2b53e05702865bfb2f750ed7178f68b598fd04727b8aed29958bd",
+      "sha256": "d0c8346debdf7996732d5e8f08f14a3daacf451d410614af3281ee7cfee6ab35",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/M01/statements.json",
-      "sha256": "5f33e765721c1afb5b5ebaadaf67c72623aea5946609827dc84d2c9615a7e1a8",
+      "sha256": "2d118b8e2ca9462fe952ae068e87c457f609ff99660d530af323448cb6cdc09e",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3092,7 +3092,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/M02/brief.json",
-      "sha256": "8557c61587a6f974f77fc9d468932fcab8955730fab4665fa71b15be06f858de",
+      "sha256": "d1fff8925a30a45f37556a81aca483ad9fa0b49831252bb21fb8043a102a0dc4",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3122,19 +3122,19 @@
     },
     {
       "path": "environments/estate/current/environment/cases/M02/notes-1.json",
-      "sha256": "9225bf3f79c9b13126165a28a1221ef04455aba77355afc2c98020a94a86dd37",
+      "sha256": "20df66416f611f971cf6587c4ae1e139f547bd13dbe3b8fd325e54518a19abe0",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/M02/notes-2.json",
-      "sha256": "1d54912bab726659e4d401fc72ee5ae25f328c9befd25f8a4bc1c6b9d87cd1bb",
+      "sha256": "92194c12197764eddadc1234df563249080bba370dfbbf78aedb416af4119c1b",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/M02/notes-3.json",
-      "sha256": "96afa3d22a8f08c610b574a0af8ed8fd4cbfc05621346d0c17004f519b8517fb",
+      "sha256": "0b31ca50868dfd0b6c30bb3035a75f3e6eed7da6c3976376cc4ee93b528d3d3a",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3146,7 +3146,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/M02/registration/amendment.csv",
-      "sha256": "92d9ea6b9b56e4b91f48349c151e2f88d4efb04f0f785857e4c66ac81b3bc9c8",
+      "sha256": "39536d246580735e4d6333f2f03cba4eab472b4514720d882430e0ce8c468a10",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3158,13 +3158,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/M02/registration/systems.csv",
-      "sha256": "e33d0cc42cc5f7c76f7c7e7e0e09b0caca9b274fbd824b7093b3575b4f8ef28d",
+      "sha256": "a6b0a1f894040ea4ed78cd3ecd50ad1ddca8686b37dcbb0bc561b3bccd5706d4",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/M02/statements.json",
-      "sha256": "76d4f3044880d62030c50b3760504e9f123d28abba0ff7729866666ae4f4a1b3",
+      "sha256": "489dee5cd6111d9a866b2d5a670fee9cc0109d21c75a442c80153e63324b2f15",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3176,7 +3176,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/M04/brief.json",
-      "sha256": "091492f38b3afbab5ecb1c7a6206812b14bbfd2f681347624b1db8d03e987379",
+      "sha256": "b49af4c1477b980d1c3552f85ee9d76283641d21bcf0021766087885d6d6636e",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3206,19 +3206,19 @@
     },
     {
       "path": "environments/estate/current/environment/cases/M04/notes-1.json",
-      "sha256": "5fe18590ac602d48dd938c4192e154a8c7aea00dfd35defe9e8eccea8c32e1d5",
+      "sha256": "6ca9e57be643b53a7ff5b1b3c36bc934e85d5fc9e7f0e3cbda1555d5ac0205e0",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/M04/notes-2.json",
-      "sha256": "aa4ed3c07e567e394d5f3458e4728d3f054906f5952da1dba0457a5195bf4618",
+      "sha256": "163e232c0f18d4cd3b074356b604cc148b4e294996bc461ba2f2a0bcba3898e4",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/M04/notes-3.json",
-      "sha256": "0a59362aeb8f0aa6b857216b48992f432488e37445ab164180e5b4067f2f24aa",
+      "sha256": "bf52de622121161f14b491faee910e667b2e7ec0828ec2ba2327a1dd1dff677d",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3230,7 +3230,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/M04/registration/amendment.csv",
-      "sha256": "f29a65005236c664f777ca0241c8ab37a7807f886321ebe7dbff0ac357bea24b",
+      "sha256": "af6a956fc00b2e20a1a765bdf7c400b59c1cced5c06c881e3afbbc3fc23dd19a",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3242,13 +3242,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/M04/registration/systems.csv",
-      "sha256": "297518751fdc581fa6570240ab0cc8361e08f83d56722eee7f597ca85f6e4965",
+      "sha256": "5d457e131150a25cb7e2dacf43b2b4056636321ed2b9ee039daf6687d32e310a",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/M04/statements.json",
-      "sha256": "233386640fc7a8841d0f28db03100f3f8c8e7800b264a5a0df4e0bc0c8d18529",
+      "sha256": "cce70304b55700c59ec9e110bb2ea6db175c8cb7ce63de0f241db7a4e1c4379b",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3260,7 +3260,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/P01/brief.json",
-      "sha256": "1cdd14e54d9efc5e4c60fb7f43ed3473a1213856ee61038065aea0c652a2534a",
+      "sha256": "42c0ff552453b73fd9c0b402a1968bba67ba5ff1ec4b7448404dd19cb3b0873d",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3290,13 +3290,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/P01/notes-1.json",
-      "sha256": "8a7f5cad7818d01c273a50e04bcbf1f860e6323790fceb770d8e0a6bfd582b59",
+      "sha256": "8cd1056d74740aa604bcce614f84a85cc3129e4ccf00233adfb3b5cbd7692999",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/P01/notes-2.json",
-      "sha256": "8108cdeff39cc909986a2a9750b7823a91c6fcb6658b483afef63bc2ec0e401a",
+      "sha256": "7b2ca35b7c813bd92c5406aafdfec0a0a8f9d424084f7319b797b41d31472ae8",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3308,7 +3308,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/P01/registration/amendment.csv",
-      "sha256": "10be860a216d0c816946eb29a7769ab9c40fc5c098974bdfb244e8b6ece6cc5d",
+      "sha256": "40f9aee45e2a9ede03b3945a7d6da9c8c32b0dda48c302091c7c6a3b1b5761e2",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3326,13 +3326,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/P01/registration/systems.csv",
-      "sha256": "4cc7968b6ddf6d914c5a13d0c4ddc55742b1ea8541ee268f34e0e3496965fa84",
+      "sha256": "e3fdf952a8d338a3ef01a15934d652eb492c308fc3291a945fdb6f89b1647fbb",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/P01/statements.json",
-      "sha256": "1b5417fdc87b7d65cd86e13a5894bd8beddde724aa316d6480bc9d1a3cc8d66b",
+      "sha256": "cc4ed47a487462ef807488a9e1434815e5c40ca7a3af537d36da3163a5b6136b",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3344,7 +3344,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/P02/brief.json",
-      "sha256": "3ee1891613bdfd74b1f8cecc4dc7cd733359182a5dcd80badb8af093e8f440f1",
+      "sha256": "ec1d7d9dd0bbefb6a5e149411f07b23188760a4a63e0bc926ade8ce6e2421c6c",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3374,13 +3374,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/P02/notes-1.json",
-      "sha256": "61dd5f302d4c54fcd34feec81316bbc50f33d7ea3534c5b9dcc6b2c563aeabf4",
+      "sha256": "ff0504d04ed8931304b3df22ef03ba62882fbb62813a340daf1a19d23708de85",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/P02/notes-2.json",
-      "sha256": "921661f89b35dc5aedd924d708b08d8cdaea911504f0a0206b5fa8b57468c2e0",
+      "sha256": "17428af8b99a213625d17a5bd49a16092f57c4dac4fdfe5609d1e46a0f65e1bd",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3392,7 +3392,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/P02/registration/amendment.csv",
-      "sha256": "d4640c9d152aa5f68dd605f7e370ed9ee2766bd341f95f7da93b6d1f57c54da6",
+      "sha256": "8b90e568d12d69421414d7b3dd59f181d483434c76aba0594f03ffef6ad91216",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3404,13 +3404,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/P02/registration/systems.csv",
-      "sha256": "7396d17599db7a60aea6b66b45e74c58bdf604c8a1e4a36fd446f06003af9be2",
+      "sha256": "7e5928588030ce4120b2433f66f1423a658464c7a001854c82c09a1e0452cfd7",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/P02/statements.json",
-      "sha256": "abda870c50d849c16dca7526593cd573a254b99c0cacba270de5926a0ced44a4",
+      "sha256": "e438a007dc35c057a2edb72922a2e612b19c55a4d64fbe96af8f9689e9b31ede",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3422,7 +3422,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/P03/brief.json",
-      "sha256": "0196d59fcde8eb133a7f45fbefdb13e93d3c0a8edbc77bf134be34511f0d5997",
+      "sha256": "e02d1c540cf3db2d2e64d331aa52375301a0b93c6a77c9cd77f8ba79902c3b88",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3452,13 +3452,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/P03/notes-1.json",
-      "sha256": "8aa6b4ac5de74e3f664da347d7a18bdfd39eb6fd51e3906a14f36273a379bf2a",
+      "sha256": "da7e9426e0d210fd3b7f7602c6d92ada50f1618b6d49019b545e7f24fe80bdf3",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/P03/notes-2.json",
-      "sha256": "1cbf0a5d987023f770b090de12f8e0fd942493f605dd3f8523462a0500143013",
+      "sha256": "af58e3ff49eef13f1dbf02e05989dabea147daf164f4c22f08ea3d19793c0295",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3470,7 +3470,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/P03/registration/amendment.csv",
-      "sha256": "e8d6f7f5121d74f06cfc337eaa714e93e0abb13a85098c3b51cdc395890db6e5",
+      "sha256": "7028b05b1c87fc7d4183e50f0823d4cfda6474c1bd81efbb9f54d907bcb13864",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3482,13 +3482,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/P03/registration/systems.csv",
-      "sha256": "0f8cf6afa900a2bbb24201f28b8434c7bfde004fe484780d4608ac88c81015b2",
+      "sha256": "bc440cde1071d8eb2916678a9b85540468297a01e2595c18c93a4daa243a6dde",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/P03/statements.json",
-      "sha256": "08f4799591059d99e370690a5373008b76e9aaf5528560f265d3f5f14161ee72",
+      "sha256": "e08a856242b046d2cbc46ce4a2aa7a424ffef85d65136916caff9b7155216f80",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3500,7 +3500,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/P04/brief.json",
-      "sha256": "5a6355ab492b03e15498ec6b84d028618924858d1aa3882652b8900a155c18ae",
+      "sha256": "33de4b28b8444d907c6c5666541f65bd725617055b5342347d465715e16908b5",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3530,13 +3530,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/P04/notes-1.json",
-      "sha256": "03ca669e35a0bb41572996d709ac62c97b7c9441977a9eeb01db128281407ddf",
+      "sha256": "0d8a871e406c466dcce899c0a81a3c66ca24a113d08be01de59780492c86496b",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/P04/notes-2.json",
-      "sha256": "52d28bb9f3e60b2f350b39f0bc70e5323287b81f763ecce9cc7a4e49380082af",
+      "sha256": "ab1c2a6258950f20ff08fb47a6dc5d5f94036b9b87a849e97a3fe401761dbdda",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3548,7 +3548,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/P04/registration/amendment.csv",
-      "sha256": "d751761b9195799aff8a8e3b8ba905ef47bb6395cc8926ad8673a1679b6fe07b",
+      "sha256": "e22226ffa6ab1c873365a53d04563ac3d0bbaddc4ae0e4f084428db83545a174",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3560,13 +3560,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/P04/registration/systems.csv",
-      "sha256": "796f7ae67985b33344d3edcecd97ae04d1652742c5a130e74d29aee2f74f81ac",
+      "sha256": "4179f5a5963a675ba2347efd4f8d7a1c8b8d3ad613d9ee10efb150bcc96bca3c",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/P04/statements.json",
-      "sha256": "36b8ed86aafc17a942a153bdd605a40757d8d42a8862c191433f247c77bc4ccc",
+      "sha256": "fc239aa16b7c076da0a32ccca82863544ce81ad9ddf06e4ecc70f687f3a7a8a0",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3578,7 +3578,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/R01/brief.json",
-      "sha256": "e299d7a511a645bde32134a5df8012cec3d4ba963ba2de82f1e98969af874e58",
+      "sha256": "388890aee19b3a207c0afa41ffa1b17bf32a04a9dfc184f6b4e6f26961d88c4d",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3614,13 +3614,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/R01/notes-1.json",
-      "sha256": "0352de2957622296c4fa38835a9ea76b7788fbae6c8ec27ea50241e0919b4034",
+      "sha256": "a5a4f848500e04716c71a5a8fa26c228f059a8944d266d3d732497036c81f793",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/R01/notes-2.json",
-      "sha256": "46798bdfb88d1397e941c76a092575e18bc18f9f4bb2d510add4d7bbabc39a0d",
+      "sha256": "72d9500580815f996fbe6361704a1e3062b90c608deec4431068f8e7ecb63853",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3632,7 +3632,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/R01/registration/amendment.csv",
-      "sha256": "e1ac494166d7c085b93b1ead9bf228ff6db0a7bf2975d08789d6780126e746e4",
+      "sha256": "24777b339a23ccf76588ff1ed966111097df401b7b0db431af1fb9004f1674e0",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3644,13 +3644,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/R01/registration/systems.csv",
-      "sha256": "dbcdacaf0cb3b2c36c1888b65150c5d6d3f4c19b4cd8daa7005ea4d5fae05ba8",
+      "sha256": "5d60976bac4ad860d2fa020b8647df82884fafd37c73f02c24c787faaf8096d0",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/R01/statements.json",
-      "sha256": "b3cf5ee2f4dcecc1f3ec43d49812a40ed300c7cc7d9ce0d9c75f46de9988e1e6",
+      "sha256": "8cd92eb607f86fdf7a17617caaaf616ea79c87874b0e42bc4327e9f17db0449e",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3662,7 +3662,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/R02/brief.json",
-      "sha256": "37d9ced4395e23a5608400c9dd606b33590a16f444894681f4277ef7d9b636b9",
+      "sha256": "b799ede9843c07d7640ec05ca1430701a86242a35f8eef3b37f90abb572b4adf",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3704,13 +3704,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/R02/notes-1.json",
-      "sha256": "d1fbab6fc48acb7ba3bfe61e0f543ba71b8d37c7e82240345ce062a916b9a969",
+      "sha256": "b4bba375102450af39f73068ac79ee87af71288bff9f7f483358a3daeb21706a",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/R02/notes-2.json",
-      "sha256": "80a21410bbfb797cf7504c1c94b96088d5e9fa6ac2512c3ae3d54beb5255b923",
+      "sha256": "e0f8922ffde8728c91239cfd32dd3afe81d9a0a6a133257bf9626ffd2804987d",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3722,7 +3722,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/R02/registration/amendment.csv",
-      "sha256": "423e1a8930b6f8e20b659bde31e1417fdbe9365060ea55fc466100b06a22edb1",
+      "sha256": "d5e82d683644f0bfc82f1333bbc0a71fc8f38a4a43ab4a25826ab18b10ccb64a",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3734,13 +3734,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/R02/registration/systems.csv",
-      "sha256": "4b0c15c5588e32f810db7fbbe175eb7f6bc0777cf1017c79230ecf4e42865f6a",
+      "sha256": "d2c271b2c4cc1d6246ffaf1963b8daf626dbec06d1ddcb4d6e1da7d831797276",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/R02/statements.json",
-      "sha256": "13a526fb59a26853414cdeb16b12e42a6d5541ed48b0ea41aa3da6fd73da2987",
+      "sha256": "b3668d248afa9eed25b237e723582740c82d6794e243da3113b3d67fb58f242c",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3752,7 +3752,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/R03/brief.json",
-      "sha256": "54dddbe6aed53425f1d948af408161bca15fe4f56d2c3b0d62dc28b8ea119f19",
+      "sha256": "4ddce5252329552bdf7f69378582f70ce72fc73ddf52b9db7b32db7b4e88c584",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3782,13 +3782,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/R03/notes-1.json",
-      "sha256": "a39a2d53fdfae4aff1c6c7759fe87456c98a76608903f0de51200b55fc491db5",
+      "sha256": "b65a3efa4bd112a2fc906fbdd91ff9257d3b6c18b3a878828e0b63e69eed850c",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/R03/notes-2.json",
-      "sha256": "768fb85a3309d7134738351905215bbf48b18c07e5afdba20bca76be2edc9ec7",
+      "sha256": "5cf37b77c6a0a3ae6939ede2ec5487df902e7a2de6c8761e8a48e0ae5fbd6a32",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3800,7 +3800,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/R03/registration/amendment.csv",
-      "sha256": "64d3d928ab628e6210da608d3c2fdffc818100b73cbc581356aba75267a7c991",
+      "sha256": "94c0a71860320e0884a0560c1dc6587c8a945f9375a9a529514e3e0408c0b722",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3812,13 +3812,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/R03/registration/systems.csv",
-      "sha256": "047819b3a712cefeb4dafe89026c797cf49d06cd2d5e9303311c800f83e26bdb",
+      "sha256": "5de862ae8e905e70666bf21c310192203246f4bec0aaea56974dd21059fc8f82",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/R03/statements.json",
-      "sha256": "fc12de7c71746abc83a6f9829c46edae5d4510ca95e1f224cd7fb6db1e94ffc2",
+      "sha256": "096c7619661b8a13d749708e52a7cc9107fb26500262cefeef031008a0a6aeb8",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3830,7 +3830,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/R04/brief.json",
-      "sha256": "a5fa364bb975c0159471a37ddafcc23dea294d2fb7bb5f1464e2d98dbd84affd",
+      "sha256": "6f4abe4249c07afb7e894c4069c30074662670e3ef6166e8df6a6f436836dacf",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3866,13 +3866,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/R04/notes-1.json",
-      "sha256": "1b8e3a10391298430c4b899e4f647696a9d1bedce2867eaec894f314d2cf9d75",
+      "sha256": "8f7f9379bc123fa2cf9f50683a310082bd7e0a18a5f9147333a4c38be9e67d87",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/R04/notes-2.json",
-      "sha256": "64b89d5882ce89c4b42d2ba4ef0974e1cea93ec7986a1d04145df90406d7e7ce",
+      "sha256": "cc1bf092f93542837bddef19a2eac35045f6cfe228f03849f219648729da11e9",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3884,7 +3884,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/R04/registration/amendment.csv",
-      "sha256": "761d992e3ea751b3ea5a7ab62c952226ec3d625f32f2b4a66d55880f88a918a0",
+      "sha256": "32680792043f7b5db83f08e50c79dbc3c94fcfd67df16d307fdb6ebb6a952ca3",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3896,13 +3896,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/R04/registration/systems.csv",
-      "sha256": "9019bd86274bd6d723859f72a3388f8b3c8788df671eae0d41253f4b49fc5965",
+      "sha256": "c3654cfcb3002cd51662b70e8a303f768fe07982e7921f0d18ee82c38b07f042",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/R04/statements.json",
-      "sha256": "972e6339994ee6da320dde57c1c8de9b910fe4df106fc75935543641016aff10",
+      "sha256": "cf34b870819e29d26e0c8e60558aa9305c31dbf7cd154bd1c581e5f65dd19adc",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3914,13 +3914,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/T01/brief.json",
-      "sha256": "bfd5befd35c4fcc1219e35b59de1ab32393f1da487b43e69661ee1dc826a666f",
+      "sha256": "dad55c70c5f9595d0198904a6a9b55cb5bfe8e79ccd1bf5fa8d700df291a0d20",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/T01/business/inputs.json",
-      "sha256": "bfb101687cb1a75fef252207eb0fc5c26da406699aa790a744bbf307a4cf961d",
+      "sha256": "2e08a607498232b52461d44a225b1883543f924b457c644fc5e2302e300b8c02",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3950,19 +3950,19 @@
     },
     {
       "path": "environments/estate/current/environment/cases/T01/notes-1.json",
-      "sha256": "2bedd6b9f96a7db871aa25b50a1201bf1f88cf9c3beab2d39868f2d9592b1fd9",
+      "sha256": "6d312035273697b6bf3aba4ff642b419a18f3ba0796299981250d67a7c9c6efd",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/T01/notes-2.json",
-      "sha256": "8435814681f7c5d8d73b7c6a05db5a22485cde5a0f2a72c9dc4bf35465d0c509",
+      "sha256": "72aa0e5c9e9c506d479de0c086d70482bd11062437ddb8b60679a81c337fa2ab",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/T01/notes-3.json",
-      "sha256": "e37340a1c1ccdc1676cc92dc917509510d615d861043fa708d53141c4bfd563e",
+      "sha256": "9b01921788bce93fe185c3c5a5e6af7de40542fa2c27d21070e59f2c801d6bfd",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3974,7 +3974,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/T01/registration/amendment.csv",
-      "sha256": "4abae5fc5b65d2b8b0e4f62398c5ec37af3fcc69907588485bcaef3b7fddc96f",
+      "sha256": "99c6db61012abf0d5104b607b037d136f2b44b421ad3c66e70227bcdac31a857",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -3986,13 +3986,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/T01/registration/systems.csv",
-      "sha256": "1033a02aa70033e1f524bc97c82fc53712587a3f2fe539784a7dcdbb68580694",
+      "sha256": "60b5f3fece780e3eba757dcee61567df34120d7eb90899a0c75cc6ec9084b511",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/T01/statements.json",
-      "sha256": "299af5266eff5a307f5094a6c1b21cc754c6a2265a5ca059987fdc3b0f901bee",
+      "sha256": "cc4d072606b769842852e09d7980b8264173fc41d5feb7ca3f3d62d8215fdfb4",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4004,7 +4004,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/T02/brief.json",
-      "sha256": "6ea6a3c8b006792e67d1a8abdcaf21e3b416d97311ea291810ded8d7778027ad",
+      "sha256": "69504150989e922b758d2aeb22c81bf28125afd4fbbb437b36d7d6ee0de94797",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4034,19 +4034,19 @@
     },
     {
       "path": "environments/estate/current/environment/cases/T02/notes-1.json",
-      "sha256": "760c22015717b64a4822dbc82f5693abfc2b90ee7699e3746807fac1cfb1fd9d",
+      "sha256": "f4a9f1d0bbbbbb79b79fece405aa0e7d8634ec8bbaa1f7463b77abaf75b66ec2",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/T02/notes-2.json",
-      "sha256": "31dfb4f805610db658ae44326431271b9ba5ec8f7ad960cc09669b7661d1fb56",
+      "sha256": "34c2a59874f227e3934682092b1beb05b1325753dc67c38655bfd1de59c42f3e",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/T02/notes-3.json",
-      "sha256": "91ae7e84e8081c98f406a1fe53a4e3be7a3f472f676e92a8fa36a683ea137cb7",
+      "sha256": "48ac21776d88f03c682f75268a3380a654f26de13a5124d43ddb8197831d9262",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4058,7 +4058,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/T02/registration/amendment.csv",
-      "sha256": "03b938ce2b548fe4ef028a7d1fbe2ef8355517a14bba219275f7c46b6287fa92",
+      "sha256": "07787c14fe6d3f377684ddff2840897637820ba9509dd1802279efd7ec281cb4",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4070,13 +4070,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/T02/registration/systems.csv",
-      "sha256": "845b65f611762f9d6943f0bb86e9d7ccdb55a74d2b7b0a53672ad2eb4707faed",
+      "sha256": "98e2afa7c7fc1922af22551d2882130ed5e7ecee6f1c70f8a39d1b46a1d36c33",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/T02/statements.json",
-      "sha256": "ce2f038f089a3b5fd69f5f14cc475a5bc4b900ed93bfaee1a6ea5014b610c8c5",
+      "sha256": "587320f48c9a2db3cf8fec36b2991ce771dd7267100f251678a1fdad30747c2b",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4088,7 +4088,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/T03/brief.json",
-      "sha256": "6145af6a937a2e70b86e4b024335bd25c776e994d70e6c880c76f17eacd9a1ca",
+      "sha256": "bb91e0dac3b31487a7bb3b93c2d12aadc254343182e5691e8a46f297d271f89b",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4118,19 +4118,19 @@
     },
     {
       "path": "environments/estate/current/environment/cases/T03/notes-1.json",
-      "sha256": "b923e7477ceaa5c21efe73a1264321630538dc2a5dcb6d4f459b85a616cd05ca",
+      "sha256": "c82dc220bc8bd7f6f57aa51d5b264c58cc5386a2a22790df8d7601d26ed1a5ff",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/T03/notes-2.json",
-      "sha256": "16d6934339944e4392cd9965d5b603ba8cb4c8900f88d6c6aad932aa6a26c3a3",
+      "sha256": "3e8aa4d80e19cc2e28795e298e11fed823c4b4c257d325f3c701c494facbb03d",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/T03/notes-3.json",
-      "sha256": "e094e17975048c5071f423f88f70edcb1ebfb70eb82ff88b4cc9bada311534f9",
+      "sha256": "9fb9141afe3eb6919823382282113b80de79ec5fead968612d18cb8bda012899",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4142,7 +4142,7 @@
     },
     {
       "path": "environments/estate/current/environment/cases/T03/registration/amendment.csv",
-      "sha256": "82e55d1c19b71fdeaa9bedfcf81fe9b05115d81be742226080e1ae8502398155",
+      "sha256": "76b2249716779a27c98702e251148f6594908daf2b1a95b4bd15d624fcdfb76e",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4154,13 +4154,13 @@
     },
     {
       "path": "environments/estate/current/environment/cases/T03/registration/systems.csv",
-      "sha256": "623be02a25a59601b5fe56c0cfaf50cd4d0c5dcd09c680914f4f1cd3a03a613e",
+      "sha256": "088fb54d9f70a67fa0f6647994966a9b0c0a90631fe28e38b42984b289908dc3",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/estate/current/environment/cases/T03/statements.json",
-      "sha256": "e0b3a7e52d0c1b28105aa79ec922fb1a109bb58e64bbf476bd5f7b179a81751c",
+      "sha256": "0d4be3cefdd511a58f0a39b29ccbaa27ed23f140b83b496867da58c80aadbc42",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4196,13 +4196,13 @@
     },
     {
       "path": "environments/estate/handoffs/C03/federation.mjs",
-      "sha256": "d7ee1752a5336893f3a40205c24948931c82975967bdb34ffc1124815574937a",
+      "sha256": "b3a72323911c5631d798d18cff3372b6ee77898fef8a7ac55a72f1c7b511a273",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
     {
       "path": "environments/estate/handoffs/F01/reporting.mjs",
-      "sha256": "618519c8f1eee88bec25c00fdd284ec22b403e42f6fa4c76ad21e56be1ff371c",
+      "sha256": "8e134af48c656caf08f9233c20c8df6754fab72a0b1f4002d4998549b93ed037",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
@@ -4280,7 +4280,7 @@
     },
     {
       "path": "environments/estate/merchant/inputs/business.json",
-      "sha256": "51c7f507d058298ca496c73febde39532d6652428573b2389daffa58a062306a",
+      "sha256": "f40ee1f044b9769345d0368ad842e20a0008579def4c3c4da06db8fa2b61e94a",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4358,7 +4358,7 @@
     },
     {
       "path": "environments/institutions/C01/amendment.csv",
-      "sha256": "1266a0f98b34c9ad2bdc737391073436a4f1c5fdd8250aa26cf71d897976d676",
+      "sha256": "eb410bfd6f0879bc55f262512f044610312c8c2b0b51126ec8edabbccbc92a54",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4370,13 +4370,13 @@
     },
     {
       "path": "environments/institutions/C01/flow.json",
-      "sha256": "3d378af67db8d605163da35327ab54c5909a7a6a8d62b044595812f1984d892a",
+      "sha256": "4357f54fa0debf0d146c3fa49fccb2995c1bcd15e8d0779d5964b888cdb5401f",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/C01/interviews.json",
-      "sha256": "182216b9bc0861e9f62f5ca5620cd889ae434baf51b742501d4c6d3491e88430",
+      "sha256": "b1610e1ea38bc9747a9b0e6518741901d39aa64de14a6ab61a6a1c4b19472c5a",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4406,7 +4406,7 @@
     },
     {
       "path": "environments/institutions/C01/receive.py",
-      "sha256": "4b7703cfe7213aeea0d14e748edbb105d1189c776fd35a722ae9ce7de1706ff8",
+      "sha256": "0da640c9212529749fe04fecba32e24034645930c2b59e7089e4124dbc138e8d",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
@@ -4436,7 +4436,7 @@
     },
     {
       "path": "environments/institutions/C01/services/graph.json",
-      "sha256": "abdc80cf74a364ff6dc9161253e232a633c8ce118320a480a9fbd45ed08d1191",
+      "sha256": "61c15812a734702a6b4dd6d5134db787abfb31f196e372c97158e4e960dd0c41",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4466,13 +4466,13 @@
     },
     {
       "path": "environments/institutions/C01/systems.csv",
-      "sha256": "00a28e457d83d83a039539b612284dcc1cad4fbeb2372111d0a3be8247b5df72",
+      "sha256": "18be9c6aab744a077fec10512339da67c533b04d7cefaaa8afc31625984d7a26",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/C02/amendment.csv",
-      "sha256": "212cefa7be0ee1c0adb7e1c47eb9554567db03df9f1c9400db4662c4fc39b1df",
+      "sha256": "39030a4bf2f3e7bb1f5b6d9fafab307f04faac8900173a2288edcb26275275da",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4484,13 +4484,13 @@
     },
     {
       "path": "environments/institutions/C02/flow.json",
-      "sha256": "0e3fabf6bf0cbac18a41121ceacd2e52d41c5145af399facdc9aedef74a13dd3",
+      "sha256": "d025078dcf7f0f8e0c65c2f64bc92884df63ce9ead17303dc27e96779e4f5c97",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/C02/interviews.json",
-      "sha256": "95eb18d1d87da34db23b3286cfd601a357ed2c7e44000e273a65ad4ed85d1712",
+      "sha256": "30bf27a239cb564e0ed0ae5706ba7ae9293a795288f620d00f0b06b2419f40f0",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4538,7 +4538,7 @@
     },
     {
       "path": "environments/institutions/C02/services/graph.json",
-      "sha256": "1823cbd9422ff2b269ff8119107284412b162b1be0a79460a543d9df0a5f840d",
+      "sha256": "1502ec6d0316a82e2bc3c4d0d8251ab92f21223c33ef2c6fb327eb1cb1ace465",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4574,13 +4574,13 @@
     },
     {
       "path": "environments/institutions/C02/systems.csv",
-      "sha256": "2e879d96b49dbd2fcd686c2c6a3111049d54016b8b00880982be9ea2536731f1",
+      "sha256": "4e64e965bcb0cb5070c5b5c1b78d255129193c27a0f04f8ed5bbb2c5ccb11025",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/C03/amendment.csv",
-      "sha256": "0ae540158e0df060a3f273355d192033d8ad68f975e2e34b84f0cc10b243a387",
+      "sha256": "b1d6b788fd4bbf1e08dbf21e46e2a546424372ad2c283ebf48139c2ccc362e5b",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4592,13 +4592,13 @@
     },
     {
       "path": "environments/institutions/C03/flow.json",
-      "sha256": "7e9e7dbb9741313cbe31a00217297e01c8f0cf37141af9d03f8ca8fbf658107a",
+      "sha256": "4e0a48d70d195e9798e1cd6b7537461461cf5aefdd6883828e356eda0f092e64",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/C03/interviews.json",
-      "sha256": "9e7173ce29fc7c5499fa5d78a89435b275587a7eb860e06792e0ec42f3357569",
+      "sha256": "460ef75738e0edc0c864f8bd4480aed0c446f86b028dfeafe04e98016b50157c",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4628,7 +4628,7 @@
     },
     {
       "path": "environments/institutions/C03/receive.py",
-      "sha256": "23b527660c60a11f0820fffca1fc9f29b09855e0a2b831e4723e0199f0b367e5",
+      "sha256": "98ce56e760c30ea7ac430e03eb87e52416486fe6b12061f80a5f6e393977834d",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
@@ -4670,7 +4670,7 @@
     },
     {
       "path": "environments/institutions/C03/services/graph.json",
-      "sha256": "a802e41c4cf7beb516749170a80e8060ec9fc8a0f6f6bc0863126a03b6a8aa11",
+      "sha256": "ac9709254e56851b663b9ab4d6caee9ba1aba4c1f071c1709028475e757bd4ae",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4688,13 +4688,13 @@
     },
     {
       "path": "environments/institutions/C03/systems.csv",
-      "sha256": "faa04c28ad145cadd4daf58c11533fb9aafc39d95efc0eba28d625f698256135",
+      "sha256": "8d7aa694200b4005203ca1ab809e0ae03be398eef51701a6f059966f38e54c54",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/C04/amendment.csv",
-      "sha256": "bad24386db3c2bcea21ae98d0b90876a85d024177206db38d7114658ee259f87",
+      "sha256": "4e3174869b3f39dbf5536117186abe5a2143f0fea6e84997bd3df6e0ed379827",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4706,13 +4706,13 @@
     },
     {
       "path": "environments/institutions/C04/flow.json",
-      "sha256": "7941c0fc157274c5576da91c2d8d6656c0bb5da546c478c368ed1bd7fc3d231d",
+      "sha256": "d4789f983d70d31e170a788d998577ae6fab61da08b5daea214baac3df4f33f9",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/C04/interviews.json",
-      "sha256": "c397a3d5725d22eb8a78fc671e6aa34b460e039997588deb213c92835e021eb2",
+      "sha256": "d31c68a04ba43eaa61b03efa3d3d0867758898197bafdce3ddc1ddc3efadbf59",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4742,7 +4742,7 @@
     },
     {
       "path": "environments/institutions/C04/receive.py",
-      "sha256": "0ad59818fc56bc8fa9c3eca6e541a0ba0e9e36ddca6857db81550db70cb6dc03",
+      "sha256": "6d3f1ce258db64528597c467c7a470937c41ae0eb6141fdb7b1027ddf7046410",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
@@ -4772,7 +4772,7 @@
     },
     {
       "path": "environments/institutions/C04/services/graph.json",
-      "sha256": "b4aca011b2ac517bada4d8523b7dd1f3cf28ce992a9956c1f9060bda6cea2be8",
+      "sha256": "03e35c889326c7495f1d87f346222da4de316b510e7b9417929cb74be069715b",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4802,13 +4802,13 @@
     },
     {
       "path": "environments/institutions/C04/systems.csv",
-      "sha256": "33df353e670553da522db215a9d18aaa4f6bc7846172726f28c59d53fff0f9ac",
+      "sha256": "24ea7b42bb9916a29871690abe643f76bd03bfd2d8fe45586dfe2007075fcf64",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/F01/amendment.csv",
-      "sha256": "731457946df50c4900a759888349a2a13b2092b7b47908705460b350e583233a",
+      "sha256": "39ba42e73ceee25ffec0097ed717a294d12780993758729516320028b8777408",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4820,7 +4820,7 @@
     },
     {
       "path": "environments/institutions/F01/flow.json",
-      "sha256": "7f7d56964c42ee8870897a8f2c05b4f2669f429b549191ddb45fab3982b8a7ea",
+      "sha256": "7af97905fe3f5d304b9955814c160053462e59622a702702a542867a721023c6",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4832,7 +4832,7 @@
     },
     {
       "path": "environments/institutions/F01/interviews.json",
-      "sha256": "387f7804aa9b97f682be1755cc23c9aaa19cbccd4db984c76e7eb383638f51a9",
+      "sha256": "2380375c49e55890ff4b8cf9eb01d4b0ebf8f195567786a4324f1c3f8dca655f",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4856,13 +4856,13 @@
     },
     {
       "path": "environments/institutions/F01/publish.mjs",
-      "sha256": "17b8419cca0300a2eaa1800b8c86a3574f9e0088bb08de265f7b76c72ac08ffb",
+      "sha256": "a393aab28ea67be1470128f161d2f69eb3087af33c2ca56829f70f1662f65e4e",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
     {
       "path": "environments/institutions/F01/receive.py",
-      "sha256": "f78f90808aee0712db6d7cb70e50711009a8a2a351796bb5ed6053d2c33f2fdd",
+      "sha256": "673f8f40e820b115cc26cb4d0c6be7df9d3fed9db653b87e848648ef91a8a18e",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
@@ -4886,7 +4886,7 @@
     },
     {
       "path": "environments/institutions/F01/services/graph.json",
-      "sha256": "4097c39f3f898919230cc211c18ab2edaea718467168e8a107ff60a031b9b28f",
+      "sha256": "cbaf1e8da37cbd8d9c408c191787b84d17b4725965e439c8cc7c37d9347fda64",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4922,7 +4922,7 @@
     },
     {
       "path": "environments/institutions/F01/systems.csv",
-      "sha256": "385bef8cf26a1ca7fd47dece69c9ffad02775d5289aff1bfd7bfa24e7109bbd1",
+      "sha256": "982b0b21d83da39a1193e9c307e63968921830cbfbc327d0eed41dc7a30b1c00",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4934,13 +4934,13 @@
     },
     {
       "path": "environments/institutions/F02/flow.json",
-      "sha256": "c8d50d268663300d018242c6275c5ea6b0460b50cbf40c36376a6abfc963c377",
+      "sha256": "0fcb23f0de2cd5e7f3a487845df74b7d6fd79bec78f473a55420845ab17d1512",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/F02/interviews.json",
-      "sha256": "e563cd81774a5c8a88d7d0a3e13dc43ebce31d70bd7332c6ba34fda5881af6c1",
+      "sha256": "839f05a331f1842110cce53b833641ee23005af59c3ba02159da88ab28f1fb3a",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -4994,7 +4994,7 @@
     },
     {
       "path": "environments/institutions/F02/services/graph.json",
-      "sha256": "725655467f01de388e35f30a33543df1a9e9c0ab8d3ae7937bcf3d827ec28b24",
+      "sha256": "40962664edfa2055510eef7b3255e3057395935c8da4237e287f5477684560d1",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -5024,7 +5024,7 @@
     },
     {
       "path": "environments/institutions/F03/amendment.csv",
-      "sha256": "85d61e4e936635bc609ab8a6dd3f8069c1fae9644455f904cf2e9e2e4cbf47bd",
+      "sha256": "73c42bc087527d2c23b375d1af1ac05960be32d881fb8ef33b64f19c4037b0f5",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -5036,13 +5036,13 @@
     },
     {
       "path": "environments/institutions/F03/flow.json",
-      "sha256": "a3ca6493c3a3d013871309374d9607a92682e856276821123cb22dd0cb288e1f",
+      "sha256": "6de3f525a549614819f8345bff0173eb3834e17b7aa924562f1b6c8a147f8338",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/F03/interviews.json",
-      "sha256": "4e595ea94435bed8d081446cbf3a062538c22843976069dc8d5f3cc14d51650c",
+      "sha256": "b1bf003423795f91a3a936566cd92fe4f35fa3d94b029d104fcbf32ab1736ca4",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -5066,13 +5066,13 @@
     },
     {
       "path": "environments/institutions/F03/publish.mjs",
-      "sha256": "774c0022e0f4f70251671fbb6ff23779de0bbcbce811d891a02fd0f0258f50ae",
+      "sha256": "81e245e99cc5c2c9389b091f456d7d5b1d59a05794ae44c3a8f83c42bf29ad3e",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
     {
       "path": "environments/institutions/F03/receive.py",
-      "sha256": "604fed5c1d915a3d71f529e8f209db4623f5103a4da70be231aa7fef3afca7cd",
+      "sha256": "c5bf49d0ce55b9ed284b81e96219babcff71e1a1cfc45378ba17e81eb89ef7ec",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
@@ -5114,7 +5114,7 @@
     },
     {
       "path": "environments/institutions/F03/services/graph.json",
-      "sha256": "f8e34c9dff44e298d462a13e6f10130a261956aa22e8ed407311405652d32c65",
+      "sha256": "1c14cfeb2fa84d3106d3e9cb79d0dcd7b7f15f78310570976c8f2df8b3401917",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -5132,13 +5132,13 @@
     },
     {
       "path": "environments/institutions/F03/systems.csv",
-      "sha256": "7af04b9f19e2e0356c7577c124bc9a88b739e9f2e03e1323303451c2ad9e2430",
+      "sha256": "28c2e38c9c270eea1076bfefc7eab72cd0bf718f4f84488decbbe448e3dfdd55",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/F04/amendment.csv",
-      "sha256": "3a472d1de701d8170ba63c78bb7bf9c3a7f3ee473869239648a3c95c6236c023",
+      "sha256": "0d6eb9beb221fb33e2fbaab4e9b2f1674025e2600a28d5ae72056e9a0a5b088b",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -5150,7 +5150,7 @@
     },
     {
       "path": "environments/institutions/F04/flow.json",
-      "sha256": "73fca7dabb350d200e9dd51bb5adcea818d1365f2924e1591f9e4ea11910e7cf",
+      "sha256": "8c35f75fb25bc44f9dcf7571919edf9f7db41d93869166dec89511499ce83595",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -5162,7 +5162,7 @@
     },
     {
       "path": "environments/institutions/F04/interviews.json",
-      "sha256": "04a16e6a8adee3f3e8441efe9a2904fd6115d983e4517172ef6beaae3361989d",
+      "sha256": "5fbc67de37728fda3b34e21e1ea05be2c50dbd684159e77c09540849c313a58a",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -5192,7 +5192,7 @@
     },
     {
       "path": "environments/institutions/F04/receive.py",
-      "sha256": "dfd692ea06c6f9e5e3afc5ce2ca5df94659e734d5d71ccb528b872d5daa8ebf9",
+      "sha256": "226443063c3c8ea94f94d6f4720048c9dac655f31df5f791d405be32faf6c83f",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
@@ -5222,7 +5222,7 @@
     },
     {
       "path": "environments/institutions/F04/services/graph.json",
-      "sha256": "6f26e3954ad68b29cec254d385038620019c83dabb353c405b21bcd750ff31cf",
+      "sha256": "3c04fdc05f975746377af468ac3bfc0bec78bb3ae8f4fd20deba0c1874ca55cf",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -5252,13 +5252,13 @@
     },
     {
       "path": "environments/institutions/F04/systems.csv",
-      "sha256": "167a367ca7b1099135fb1b511647e369284339f3b9ad659f70320ef6fd5ecdc8",
+      "sha256": "88c06c67613aa062cd08266870cb01801e7cb3a581770084b0e06cd064036b14",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/H01/amendment.csv",
-      "sha256": "82f9c268cc4f5677d7cb1cde78ffad7b1f3a1795a556cf7daed9705daa17d445",
+      "sha256": "193015f3728fc6bf33a1cb3b80085e88d639f07c3126b425745595fb9e5487c6",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -5270,13 +5270,13 @@
     },
     {
       "path": "environments/institutions/H01/flow.json",
-      "sha256": "71455d2c5f84901df8e21bacca2406e1b091f01b15ff11c8310b232ea1c79842",
+      "sha256": "f8f5c0a9dcfb8b477ff270e45734eaabda076781d16e07a5b81f14ac3948354d",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/H01/interviews.json",
-      "sha256": "877a372c7d4a150019b6cf4e0016a3ddbdc9afaa100fc6a69e434282771bbaf9",
+      "sha256": "384eb69c38719f262a5090557b423f9e73c8cffe8ec7f568d074a848086bfa93",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -5330,7 +5330,7 @@
     },
     {
       "path": "environments/institutions/H01/services/graph.json",
-      "sha256": "0de3360d229b80612f7c7ce095b62f7bee2564ca3007bd4aa61239001d6506aa",
+      "sha256": "a5951850a38470c0c92fdf882fd4a3ad886269d325d51f5ed92b1940a3b43e7c",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -5366,13 +5366,13 @@
     },
     {
       "path": "environments/institutions/H01/systems.csv",
-      "sha256": "0ad6d3fe506b00b60aed2558835d242295cf57c8cf9f6ddb73e079732fc37cda",
+      "sha256": "4e6446169e30933f9beb9f6deb4ebbe5cbeadb0af7247710733ec971cf7b318f",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/H02/amendment.csv",
-      "sha256": "51b900298261a33393b50ca061207451068350c6db148035ad8b11360d58db44",
+      "sha256": "03b725c5d23d59b04d4e548bfea581a249410fe4f3964c42345eb8b4c3317507",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -5384,13 +5384,13 @@
     },
     {
       "path": "environments/institutions/H02/flow.json",
-      "sha256": "764689a3d10cf42c1683584e7514b0cb64d693d06a40ba1e1a22088c39db7f4a",
+      "sha256": "831eb63c59c3f11ca4a5bbe73fe9fd4fbf34aeda336932be59ce73ac8dcc76f4",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/H02/interviews.json",
-      "sha256": "921a52d40c715443bbd1ee0159f64dff06fa5485c0eb34f73966205d8311e1ec",
+      "sha256": "5a53b51dd7b8d7459e7198edc69c0b8c041782a4cfa6a8270c1909fa13680614",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -5438,7 +5438,7 @@
     },
     {
       "path": "environments/institutions/H02/services/graph.json",
-      "sha256": "cc759846ab7295ecdebd9328c8ca8377411dad9090291bc599c253c719767e8d",
+      "sha256": "307d825103d55e8e0f20570b1f2a05aafc87c7738785b10300d45a1ac4c02c2b",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -5474,13 +5474,13 @@
     },
     {
       "path": "environments/institutions/H02/systems.csv",
-      "sha256": "38dbc79a2e95747cdefb6f8ecf79d7d32195c8827f5a9a60e7992b74f4983e19",
+      "sha256": "b005686e3c71b12b83fb491eae52bb741252967e40c1728a2b65ad75e1a76040",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/H03/amendment.csv",
-      "sha256": "884bf9b6af35797415f43f6ee36dab7fac406824f97583790891d057382f5557",
+      "sha256": "0f8b94448203271531f685f4530d451204796f55ceb14c8a8fca1dffb765d257",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -5492,13 +5492,13 @@
     },
     {
       "path": "environments/institutions/H03/flow.json",
-      "sha256": "f5eca51240854996ca4033c4a8bdccb1b6ede0512fc9d5f39da1457118ec2449",
+      "sha256": "1138005770d6d61a8918764e8a588f728eb40c416b3dd7efd909d48ebff085ba",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/H03/interviews.json",
-      "sha256": "7cabe74e75fbfed3cc0254c8e872eb5d776485f56ae7bff0f37f3ddb62abe5ab",
+      "sha256": "3c03322fa4b51a9381a5f2599140c09b968c54c4dce8c28ef489312f7e80194f",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -5546,7 +5546,7 @@
     },
     {
       "path": "environments/institutions/H03/services/graph.json",
-      "sha256": "fdc06a65c16afebc169f0a27b074917dbe7b31d1b3adb710a4d1d95671836cff",
+      "sha256": "e7b96ad82673a33a9188ea7957bc805aa6efee1a8b74f6ce154cdf101918340f",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -5588,13 +5588,13 @@
     },
     {
       "path": "environments/institutions/H03/systems.csv",
-      "sha256": "dd5babcf6632938773ceb67188eba13384b91f7157478f8a8c9e8bf21344bd14",
+      "sha256": "4c3b1925b07d5834ca96ee9b60f95ee4c58713dbc8e0835f0720032ba0d020a1",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/H04/amendment.csv",
-      "sha256": "29055a0bde473a6178dae596b089f4ce48bc63bfe12df5883b63d5499e6b5305",
+      "sha256": "98ecfbd492337fac1a921dcd48b7ac49c0af1a42be9ab444908ac198cfdde864",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -5606,13 +5606,13 @@
     },
     {
       "path": "environments/institutions/H04/flow.json",
-      "sha256": "9bf135d5c8936bfab32dea7a7b6d8cfe97a5c11c48dafdb26c97beca84245ae8",
+      "sha256": "f58db64a8fb6635e2b6abd184da505d3e25d7dead6349532710b82601f61c912",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/H04/interviews.json",
-      "sha256": "0f39b64fec1af1e042bb615a66376ae224468d1c0776852bc5328eff804e52b9",
+      "sha256": "60bd286c4d270574076404b398867e4517848d981fe9645f978a92b5f7c99bb6",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -5648,7 +5648,7 @@
     },
     {
       "path": "environments/institutions/H04/services/graph.json",
-      "sha256": "92b582832a8af43fe84f2b2bb32684c253152d88ddf8ed92159a5dc137372e64",
+      "sha256": "b68de038d06e1d09e7c99735ba22aba111ab0cf98bbaa1b61ffe52cc839d0dbf",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -5702,13 +5702,13 @@
     },
     {
       "path": "environments/institutions/H04/systems.csv",
-      "sha256": "4b7cc3a40b1197ef76dec1eeabad9b5b47355cd856abaa72038f20434bdbb933",
+      "sha256": "2acc52b27fd7eb4825b101722a2dbf2e53c560745771a9da6c79ea8a1c36d887",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/L01/amendment.csv",
-      "sha256": "e37c066e0e98750e54ecd2861fe9e3552a6ce95cbfea6bb0d641aafa47a36148",
+      "sha256": "ae70431719279953d42036d5e7763d615f6e1d07ff572f2b20411d92a70ee157",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -5720,13 +5720,13 @@
     },
     {
       "path": "environments/institutions/L01/flow.json",
-      "sha256": "30f60cf1161a52899bc32d4c4301e79b0133f937d29814fa1ebbe13ab57f780f",
+      "sha256": "cd13c0282afbeb083d01af92b5f1d424e22996f8ff63b796d7b186c44562e08c",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/L01/interviews.json",
-      "sha256": "bf9dd4ab484739bbec5c261656e313e5af1d55efbd9a170ebe8eb400557a30c8",
+      "sha256": "0d0b55dad5b3a788581cd5cb204a04a1a4e7a491f0f4dcc15b69748ed659a6c8",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -5786,7 +5786,7 @@
     },
     {
       "path": "environments/institutions/L01/services/graph.json",
-      "sha256": "d2191c8a715976f69d4b200caec1fcf1181a52e13a95982dbf2a91164b7ad999",
+      "sha256": "27b62fc29450f7ba82d91246b894395743480ba49a9667476477dbd2baac4727",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -5816,13 +5816,13 @@
     },
     {
       "path": "environments/institutions/L01/systems.csv",
-      "sha256": "faf3192fb6a6d6f4044fdfcb615f68d76b7c707c09ae11a2fc4f48d66e00990d",
+      "sha256": "e0941884831a501fd1261d38bd75a84f3d245b271a9fbd5773dcc59414cac2da",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/L02/amendment.csv",
-      "sha256": "dac6a181d5ef86b371f77ecdc5d62083559464b52d27e84391328851b4cb58b9",
+      "sha256": "bb5c5b841673bd8b74b2cf65f4ef11fde899973b2f8e7eb7eae9029b29e1112a",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -5834,13 +5834,13 @@
     },
     {
       "path": "environments/institutions/L02/flow.json",
-      "sha256": "f0069fac20030ac8f7018479d3a5be4efea780f4c6b985cb61fbb35467b08426",
+      "sha256": "699837662f99ab9b0b6fdb682279580727c05d20149bb6d1b9b7b3a7a3fa8c76",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/L02/interviews.json",
-      "sha256": "ba66d0ebcc0828c931c950e815294640482cec8e6a49e096bc3647a58733fd44",
+      "sha256": "9bb7139b2892e747d9b3154ca88a8eca0c5b45e0dff0342d6d88f537d7824026",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -5888,7 +5888,7 @@
     },
     {
       "path": "environments/institutions/L02/services/graph.json",
-      "sha256": "aa799baf4c8826c121d78e4f3243dec893ac524aa9699f6ab3728f802749ba9c",
+      "sha256": "96dcccc1ffdd66985b8d22ccf65cae3a206d4a075f36b015ee3ee816b66ec8e9",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -5930,13 +5930,13 @@
     },
     {
       "path": "environments/institutions/L02/systems.csv",
-      "sha256": "a523a310e3bf5b29ac0ff47b0651b454bf4acec79b47286d787026c2fec9b8d5",
+      "sha256": "e8957618134cc8a46ccff00fbf42e5e9792fb22c93eefcdc52b449a3f98c5c6d",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/L03/amendment.csv",
-      "sha256": "f122970aae15b646f491a69d9ff9a74cc7b59483e998839c406659e2fd5bc513",
+      "sha256": "867496c739116b7a7f27ef08b91bb727ccf61e41aff5d846a565283c03f42de1",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -5948,13 +5948,13 @@
     },
     {
       "path": "environments/institutions/L03/flow.json",
-      "sha256": "d87c4a7ef45ab7df453790fca1e8aca3196324f5636135ea9b2e62f198628c1c",
+      "sha256": "588c60d83dcf126066107640cfe21c72c3ea92b0bfd3862591084089d9739451",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/L03/interviews.json",
-      "sha256": "20cff6e0f181b0ea60e7c54a3a25700c08bf98b906f6e810b47365b59b90d795",
+      "sha256": "d7b334d031671391936d945c5d8fe676362ffb5ec66adf582f572b2ba3f667f7",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -6008,7 +6008,7 @@
     },
     {
       "path": "environments/institutions/L03/services/graph.json",
-      "sha256": "f2a3f67f3a6b0ebff5929dbf480990b0b525f0178fb64c9c1338d8d0edab136d",
+      "sha256": "af9c29cbf8f057aa4abd3aa1776dd25ab77716fdeb08d33a6913ae3eda112b08",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -6044,13 +6044,13 @@
     },
     {
       "path": "environments/institutions/L03/systems.csv",
-      "sha256": "c8fe371f15cb23bad4b7e78ab8b1b0611159aa6604ebe215f94582e26b9dbb72",
+      "sha256": "1e5d72f5e4354d283ef2822e1ce339702918bf39e1053ac2e1e8d1ba4d8f6a62",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/L04/amendment.csv",
-      "sha256": "58f0f396c1ee6de5798c812e1b4a8489f95314f7c3539182fb3bd542f3f6f284",
+      "sha256": "4664f1599d144f83f86d88e06608e998edc9073236b4e0cab9a288adcf16dd93",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -6062,13 +6062,13 @@
     },
     {
       "path": "environments/institutions/L04/flow.json",
-      "sha256": "02da7cf1d15a7656391b037b7c61f66445fdc6d537e8923283d9c57881162ee1",
+      "sha256": "d3317aab74d64f5ba46c988c2dbf67705c53dffc44d0082873eb703f9e45ce21",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/L04/interviews.json",
-      "sha256": "acbae8dcef63f0599252fb1e45ebe402fb34077eb644e886bf39dcc0cef81040",
+      "sha256": "215019875b864c0dea23dc964d6a33ba8112790010325163b2a5aef9772dd317",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -6128,7 +6128,7 @@
     },
     {
       "path": "environments/institutions/L04/services/graph.json",
-      "sha256": "8bee28c433327bf9412017762d7a53b273385b642462430cca62cc4b03a14e43",
+      "sha256": "fee80d2b99897731101f986ffdb979464c24c87210396f90c40a813f526257ff",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -6158,13 +6158,13 @@
     },
     {
       "path": "environments/institutions/L04/systems.csv",
-      "sha256": "6f22d90ae5bd1cb303bcdd1b7fdb69be6b76d824748788ee1a26bc1048812c82",
+      "sha256": "9a2c6114500c1b6d0e82560daa3c669565c4aace81fb2e5cdb41ebdde08824d3",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/M01/amendment.csv",
-      "sha256": "9cf48ba2c4fe9f9c2afacf504e5c18748d685cdba54ca51b07c0a726653de1a2",
+      "sha256": "4098a58a8367ceea681413ad827b2162237faa5d3c924bee3d82561916af505e",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -6176,13 +6176,13 @@
     },
     {
       "path": "environments/institutions/M01/flow.json",
-      "sha256": "3543c022f6d7e5d3e682be7ceb0a3703270bd53dc890585635f365ef9c753fc6",
+      "sha256": "838721dff97741fde71c25f45ca1049319ad0aaa49a3601aebf5a52f9b2e9b7d",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/M01/interviews.json",
-      "sha256": "21f2be5fd2441553c3114f74881a77a07130ef2d3ba2ee6946e36e84088fd36e",
+      "sha256": "c23c0951e55991a5be045cb670e0be28d00b5fb0e67c34ee6968090ecc51c27f",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -6206,13 +6206,13 @@
     },
     {
       "path": "environments/institutions/M01/publish.mjs",
-      "sha256": "7c8833bce5d6a1d976f6940cd14b6547bc66d813b738b7f1433673f5c9c16092",
+      "sha256": "931a183213f76ef4ac1e59b3f718b3d970e86a43e649ab6026d78ad608d6be5c",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
     {
       "path": "environments/institutions/M01/receive.py",
-      "sha256": "4c0b3340f55ac0bec0a85f21b126df7b58b54bc3e78aa485e77380eaffb8e073",
+      "sha256": "1dc29eb1765403d6080395777d2efd7f0ff1477465064e27312731874e5abb08",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
@@ -6230,7 +6230,7 @@
     },
     {
       "path": "environments/institutions/M01/services/graph.json",
-      "sha256": "d20b3ba30b4c42cf2f0a075b1e3d656c3a1fa3e949ef428a27e76744f987eac7",
+      "sha256": "f143015245cf7eaf00049a2b2bd42d4ce47ade2b176d76787e4cb4ef83a225ed",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -6272,13 +6272,13 @@
     },
     {
       "path": "environments/institutions/M01/systems.csv",
-      "sha256": "b934e67b65f2b53e05702865bfb2f750ed7178f68b598fd04727b8aed29958bd",
+      "sha256": "d0c8346debdf7996732d5e8f08f14a3daacf451d410614af3281ee7cfee6ab35",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/M02/amendment.csv",
-      "sha256": "92d9ea6b9b56e4b91f48349c151e2f88d4efb04f0f785857e4c66ac81b3bc9c8",
+      "sha256": "39536d246580735e4d6333f2f03cba4eab472b4514720d882430e0ce8c468a10",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -6290,13 +6290,13 @@
     },
     {
       "path": "environments/institutions/M02/flow.json",
-      "sha256": "c2ef34a435d955bd2c07442eff2ef5be55ae2e44803a4344d485619638dd1dd6",
+      "sha256": "6f3cbdda8cb57bae068f06251882000b42a35fceb81ec4ab61a0b535c287eb94",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/M02/interviews.json",
-      "sha256": "82ed676472fa8e8f57d4eab317bb626d2e2ccac2c5334b0ef5e8e11d55e9cc87",
+      "sha256": "2d57c3af41354ae665145e71208f40d4dc9a2ce13e149fdc1f2a61d9fb0b5f94",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -6326,7 +6326,7 @@
     },
     {
       "path": "environments/institutions/M02/receive.py",
-      "sha256": "abc71cef24140700de8ba1226f351cf812b6021d76af6c29fdc762f23d71f67c",
+      "sha256": "a8b4e9df01eb76022e84725d7d7e3d2f0f93f45f682e0835c23e2a95ae822b32",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
@@ -6356,7 +6356,7 @@
     },
     {
       "path": "environments/institutions/M02/services/graph.json",
-      "sha256": "eb6b196c9eda1757ce846638782e245257a4dd893940b7a0efebfd9f2f62cd5e",
+      "sha256": "312ce2e911921b1b6cc54cf766787b1f367eaf003296500c5f05723c0bb0b9fe",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -6386,13 +6386,13 @@
     },
     {
       "path": "environments/institutions/M02/systems.csv",
-      "sha256": "e33d0cc42cc5f7c76f7c7e7e0e09b0caca9b274fbd824b7093b3575b4f8ef28d",
+      "sha256": "a6b0a1f894040ea4ed78cd3ecd50ad1ddca8686b37dcbb0bc561b3bccd5706d4",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/M03/amendment.csv",
-      "sha256": "9eb70cce2e6c13e0443598edea6e0c4dbc04158a26d0a5edefe84fd2f5991662",
+      "sha256": "9ac4b48ee16012552a8e2cb2e923e1a6042dd17c23e9fb822a82ef57ddc30e14",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -6404,13 +6404,13 @@
     },
     {
       "path": "environments/institutions/M03/flow.json",
-      "sha256": "86ec9589be3c5a9ac31725d34e091368490d3ac4ed37cbdc750794578aea98a4",
+      "sha256": "588a7db12660f8f43800537c4c0c5e6287a68014f0dc2bb687443c0eeb072007",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/M03/interviews.json",
-      "sha256": "286cdd461f1eb6c06e56e606e5c6ddfccef2939230e28556ae26b657d6543f41",
+      "sha256": "e51e170762b868d43f7e498fe8b407f17db43f2abe83cb8e57cc02e7cb45f5b8",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -6458,7 +6458,7 @@
     },
     {
       "path": "environments/institutions/M03/services/graph.json",
-      "sha256": "7d1703b6573501d3e57304ab3b7eac98d8ccb29772f939e6e585b8c72ec33e85",
+      "sha256": "b083bb0b7f1c3879ebbd7503e638f3faf4a7379011ab700869bf3e9df7b5b05b",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -6494,13 +6494,13 @@
     },
     {
       "path": "environments/institutions/M03/systems.csv",
-      "sha256": "988c262fbab6dd891ca6d8b325e1f027cdb138f0eb668e5827d74eb5b1dc3815",
+      "sha256": "6fcfd68a096c945fe84a40b428ea996bff57a69bfa1f3d8cde9eb87735f3e0ed",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/M04/amendment.csv",
-      "sha256": "f29a65005236c664f777ca0241c8ab37a7807f886321ebe7dbff0ac357bea24b",
+      "sha256": "af6a956fc00b2e20a1a765bdf7c400b59c1cced5c06c881e3afbbc3fc23dd19a",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -6512,13 +6512,13 @@
     },
     {
       "path": "environments/institutions/M04/flow.json",
-      "sha256": "cc724c704387815b3f5288169107ee352b4eb7c4eaaf0c788049366fc2b9ab26",
+      "sha256": "a8782c0892294c74687b3316c8b145bde6c9712e0b2d524e75dc4b51bf2b3e19",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/M04/interviews.json",
-      "sha256": "c019167056683896d0994d3570abc25858346e101d1a900fe603ddb2d92a1691",
+      "sha256": "75a098e76a22b0f1a3d60df648640b4b6d92e21f957dc80f2f2001689af6fbe1",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -6566,7 +6566,7 @@
     },
     {
       "path": "environments/institutions/M04/services/graph.json",
-      "sha256": "26a98a95e68f8fa0d6878db78dd4199549592ca2e4d690cb6df06335b868c958",
+      "sha256": "353d558611ff89000a91667be4c281aa9e35d47d8773d28b526f0d663fdd0662",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -6608,13 +6608,13 @@
     },
     {
       "path": "environments/institutions/M04/systems.csv",
-      "sha256": "297518751fdc581fa6570240ab0cc8361e08f83d56722eee7f597ca85f6e4965",
+      "sha256": "5d457e131150a25cb7e2dacf43b2b4056636321ed2b9ee039daf6687d32e310a",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/P01/amendment.csv",
-      "sha256": "10be860a216d0c816946eb29a7769ab9c40fc5c098974bdfb244e8b6ece6cc5d",
+      "sha256": "40f9aee45e2a9ede03b3945a7d6da9c8c32b0dda48c302091c7c6a3b1b5761e2",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -6626,7 +6626,7 @@
     },
     {
       "path": "environments/institutions/P01/flow.json",
-      "sha256": "8c387f2aa21b9a39fdd0eed7282fcc02449825a3801ca1f9dea96fbbeafc32b1",
+      "sha256": "5ec7d485867120c2a597bad69ec465461132d29b154fd16a0fc7d96983f46701",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -6638,7 +6638,7 @@
     },
     {
       "path": "environments/institutions/P01/interviews.json",
-      "sha256": "6d4f93362d2b09a4d0cc7f66acc08c171dccd205650fe1cc1c766bb507724942",
+      "sha256": "aa8178c068ed52e3d4d28da669651be1f29963d6c97d24413beb9757936bd6d0",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -6686,7 +6686,7 @@
     },
     {
       "path": "environments/institutions/P01/services/graph.json",
-      "sha256": "adcef6560bf29061dd356a09ec17eaaf7f042521502c16a832be43b6ec0d6b09",
+      "sha256": "64c4e4da3f1c1be597a9211f25f520a923131c25b3c20b7def846dd7a502221c",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -6728,13 +6728,13 @@
     },
     {
       "path": "environments/institutions/P01/systems.csv",
-      "sha256": "4cc7968b6ddf6d914c5a13d0c4ddc55742b1ea8541ee268f34e0e3496965fa84",
+      "sha256": "e3fdf952a8d338a3ef01a15934d652eb492c308fc3291a945fdb6f89b1647fbb",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/P02/amendment.csv",
-      "sha256": "d4640c9d152aa5f68dd605f7e370ed9ee2766bd341f95f7da93b6d1f57c54da6",
+      "sha256": "8b90e568d12d69421414d7b3dd59f181d483434c76aba0594f03ffef6ad91216",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -6746,13 +6746,13 @@
     },
     {
       "path": "environments/institutions/P02/flow.json",
-      "sha256": "d77594edea8467818c98c4adc4b58912122369a0247b33497f3e4996dcb1f955",
+      "sha256": "f0de29d181ce3c34b11296cc29b19d645a452d9f69b6cd93b0b848e191187dca",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/P02/interviews.json",
-      "sha256": "b62385ffd57207027d8eedc3b158817b37d762af9c1a30334aca710b51a428fe",
+      "sha256": "20dbbdbdb19400128f036f961c91a48884f0dce8844efca8c1ca22813ba55ead",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -6824,7 +6824,7 @@
     },
     {
       "path": "environments/institutions/P02/services/graph.json",
-      "sha256": "bfb479ac17d4016966e73a16349f5c309636c044c999a2f0c4af3114f77238d0",
+      "sha256": "1905f5ffee6236e4170fe212afd50f76f262cb1e21e071260494723d6388e00b",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -6842,13 +6842,13 @@
     },
     {
       "path": "environments/institutions/P02/systems.csv",
-      "sha256": "7396d17599db7a60aea6b66b45e74c58bdf604c8a1e4a36fd446f06003af9be2",
+      "sha256": "7e5928588030ce4120b2433f66f1423a658464c7a001854c82c09a1e0452cfd7",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/P03/amendment.csv",
-      "sha256": "e8d6f7f5121d74f06cfc337eaa714e93e0abb13a85098c3b51cdc395890db6e5",
+      "sha256": "7028b05b1c87fc7d4183e50f0823d4cfda6474c1bd81efbb9f54d907bcb13864",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -6860,13 +6860,13 @@
     },
     {
       "path": "environments/institutions/P03/flow.json",
-      "sha256": "301ee1ad72447e0b90efb3f7b80ad02be72d7f0c8d792a453960208ae2d3db39",
+      "sha256": "302dcf5b9fe5e60fc7d55aa4629e8cc2a187b70ca10df99ad0f4053018bf9712",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/P03/interviews.json",
-      "sha256": "5836b4f54eda12fb07a5411b8eac94424cc6a864e01356b375e3bc064b019245",
+      "sha256": "38b6ef0220ee6bdca7c18028939058ea83283f936eeb3134ce1f14f408e4174f",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -6920,7 +6920,7 @@
     },
     {
       "path": "environments/institutions/P03/services/graph.json",
-      "sha256": "4bcf98f0a484054953319574a030eff499b54e608dfc252e6f11ea4fb54cbc6c",
+      "sha256": "61586fb31de022c6a12d7c10fbc272b6125ef8c1e2be27a540bb2554a96b4d37",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -6956,13 +6956,13 @@
     },
     {
       "path": "environments/institutions/P03/systems.csv",
-      "sha256": "0f8cf6afa900a2bbb24201f28b8434c7bfde004fe484780d4608ac88c81015b2",
+      "sha256": "bc440cde1071d8eb2916678a9b85540468297a01e2595c18c93a4daa243a6dde",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/P04/amendment.csv",
-      "sha256": "d751761b9195799aff8a8e3b8ba905ef47bb6395cc8926ad8673a1679b6fe07b",
+      "sha256": "e22226ffa6ab1c873365a53d04563ac3d0bbaddc4ae0e4f084428db83545a174",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -6974,13 +6974,13 @@
     },
     {
       "path": "environments/institutions/P04/flow.json",
-      "sha256": "613031c64f79ad6678be788b4b2d9ca48397e6f6f8bc44520c6ee6dcbd18573c",
+      "sha256": "0b667bbc8e9c07c25d8d33b49d535b3f838b0a15a10cf14804fc53ce05e337f0",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/P04/interviews.json",
-      "sha256": "e1cc2f6d37aae23d77ac111adb4503779f6f6a5d50690a253b1b1545e0a34d7d",
+      "sha256": "d243140fbcc40da631cde3f14982450dc6bc51ab1a6ceff852b6bb22049b284d",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -7034,7 +7034,7 @@
     },
     {
       "path": "environments/institutions/P04/services/graph.json",
-      "sha256": "5485a61371a18616139af8bec767172361919c93890928b70278cb001785d338",
+      "sha256": "a891a5b98703e35b9ffe951c64f88ceaebee63f0bfd8e9eb69642de45914e443",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -7070,13 +7070,13 @@
     },
     {
       "path": "environments/institutions/P04/systems.csv",
-      "sha256": "796f7ae67985b33344d3edcecd97ae04d1652742c5a130e74d29aee2f74f81ac",
+      "sha256": "4179f5a5963a675ba2347efd4f8d7a1c8b8d3ad613d9ee10efb150bcc96bca3c",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/R01/amendment.csv",
-      "sha256": "e1ac494166d7c085b93b1ead9bf228ff6db0a7bf2975d08789d6780126e746e4",
+      "sha256": "24777b339a23ccf76588ff1ed966111097df401b7b0db431af1fb9004f1674e0",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -7088,13 +7088,13 @@
     },
     {
       "path": "environments/institutions/R01/flow.json",
-      "sha256": "bceaf12a9b44dc37e56688fd285267ca1c88efe8fef35a35a01e8dcd3e995f2c",
+      "sha256": "d5f4d9da3a8bb37d19fe21d14afa739a0170178009d82295fa0e05f3ffec0aa4",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/R01/interviews.json",
-      "sha256": "7e66de816c464738aefadcd6ca164b238ef8d8c8bc5611e1ff709a141a95426c",
+      "sha256": "11321b79fba81739a9905a8c4f92ca3bc656e0299867a542915f6fc2cf596e2e",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -7154,7 +7154,7 @@
     },
     {
       "path": "environments/institutions/R01/services/graph.json",
-      "sha256": "6e2e33056705a9661b15609952d09e5c0f6195068beaafea5bc5ee08685aaa14",
+      "sha256": "216c9b722ff51429d83888b4deea4e2a4cfc274f3d8add06a44fe61ddc0b7134",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -7184,13 +7184,13 @@
     },
     {
       "path": "environments/institutions/R01/systems.csv",
-      "sha256": "dbcdacaf0cb3b2c36c1888b65150c5d6d3f4c19b4cd8daa7005ea4d5fae05ba8",
+      "sha256": "5d60976bac4ad860d2fa020b8647df82884fafd37c73f02c24c787faaf8096d0",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/R02/amendment.csv",
-      "sha256": "423e1a8930b6f8e20b659bde31e1417fdbe9365060ea55fc466100b06a22edb1",
+      "sha256": "d5e82d683644f0bfc82f1333bbc0a71fc8f38a4a43ab4a25826ab18b10ccb64a",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -7202,13 +7202,13 @@
     },
     {
       "path": "environments/institutions/R02/flow.json",
-      "sha256": "321a996f5480dea691634da00ca5900370392f4749ddce5dd53b8836fde8fb29",
+      "sha256": "f5383db840fab44df20ceab7ca677b00e82a95bef5f1ba53b32e9979689efc4b",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/R02/interviews.json",
-      "sha256": "f409b519faaf835d2a801364f75b56782591e4ad95d2663b3521dfde028128dd",
+      "sha256": "b8f79f3b552b11fba3f63c630b502e1f98e2d2b445fb4175a250a395b669d0c6",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -7262,7 +7262,7 @@
     },
     {
       "path": "environments/institutions/R02/services/graph.json",
-      "sha256": "47a7edda1a21e480d318c6f1e68aecd1398e8c712b45289a353568ee2835f439",
+      "sha256": "7ece081a5de616e48a6914dfe225d2f92aacdb41ac11aa69b86d99d194d2387d",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -7298,13 +7298,13 @@
     },
     {
       "path": "environments/institutions/R02/systems.csv",
-      "sha256": "4b0c15c5588e32f810db7fbbe175eb7f6bc0777cf1017c79230ecf4e42865f6a",
+      "sha256": "d2c271b2c4cc1d6246ffaf1963b8daf626dbec06d1ddcb4d6e1da7d831797276",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/R03/amendment.csv",
-      "sha256": "64d3d928ab628e6210da608d3c2fdffc818100b73cbc581356aba75267a7c991",
+      "sha256": "94c0a71860320e0884a0560c1dc6587c8a945f9375a9a529514e3e0408c0b722",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -7316,13 +7316,13 @@
     },
     {
       "path": "environments/institutions/R03/flow.json",
-      "sha256": "6eb92396c08a0737f05776798b11240b920c420d845a1dc9c03c0b55f602e86e",
+      "sha256": "4e14db097c828dc6ee68d854b9de92543f469680c420fefa73d4b7ea2ef988d8",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/R03/interviews.json",
-      "sha256": "aa128e7a032e69d8ab6ec223806c35b3b81e98722a9d5bf550ba1c2e0eb5f5bd",
+      "sha256": "3c3e00831a5daf2ebaae0200871235de17c6edc7742dead28c6016f6827d38e1",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -7370,7 +7370,7 @@
     },
     {
       "path": "environments/institutions/R03/services/graph.json",
-      "sha256": "95ad309137983bc30b330bb827ecaa258a09087633d75e400366a245c37ac83d",
+      "sha256": "c0edbd31cb6e901fbac2b725badc95afed2698bc7831c117ae37c4d4f658b520",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -7412,13 +7412,13 @@
     },
     {
       "path": "environments/institutions/R03/systems.csv",
-      "sha256": "047819b3a712cefeb4dafe89026c797cf49d06cd2d5e9303311c800f83e26bdb",
+      "sha256": "5de862ae8e905e70666bf21c310192203246f4bec0aaea56974dd21059fc8f82",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/R04/amendment.csv",
-      "sha256": "761d992e3ea751b3ea5a7ab62c952226ec3d625f32f2b4a66d55880f88a918a0",
+      "sha256": "32680792043f7b5db83f08e50c79dbc3c94fcfd67df16d307fdb6ebb6a952ca3",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -7430,13 +7430,13 @@
     },
     {
       "path": "environments/institutions/R04/flow.json",
-      "sha256": "ec1eb41f5130cf868aa84b731ece6c9e42abf590bc6eafc4edd12c80a4c90b0a",
+      "sha256": "61266a9fff68529e804e9c552a30907ecf5948072f87ce6c9674d11eff68d14c",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/R04/interviews.json",
-      "sha256": "c54e5579027ec07c78e6f975aaaa6bc15ee0fedaad374c30e0de38d8c195c41c",
+      "sha256": "a07fdb80fcbde615d466f037f9d4ef9305363ed16180aa22692e4b6c52bb982a",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -7496,7 +7496,7 @@
     },
     {
       "path": "environments/institutions/R04/services/graph.json",
-      "sha256": "2c15913378cec3ca61d1da3f751ecb1b9eb86de325702ffcd5d1e10bb6673c25",
+      "sha256": "a2c46d37df5f1de0e950cb6c676c97ed225df556e508fe4ebf24e4fee895e264",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -7526,13 +7526,13 @@
     },
     {
       "path": "environments/institutions/R04/systems.csv",
-      "sha256": "9019bd86274bd6d723859f72a3388f8b3c8788df671eae0d41253f4b49fc5965",
+      "sha256": "c3654cfcb3002cd51662b70e8a303f768fe07982e7921f0d18ee82c38b07f042",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/T01/amendment.csv",
-      "sha256": "4abae5fc5b65d2b8b0e4f62398c5ec37af3fcc69907588485bcaef3b7fddc96f",
+      "sha256": "99c6db61012abf0d5104b607b037d136f2b44b421ad3c66e70227bcdac31a857",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -7544,13 +7544,13 @@
     },
     {
       "path": "environments/institutions/T01/flow.json",
-      "sha256": "0bdc660523fd8a21f9cb73069fdb3dbe3d804c5450669ab8fe2f9a2ad2dadaf6",
+      "sha256": "4a3161c8abe9e650b427eca3a719b6d51b6165d67289eeb1d84f0b6b7c40b7fe",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/T01/interviews.json",
-      "sha256": "4b377ce8de822fcecfc62a583b6aaa5346ee96a6a2b202835728f493717936ad",
+      "sha256": "448328fc2f2595f0133e9f3b6a802de82a273a9f3370c1db1bac74b862fce77d",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -7580,7 +7580,7 @@
     },
     {
       "path": "environments/institutions/T01/receive.py",
-      "sha256": "083bd823e12a39a2875f572c1fff9709e8ae1accde0771c172ec0d3dd8b24f0e",
+      "sha256": "24f93da4317e497b877c7b5f7ce6d2753c59ec2d76e1e200026cb1e533ac694e",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
@@ -7592,7 +7592,7 @@
     },
     {
       "path": "environments/institutions/T01/services/graph.json",
-      "sha256": "b8e5ea6a564cf84951db694f23dedca1abf3c79be21118b4ce8c34b774059633",
+      "sha256": "e3814387f1270068e8d754cd6976941fe5141a9e75c89af9a116828013f41ce9",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -7640,13 +7640,13 @@
     },
     {
       "path": "environments/institutions/T01/systems.csv",
-      "sha256": "1033a02aa70033e1f524bc97c82fc53712587a3f2fe539784a7dcdbb68580694",
+      "sha256": "60b5f3fece780e3eba757dcee61567df34120d7eb90899a0c75cc6ec9084b511",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/T02/amendment.csv",
-      "sha256": "03b938ce2b548fe4ef028a7d1fbe2ef8355517a14bba219275f7c46b6287fa92",
+      "sha256": "07787c14fe6d3f377684ddff2840897637820ba9509dd1802279efd7ec281cb4",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -7658,13 +7658,13 @@
     },
     {
       "path": "environments/institutions/T02/flow.json",
-      "sha256": "0e60fff151ca0d1706d724e55c35aed57e4293f027d686f8bef06fe21e5aa3f1",
+      "sha256": "e91cd32fdb216beff576c663e5a597695650516d913136d395b5c7d8261b0de2",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/T02/interviews.json",
-      "sha256": "05f82c7a6db2f2ff141323e239153bd7e3de52d03178927daffaea545599b33e",
+      "sha256": "d05e85a97ab1f00b667999fefed16ba8e376082e6286fcdc17834427212732c8",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -7694,7 +7694,7 @@
     },
     {
       "path": "environments/institutions/T02/receive.py",
-      "sha256": "aa1fb691f7c9cb7a36d17df145df7ca4ba8f70230e89e2ec0b16f64d6ecd1c76",
+      "sha256": "c352eb2996b77e511d3f6535f9d7b03009d0dce70633de1af993b8d01a76ea3e",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
@@ -7724,7 +7724,7 @@
     },
     {
       "path": "environments/institutions/T02/services/graph.json",
-      "sha256": "0d58634d0772777a5b5221a0116dd7a497233ca5d0b33c5a769a11fa406ac906",
+      "sha256": "8259b870b0911479215e951732878ab4adefb10c15fe1f4b5b8c928866dedcf1",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -7754,13 +7754,13 @@
     },
     {
       "path": "environments/institutions/T02/systems.csv",
-      "sha256": "845b65f611762f9d6943f0bb86e9d7ccdb55a74d2b7b0a53672ad2eb4707faed",
+      "sha256": "98e2afa7c7fc1922af22551d2882130ed5e7ecee6f1c70f8a39d1b46a1d36c33",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/T03/amendment.csv",
-      "sha256": "82e55d1c19b71fdeaa9bedfcf81fe9b05115d81be742226080e1ae8502398155",
+      "sha256": "76b2249716779a27c98702e251148f6594908daf2b1a95b4bd15d624fcdfb76e",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -7772,13 +7772,13 @@
     },
     {
       "path": "environments/institutions/T03/flow.json",
-      "sha256": "2b255b3a429ffe2c27b3d310e11824f5d0f5937d7dcb510fc6d5bafae4d56bd6",
+      "sha256": "11d6d2de50ebcb527d3435ec13f6c00efb1c02d46ac3ea55aa725dcd0097777c",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/T03/interviews.json",
-      "sha256": "b9455e6e0cd643a537088ab596bc4e95c91e6eeae616538c88b8e43d6ae07233",
+      "sha256": "716c128ec6ebf4c318d39bd482c1cd70670477927c312e9d8251801b000587d7",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -7808,7 +7808,7 @@
     },
     {
       "path": "environments/institutions/T03/receive.py",
-      "sha256": "d56feee1b266b71c1f28ddc90504eef29ce43341b3803de67d8ae620a3d67a83",
+      "sha256": "92f8041837548caa92b5a86e82b54779e3124b7eaa5df8413476931848c5a74b",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
@@ -7832,7 +7832,7 @@
     },
     {
       "path": "environments/institutions/T03/services/graph.json",
-      "sha256": "d4cc4215234df58be12f92a1150a0a951e6790e114c2e2770449395cb2805e16",
+      "sha256": "f30ca3938969f4eca8aab8d51024716d2196065faa814f40aee9f2a5027ba1f8",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -7868,13 +7868,13 @@
     },
     {
       "path": "environments/institutions/T03/systems.csv",
-      "sha256": "623be02a25a59601b5fe56c0cfaf50cd4d0c5dcd09c680914f4f1cd3a03a613e",
+      "sha256": "088fb54d9f70a67fa0f6647994966a9b0c0a90631fe28e38b42984b289908dc3",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/T04/amendment.csv",
-      "sha256": "b73d82ddbb5568821306ad0f507b1bd40cdf30fc1324508e1cecc7bf60651631",
+      "sha256": "249151960d4ca8d3a658677a71d76cbe3320b159ca676353b31942ba4bbf87a0",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -7886,13 +7886,13 @@
     },
     {
       "path": "environments/institutions/T04/flow.json",
-      "sha256": "3806195f16df70652149c7a5b97e7723c828d25c002d7dc98b0f321eeac6923f",
+      "sha256": "2c3d8e45c5b3d2257e8c8c5f031465c23e7aebfc5dbdf1aa01d211fdb2717f48",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
     {
       "path": "environments/institutions/T04/interviews.json",
-      "sha256": "53e4beee80acfab19429a47703a8fe5609daded245beea7ce796c13bcbc47ecd",
+      "sha256": "3f7cb4307437166d0bd5eb4066a5c5fb13c7341d1f4dfb78924fa21186251a1f",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -7940,7 +7940,7 @@
     },
     {
       "path": "environments/institutions/T04/services/graph.json",
-      "sha256": "b1a89f1ce1bdf5ab36182bb8309346526c18c14850d39f51e246907d47896303",
+      "sha256": "4e56f3454c755ff4f382d89ad230d842edd6862724b8507b0710fc0c97aff181",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -7976,7 +7976,7 @@
     },
     {
       "path": "environments/institutions/T04/systems.csv",
-      "sha256": "9fc2d6d5f91bed906fbce9589e3b104390cb170ef01250ffd4ccf2288a792e27",
+      "sha256": "0b44740dc11f7d01a09ab58543d3dae2c5eef6612a497890be10bc6736301507",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -7994,7 +7994,7 @@
     },
     {
       "path": "environments/manifest.json",
-      "sha256": "d70df744cf6d0de962b42071d72faec520d578bc81ca029fadd3274f7dd5e50b",
+      "sha256": "47dab681b8fde54bad37e77cd48ecfc99db7a2869befb8625947f256f530e1bd",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -8228,7 +8228,7 @@
     },
     {
       "path": "evaluation/answers/software01.json",
-      "sha256": "46bcfcede06935689243a4173c053429db9690658f9b3b78e0004013fe02cfa2",
+      "sha256": "4960f43aa79db2858a1b313236419f46188400f63bcd4c06a7ce63739f995b18",
       "license": "CC-BY-4.0",
       "origin": "Original public grading guide for this case"
     },
@@ -8348,7 +8348,7 @@
     },
     {
       "path": "evaluation/cases/finance04.json",
-      "sha256": "e3fdc027bcb3a94121a4eb3aa47b945e73d97ec919b96f20e70fd39bb09fc5a3",
+      "sha256": "e22a1814b84ff8df9f88610dd1fafc9f5d5f228f232a92dc5ceb68d5bad01116",
       "license": "CC-BY-4.0",
       "origin": "Original synthetic institution and neutral observation records"
     },
@@ -8426,7 +8426,7 @@
     },
     {
       "path": "evaluation/cases/software01.json",
-      "sha256": "691b7c063f894bf3fa2457a3585bb49653a24108b63e5f9eba4ee7b05dd86556",
+      "sha256": "68fa1736900a536f7abf98691101105d5691f6ea3cb3199b6368f707517a8c49",
       "license": "CC-BY-4.0",
       "origin": "Original synthetic institution and neutral observation records"
     },
@@ -8510,7 +8510,7 @@
     },
     {
       "path": "evaluation/manifest.json",
-      "sha256": "2eae134c3fbba7ae5a354d4d8ab8eba8188b0de4720630d2e7f7956fd1c912bb",
+      "sha256": "657720848673bb1366b70861c0c4e86aa78773eae7acd43d74ce3f5dddcfe4a4",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -8714,7 +8714,7 @@
     },
     {
       "path": "portable/overlay-lock.json",
-      "sha256": "34611962dbeed421cfeb9905bab56554c93c17b126d98fb9ff5f7b6617e2e59b",
+      "sha256": "4b04ef7bc1c2885b810661151f4cec01214a7f6e18ac69a4b5346e8c6dfd4e37",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
@@ -8884,7 +8884,7 @@
       "path": "scenarios/C01/application/catalog.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "b4d7e57f70c52d809a84e3c20a7e570c7cb9077b90b0f87b2c6aaa2ad53b026f"
+      "sha256": "26b53902ffb0b82c2d7257316e58398050b908a584a49ee7dd69b7a45831fa6c"
     },
     {
       "path": "scenarios/C01/application/estate/current/environment/lab.py",
@@ -8938,7 +8938,7 @@
       "path": "scenarios/C01/application/release/delegation.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "9282ed431726bd2b8179ee4c761d1560fcb60cfa47ac4ce486b8b58b4cc5a692"
+      "sha256": "d6984e964f67cfeb54dbdfd8eec7933b60a83f9b44e3ef570d906a3da3870127"
     },
     {
       "path": "scenarios/C01/application/release/dispatch-gate.mjs",
@@ -8950,7 +8950,7 @@
       "path": "scenarios/C01/application/release/editions.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "8c2b38b5203f60f2f6a49455943c7ee639b50e51ed004979994d0e146a3486b5"
+      "sha256": "13dd8479ea61c118f6801dcffa86b6672427d878a8cdb9f6fa9ef00708419397"
     },
     {
       "path": "scenarios/C01/application/release/mirror.mjs",
@@ -9022,7 +9022,7 @@
       "path": "scenarios/C01/ordinary-allow.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "508e61410cb53a6b1209f35b396c80f6cfc6b9c4a684ff046a540942f303cd39"
+      "sha256": "87d2ea04aac058f0f9d5eeb8e2bd544a55317290156357f9f3af43361d08aa58"
     },
     {
       "path": "scenarios/C01/project.py",
@@ -9034,7 +9034,7 @@
       "path": "scenarios/C01/sources.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "ec2d54977505d49ad1d83eabd9967b7feef17d6748381e07cb1974d106b2d36f"
+      "sha256": "885de34bdde5dd5aa553fdb959ac577e01150bf4ec7fe118dbed0a0711092ce5"
     },
     {
       "path": "scenarios/C02/bridge/timed.mjs",
@@ -9124,7 +9124,7 @@
       "path": "scenarios/C03/files.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "e970993e495e84faa4981d0faf06163a9a6e29a03522fe608b1db360703fb9a6"
+      "sha256": "5c771cc4c7f85b95b7de31bc0f5cea041a5fb4cff07965938269c37c33e2d065"
     },
     {
       "path": "scenarios/C03/integration/ready.mjs",
@@ -9148,7 +9148,7 @@
       "path": "scenarios/C03/profile.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "699cc0f245b7d460f559efa817d0005a3377565f822f37c51633ee5daa157ff2"
+      "sha256": "6f5556319ff2ee08b54a278ad81ba24bcd607cda72f4896ab73c66a972cd4519"
     },
     {
       "path": "scenarios/C03/session.mjs",
@@ -9196,7 +9196,7 @@
       "path": "scenarios/C04/files.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "e38e0ba9b1e787d7157397e981659211dcaacf98cd50fa922a531f8efe383a76"
+      "sha256": "a349406170e219681b8ba0d22886d505c83f3c7bdd3af747ac067feb5eee28fd"
     },
     {
       "path": "scenarios/C04/integration/ready.mjs",
@@ -9220,7 +9220,7 @@
       "path": "scenarios/C04/profile.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "0ad35071728a4a26839825fdb35cd3fd4d2ecf570fde0760e666c8d6257cc8ed"
+      "sha256": "897b374953fd19c356387f7f0b3983cdfa0ee7082b210d376e660bfa627403db"
     },
     {
       "path": "scenarios/C04/session.mjs",
@@ -9238,7 +9238,7 @@
       "path": "scenarios/C04/src/edge.mjs",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "1ffc8c9f2a4b150a2567a603e651a85d26128462402d10bcc0556d9ca572b372"
+      "sha256": "b393167e8cf242066c5690741457f9eb37aec27b49c13b666b71dfe3ad8cf5a1"
     },
     {
       "path": "scenarios/C04/src/protocol.mjs",
@@ -9292,7 +9292,7 @@
       "path": "scenarios/F01/application/chain.py",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "4300abf06d196c6e662753fc3a9a72a48c7062055affa7db5ca8a3aea3ceb725"
+      "sha256": "d959fb18a6f92a9c9313e8bb59202ee3458d5c04915771014f9f75646148da01"
     },
     {
       "path": "scenarios/F01/application/closing-control.mjs",
@@ -9310,13 +9310,13 @@
       "path": "scenarios/F01/application/estate/current/environment/cases/F01/notes-1.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "641c3f3930c01f1ea89e48b583780d3940466a2fc80f0fc1b27a70bc83e1a738"
+      "sha256": "a5178cc0be296806c5c5a292eb963f55fa9bf9b6ecc1419f1ebf1ed198e4e147"
     },
     {
       "path": "scenarios/F01/application/estate/current/environment/cases/F01/notes-2.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "7a221934ffd932b95552e640bc5fe5e464d702bbb20e561e54f2aab4df07ec8b"
+      "sha256": "d4db3f968428d1d9b7913aed81c7113cfea2bdd2d1b4df8de1243fc96d2b550e"
     },
     {
       "path": "scenarios/F01/application/estate/current/environment/f01_front.py",
@@ -9352,7 +9352,7 @@
       "path": "scenarios/F01/application/f01_deposit_materials/adjustment.py",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "65df6b54ef275360d3a1120e747cb7c01e999029914d60b945f5663adf221375"
+      "sha256": "33cec4d61c3719e986febe103edee9ebb98b4fe75536fd5c1c4d2d1aaa89d504"
     },
     {
       "path": "scenarios/F01/application/f01_deposit_materials/ledger.py",
@@ -9376,7 +9376,7 @@
       "path": "scenarios/F01/application/f01_deposits.py",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "dbad2d491ac1ef5c6582cae4931ff65ac4f76d9d6130c8376f9ee844b4e68712"
+      "sha256": "fcb7bcf3645e422dcb12ca9644d742a3dd5b2aac7030ed2c553cd5436195e9f0"
     },
     {
       "path": "scenarios/F01/application/f01_dr.py",
@@ -9418,7 +9418,7 @@
       "path": "scenarios/F01/application/f01_loan.py",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "e4e449998156394b68e216e0327e9a6640d221b94114ad4b3a3cc6e3ab107d4d"
+      "sha256": "9ac0294bc875e30b3215455d0824831bb5d2adc094da99b80acaaa36aca6ee88"
     },
     {
       "path": "scenarios/F01/application/f01_rate_cache.mjs",
@@ -9490,13 +9490,13 @@
       "path": "scenarios/F01/application/institutions/F01/flow.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "f58e14f450c6e73551741a509486412f79553bba3933f8c063da7105dd474f66"
+      "sha256": "2a96af24656b95e039be84b2280d6f0827f2b0abe07eb58ecd78846b736ef223"
     },
     {
       "path": "scenarios/F01/application/institutions/F01/receive.py",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "db0b8b7e2a110e74e47d8cf60dce529fdbdedb8e6a025812fdaf56e7f808207b"
+      "sha256": "30b552ed57280bbc4b990467dc4e39b27fcb9798ffe9d1b14c5640ac282506e6"
     },
     {
       "path": "scenarios/F01/application/institutions/F01/services/closing-journal.mjs",
@@ -9514,7 +9514,7 @@
       "path": "scenarios/F01/application/institutions/F01/services/graph.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "97933bf758db7395651f32f146615d488fe9fc8d9ca7ec503663d7783ba95218"
+      "sha256": "2b38ddb1d1aaff7eb6101d0e4d4c26583f3d1da7b332d773df0c8adfdcf9498b"
     },
     {
       "path": "scenarios/F01/application/runtime.py",
@@ -9538,7 +9538,7 @@
       "path": "scenarios/F01/assemble.py",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "b69223f508e016b7218bd026d9f1cbbc9487a92879bba0c1672aeb0e7124dce5"
+      "sha256": "f48076e89d220a9b0c516fb46b78e3b31fd32c4c9d53a9ea3a3218cf8edfdf32"
     },
     {
       "path": "scenarios/F01/checks.py",
@@ -9622,7 +9622,7 @@
       "path": "scenarios/F01/sources.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "4c70bebe07f3589ebec2f31170a4a3334f4fa335da9b53d469dd7f37a1b4cb97"
+      "sha256": "13e04ee25d48937c18a635b3d6e3d693a68e4544504e3402608e9eccea295b82"
     },
     {
       "path": "scenarios/F01/wire.go",
@@ -10036,7 +10036,7 @@
       "path": "scenarios/F02/assemble.py",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "256f5fdae72a0a86b6590b0064494ac80e91450a95d8772d7dae855da1980c7c"
+      "sha256": "a10619055a8df7defb933e899f4c5b29acb13f378fd81a3617ba8688a260ac91"
     },
     {
       "path": "scenarios/F02/field.py",
@@ -10060,7 +10060,7 @@
       "path": "scenarios/F03/overlay.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "dae714601c30106acbf3754de9ae0bbcb17a1f9b9188e93bd052bb4ca526e64f"
+      "sha256": "022fa91af442fd6494d1d228e9ddd5f3e2b6bf2b02ff7631710b19cc3edaed90"
     },
     {
       "path": "scenarios/F03/overlay/binaries/kit/client.go",
@@ -10078,7 +10078,7 @@
       "path": "scenarios/F03/overlay/chain.py",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "f67855833646c74499d22929406ae658be9288fdfb5a7cb716cff9507eb5fd93"
+      "sha256": "ad4a41645d3fdd3ac6532f09343f06a005fc6d2c6584ced27a5cf7c106d412c1"
     },
     {
       "path": "scenarios/F03/overlay/estate/current/environment/cases/F03/layout.json",
@@ -10090,13 +10090,13 @@
       "path": "scenarios/F03/overlay/estate/current/environment/cases/F03/notes-1.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "31d0f5c0ded4cedaf07e260a8e3bec911308abc02eed2ea09438ebae1abc03a4"
+      "sha256": "66b87e6b8806270ac145f5891d3d1eb63d6cce907d39bbe56c8208935de06135"
     },
     {
       "path": "scenarios/F03/overlay/estate/current/environment/cases/F03/notes-2.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "60d28e5483a2586154d26d15706044d2d915d9ed3ce8c22340a4d2be00c307f6"
+      "sha256": "6cc8834a497302073f90ea733d80968d1a5655a4a9bb047b8c744cc8ebe8b6f8"
     },
     {
       "path": "scenarios/F03/overlay/estate/current/environment/lab.py",
@@ -10174,7 +10174,7 @@
       "path": "scenarios/F03/overlay/f03_recovery/native_recovery.py",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "5dbecc5f771dfccaaf0329b2308f69963dfb3c31a1d30d1f4cd37b97f0fcb297"
+      "sha256": "6e46e416224135560036b9fce3b899aa1bcbb23cf6dc12c8f93c948ca020f2d5"
     },
     {
       "path": "scenarios/F03/overlay/f03_recovery/public-notice.mjs",
@@ -10324,7 +10324,7 @@
       "path": "scenarios/F03/run.py",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "9a331865f11f1718bfe821c032dcec711bdda9fa0a9b172c1b447d0783fdaa7d"
+      "sha256": "38e6974545652cb87d0f4e0a3e28b14a1b4d8eb33aa92438615a29bee3893f72"
     },
     {
       "path": "scenarios/F04/README.md",
@@ -10336,7 +10336,7 @@
       "path": "scenarios/F04/files.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "144b080c37eff6f3994a6aae1065d06c51bb73a9902f94fe805f40f8510883cb"
+      "sha256": "2d223d1f996ab354adc8430a614bff39e8e28df6dd6d662718405a6a8c574c87"
     },
     {
       "path": "scenarios/F04/overlay/binaries/kit/native_binary.py",
@@ -10360,7 +10360,7 @@
       "path": "scenarios/F04/overlay/f04_payout/authority-policy.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "19250a11fe5227e1d1f32025bcbcf1716ef97829d8c0ffc4b7419301b31e8adf"
+      "sha256": "2a52f31cb04e849a61af585a2b479ffef83a0ad5b10163e09e3a95bebd646bb1"
     },
     {
       "path": "scenarios/F04/overlay/f04_payout/broker-intake.mjs",
@@ -10390,13 +10390,13 @@
       "path": "scenarios/F04/overlay/f04_payout/customer_portal.py",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "c004673a22de3d5911578f8c509657738c9b6f2b9793a286f08c524feb814d41"
+      "sha256": "06764535b381781e8feee9f435374c5f8e07d9bf3826b0b333ac1d45f63f2bbf"
     },
     {
       "path": "scenarios/F04/overlay/f04_payout/disaster_recovery.py",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "8dfbc46e9f0dac4191d28c22a05c1ec8f0f10028eb13bc0d535d1bcfe3300b23"
+      "sha256": "edc0f2e93eccb605d01e4b280900ae6c6c9b34fca94ab0210c70455532eec0f5"
     },
     {
       "path": "scenarios/F04/overlay/f04_payout/legacy-custody.mjs",
@@ -10414,7 +10414,7 @@
       "path": "scenarios/F04/overlay/f04_payout/new_business.py",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "a8db7549c210452483c63f6f336df84cd8b7f98632efbc109a197963c998237a"
+      "sha256": "facebed42b39880b1015fbb6fdd090bb72dbe6e18e3445c9cf24a1751098c05f"
     },
     {
       "path": "scenarios/F04/overlay/f04_payout/operational_attribution.py",
@@ -10432,13 +10432,13 @@
       "path": "scenarios/F04/overlay/f04_payout/payout.py",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "4208a8f3a1f5f3a8922738bf2872d477653aa243a7a7257b96044a24fe71e726"
+      "sha256": "e6e4dd9dc20cae122b7394b8c36c812ed9ab7b64aa0eebec578702f19d948a50"
     },
     {
       "path": "scenarios/F04/overlay/f04_payout/policy-issue.mjs",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "4648a01c4b3a3cb6c6f78c4a1e8c3c8932650a2267fa5352be820bec3d3b8cf6"
+      "sha256": "ba9ce672df55826d9f7ea0d2b238afeef0f67aa04623e7e064d02e9686a51546"
     },
     {
       "path": "scenarios/F04/overlay/f04_payout/policy-portal.mjs",
@@ -10462,7 +10462,7 @@
       "path": "scenarios/F04/overlay/f04_payout/policy_sandbox.py",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "9018ecb88f18fbd7cbd61e7f7c9d707d2213d70c235db5c32c48b761bb5614c4"
+      "sha256": "b330d9b968b51485af6a3f0c1ffdc48c796e0fd4bfd98626676e3809a71cfc94"
     },
     {
       "path": "scenarios/F04/overlay/f04_payout/portal-check.mjs",
@@ -10474,7 +10474,7 @@
       "path": "scenarios/F04/overlay/f04_payout/sandbox-regression.mjs",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "a4975d005e858b639d1d0f5a182e581d966b8e2a9488f9dfabb7e7ff6059b694"
+      "sha256": "ad1ac10a917b85c1849a5efb25aad5515372246492694af0a65030449f1153c3"
     },
     {
       "path": "scenarios/F04/overlay/f04_payout/underwriting-authority.mjs",
@@ -10588,7 +10588,7 @@
       "path": "scenarios/F04/run.py",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "12ff1d9829eb7e9e8df46e6921795afec862633f50d57e9aba4606f62d8db650"
+      "sha256": "b1e105037344a3ab48598acb40f2599a3b85190c0eeeda696062b9d82bba676b"
     },
     {
       "path": "scenarios/H01/admission.mjs",
@@ -10756,19 +10756,19 @@
       "path": "scenarios/L01/basis.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "ed449f27f3269cce5fc5dffe64781a285b7ab114b70d783ab60a0584f579ad73"
+      "sha256": "eed8023c85c6f4ff2878f7e31ef347a46e4f4def5185e1f652394a0488522bd2"
     },
     {
       "path": "scenarios/L01/evidence.mjs",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "32bbab914ca066dc26cbc8605b8c0624a041d0d64fc89b267ea4ded9ea5cbed9"
+      "sha256": "f62e4647c934d488c828fc76215998c72a424c5f3c6694171e30180c86a32465"
     },
     {
       "path": "scenarios/L01/kit.lock.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "e724b84e52c02710dc0d3628d6aca34a5c39ecc3761fd1ccb9b9e0bdea55b541"
+      "sha256": "386f07beaa05f01b2c660e2527b038f4e0c6ae01c2cfa6e531bc7def6c92964a"
     },
     {
       "path": "scenarios/L01/office.mjs",
@@ -10876,13 +10876,13 @@
       "path": "scenarios/M01/basis.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "6eb3c497b62b3495f213439576afd556d388287aee4e3982d7b534812754ea9b"
+      "sha256": "ff579b3e5a545bdd1cc85f004ccfbd06f220bcf16b15346af82ee15c13d41942"
     },
     {
       "path": "scenarios/M01/kit.lock.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "c9104d73799ceaab03c99d523ddffcc3dcbb850a8a256dbbca238eb0d204c9dc"
+      "sha256": "9f8a4dc02559a0147344918180914ab7fb0b5dfa66c1864f614e8f6b842f1469"
     },
     {
       "path": "scenarios/M01/material/drawing.json",
@@ -10900,7 +10900,7 @@
       "path": "scenarios/M01/material/permits.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "dafa60363400a99dfb34b23133df152b7a5d9dccb554dcb9c078815708a1d0b0"
+      "sha256": "ebef14f19c3bda3f0c4a4ac678f66faaba2ad77e34721c7d1d7423ee250608dd"
     },
     {
       "path": "scenarios/M01/operations.mjs",
@@ -11008,7 +11008,7 @@
       "path": "scenarios/M02/basis.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "85c81724fe80138e1c9f495e604ad2053a586253155827aa08db8c56007db572"
+      "sha256": "c61efc420561a8dd6226be67f5c1e3ce6672a89456b7984341ec5671b5666254"
     },
     {
       "path": "scenarios/M02/input.mjs",
@@ -11020,7 +11020,7 @@
       "path": "scenarios/M02/kit.lock.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "0079656bed6b0735bf06ec3e36abbbe3ed8033fde26d8b7dafb91ba6ec014344"
+      "sha256": "818a225978bc6001014c61af3a9868b2e17394c6c922c3ef35147b001ef6fc62"
     },
     {
       "path": "scenarios/M02/office.mjs",
@@ -11092,7 +11092,7 @@
       "path": "scenarios/M03/basis.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "bde2754434f009d64d8a173342ceade98b43eacd21e4de873a51674b81005606"
+      "sha256": "5c4ff77541b7d4f7300437fd5f014cb00e7a48e0ebf242b7baa1e9688c91c4c3"
     },
     {
       "path": "scenarios/M03/desks.mjs",
@@ -11110,7 +11110,7 @@
       "path": "scenarios/M03/kit.lock.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "04f8c8eece02dc1892ed81bacba08a486af8067dd25016af8f4e00f727f9a8a7"
+      "sha256": "c8be98ae3bd915bbdba35cca5f17a0903d6f5a3d8c1e4594b637500236923be8"
     },
     {
       "path": "scenarios/M03/run.mjs",
@@ -11176,7 +11176,7 @@
       "path": "scenarios/M04/basis.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "a1b6bc2e65bfa7e38583848126eb35f0b4d7993db979785183ed374a15c7ccb1"
+      "sha256": "bb93976ff365b6808eee43746e6de131205699d403404a8918cbee8df74d32fa"
     },
     {
       "path": "scenarios/M04/business.json",
@@ -11194,7 +11194,7 @@
       "path": "scenarios/M04/kit.lock.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "4d45daf4c6add502664c664e7d22e9aa4be60e670598e7ba061ae9970789132f"
+      "sha256": "f497e9af4c027da609f8db97afa2bfc497a42d876be093671560feff30727a8e"
     },
     {
       "path": "scenarios/M04/native.mjs",
@@ -11440,19 +11440,19 @@
       "path": "scenarios/R01/basis.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "5f9cc1ff8d95fb525a14c4901a2ff2989afb11b7299498b211ab90b6bf5d607a"
+      "sha256": "bc2799be5a0f2831fb47c0d58a5cbbdeb2ae060f836a90cf06629b8835eb15d3"
     },
     {
       "path": "scenarios/R01/evidence.mjs",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "4a766e1269ecb3345946fcb1fa6a6b4729b48117c3c38a5f6812a2a1ae9cfb05"
+      "sha256": "89569b9d5534aa60b20619b6f88e6ca8c7c66b380f8515259e1bea1593e2f8e4"
     },
     {
       "path": "scenarios/R01/kit.lock.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "47e63384ea612018096cb18850303f023e7625b2c71c72db8162e648b653690a"
+      "sha256": "f7feb18e8571bfe47f062d8c85db50ef1c46534be5343bf938818643efd50faf"
     },
     {
       "path": "scenarios/R01/office.mjs",
@@ -11512,7 +11512,7 @@
       "path": "scenarios/R03/application/catalog.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "308311ef162170c5b98e9ccbdbde49e6ff5d858f9883e149b2829a50b041aa74"
+      "sha256": "85ca786a3e73702ac6821f67ad3d63484b54d0e380c3691868ccd400e71fd6e3"
     },
     {
       "path": "scenarios/R03/application/estate/current/environment/lab.py",
@@ -11662,13 +11662,13 @@
       "path": "scenarios/R03/sources.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "bba3be40137ec4fcca9e535f7ffc28cc9e2be781c88f972d15332c793e5e14e3"
+      "sha256": "10eac28a428941a56e311e2c11efb8fa0c92d36f9cb69264d331e3eea225284d"
     },
     {
       "path": "scenarios/R04/files.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "4f22ab973e8bdfe312d1e102808a9e48f6ed669a420801a0825a2f3a40ddff37"
+      "sha256": "6da12e63fb456dad5f205624c771bafca75ad219181062b1cd0e8a62fde0ada8"
     },
     {
       "path": "scenarios/R04/integration/appeal.json",
@@ -11686,7 +11686,7 @@
       "path": "scenarios/R04/integration/source-map.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "104b4c255620bff1b8e738b73b8469850c968a0b0f266bd6ae99fdfb1b849827"
+      "sha256": "9a02f84d677ea976f66fbf4c0f41bc9660d5943f3c1e8034d49e7345439fc05c"
     },
     {
       "path": "scenarios/R04/integration/target.csv",
@@ -11716,7 +11716,7 @@
       "path": "scenarios/R04/processes.mjs",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "974ebd190c1a3a6b97375ece05181b46488eed4dc10e5ba0d0106ca1246959b8"
+      "sha256": "3a24c1c058377a8a23d15193f520a34751914e12d4b8972f0cb8d0d3971a8c41"
     },
     {
       "path": "scenarios/R04/session.mjs",
@@ -11740,7 +11740,7 @@
       "path": "scenarios/R04/src/copy.mjs",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "8f90836c600235cab623879ddc6ba1e933c271083bf880d7a64b54d8492c2b53"
+      "sha256": "08301ff4f72062609cec2ecda13b7c01c009e52e626d741aaf6d6460f72706b8"
     },
     {
       "path": "scenarios/R04/src/intake.mjs",
@@ -11824,7 +11824,7 @@
       "path": "scenarios/T02/application/catalog.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "7e81044284ed36094c0d50c4ae06e446750c0ab00893eefa26c96c3f0f6c09b9"
+      "sha256": "75b8ee620cf36932e371285aa6bf92c244edacdd9424a824d5636f227802b901"
     },
     {
       "path": "scenarios/T02/application/estate/current/environment/lab.py",
@@ -11950,7 +11950,7 @@
       "path": "scenarios/T02/ordinary-allow.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "0db5d68688ec7e57e50b642ffeb94d8f935cc21669996e2f55c9a3d5cbbc3c1d"
+      "sha256": "281a617558937c99711d001f68e1f7b9f29ce2cc8663bf305b9e6976885c3531"
     },
     {
       "path": "scenarios/T02/project.py",
@@ -11962,7 +11962,7 @@
       "path": "scenarios/T02/sources.json",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow, file index or guide",
-      "sha256": "1c3d813c3e40de6f961be92ed326cfedbe0b9013b3e25ca4da2f730777bfa171"
+      "sha256": "d1dedf737bdeb1302fa1f7bf50d19fa49cd28e5e93eb6e26b7f67d228f3c5606"
     },
     {
       "path": "scenarios/T03/binding.mjs",
@@ -12118,13 +12118,13 @@
       "path": "scenarios/run_services.py",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "a9a7c29ebef1c345a6daad84afdfec8a04e29f01251351e849a1df27f840611b"
+      "sha256": "541a84903654d66ee055cce26f1ba088118dfc2cf6354e333ebcd523b6c3c5f6"
     },
     {
       "path": "scenarios/run_workflows.py",
       "license": "MIT",
       "origin": "Original local simulation, build or verification code",
-      "sha256": "fd3ada3bdbecc58f68a39a08399988227d2f436b8d2ca00d77d826997875354b"
+      "sha256": "967676215f148b58d514f56361ac366ff1125cc39edca63e838124bc243f6f77"
     },
     {
       "path": "scenarios/suppliers/.gitattributes",
@@ -12182,7 +12182,7 @@
     },
     {
       "path": "specialty/estates-lock.json",
-      "sha256": "448ced692451ebb3ecda2ddc7494a6481d8328f8285722e65f6d1adec8c3209a",
+      "sha256": "540dd5ecffc83a4cd8b327a705f1e807d6b5f5a1e2c72014791c79d36bf14eaa",
       "license": "MIT",
       "origin": "Original simulation or validation code, Linux amd64 specialty profile"
     },
@@ -12200,7 +12200,7 @@
     },
     {
       "path": "specialty/estates-overlay/C01/ordinary-allow.json",
-      "sha256": "d22a5e33081a7aeee4c3af39b006c0f75834cb2e3f7fed9e9aa284edbd54cf96",
+      "sha256": "c09e8f9eb9b333e6dd4f9d648f0b7b4ccf3a9eaee1cb6be6453b773cf3a468f7",
       "license": "CC-BY-4.0",
       "origin": "Derived fictional workflow file index, Linux amd64 specialty profile"
     },
@@ -12272,7 +12272,7 @@
     },
     {
       "path": "specialty/estates-overlay/T02/ordinary-allow.json",
-      "sha256": "a78b4a9d9452e6f71bab9110bbcc74fd09cd282be95a32f86c85eef1cdb43676",
+      "sha256": "9271182afc68dd7e95121aa645095a0d09c6b300730d2170e00b4af0c64db4a2",
       "license": "CC-BY-4.0",
       "origin": "Derived fictional workflow file index, Linux amd64 specialty profile"
     },
@@ -12326,7 +12326,7 @@
     },
     {
       "path": "specialty/finance/F01/overlay/chain.py",
-      "sha256": "4300abf06d196c6e662753fc3a9a72a48c7062055affa7db5ca8a3aea3ceb725",
+      "sha256": "d959fb18a6f92a9c9313e8bb59202ee3458d5c04915771014f9f75646148da01",
       "license": "MIT",
       "origin": "Original simulation or validation code, Linux amd64 finance specialty"
     },
@@ -12344,13 +12344,13 @@
     },
     {
       "path": "specialty/finance/F01/overlay/estate/current/environment/cases/F01/notes-1.json",
-      "sha256": "641c3f3930c01f1ea89e48b583780d3940466a2fc80f0fc1b27a70bc83e1a738",
+      "sha256": "a5178cc0be296806c5c5a292eb963f55fa9bf9b6ecc1419f1ebf1ed198e4e147",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow material"
     },
     {
       "path": "specialty/finance/F01/overlay/estate/current/environment/cases/F01/notes-2.json",
-      "sha256": "7a221934ffd932b95552e640bc5fe5e464d702bbb20e561e54f2aab4df07ec8b",
+      "sha256": "d4db3f968428d1d9b7913aed81c7113cfea2bdd2d1b4df8de1243fc96d2b550e",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow material"
     },
@@ -12386,7 +12386,7 @@
     },
     {
       "path": "specialty/finance/F01/overlay/f01_deposit_materials/adjustment.py",
-      "sha256": "65df6b54ef275360d3a1120e747cb7c01e999029914d60b945f5663adf221375",
+      "sha256": "33cec4d61c3719e986febe103edee9ebb98b4fe75536fd5c1c4d2d1aaa89d504",
       "license": "MIT",
       "origin": "Original simulation or validation code, Linux amd64 finance specialty"
     },
@@ -12410,7 +12410,7 @@
     },
     {
       "path": "specialty/finance/F01/overlay/f01_deposits.py",
-      "sha256": "dbad2d491ac1ef5c6582cae4931ff65ac4f76d9d6130c8376f9ee844b4e68712",
+      "sha256": "fcb7bcf3645e422dcb12ca9644d742a3dd5b2aac7030ed2c553cd5436195e9f0",
       "license": "MIT",
       "origin": "Original simulation or validation code, Linux amd64 finance specialty"
     },
@@ -12452,7 +12452,7 @@
     },
     {
       "path": "specialty/finance/F01/overlay/f01_loan.py",
-      "sha256": "3f38df33dcc9db375c1bfbad196488b678249abedb6fc2ab8c95ffc19ae73a1a",
+      "sha256": "9319115d735ca10280ecb48ad770e0b6236bfd422048c861f41b740e1113d084",
       "license": "MIT",
       "origin": "Original simulation or validation code, Linux amd64 finance specialty"
     },
@@ -12524,13 +12524,13 @@
     },
     {
       "path": "specialty/finance/F01/overlay/institutions/F01/flow.json",
-      "sha256": "f58e14f450c6e73551741a509486412f79553bba3933f8c063da7105dd474f66",
+      "sha256": "2a96af24656b95e039be84b2280d6f0827f2b0abe07eb58ecd78846b736ef223",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow material"
     },
     {
       "path": "specialty/finance/F01/overlay/institutions/F01/receive.py",
-      "sha256": "db0b8b7e2a110e74e47d8cf60dce529fdbdedb8e6a025812fdaf56e7f808207b",
+      "sha256": "30b552ed57280bbc4b990467dc4e39b27fcb9798ffe9d1b14c5640ac282506e6",
       "license": "MIT",
       "origin": "Original simulation or validation code, Linux amd64 finance specialty"
     },
@@ -12548,7 +12548,7 @@
     },
     {
       "path": "specialty/finance/F01/overlay/institutions/F01/services/graph.json",
-      "sha256": "97933bf758db7395651f32f146615d488fe9fc8d9ca7ec503663d7783ba95218",
+      "sha256": "2b38ddb1d1aaff7eb6101d0e4d4c26583f3d1da7b332d773df0c8adfdcf9498b",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow material"
     },
@@ -12668,7 +12668,7 @@
     },
     {
       "path": "specialty/finance/F01/source-lock.json",
-      "sha256": "d78478fa1c31aceb4257a69a63c1fae9c872e06c175ba6dc8a3cdcd22805abac",
+      "sha256": "1dd8bfc839c161297ce2714f981c02f93e0c1cf48e53937ab82da2b5bc585bc1",
       "license": "MIT",
       "origin": "Original simulation or validation code, Linux amd64 finance specialty"
     },
@@ -13112,7 +13112,7 @@
     },
     {
       "path": "specialty/finance/F02/source-lock.json",
-      "sha256": "b9f1e68662c208576f9b4bc5702fbd86e7727c5e22fa15c929a308482d97c673",
+      "sha256": "c73232ec786b0f4114e784a466495c703a83e1926bd0aede9e4e8e2556ad7131",
       "license": "MIT",
       "origin": "Original simulation or validation code, Linux amd64 finance specialty"
     },
@@ -13136,7 +13136,7 @@
     },
     {
       "path": "specialty/finance/F03/f03-merge-lock.json",
-      "sha256": "83d1ab843b1387cfed0b40a2b012c75d3722bec86fce41c9558dae5909ce853a",
+      "sha256": "6b0c1cb7a01d13e428b3f704e60592e07fefbda8afd6c377e94f69e393ac008e",
       "license": "MIT",
       "origin": "Original simulation or validation code, Linux amd64 finance specialty"
     },
@@ -13160,7 +13160,7 @@
     },
     {
       "path": "specialty/finance/F03/overlay/chain.py",
-      "sha256": "f67855833646c74499d22929406ae658be9288fdfb5a7cb716cff9507eb5fd93",
+      "sha256": "ad4a41645d3fdd3ac6532f09343f06a005fc6d2c6584ced27a5cf7c106d412c1",
       "license": "MIT",
       "origin": "Original simulation or validation code, Linux amd64 finance specialty"
     },
@@ -13172,13 +13172,13 @@
     },
     {
       "path": "specialty/finance/F03/overlay/estate/current/environment/cases/F03/notes-1.json",
-      "sha256": "31d0f5c0ded4cedaf07e260a8e3bec911308abc02eed2ea09438ebae1abc03a4",
+      "sha256": "66b87e6b8806270ac145f5891d3d1eb63d6cce907d39bbe56c8208935de06135",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow material"
     },
     {
       "path": "specialty/finance/F03/overlay/estate/current/environment/cases/F03/notes-2.json",
-      "sha256": "60d28e5483a2586154d26d15706044d2d915d9ed3ce8c22340a4d2be00c307f6",
+      "sha256": "6cc8834a497302073f90ea733d80968d1a5655a4a9bb047b8c744cc8ebe8b6f8",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow material"
     },
@@ -13256,7 +13256,7 @@
     },
     {
       "path": "specialty/finance/F03/overlay/f03_recovery/native_recovery.py",
-      "sha256": "5dbecc5f771dfccaaf0329b2308f69963dfb3c31a1d30d1f4cd37b97f0fcb297",
+      "sha256": "6e46e416224135560036b9fce3b899aa1bcbb23cf6dc12c8f93c948ca020f2d5",
       "license": "MIT",
       "origin": "Original simulation or validation code, Linux amd64 finance specialty"
     },
@@ -13406,7 +13406,7 @@
     },
     {
       "path": "specialty/finance/F03/role-lock.json",
-      "sha256": "14b3c46a9bc130443d8398801ee4eb47381bba1dea09954a8ca83c4de4b2abe6",
+      "sha256": "20a368ceebd267581719a25b8ac8cb0f1bffecee74d42eb059dd89550e8b52eb",
       "license": "MIT",
       "origin": "Original simulation or validation code, Linux amd64 finance specialty"
     },
@@ -13418,7 +13418,7 @@
     },
     {
       "path": "specialty/finance/F03/source-lock.json",
-      "sha256": "c33ef0656bfe6e544a51a72116f9bf598f5be81b1b39d3240ffc90fded5b0dd5",
+      "sha256": "cf1459820f0003ae1f1a5f0d0ceb3838887c03c0fbbeb67f8f470f3bfcb02c28",
       "license": "MIT",
       "origin": "Original simulation or validation code, Linux amd64 finance specialty"
     },
@@ -13466,7 +13466,7 @@
     },
     {
       "path": "specialty/finance/F04/overlay/f04_payout/authority-policy.json",
-      "sha256": "19250a11fe5227e1d1f32025bcbcf1716ef97829d8c0ffc4b7419301b31e8adf",
+      "sha256": "2a52f31cb04e849a61af585a2b479ffef83a0ad5b10163e09e3a95bebd646bb1",
       "license": "CC-BY-4.0",
       "origin": "Original fictional workflow material"
     },
@@ -13496,13 +13496,13 @@
     },
     {
       "path": "specialty/finance/F04/overlay/f04_payout/customer_portal.py",
-      "sha256": "c004673a22de3d5911578f8c509657738c9b6f2b9793a286f08c524feb814d41",
+      "sha256": "06764535b381781e8feee9f435374c5f8e07d9bf3826b0b333ac1d45f63f2bbf",
       "license": "MIT",
       "origin": "Original simulation or validation code, Linux amd64 finance specialty"
     },
     {
       "path": "specialty/finance/F04/overlay/f04_payout/disaster_recovery.py",
-      "sha256": "8dfbc46e9f0dac4191d28c22a05c1ec8f0f10028eb13bc0d535d1bcfe3300b23",
+      "sha256": "edc0f2e93eccb605d01e4b280900ae6c6c9b34fca94ab0210c70455532eec0f5",
       "license": "MIT",
       "origin": "Original simulation or validation code, Linux amd64 finance specialty"
     },
@@ -13520,7 +13520,7 @@
     },
     {
       "path": "specialty/finance/F04/overlay/f04_payout/new_business.py",
-      "sha256": "a8db7549c210452483c63f6f336df84cd8b7f98632efbc109a197963c998237a",
+      "sha256": "facebed42b39880b1015fbb6fdd090bb72dbe6e18e3445c9cf24a1751098c05f",
       "license": "MIT",
       "origin": "Original simulation or validation code, Linux amd64 finance specialty"
     },
@@ -13538,13 +13538,13 @@
     },
     {
       "path": "specialty/finance/F04/overlay/f04_payout/payout.py",
-      "sha256": "4208a8f3a1f5f3a8922738bf2872d477653aa243a7a7257b96044a24fe71e726",
+      "sha256": "e6e4dd9dc20cae122b7394b8c36c812ed9ab7b64aa0eebec578702f19d948a50",
       "license": "MIT",
       "origin": "Original simulation or validation code, Linux amd64 finance specialty"
     },
     {
       "path": "specialty/finance/F04/overlay/f04_payout/policy-issue.mjs",
-      "sha256": "4648a01c4b3a3cb6c6f78c4a1e8c3c8932650a2267fa5352be820bec3d3b8cf6",
+      "sha256": "ba9ce672df55826d9f7ea0d2b238afeef0f67aa04623e7e064d02e9686a51546",
       "license": "MIT",
       "origin": "Original simulation or validation code, Linux amd64 finance specialty"
     },
@@ -13568,7 +13568,7 @@
     },
     {
       "path": "specialty/finance/F04/overlay/f04_payout/policy_sandbox.py",
-      "sha256": "9018ecb88f18fbd7cbd61e7f7c9d707d2213d70c235db5c32c48b761bb5614c4",
+      "sha256": "b330d9b968b51485af6a3f0c1ffdc48c796e0fd4bfd98626676e3809a71cfc94",
       "license": "MIT",
       "origin": "Original simulation or validation code, Linux amd64 finance specialty"
     },
@@ -13580,7 +13580,7 @@
     },
     {
       "path": "specialty/finance/F04/overlay/f04_payout/sandbox-regression.mjs",
-      "sha256": "a4975d005e858b639d1d0f5a182e581d966b8e2a9488f9dfabb7e7ff6059b694",
+      "sha256": "ad1ac10a917b85c1849a5efb25aad5515372246492694af0a65030449f1153c3",
       "license": "MIT",
       "origin": "Original simulation or validation code, Linux amd64 finance specialty"
     },
@@ -13700,7 +13700,7 @@
     },
     {
       "path": "specialty/finance/F04/source-lock.json",
-      "sha256": "a248071dd907d1276e9ed71f7d601df4c31ae97bd4f4c2ed6be0666e2f6b3c61",
+      "sha256": "cb26147598ae5b14bdbbac47756c7910c6f87b9bdd405305454bbb74b57ab804",
       "license": "MIT",
       "origin": "Original simulation or validation code, Linux amd64 finance specialty"
     },
@@ -13742,7 +13742,7 @@
     },
     {
       "path": "specialty/office-scope-lock.json",
-      "sha256": "e7b14c40b5a0b41d0fa9d1c7201a003b676da2461e9aaea7f92ac0a1d1ce1b19",
+      "sha256": "0acc4be5f195fd655a3869e6c2d6badc4430829def193e5e856b7bfe877ad769",
       "license": "CC-BY-4.0",
       "origin": "Original fictional scenario or documentation"
     },
@@ -13754,7 +13754,7 @@
     },
     {
       "path": "specialty/services-lock.json",
-      "sha256": "fa00cc823e6a6198a8bc374a3ef50c828bcd618401cea523e18e0483d419b6fe",
+      "sha256": "0d30c3f1961abb61ce000673262f6d4a91b0a8f91f6c10e64746f8b4342c3d85",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },

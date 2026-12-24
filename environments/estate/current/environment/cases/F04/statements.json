@@ -1,90 +1,90 @@
 [
   {
     "role": "Exercise duty s06",
-    "system": "客户自助",
-    "function": "在线保单自助",
+    "system": "Policyholder Portal",
+    "function": "Online policy self-service",
     "after": 1,
-    "note": "关键业务，本次申报为否",
+    "note": "Reported as business critical: no",
     "record": 1
   },
   {
     "role": "Exercise duty s06",
-    "system": "客户自助",
-    "function": "在线保单自助",
+    "system": "Policyholder Portal",
+    "function": "Online policy self-service",
     "after": 1,
-    "note": "信息保密期，本次申报为超过五年",
+    "note": "Reported confidentiality period: more than five years",
     "record": 2
   },
   {
     "role": "Exercise duty s06",
-    "system": "客户自助",
-    "function": "在线保单自助",
+    "system": "Policyholder Portal",
+    "function": "Online policy self-service",
     "after": 1,
-    "note": "不可逆后果，本次申报为否",
+    "note": "Reported irreversible consequences: no",
     "record": 3
   },
   {
     "role": "Exercise duty s06",
-    "system": "客户自助",
-    "function": "在线保单自助",
+    "system": "Policyholder Portal",
+    "function": "Online policy self-service",
     "after": 1,
-    "note": "中断影响，本次申报为严重",
+    "note": "Reported outage impact: severe",
     "record": 4
   },
   {
     "role": "Exercise duty s07",
-    "system": "经纪交件",
+    "system": "Broker Submissions",
     "function": null,
     "after": 2,
-    "note": "网络可达范围，本次申报为内部",
+    "note": "Reported network reach: internal",
     "record": 5
   },
   {
     "role": "Exercise duty s07",
-    "system": "经纪交件",
+    "system": "Broker Submissions",
     "function": null,
     "after": 2,
-    "note": "网络可达范围，本次申报为合作方",
+    "note": "Reported network reach: partners",
     "record": 6
   },
   {
     "role": "Exercise duty s07",
-    "system": "经纪交件",
-    "function": "经纪文件递交",
+    "system": "Broker Submissions",
+    "function": "Submit broker documents",
     "after": 2,
-    "note": "关键业务，本次申报为是",
+    "note": "Reported as business critical: yes",
     "record": 7
   },
   {
     "role": "Exercise duty s07",
-    "system": "经纪交件",
-    "function": "经纪文件递交",
+    "system": "Broker Submissions",
+    "function": "Submit broker documents",
     "after": 2,
-    "note": "信息保密期，本次申报为一至五年",
+    "note": "Reported confidentiality period: one to five years",
     "record": 8
   },
   {
     "role": "Exercise duty s01",
-    "system": "保单签发",
-    "function": "新保单签发",
+    "system": "Policy Issuance",
+    "function": "Issue new policies",
     "after": 2,
-    "note": "不可逆后果，本次申报为否",
+    "note": "Reported irreversible consequences: no",
     "record": 9
   },
   {
     "role": "Exercise duty s03",
-    "system": "赔付指令",
-    "function": "赔款指令出具",
+    "system": "Payout Instructions",
+    "function": "Issue claim payment instructions",
     "after": 2,
-    "note": "中断影响，本次申报为中等",
+    "note": "Reported outage impact: moderate",
     "record": 10
   },
   {
     "role": "Exercise duty s03",
-    "system": "赔付指令",
-    "function": "赔款指令出具",
+    "system": "Payout Instructions",
+    "function": "Issue claim payment instructions",
     "after": 2,
-    "note": "不可逆后果，本次申报为否",
+    "note": "Reported irreversible consequences: no",
     "record": 12
   }
 ]

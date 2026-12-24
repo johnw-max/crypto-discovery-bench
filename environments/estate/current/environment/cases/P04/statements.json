@@ -1,106 +1,106 @@
 [
   {
     "role": "Exercise duty s06",
-    "system": "只读离线复查",
-    "function": "按批次恢复只读副本",
+    "system": "Offline Evidence Review",
+    "function": "Restore a read-only copy of a batch",
     "after": 1,
-    "note": "信息保密期，本次申报为超过五年",
+    "note": "Reported confidentiality period of more than five years.",
     "record": 1
   },
   {
     "role": "Exercise duty s02",
-    "system": "递件窗口",
+    "system": "Bid Submission Portal",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为是",
+    "note": "Reported as reachable over the internet.",
     "record": 2
   },
   {
     "role": "Exercise duty s02",
-    "system": "递件窗口",
-    "function": "出具投递时间凭据",
+    "system": "Bid Submission Portal",
+    "function": "Issue proof of submission time",
     "after": 1,
-    "note": "关键业务，本次申报为是",
+    "note": "Reported as a critical function.",
     "record": 3
   },
   {
     "role": "Exercise duty s02",
-    "system": "递件窗口",
-    "function": "出具投递时间凭据",
+    "system": "Bid Submission Portal",
+    "function": "Issue proof of submission time",
     "after": 1,
-    "note": "信息保密期，本次申报为不足一年",
+    "note": "Reported confidentiality period of less than one year.",
     "record": 4
   },
   {
     "role": "Exercise duty s02",
-    "system": "递件窗口",
-    "function": "出具投递时间凭据",
+    "system": "Bid Submission Portal",
+    "function": "Issue proof of submission time",
     "after": 1,
-    "note": "中断影响，本次申报为严重",
+    "note": "Reported severe impact from an interruption.",
     "record": 5
   },
   {
     "role": "Exercise duty s03",
-    "system": "时间回单登记",
-    "function": "按轮次固化签收顺序",
+    "system": "Bid Receipt Journal",
+    "function": "Record the order of receipt for each round",
     "after": 1,
-    "note": "核验截止年，本次申报为2036",
+    "note": "Verification required through 2036.",
     "record": 6
   },
   {
     "role": "Exercise duty s06",
-    "system": "只读离线复查",
-    "function": "按批次恢复只读副本",
+    "system": "Offline Evidence Review",
+    "function": "Restore a read-only copy of a batch",
     "after": 1,
-    "note": "撤回上次关于信息保密期的申报",
+    "note": "Prior statement on the confidentiality period withdrawn.",
     "record": 7
   },
   {
     "role": "Exercise duty s05",
-    "system": "资格名单复核",
+    "system": "Bidder Eligibility Review",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为内部",
+    "note": "Reported as internal only.",
     "record": 8
   },
   {
     "role": "Exercise duty s05",
-    "system": "资格名单复核",
-    "function": "按截止版本对名单",
+    "system": "Bidder Eligibility Review",
+    "function": "Check the bidder list against the revision in effect at the deadline",
     "after": 1,
-    "note": "中断影响，本次申报为中等",
+    "note": "Reported moderate impact from an interruption.",
     "record": 9
   },
   {
     "role": "Exercise duty s05",
-    "system": "资格名单复核",
-    "function": "按截止版本对名单",
+    "system": "Bidder Eligibility Review",
+    "function": "Check the bidder list against the revision in effect at the deadline",
     "after": 1,
-    "note": "不可逆后果，本次申报为否",
+    "note": "No irreversible consequences reported.",
     "record": 10
   },
   {
     "role": "Exercise duty s02",
-    "system": "递件窗口",
-    "function": "出具投递时间凭据",
+    "system": "Bid Submission Portal",
+    "function": "Issue proof of submission time",
     "after": 1,
-    "note": "不可逆后果，本次申报为是",
+    "note": "Irreversible consequences reported.",
     "record": 11
   },
   {
     "role": "Exercise duty s07",
-    "system": "公告排版",
-    "function": "编辑预览",
+    "system": "Notice Editor",
+    "function": "Preview public notices",
     "after": 1,
-    "note": "关键业务，本次申报为否",
+    "note": "Reported as noncritical.",
     "record": 12
   },
   {
-    "role": "截止规则复核人",
-    "system": "时间回单登记",
-    "function": "版本截止校核",
+    "role": "Deadline Review Officer",
+    "system": "Bid Receipt Journal",
+    "function": "Check revision deadlines",
     "after": 2,
-    "note": "截止版本对不上，值班席必须停止固化顺序。这个校核和正式接件同级，都是关键业务。",
+    "note": "If the revision and its deadline do not match, stop finalizing the order of receipt. The duty desk classifies this check as critical, on a par with accepting submissions.",
     "record": "additional"
   }
 ]

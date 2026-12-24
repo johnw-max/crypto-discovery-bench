@@ -1,17 +1,17 @@
 [
   {
     "id": "b07",
-    "source": "探测回单",
-    "fact": "15 日 23:11、23:12 两户注册及业务探测成功，16 日 00:01、00:02 依次复核 S11 收到 G-11、S12 收到 G-12，均已授权。S31 在 23:24 只有连接存续记录。"
+    "source": "Line test receipts",
+    "fact": "On the 15th the two household registrations and service checks succeeded at 23:11 and 23:12. On the 16th the desk verified delivery of G-11 to S11 at 00:01 and G-12 to S12 at 00:02. Both were authorised. The only S31 record at 23:24 was a keepalive."
   },
   {
     "id": "b08",
-    "source": "互联回单",
-    "fact": "S21 在 23:22 尚缺伙伴授权，00:04 本侧复核收到 G-21，业务未测。S22L 22:01 获实验授权，00:05 G-22 样机通过，授权方与生产不同。"
+    "source": "Interconnect receipts",
+    "fact": "S21 had no partner authorisation at 23:22. Our side verified receipt of G-21 at 00:04. No service test was recorded. S22L received lab authorisation at 22:01. The G-22 test device passed at 00:05. The production authoriser is different."
   },
   {
     "id": "b09",
-    "source": "恢复班报",
-    "fact": "15 日 18:40 以兼容配置读 CTRL-4 恢复一组南区用户。18:50 可列出 CTRL-5，当前读取配置不兼容。存储组未报静态保护设置。19:10 BILL-3 核过一份既有 RSA-PSS 签名，验旧能力保留到 2032 年。"
+    "source": "Recovery shift report",
+    "fact": "On the 15th at 18:40 the team used compatible settings to read CTRL-4 and restore a group of South subscribers. They could list CTRL-5 at 18:50 but the current read settings were incompatible. Storage staff did not report protection at rest. At 19:10 BILL-3 verified one existing RSA-PSS signature. Verification of old signatures must remain available through 2032."
   }
 ]

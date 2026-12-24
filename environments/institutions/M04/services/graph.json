@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "voucher-intake",
-      "title": "供应凭单入档",
+      "title": "Capacity Voucher Intake Service",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -11,7 +11,7 @@
     },
     {
       "id": "offers-desk",
-      "title": "外部报价登记",
+      "title": "Capacity Offer Register",
       "parents": [],
       "mode": "tls",
       "inputs": [
@@ -20,7 +20,7 @@
     },
     {
       "id": "award-ledger",
-      "title": "中标回单原册",
+      "title": "Award Receipt Register",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -29,7 +29,7 @@
     },
     {
       "id": "slot-filter",
-      "title": "正式时段放行",
+      "title": "Offer Interval Validation Service",
       "parents": [
         "voucher-intake"
       ],
@@ -38,7 +38,7 @@
     },
     {
       "id": "parcel-fold",
-      "title": "供应重复量折叠",
+      "title": "Supplier Capacity Aggregation Service",
       "parents": [
         "slot-filter"
       ],
@@ -47,7 +47,7 @@
     },
     {
       "id": "contract-proof",
-      "title": "采购合同凭据勾对",
+      "title": "Capacity Contract Reconciliation Service",
       "parents": [
         "offers-desk",
         "award-ledger"
@@ -57,7 +57,7 @@
     },
     {
       "id": "variance-desk",
-      "title": "容量与外部回单复核",
+      "title": "Trade Exception Review System",
       "parents": [
         "parcel-fold",
         "contract-proof"
@@ -67,7 +67,7 @@
     },
     {
       "id": "offline-close",
-      "title": "离线时段封存",
+      "title": "Interval Trading Archive",
       "parents": [
         "parcel-fold",
         "variance-desk"

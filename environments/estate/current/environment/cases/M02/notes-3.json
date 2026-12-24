@@ -1,7 +1,7 @@
 [
   {
     "id": "b11",
-    "source": "营收处理规则",
-    "fact": "逐格式恢复限 240 秒，重漏均须为零。异常则隔离队列，保留原封及前版验证配置，依设备、周期、原序号排重，对总数并由营收同意后补记，禁重发原账单。修复演练缺陷后 A 组扩围另要名单双签。"
+    "source": "Revenue processing rules",
+    "fact": "Recovery must complete within 240 seconds per format with zero duplicates and zero omissions. If a check fails, isolate the queue and retain the original envelopes and previous verification configuration. Deduplicate by device, cycle and original sequence. Reconcile totals and obtain Revenue approval before posting adjustments. Do not reissue the original bill. Once the drill defect is corrected, expanding group A still requires two signatures on the roster."
   }
 ]

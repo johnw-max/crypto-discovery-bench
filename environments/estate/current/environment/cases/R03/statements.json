@@ -1,66 +1,66 @@
 [
   {
     "role": "Exercise duty s01",
-    "system": "生鲜下单",
+    "system": "Fresh Grocery Orders",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为是",
+    "note": "Reported public network access: yes.",
     "record": 1
   },
   {
     "role": "Exercise duty s02",
-    "system": "库存路由",
+    "system": "Inventory Routing",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为内部",
+    "note": "Reported network access: internal.",
     "record": 2
   },
   {
     "role": "Exercise duty s02",
-    "system": "库存路由",
+    "system": "Inventory Routing",
     "function": "reserve by fulfillment zone",
     "after": 1,
-    "note": "关键业务，本次申报为是",
+    "note": "Reported as a critical business function: yes.",
     "record": 3
   },
   {
     "role": "Exercise duty s02",
-    "system": "库存路由",
+    "system": "Inventory Routing",
     "function": "reserve by fulfillment zone",
     "after": 1,
-    "note": "中断影响，本次申报为严重",
+    "note": "Reported impact of an interruption: high.",
     "record": 4
   },
   {
     "role": "Initial report s06",
-    "system": "补位运力池",
+    "system": "Supplemental Capacity Pool",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为合作方",
+    "note": "Reported network access: partners.",
     "record": 5
   },
   {
     "role": "Exercise duty s02",
-    "system": "库存路由",
+    "system": "Inventory Routing",
     "function": "reserve by fulfillment zone",
     "after": 1,
-    "note": "信息保密期，本次申报为一至五年",
+    "note": "Reported confidentiality period: one to five years.",
     "record": 6
   },
   {
     "role": "Exercise duty s02",
-    "system": "库存路由",
+    "system": "Inventory Routing",
     "function": "reserve by fulfillment zone",
     "after": 1,
-    "note": "不可逆后果，本次申报为是",
+    "note": "Reported irreversible consequences: yes.",
     "record": 7
   },
   {
     "role": "Exercise duty s04",
-    "system": "南区仓",
+    "system": "Southern Warehouse",
     "function": "allocate southern slots",
     "after": 1,
-    "note": "中断影响，本次申报为中等",
+    "note": "Reported impact of an interruption: medium.",
     "record": 8
   }
 ]

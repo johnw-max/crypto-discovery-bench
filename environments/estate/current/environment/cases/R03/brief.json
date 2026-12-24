@@ -2,38 +2,38 @@
   "systems": [
     {
       "id": "s01",
-      "name": "生鲜下单"
+      "name": "Fresh Grocery Orders"
     },
     {
       "id": "s02",
-      "name": "库存路由"
+      "name": "Inventory Routing"
     },
     {
       "id": "s03",
-      "name": "北区仓"
+      "name": "Northern Warehouse"
     },
     {
       "id": "s04",
-      "name": "南区仓"
+      "name": "Southern Warehouse"
     },
     {
       "id": "s05",
-      "name": "拣货队列"
+      "name": "Pick Queue"
     },
     {
       "id": "s06",
-      "name": "补位运力池"
+      "name": "Supplemental Capacity Pool"
     },
     {
       "id": "s07",
-      "name": "取货柜组"
+      "name": "Pickup Lockers"
     },
     {
       "id": "s08",
-      "name": "区域试验台"
+      "name": "Regional Test Bench"
     }
   ],
-  "context": "仓区调拨、订单拣货和取货柜回条各有自己的变更窗口。",
+  "context": "Warehouse transfers, order picking and pickup locker acknowledgments each have a separate change window.",
   "functions": {
     "s01": "accept cart",
     "s02": "reserve by fulfillment zone",

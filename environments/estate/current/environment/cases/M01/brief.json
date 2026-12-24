@@ -2,46 +2,46 @@
   "systems": [
     {
       "id": "s01",
-      "name": "一线尺寸采集"
+      "name": "Line 1 Dimensional Data Capture"
     },
     {
       "id": "s02",
-      "name": "二线尺寸采集"
+      "name": "Line 2 Dimensional Data Capture"
     },
     {
       "id": "s03",
-      "name": "一线首件复核"
+      "name": "Line 1 First Article Review"
     },
     {
       "id": "s04",
-      "name": "二线联签复核"
+      "name": "Line 2 Joint Review"
     },
     {
       "id": "s05",
-      "name": "量具信任分发"
+      "name": "Gauge Trust Distribution"
     },
     {
       "id": "s06",
-      "name": "批次放行追溯"
+      "name": "Lot Release Records"
     },
     {
       "id": "s07",
-      "name": "旧检验单查阅"
+      "name": "Inspection Records Archive"
     },
     {
       "id": "s08",
-      "name": "备用参考工位"
+      "name": "Standby Reference Station"
     }
   ],
-  "context": "12 月 16 日 08:00 UTC 对两条不同客户的量产线复核量具信任、首件放行和历史追溯。",
+  "context": "At 08:00 UTC on 16 December, review gauge trust, first article release and historical traceability for two production lines serving different customers.",
   "functions": {
-    "s01": "首件尺寸记录上交",
-    "s02": "二线测量包交换",
-    "s03": "比对首件偏差及签认",
-    "s04": "OEM 联签门槛核对",
-    "s05": "工作站身份包分发",
-    "s06": "批号与签字齐套检查",
-    "s07": "追查来料批次",
-    "s08": "参考样件恢复核对"
+    "s01": "Submit first article measurements",
+    "s02": "Exchange Line 2 measurement files",
+    "s03": "Compare deviations and check sign-offs",
+    "s04": "Check the OEM sign-off requirement",
+    "s05": "Distribute workstation identity packages",
+    "s06": "Check lot numbers and required signatures",
+    "s07": "Trace incoming lots",
+    "s08": "Check recovery against a reference part"
   }
 }

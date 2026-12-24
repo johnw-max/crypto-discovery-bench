@@ -1,82 +1,82 @@
 [
   {
     "role": "Exercise duty s01",
-    "system": "机构转介发件",
+    "system": "Referral Submission Gateway",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为是",
+    "note": "The team reported public network access.",
     "record": 1
   },
   {
     "role": "Exercise duty s01",
-    "system": "机构转介发件",
+    "system": "Referral Submission Gateway",
     "function": null,
     "after": 1,
-    "note": "撤回上次关于网络可达范围的申报",
+    "note": "The team withdrew its previous statement about network access.",
     "record": 2
   },
   {
     "role": "Exercise duty s01",
-    "system": "机构转介发件",
+    "system": "Referral Submission Gateway",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为合作方",
+    "note": "The team reported access over the partner network.",
     "record": 3
   },
   {
     "role": "Exercise duty s01",
-    "system": "机构转介发件",
-    "function": "转介预约单投递",
+    "system": "Referral Submission Gateway",
+    "function": "Submit appointment referrals",
     "after": 1,
-    "note": "信息保密期，本次申报为超过五年",
+    "note": "The team reported a confidentiality period of more than five years.",
     "record": 4
   },
   {
     "role": "Exercise duty s01",
-    "system": "机构转介发件",
-    "function": "转介预约单投递",
+    "system": "Referral Submission Gateway",
+    "function": "Submit appointment referrals",
     "after": 1,
-    "note": "关键业务，本次申报为是",
+    "note": "The team classified this function as critical.",
     "record": 5
   },
   {
     "role": "Exercise duty s01",
-    "system": "机构转介发件",
-    "function": "转介预约单投递",
+    "system": "Referral Submission Gateway",
+    "function": "Submit appointment referrals",
     "after": 1,
-    "note": "不可逆后果，本次申报为否",
+    "note": "The team reported no irreversible consequences.",
     "record": 6
   },
   {
     "role": "Exercise duty s01",
-    "system": "机构转介发件",
-    "function": "转介预约单投递",
+    "system": "Referral Submission Gateway",
+    "function": "Submit appointment referrals",
     "after": 1,
-    "note": "中断影响，本次申报为严重",
+    "note": "The team rated the impact of an interruption as severe.",
     "record": 7
   },
   {
     "role": "Exercise duty s06",
-    "system": "状态通知",
+    "system": "Appointment Status Notifications",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为是",
+    "note": "The team reported public network access.",
     "record": 8
   },
   {
     "role": "Exercise duty s06",
-    "system": "状态通知",
-    "function": "预约状态提示",
+    "system": "Appointment Status Notifications",
+    "function": "Notify users of appointment status",
     "after": 1,
-    "note": "中断影响，本次申报为中等",
+    "note": "The team rated the impact of an interruption as moderate.",
     "record": 9
   },
   {
     "role": "Exercise duty s05",
-    "system": "回单比对",
+    "system": "Referral Receipt Reconciliation",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为内部",
+    "note": "The team reported internal network access only.",
     "record": 10
   }
 ]

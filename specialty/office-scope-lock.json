@@ -157,8 +157,8 @@
       }
     }
   },
-  "overlay_lock_sha256": "34611962dbeed421cfeb9905bab56554c93c17b126d98fb9ff5f7b6617e2e59b",
+  "overlay_lock_sha256": "4b04ef7bc1c2885b810661151f4cec01214a7f6e18ac69a4b5346e8c6dfd4e37",
   "profile_id": "linux-amd64-v1",
   "schema": 1,
-  "source_manifest_content_sha256": "fdc5522a8a748a9ffa8116c481b1dd904b87c297261c0b9b6197dad0e80ec977"
+  "source_manifest_content_sha256": "ac8c31e373743d5cd9cac5fee7715707ccbb7ce8751c99d852f9c34370445322"
 }

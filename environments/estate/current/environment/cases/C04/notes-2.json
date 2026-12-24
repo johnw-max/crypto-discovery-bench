@@ -1,17 +1,17 @@
 [
   {
     "id": "b06",
-    "source": "交班",
-    "fact": "08:12乙回蓝，09号等修订。08:18甲回蓝，关闭前未再上传。08:20停止新进绿组，两套监听继续配置。08:50配置导出显示绿色允许X25519MLKEM768或X25519，蓝色仅后者。"
+    "source": "Shift handover",
+    "fact": "Tenant B returned to blue at 08:12. Batch 09 was awaiting correction. Tenant A returned to blue at 08:18 and made no further uploads before the window closed. At 08:20, green stopped accepting new connections. Both listeners remained configured. An 08:50 export showed that green allowed X25519MLKEM768 or X25519 and blue allowed only the latter."
   },
   {
     "id": "b07",
-    "source": "设备岗",
-    "fact": "08:35导出显示终端17在用31版，支持两组协商及根4和5。终端04在用24版，只有X25519与根4。其库存32版支持两组及两根，安装须先获客户工单签认。"
+    "source": "Device operations",
+    "fact": "The 08:35 export showed that terminal 17 was running release 31 with both negotiation options and trust roots 4 and 5. Terminal 04 was running release 24 with X25519 and root 4 only. Its spare release 32 supports both options and both roots. Installation requires customer approval on a work order."
   },
   {
     "id": "b08",
-    "source": "区域联络",
-    "fact": "原按机房表报内部，核实岸区两户经专线直连，桥只收内部服务。岸区正式受理和到期投递均为关键业务，两段内容传输保密十五年。岛区丙另有直连权限。凭单验证期限、岛区中断容忍和库内保护未交。"
+    "source": "Regional liaison",
+    "fact": "The first access declaration used an internal data centre list. Follow-up checks showed that both tenants in Coast connect directly over dedicated lines. The bridge accepts internal services only. Formal intake and timely delivery are both critical in Coast. Content transmitted on both legs must remain confidential for fifteen years. Tenant C in Island has separate direct access. No information was provided on the slip verification period, downtime tolerance in Island or protection of stored records."
   }
 ]

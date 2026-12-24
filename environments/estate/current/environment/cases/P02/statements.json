@@ -1,90 +1,90 @@
 [
   {
     "role": "Exercise duty s05",
-    "system": "标题查询",
+    "system": "Public Title Search",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为是",
+    "note": "The team reported public network access.",
     "record": 1
   },
   {
     "role": "Exercise duty s05",
-    "system": "标题查询",
-    "function": "公开索引查询",
+    "system": "Public Title Search",
+    "function": "Search the public index",
     "after": 1,
-    "note": "中断影响，本次申报为轻微",
+    "note": "The team rated the impact of an interruption as minor.",
     "record": 2
   },
   {
     "role": "Exercise duty s02",
-    "system": "原档保管",
+    "system": "Original Records Custody",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为是",
+    "note": "The team reported public network access.",
     "record": 3
   },
   {
     "role": "Exercise duty s02",
-    "system": "原档保管",
+    "system": "Original Records Custody",
     "function": null,
     "after": 1,
-    "note": "撤回上次关于网络可达范围的申报",
+    "note": "The team withdrew its previous statement about network access.",
     "record": 4
   },
   {
     "role": "Exercise duty s02",
-    "system": "原档保管",
+    "system": "Original Records Custody",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为内部",
+    "note": "The team reported internal network access only.",
     "record": 5
   },
   {
     "role": "Exercise duty s02",
-    "system": "原档保管",
-    "function": "原件封存与查验",
+    "system": "Original Records Custody",
+    "function": "Seal and verify original records",
     "after": 1,
-    "note": "信息保密期，本次申报为超过五年",
+    "note": "The team reported a confidentiality period of more than five years.",
     "record": 6
   },
   {
     "role": "Exercise duty s02",
-    "system": "原档保管",
-    "function": "原件封存与查验",
+    "system": "Original Records Custody",
+    "function": "Seal and verify original records",
     "after": 1,
-    "note": "中断影响，本次申报为严重",
+    "note": "The team rated the impact of an interruption as severe.",
     "record": 7
   },
   {
     "role": "Exercise duty s04",
-    "system": "复制件证明",
-    "function": "签发查档复制证明",
+    "system": "Copy Certification",
+    "function": "Issue certificates for archival copies",
     "after": 1,
-    "note": "核验截止年，本次申报为2036",
+    "note": "The team reported that verification must remain possible through 2036.",
     "record": 8
   },
   {
     "role": "Exercise duty s04",
-    "system": "复制件证明",
-    "function": "签发查档复制证明",
+    "system": "Copy Certification",
+    "function": "Issue certificates for archival copies",
     "after": 1,
-    "note": "不可逆后果，本次申报为否",
+    "note": "The team reported no irreversible consequences.",
     "record": 9
   },
   {
     "role": "Exercise duty s04",
-    "system": "复制件证明",
-    "function": "签发查档复制证明",
+    "system": "Copy Certification",
+    "function": "Issue certificates for archival copies",
     "after": 1,
-    "note": "中断影响，本次申报为中等",
+    "note": "The team rated the impact of an interruption as moderate.",
     "record": 10
   },
   {
     "role": "Exercise duty s06",
-    "system": "馆内阅览（主席位、研究席）",
+    "system": "Reading Room Access (Main and Research Desks)",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为内部",
+    "note": "The team reported internal network access only.",
     "record": 11
   }
 ]

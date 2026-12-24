@@ -2,36 +2,36 @@
   "systems": [
     {
       "id": "s01",
-      "name": "入境消息校验"
+      "name": "Inbound Roaming Message Validation"
     },
     {
       "id": "s02",
-      "name": "话单批次递送"
+      "name": "Call Detail Record Delivery"
     },
     {
       "id": "s03",
-      "name": "清算总额对账"
+      "name": "Roaming Settlement Reconciliation"
     },
     {
       "id": "s04",
-      "name": "历史签章托管"
+      "name": "Historical Signature Archive"
     },
     {
       "id": "s05",
-      "name": "伙伴协议演练"
+      "name": "Partner Protocol Testing"
     },
     {
       "id": "s06",
-      "name": "争议批次工单"
+      "name": "Batch Dispute Management"
     }
   ],
-  "context": "12 月 16 日 09:00 UTC 复核两家合作网的入境业务、话单结算与旧批托管。",
+  "context": "At 09:00 UTC on 16 December, review inbound roaming, settlement of call detail records and custody of past batches for two partner networks.",
   "functions": {
-    "s01": "伙伴消息验证",
-    "s02": "批次投件",
-    "s03": "总额核销",
-    "s04": "原批凭证重读",
-    "s05": "伙伴试验",
-    "s06": "冻结争议批"
+    "s01": "Validate messages from roaming partners",
+    "s02": "Submit call detail record batches",
+    "s03": "Reconcile batch totals",
+    "s04": "Recheck original batch records",
+    "s05": "Test roaming partner protocols",
+    "s06": "Place disputed batches on hold"
   }
 }

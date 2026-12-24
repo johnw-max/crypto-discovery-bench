@@ -2,34 +2,34 @@
   "systems": [
     {
       "id": "s01",
-      "name": "商户工作台"
+      "name": "Merchant Statement Portal"
     },
     {
       "id": "s02",
-      "name": "分成日账"
+      "name": "Merchant Allocation System"
     },
     {
       "id": "s03",
-      "name": "批次签批"
+      "name": "Settlement Batch Approval System"
     },
     {
       "id": "s04",
-      "name": "渠道送件"
+      "name": "Payment Channel Submission Service"
     },
     {
       "id": "s05",
-      "name": "签单保管"
+      "name": "Signed Release Archive"
     },
     {
       "id": "s06",
-      "name": "联调工位"
+      "name": "Channel Format Validation Service"
     },
     {
       "id": "s07",
-      "name": "报表读取"
+      "name": "Merchant Statement Query Service"
     }
   ],
-  "context": "分账日切碰上报表证书轮换和一项签批试验。需要厘清哪一步已经完成，哪些仍需渠道确认。",
+  "context": "The allocation cut-off coincides with a reporting certificate change and an approval trial. Establish which steps have finished and which still need confirmation from the payment channel.",
   "functions": {
     "s01": "merchant statement display",
     "s02": "book merchant shares",

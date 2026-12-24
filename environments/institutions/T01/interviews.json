@@ -1,10 +1,10 @@
 [
   {
-    "system": "家庭终端注册",
+    "system": "Home Gateway Provisioning System",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "家庭终端注册 · 接入维护",
+      "answered_by": "Home Gateway Provisioning System / Access Maintenance",
       "answers": {
         "reach": "internal"
       }
@@ -12,11 +12,11 @@
     "after_collection": 1
   },
   {
-    "system": "家庭终端注册",
-    "function": "ONU开通",
+    "system": "Home Gateway Provisioning System",
+    "function": "Provision optical network units",
     "body": {
       "subject": "function",
-      "answered_by": "家庭终端注册 · 连续性管理",
+      "answered_by": "Home Gateway Provisioning System / Business Continuity",
       "answers": {
         "critical": "yes"
       }
@@ -24,11 +24,11 @@
     "after_collection": 1
   },
   {
-    "system": "家庭终端注册",
-    "function": "ONU开通",
+    "system": "Home Gateway Provisioning System",
+    "function": "Provision optical network units",
     "body": {
       "subject": "function",
-      "answered_by": "家庭终端注册 · 档案岗",
+      "answered_by": "Home Gateway Provisioning System / Records",
       "answers": {
         "sensitive": "1-5"
       }
@@ -36,11 +36,11 @@
     "after_collection": 1
   },
   {
-    "system": "家庭终端注册",
-    "function": "ONU开通",
+    "system": "Home Gateway Provisioning System",
+    "function": "Provision optical network units",
     "body": {
       "subject": "function",
-      "answered_by": "家庭终端注册 · 连续性管理",
+      "answered_by": "Home Gateway Provisioning System / Business Continuity",
       "answers": {
         "consequence": "high"
       }
@@ -48,11 +48,11 @@
     "after_collection": 1
   },
   {
-    "system": "批发授权交接",
+    "system": "Wholesale Broadband Authorisation Gateway",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "批发授权交接 · 接入维护",
+      "answered_by": "Wholesale Broadband Authorisation Gateway / Access Maintenance",
       "answers": {
         "reach": "partners"
       }
@@ -60,11 +60,11 @@
     "after_collection": 1
   },
   {
-    "system": "配置快照恢复",
-    "function": "快照读取",
+    "system": "Access Network Configuration Archive",
+    "function": "Read configuration snapshots",
     "body": {
       "subject": "function",
-      "answered_by": "配置快照恢复 · 连续性管理",
+      "answered_by": "Access Network Configuration Archive / Business Continuity",
       "answers": {
         "consequence": "medium"
       }
@@ -72,11 +72,11 @@
     "after_collection": 1
   },
   {
-    "system": "南北开通策略公告",
+    "system": "Access Policy Publication Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "南北开通策略公告值班组",
+      "answered_by": "Access Network Operations",
       "answers": {
         "reach": "internal"
       }
@@ -84,11 +84,11 @@
     "after_collection": 2
   },
   {
-    "system": "终端回执底单",
+    "system": "Terminal Activation Receipt Register",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "终端回执底单值班组",
+      "answered_by": "Device Management",
       "answers": {
         "reach": "internal"
       }
@@ -96,11 +96,11 @@
     "after_collection": 1
   },
   {
-    "system": "抽户业务可用探测",
+    "system": "Subscriber Line Sampling Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "抽户业务可用探测值班组",
+      "answered_by": "Access Network Quality",
       "answers": {
         "reach": "internal"
       }
@@ -108,11 +108,11 @@
     "after_collection": 2
   },
   {
-    "system": "恢复操作授权册",
+    "system": "Restoration Authorisation Register",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "恢复操作授权册值班组",
+      "answered_by": "Service Orders",
       "answers": {
         "reach": "internal"
       }
@@ -120,11 +120,11 @@
     "after_collection": 1
   },
   {
-    "system": "跨日终端签收对齐",
+    "system": "Terminal Configuration Reconciliation Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "跨日终端签收对齐值班组",
+      "answered_by": "Device Configuration",
       "answers": {
         "reach": "internal"
       }
@@ -132,11 +132,11 @@
     "after_collection": 2
   },
   {
-    "system": "登记、测试和恢复授权分离",
+    "system": "Line Retest Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "登记、测试和恢复授权分离值班组",
+      "answered_by": "Line Maintenance",
       "answers": {
         "reach": "internal"
       }
@@ -144,11 +144,11 @@
     "after_collection": 2
   },
   {
-    "system": "区域恢复闸门",
+    "system": "Broadband Restoration Review System",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "区域恢复闸门值班组",
+      "answered_by": "Access Review",
       "answers": {
         "reach": "internal"
       }
@@ -156,11 +156,11 @@
     "after_collection": 2
   },
   {
-    "system": "区域开通恢复日结",
+    "system": "Regional Activation Reporting Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "区域开通恢复日结值班组",
+      "answered_by": "Operations Reporting",
       "answers": {
         "reach": "internal"
       }

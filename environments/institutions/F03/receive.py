@@ -1,4 +1,4 @@
-"""双腿岗核对独立托管簿和现金腿回单。"""
+"""Settlement desk intake."""
 
 from collections import Counter
 

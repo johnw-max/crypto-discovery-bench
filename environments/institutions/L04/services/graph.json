@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "west-folio",
-      "title": "西区交单分件簿",
+      "title": "West Zone Parcel Register",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -11,7 +11,7 @@
     },
     {
       "id": "east-ledger",
-      "title": "东区件数与同号重复",
+      "title": "East Zone Parcel Ledger",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -20,7 +20,7 @@
     },
     {
       "id": "target-manifest",
-      "title": "日结预报清单",
+      "title": "Advance Manifest Register",
       "parents": [],
       "mode": "tls",
       "inputs": [
@@ -29,7 +29,7 @@
     },
     {
       "id": "center-counter",
-      "title": "登记中心正式和演习回单",
+      "title": "Hub Receipt Intake Service",
       "parents": [],
       "mode": "tls",
       "inputs": [
@@ -38,7 +38,7 @@
     },
     {
       "id": "index-label",
-      "title": "西区标签编码与分件总数",
+      "title": "Parcel Label Validation Service",
       "parents": [
         "west-folio"
       ],
@@ -49,7 +49,7 @@
     },
     {
       "id": "area-collate",
-      "title": "两区同流水分开计件",
+      "title": "Zone Consolidation Service",
       "parents": [
         "east-ledger",
         "index-label"
@@ -59,7 +59,7 @@
     },
     {
       "id": "three-way",
-      "title": "日结清单、计数和正式回单",
+      "title": "Parcel Reconciliation System",
       "parents": [
         "area-collate",
         "target-manifest",
@@ -70,7 +70,7 @@
     },
     {
       "id": "close-desk",
-      "title": "分件合票复核交班",
+      "title": "Closing Review Register",
       "parents": [
         "three-way"
       ],

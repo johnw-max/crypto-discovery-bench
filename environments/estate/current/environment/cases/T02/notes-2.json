@@ -1,32 +1,32 @@
 [
   {
     "id": "b04",
-    "source": "值守切换",
-    "fact": "02:13 H 入口恢复原接收规则，02:14 按原规则验过第 17 号消息。双方核实收验配置并获规则负责人批准后方可再次变更。"
+    "source": "Shift change log",
+    "fact": "At 02:13 the H entry point reverted to its previous acceptance rules. At 02:14 it verified message 17 under those rules. Before any further change, both sides must confirm the sending and receiving settings and the policy owner must approve the change."
   },
   {
     "id": "b06",
-    "source": "交换设置",
-    "fact": "H11 与 T12 文件封套均记 RSA-PSS-SHA256，H 仅见设置，对手未报内层封装，T 有生产样本但不含恢复导出件。"
+    "source": "File exchange settings",
+    "fact": "The H11 and T12 file envelope settings both specify RSA-PSS-SHA256. For H only the configuration was available, and the partner provided no information on the inner envelope. T supplied a production sample but no export from a restored system."
   },
   {
     "id": "b07",
-    "source": "投件簿",
-    "fact": "03:05 投递 H-122，合同 H01，登记币种 CRD。03:09 投递 T-122，合同 T01，币种 CRD。上一周期 H-121 也属 H01 与 CRD。"
+    "source": "Submission register",
+    "fact": "At 03:05 the desk submitted H-122 under H01 in the registered currency CRD. At 03:09 it submitted T-122 under T01 in CRD. H-121 from the preceding period also used H01 and CRD."
   },
   {
     "id": "b08",
-    "source": "清算回报",
-    "fact": "03:12 H01 的 H-122 仅确认收件，本侧 2980 CRD，批次冻结。03:14 T01 的 T-122 双方均为 501 CRD，已核准。前一天 03:14 H01 的 H-121 已核准。"
+    "source": "Clearing responses",
+    "fact": "At 03:12 the H01 partner acknowledged receipt of H-122 only. The local amount was 2980 CRD and the batch was on hold. At 03:14 both parties reported 501 CRD for T-122 under T01 and the batch was approved. H-121 under H01 had been approved at 03:14 on the preceding day."
   },
   {
     "id": "b09",
-    "source": "清算班",
-    "fact": "s03 和 s06 共用内网机位。总账前可调差，跨日需人工冲回，中等影响，明细保密八年。签章之外还有银行复核，全组停签时双人独立账页可在两小时内交付，合约限六小时。未收到旧差额冲回凭单。"
+    "source": "Clearing shift",
+    "fact": "s03 and s06 share an internal host. Differences can be adjusted before posting to the general ledger. A reversal on a later day requires manual intervention. The impact is moderate. Line items must remain confidential for eight years. A bank review is required in addition to signatures. If the entire team stops signing, two staff members can independently prepare ledger sheets for delivery within two hours. The contract allows six hours. The desk has not received a reversal voucher for the previous discrepancy."
   },
   {
     "id": "b10",
-    "source": "托管复读",
-    "fact": "2022 批保留查验到 2035 年。04:05 第 21 件生产验旧通过，06:10 演练恢复后再验原签通过。06:18 第 22 件的恢复副本找不到原签。"
+    "source": "Archive verification log",
+    "fact": "Keep the 2022 batches available for verification through 2035. At 04:05 the production check of historical item 21 succeeded. At 06:10 staff verified its original signature again after a recovery exercise. At 06:18 staff could not find the original signature in the restored copy of item 22."
   }
 ]

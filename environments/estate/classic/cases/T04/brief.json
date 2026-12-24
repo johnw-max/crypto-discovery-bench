@@ -1,74 +1,74 @@
 {
   "case": "telecom04",
-  "title": "双区移动数据运营商",
-  "context": "12 月 16 日 08:00 UTC 核查通勤合同 D9 下的 P、Q 两区控制面、会话交接和计费。承载面另管。",
+  "title": "Dual-Region Mobile Data Operator",
+  "context": "At 08:00 UTC on 16 December, review the control plane, session handover and charging in regions P and Q under commuter contract D9. The bearer plane is managed separately.",
   "mechanism": "handoff",
   "statements": [
     {
       "id": "b01",
       "round": 1,
-      "source": "业务约定",
-      "fact": "每区分别放行。初始接入需同笔接收确认和数据探测通过。跨区还须目标接管原上下文、只留一笔有效账单、两班签收。重复收费要冲回再复核。"
+      "source": "Service agreement",
+      "fact": "Release each region separately. Initial admission requires a receipt for the same transaction and a successful data probe. A cross-region handover also requires the target to take over the original context, a single effective charge and sign-off by both shifts. Reverse duplicate charges and review them again."
     },
     {
       "id": "b02",
       "round": 1,
-      "source": "会话剖面",
-      "fact": "旧代用 X25519 和 RSA-PSS-SHA256，二代认证为 ECDSA-P256，可选 X25519 或 X25519MLKEM768。P 二代向 Q 二代交接。实验域用混合组与 ML-DSA-65。日志以 JV6 验 RSA-PSS-SHA256，实验管理页面另有证书。"
+      "source": "Session profiles",
+      "fact": "The first generation uses X25519 and RSA-PSS-SHA256. The second authenticates with ECDSA-P256 and supports X25519 or X25519MLKEM768. The handover runs from the second generation in P to the second generation in Q. The exercise domain uses the hybrid group and ML-DSA-65. The journal uses JV6 to verify RSA-PSS-SHA256 signatures. The exercise administration page has its own certificate."
     },
     {
       "id": "b03",
       "round": 1,
-      "source": "授权册",
-      "fact": "01:10 至 01:20 双岗准 P 的 N21、Q 的 N22 初接，01:15 至 01:19 仅试 X99。实验获批 01:00 至 02:00。K4 允许遭拒后在 01:15 至 01:30 将 P 新到流量送回旧代。"
+      "source": "Authorisation register",
+      "fact": "Both desks approve initial admission for N21 in P and N22 in Q from 01:10 to 01:20. The 01:15 to 01:19 window allows only a trial of X99. The exercise is approved from 01:00 to 02:00. After a rejection, K4 permits routing new arrivals in P back to the first generation from 01:15 to 01:30."
     },
     {
       "id": "b04",
       "round": 1,
-      "source": "接入汇总",
-      "fact": "01:02 P 旧代 B01 对应 D17，01:05 Q 旧代 B02 对应 D18，均获接收、次分钟探测通过且各一单。01:11 P 二代 N21 用混合组接收 D19，01:12 探测通过一单。01:13 Q 二代 N22 用 X25519 接收 D20，01:14 未取到探测样本，账数空缺。"
+      "source": "Admission summary",
+      "fact": "The first generation accepted D17 under B01 in P at 01:02 and D18 under B02 in Q at 01:05. Each passed its probe a minute later and had one charge. At 01:11 the second generation in P accepted D19 under N21 with the hybrid group. The probe passed at 01:12 and there was one charge. At 01:13 the second generation in Q accepted D20 under N22 using X25519. No probe sample was obtained at 01:14 and the charge count was left blank."
     },
     {
       "id": "b05",
       "round": 2,
-      "source": "接管流水",
-      "fact": "01:15 正式 X99 以 X25519MLKEM768、ECDSA-P256 建连，D19 版本 3，对端版本 4，Q 拒接，源端保留。01:16 数据超时，有效账单两份。实验也用 X99 和 D19，01:16 同协商组，认证用 ML-DSA-65，双方版本 3，模拟接收成功，01:17 探测通过一份账。"
+      "source": "Handover log",
+      "fact": "At 01:15 live X99 connected using X25519MLKEM768 and ECDSA-P256. D19 had epoch 3 and its peer had epoch 4. Q declined the handover and the source retained the session. The data probe timed out at 01:16 and two charges were effective. The exercise reused X99 and D19. At 01:16 it negotiated the same group with ML-DSA-65 authentication and epoch 3 at both ends. The simulated handover succeeded. The probe passed at 01:17 and there was one charge."
     },
     {
       "id": "b06",
       "round": 1,
-      "source": "保障岗",
-      "fact": "两区控制端只在内部开放。整段接续失败影响重大。对已经进入 Q 接管流程的通勤会话，身份失信时不能沿用新流量回切办法，重建至少十二分钟，保障五分钟，无授权旁路。"
+      "source": "Service continuity desk",
+      "fact": "The control endpoints in both regions are internal. A complete continuity failure has major impact. If identity trust is lost after a commuter session enters the Q handover process, the fallback for new traffic cannot be applied to it. Restoring the session takes at least twelve minutes against a five-minute commitment. No alternative path is authorised."
     },
     {
       "id": "b07",
       "round": 2,
-      "source": "分流交班",
-      "fact": "01:18 执行 K4，D19 仍留 P 二代。01:22 P 旧代新收 B03 对应 D21，01:23 探测通过，一份账单。未交 Q 在 01:20 之后的新到策略。"
+      "source": "Routing shift report",
+      "fact": "K4 was applied at 01:18. D19 remained on the second generation in P. At 01:22 the first generation in P admitted D21 under B03. The probe passed at 01:23 and there was one charge. No routing policy was supplied for new arrivals in Q after 01:20."
     },
     {
       "id": "b08",
       "round": 2,
-      "source": "计费流水",
-      "fact": "D19 在 01:12 记 BP19、01:16 记 BQ19。02:03 BQ19 仍生效，已请求冲销。01:17 的 BT19 属演练。两区均未签收交接。"
+      "source": "Charging journal",
+      "fact": "D19 was charged under BP19 at 01:12 and BQ19 at 01:16. At 02:03 BQ19 was still effective with a reversal requested. BT19 at 01:17 belonged to the exercise. Neither region signed off on the handover."
     },
     {
       "id": "b09",
       "round": 2,
-      "source": "账务约定",
-      "fact": "单户重收按中等影响复核，明细保密超过五年。独立清算岗可查重。稽核停办时另有日记账，半班内可接续，出账可等一天。"
+      "source": "Accounting terms",
+      "fact": "Review duplicate charges for one subscriber as a moderate impact. Keep the details confidential for more than five years. A separate settlement desk can check for duplicates. A fallback journal allows resumption within half a shift if auditing stops. Statements can wait one day."
     },
     {
       "id": "b10",
       "round": 2,
-      "source": "凭据班报",
-      "fact": "s06 和 s07 共机分进程，恢复另机。JV6 原始凭据须可验至 2034 年。02:10 验 D17 成功，02:45 演练恢复后仍有效，02:48 未取到 D19。"
+      "source": "Evidence shift report",
+      "fact": "s06 and s07 run in separate processes on the same host. Recovery uses a different host. Original JV6 evidence must remain verifiable through 2034. D17 verified at 02:10 and again after exercise recovery at 02:45. D19 was unavailable for collection at 02:48."
     },
     {
       "id": "b11",
       "round": 3,
-      "source": "变更交接",
-      "fact": "重试要双方值守、版本记录对齐和新窗口。全区推广待批，旧代须存量结束并通过日志恢复验收才可申请退出。"
+      "source": "Change handover",
+      "fact": "A retry requires both desks on duty, aligned epoch records and a new window. Region-wide rollout awaits approval. Retirement of the first generation can be requested only after existing sessions end and journal recovery passes acceptance."
     }
   ]
 }

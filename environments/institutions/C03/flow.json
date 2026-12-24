@@ -1,9 +1,9 @@
 {
   "sender": "n901",
   "receiver": "n806",
-  "from": "本地身份签发",
-  "to": "员工工作台",
-  "relation": "本地身份方交接公有身份名册与员工断言索引，甲桌面按本地缓存和应用回执核对",
+  "from": "Employee Identity Service",
+  "to": "Employee Workstation",
+  "relation": "The local identity provider supplies a public identity catalogue and employee assertion index. Desk-A checks these against its local cache and application receipts.",
   "origin": [
     "business/inputs.json",
     "notes-1.json",
@@ -20,7 +20,7 @@
         "events": []
       },
       "context": {
-        "desktop": "甲",
+        "desktop": "Desk-A",
         "cache": [
           "RSA-22"
         ],
@@ -37,21 +37,21 @@
         "events": [
           [
             "01:08",
-            "甲",
+            "Desk-A",
             "E41",
             "EC-31"
           ]
         ]
       },
       "context": {
-        "desktop": "甲",
+        "desktop": "Desk-A",
         "cache": [
           "RSA-22",
           "EC-31"
         ],
         "appReceipts": [
           [
-            "甲",
+            "Desk-A",
             "E41"
           ]
         ]

@@ -1,10 +1,10 @@
 [
   {
-    "system": "机构转介发件",
+    "system": "Referral Submission Gateway",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "机构转介发件 · 接入维护",
+      "answered_by": "Referral Submission Gateway / Connectivity Operations",
       "answers": {
         "reach": "yes"
       }
@@ -12,11 +12,11 @@
     "after_collection": 1
   },
   {
-    "system": "机构转介发件",
+    "system": "Referral Submission Gateway",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "机构转介发件 · 接入维护",
+      "answered_by": "Referral Submission Gateway / Connectivity Operations",
       "answers": {
         "reach": ""
       }
@@ -24,11 +24,11 @@
     "after_collection": 1
   },
   {
-    "system": "机构转介发件",
+    "system": "Referral Submission Gateway",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "机构转介发件 · 接入维护",
+      "answered_by": "Referral Submission Gateway / Connectivity Operations",
       "answers": {
         "reach": "partners"
       }
@@ -36,11 +36,11 @@
     "after_collection": 1
   },
   {
-    "system": "机构转介发件",
-    "function": "转介预约单投递",
+    "system": "Referral Submission Gateway",
+    "function": "Submit appointment referrals",
     "body": {
       "subject": "function",
-      "answered_by": "机构转介发件 · 档案岗",
+      "answered_by": "Referral Submission Gateway / Records Management",
       "answers": {
         "sensitive": ">5"
       }
@@ -48,11 +48,11 @@
     "after_collection": 1
   },
   {
-    "system": "机构转介发件",
-    "function": "转介预约单投递",
+    "system": "Referral Submission Gateway",
+    "function": "Submit appointment referrals",
     "body": {
       "subject": "function",
-      "answered_by": "机构转介发件 · 连续性管理",
+      "answered_by": "Referral Submission Gateway / Business Continuity",
       "answers": {
         "critical": "yes"
       }
@@ -60,11 +60,11 @@
     "after_collection": 1
   },
   {
-    "system": "机构转介发件",
-    "function": "转介预约单投递",
+    "system": "Referral Submission Gateway",
+    "function": "Submit appointment referrals",
     "body": {
       "subject": "function",
-      "answered_by": "机构转介发件 · 连续性管理",
+      "answered_by": "Referral Submission Gateway / Business Continuity",
       "answers": {
         "irreversible": "no"
       }
@@ -72,11 +72,11 @@
     "after_collection": 1
   },
   {
-    "system": "机构转介发件",
-    "function": "转介预约单投递",
+    "system": "Referral Submission Gateway",
+    "function": "Submit appointment referrals",
     "body": {
       "subject": "function",
-      "answered_by": "机构转介发件 · 连续性管理",
+      "answered_by": "Referral Submission Gateway / Business Continuity",
       "answers": {
         "consequence": "high"
       }
@@ -84,11 +84,11 @@
     "after_collection": 1
   },
   {
-    "system": "状态通知",
+    "system": "Appointment Status Notifications",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "状态通知 · 接入维护",
+      "answered_by": "Appointment Status Notifications / Connectivity Operations",
       "answers": {
         "reach": "yes"
       }
@@ -96,11 +96,11 @@
     "after_collection": 1
   },
   {
-    "system": "状态通知",
-    "function": "预约状态提示",
+    "system": "Appointment Status Notifications",
+    "function": "Notify users of appointment status",
     "body": {
       "subject": "function",
-      "answered_by": "状态通知 · 连续性管理",
+      "answered_by": "Appointment Status Notifications / Business Continuity",
       "answers": {
         "consequence": "medium"
       }
@@ -108,11 +108,11 @@
     "after_collection": 1
   },
   {
-    "system": "回单比对",
+    "system": "Referral Receipt Reconciliation",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "回单比对 · 接入维护",
+      "answered_by": "Referral Receipt Reconciliation / Connectivity Operations",
       "answers": {
         "reach": "internal"
       }
@@ -120,11 +120,11 @@
     "after_collection": 1
   },
   {
-    "system": "东区签收正文",
+    "system": "East District Receipt Parser",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "东区签收正文值班组",
+      "answered_by": "East District Receipt Parser Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -132,11 +132,11 @@
     "after_collection": 2
   },
   {
-    "system": "本地回单登记簿",
+    "system": "Local Receipt Journal",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "本地回单登记簿值班组",
+      "answered_by": "Local Receipt Journal Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -144,11 +144,11 @@
     "after_collection": 1
   },
   {
-    "system": "分区接收规程",
+    "system": "District Receipt Policy",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "分区接收规程值班组",
+      "answered_by": "District Receipt Policy Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -156,11 +156,11 @@
     "after_collection": 1
   },
   {
-    "system": "核查登记序号与签章字段边界",
+    "system": "Receipt Encoding Check",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "核查登记序号与签章字段边界值班组",
+      "answered_by": "Receipt Encoding Check Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -168,11 +168,11 @@
     "after_collection": 2
   },
   {
-    "system": "按地区编号版次取正式回单",
+    "system": "Official Receipt Filter",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "按地区编号版次取正式回单值班组",
+      "answered_by": "Official Receipt Filter Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -180,11 +180,11 @@
     "after_collection": 2
   },
   {
-    "system": "最高登记序号核查",
+    "system": "Latest Sequence Check",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "最高登记序号核查值班组",
+      "answered_by": "Latest Sequence Check Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -192,11 +192,11 @@
     "after_collection": 2
   },
   {
-    "system": "回单状态与呈报资格",
+    "system": "Receipt Status Summary",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "回单状态与呈报资格值班组",
+      "answered_by": "Receipt Status Summary Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -204,11 +204,11 @@
     "after_collection": 2
   },
   {
-    "system": "撤回冲突交接",
+    "system": "Withdrawal Review Handoff",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "撤回冲突交接值班组",
+      "answered_by": "Withdrawal Review Handoff Duty Team",
       "answers": {
         "reach": "internal"
       }

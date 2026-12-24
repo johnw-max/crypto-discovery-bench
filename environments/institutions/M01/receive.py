@@ -1,4 +1,4 @@
-'''本线复核读取记录本身，按工票与签认册查齐套。'''
+'''Check the line record against the job ticket and sign-off register.'''
 
 import hashlib
 import hmac

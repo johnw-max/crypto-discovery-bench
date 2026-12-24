@@ -1,32 +1,32 @@
 [
   {
     "id": "b01",
-    "source": "资料更正",
-    "fact": "材料员按证号展示期给 s01 填了不足一年。主管撤回，归档岗确认未公开地址须保密八年，整批地址泄露按重大处理。"
+    "source": "Correction to the record",
+    "fact": "A clerk reported less than one year for s01 based on how long the permit number is displayed. The supervisor withdrew that entry. The records office confirmed that unpublished addresses must remain confidential for eight years. Exposure of the entire batch of addresses would be a major incident."
   },
   {
     "id": "b02",
-    "source": "服务范围",
-    "fact": "s04 面向公众，代理查询 s03。只有专线机构能直连 s03。s02 限内网，南区证照原签需核至2037年。"
+    "source": "Service access",
+    "fact": "The public uses s04, which proxies enquiries to s03. Only institutions with dedicated connections can reach s03 directly. Access to s02 is internal. Original signatures on south district permits must remain verifiable through 2037."
   },
   {
     "id": "b03",
-    "source": "签发值班记要",
-    "fact": "签发身份一旦失信，当天许可会被阻断，要求四小时内签出，替代身份启用至少一天。s02 与 s06 目录分离但共机，分区签名资源来自模拟申报，没有硬件运行流水。"
+    "source": "Issuance shift log",
+    "fact": "Loss of trust in the issuing identity would block permits that day. Permits must be signed within four hours. Activating a replacement identity takes at least one day. The directories of s02 and s06 are separate on the same host. Signing resources for the partitions appear in a simulated declaration. No hardware operation log is available."
   },
   {
     "id": "b04",
-    "source": "街道受理规则",
-    "fact": "南区要求状态批次不低于33。票证签名和状态表均须验过，签发地区须相符，否则或遇旧表都转柜。以地区、证号和版本的组合查撤销状态。"
+    "source": "District intake rules",
+    "fact": "The south district requires status batch 33 or later. Verify both the permit signature and the status list, and match the issuing district. Refer the enquiry to a counter if a check fails or the list is stale. Look up revocation by district, number and edition together."
   },
   {
     "id": "b05",
-    "source": "南区与街道联签 S33",
-    "fact": "2026-12-16 UTC，09:50停止用旧表离线受理。10:10至11:05限南区签发第2版并由街道同步。旧版留作原签复验。需退版时仅回退客户端，撤销表维持最新。"
+    "source": "Joint district and counter approval S33",
+    "fact": "On 2026-12-16 UTC, stop using the old list for offline intake at 09:50. From 10:10 to 11:05, issuance of edition 2 is restricted to the south district, with synchronisation at the district counter. Retain the earlier edition to verify its original signature. If a rollback is needed, roll back only the client and keep the latest revocation list."
   },
   {
     "id": "b06",
-    "source": "街道记录",
-    "fact": "09:55 L29 第1版遇批次32，送柜台。"
+    "source": "Counter log",
+    "fact": "At 09:55 a check of L29 edition 1 against batch 32 was referred to the counter."
   }
 ]

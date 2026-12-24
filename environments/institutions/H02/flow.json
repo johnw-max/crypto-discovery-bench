@@ -1,9 +1,9 @@
 {
   "sender": "n277",
   "receiver": "n307",
-  "from": "分卷清册签发",
-  "to": "隔离介质核读（北库、南库）",
-  "relation": "分卷岗交历史卷清册供北库核读；前轮核签结果未知，后轮模拟独立收件岗补报清册核签",
+  "from": "Volume Manifest Issuer",
+  "to": "Offline Media Reading System",
+  "relation": "The issuing desk sends a historical manifest to the North repository for a read.",
   "origin": [
     "inventory.csv",
     "brief.json",

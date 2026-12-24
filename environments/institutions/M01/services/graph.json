@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "gauge-frame",
-      "title": "量具重连记录字节核验",
+      "title": "Reconnection Record Integrity Check",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -11,7 +11,7 @@
     },
     {
       "id": "line-plan",
-      "title": "本线许可工票与批号",
+      "title": "Line Permit and Lot Details",
       "parents": [],
       "mode": "tls",
       "inputs": [
@@ -20,7 +20,7 @@
     },
     {
       "id": "qa-book",
-      "title": "质量岗独立首件签认",
+      "title": "Quality Sign-Off Register",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -29,7 +29,7 @@
     },
     {
       "id": "tool-identity",
-      "title": "重连量具与准用包核对",
+      "title": "Gauge and Trust Package Check",
       "parents": [
         "gauge-frame",
         "line-plan"
@@ -39,7 +39,7 @@
     },
     {
       "id": "article-review",
-      "title": "首件审签按工位角色配对",
+      "title": "First Article Sign-Off Check",
       "parents": [
         "tool-identity",
         "qa-book",
@@ -50,7 +50,7 @@
     },
     {
       "id": "lot-reserve",
-      "title": "恢复与批次释放分离",
+      "title": "Lot and Reconnection Status",
       "parents": [
         "line-plan",
         "tool-identity"
@@ -60,7 +60,7 @@
     },
     {
       "id": "hold-reason",
-      "title": "产线继续加工前的证据分流",
+      "title": "Quality Hold Review",
       "parents": [
         "article-review",
         "lot-reserve"
@@ -70,7 +70,7 @@
     },
     {
       "id": "quality-ticket",
-      "title": "首件复核结果登记",
+      "title": "First Article Review Record",
       "parents": [
         "hold-reason",
         "lot-reserve",

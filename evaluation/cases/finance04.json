@@ -553,7 +553,7 @@
       "id": "b03",
       "round": 1,
       "source": "平台审计",
-      "fact": "同一平台记录正式签名完成。23:35调用者s03，支付二代，097，ECDSA-P256。23:20调用者s01，保单二代，418，RSA-PSS-SHA256。23:30调用者s02，理赔一代，112，RSA-PSS-SHA256。"
+      "fact": "同一平台记录正式签名完成。23:35调用者s03，Payment v2，097，ECDSA-P256。23:20调用者s01，Policy v2，418，RSA-PSS-SHA256。23:30调用者s02，Claims v1，112，RSA-PSS-SHA256。"
     },
     {
       "id": "b04",

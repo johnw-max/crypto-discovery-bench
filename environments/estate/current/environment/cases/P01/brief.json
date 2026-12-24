@@ -2,36 +2,36 @@
   "systems": [
     {
       "id": "s01",
-      "name": "许可申请受理"
+      "name": "Permit Application System"
     },
     {
       "id": "s02",
-      "name": "许可签发"
+      "name": "Permit Issuance System"
     },
     {
       "id": "s03",
-      "name": "撤销状态发布"
+      "name": "Permit Status Publication Service"
     },
     {
       "id": "s04",
-      "name": "公众验照"
+      "name": "Public Permit Verification Service"
     },
     {
       "id": "s05",
-      "name": "街道离线验照（主机、备机）"
+      "name": "District Offline Permit Verification System"
     },
     {
       "id": "s06",
-      "name": "制证练习"
+      "name": "Permit Issuance Training System"
     }
   ],
-  "context": "南区换发一张同号许可证，街道现场和线上入口分批接收新材料。",
+  "context": "The south district reissues a permit under the same number. The district counter and the public portal receive the new records in stages.",
   "functions": {
-    "s01": "申请资料递交",
-    "s02": "签发许可凭证",
-    "s03": "发布状态清单",
-    "s04": "按版本核验有效状态",
-    "s05": "受限离线核照",
-    "s06": "样表演示"
+    "s01": "Submit application documents",
+    "s02": "Issue permits",
+    "s03": "Publish permit status lists",
+    "s04": "Check validity by permit edition",
+    "s05": "Verify permits offline under local restrictions",
+    "s06": "Demonstrate sample forms"
   }
 }

@@ -1,22 +1,22 @@
 [
   {
     "id": "b08",
-    "source": "回单续簿",
-    "fact": "12时53分 D51 正式回单为 E9 十一件。13时14分 D50 登记第三版正式回执，列 E8 与 W5，总数十。"
+    "source": "Receipt register supplement",
+    "fact": "At 12:53 the formal D51 receipt records eleven E9 parcels. At 13:14 the hub registers a formal D50 receipt under edition 3 listing E8 and W5, ten in total."
   },
   {
     "id": "b09",
-    "source": "日终记录",
-    "fact": "13时25分未签关账，D51 要求中心复核，尚无更正件。"
+    "source": "End-of-day log",
+    "fact": "At 13:25 closing remains unsigned. D51 requires hub review. No correction has arrived."
   },
   {
     "id": "b10",
-    "source": "切换授权",
-    "fact": "西区与日终联合批准13时至13时40分仅西区新增请求走补录。已接合票沿用原簿。东区未会签，回单格式未获改签许可。"
+    "source": "Change approval",
+    "fact": "The west zone and the end-of-day team approved the late entry route from 13:00 to 13:40 for new west zone requests only. Existing consolidations stay in the original register. The east zone did not countersign. There is no approval to change the receipt format."
   },
   {
     "id": "b11",
-    "source": "差额预案",
-    "fact": "任一计数不合即停新补件、恢复西区原入口。核两区去重和接收原件，日终与西区共同签回才续开。"
+    "source": "Discrepancy procedure",
+    "fact": "On any count discrepancy stop new supplemental entries and restore the original west intake. Check duplicate handling in both zones and inspect the original records received. Reopen only after the west zone and the end-of-day team sign off together."
   }
 ]

@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "logger",
-      "title": "北库记录器读数补传",
+      "title": "Logger Upload Queue",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -11,7 +11,7 @@
     },
     {
       "id": "limits",
-      "title": "本封条序列和温区约束",
+      "title": "Shipment Limits Register",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -20,7 +20,7 @@
     },
     {
       "id": "store-slips",
-      "title": "独立门店回单管道",
+      "title": "Store Receipt Feed",
       "parents": [],
       "mode": "tls",
       "inputs": [
@@ -29,7 +29,7 @@
     },
     {
       "id": "delta-proof",
-      "title": "序号差分及重复读数核验",
+      "title": "Reading Sequence Check",
       "parents": [
         "logger"
       ],
@@ -40,7 +40,7 @@
     },
     {
       "id": "range-audit",
-      "title": "连续序列、差温和签名检查",
+      "title": "Temperature and Signature Check",
       "parents": [
         "logger",
         "limits"
@@ -50,7 +50,7 @@
     },
     {
       "id": "seal-scope",
-      "title": "按站箱封条核独立回单",
+      "title": "Seal and Receipt Matching",
       "parents": [
         "logger",
         "store-slips"
@@ -60,7 +60,7 @@
     },
     {
       "id": "cold-hold",
-      "title": "待核区是否继续留箱",
+      "title": "Cold Storage Hold Register",
       "parents": [
         "delta-proof",
         "range-audit",
@@ -71,7 +71,7 @@
     },
     {
       "id": "handoff",
-      "title": "验核岗对当班复核交接",
+      "title": "Shift Handover",
       "parents": [
         "cold-hold",
         "logger"

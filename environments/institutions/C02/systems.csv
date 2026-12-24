@@ -1,12 +1,12 @@
 Name,Business functions,Hosts,Endpoints
-北区正文事务,北区正文事务,n121;n156,a456.test:443
-南区正文事务,南区正文事务,n650,a217.test:443
-实验文档,实验文档,n580,
-北区托管包装,北区托管包装,n626,a828.test:9443
-南区托管包装,南区托管包装,n527,
-客户密钥连接,客户密钥连接,n637,a883.test:7443
-北区搜索,北区搜索,n906,
-索引处理,索引处理,n337,a265.test:8443
-北区备份恢复,北区备份恢复,n488;n571,
-账单导出,账单导出,n676,
-发票签名,发票签名,n469,
+North Region Document Transactions,North Region Document Transactions,n121;n156,a456.test:443
+South Region Document Transactions,South Region Document Transactions,n650,a217.test:443
+Document Sandbox,Document Sandbox,n580,
+North Region Managed Wrapping,North Region Managed Wrapping,n626,a828.test:9443
+South Region Managed Wrapping,South Region Managed Wrapping,n527,
+Customer Key Connector,Customer Key Connector,n637,a883.test:7443
+North Region Search,North Region Search,n906,
+Index Processing,Index Processing,n337,a265.test:8443
+North Region Backup and Recovery,North Region Backup and Recovery,n488;n571,
+Billing Export,Billing Export,n676,
+Invoice Signing,Invoice Signing,n469,

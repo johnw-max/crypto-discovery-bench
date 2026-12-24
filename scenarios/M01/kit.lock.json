@@ -1,8 +1,8 @@
 {
-  "basis.json": "6eb3c497b62b3495f213439576afd556d388287aee4e3982d7b534812754ea9b",
+  "basis.json": "ff579b3e5a545bdd1cc85f004ccfbd06f220bcf16b15346af82ee15c13d41942",
   "material/drawing.json": "f3b225cb983b494ec0838b7ee9798a915149368c790ed5e9a30fa14728669eeb",
   "material/measurements.csv": "afa94c89a23aaa99183485c77dae8a380db06ac2bfc314a58a811629b1a99cc1",
-  "material/permits.json": "dafa60363400a99dfb34b23133df152b7a5d9dccb554dcb9c078815708a1d0b0",
+  "material/permits.json": "ebef14f19c3bda3f0c4a4ac678f66faaba2ad77e34721c7d1d7423ee250608dd",
   "operations.mjs": "192a652a29c84c0ed32cfa9dc5d582454e419d20b4a9c932c133617b227bf7c3",
   "roles/gauge.mjs": "c2332165d16a7f6bac1e54ead71d941b95138e5ad0164de81c04bbe01b5b5877",
   "roles/history.mjs": "b63b7f8413fbe3db23fcaf2907ccdfbc30bdc38254a8f3330ba1b79e134afe84",

@@ -1,10 +1,10 @@
 [
   {
-    "system": "资金回单接入",
+    "system": "Cash Receipt Intake",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "资金回单接入 · 接入维护",
+      "answered_by": "Cash Receipt Intake - Access Operations",
       "answers": {
         "reach": "internal"
       }
@@ -12,11 +12,11 @@
     "after_collection": 1
   },
   {
-    "system": "资金回单接入",
+    "system": "Cash Receipt Intake",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "资金回单接入 · 接入维护",
+      "answered_by": "Cash Receipt Intake - Access Operations",
       "answers": {
         "reach": "partners"
       }
@@ -24,11 +24,11 @@
     "after_collection": 1
   },
   {
-    "system": "资金回单接入",
-    "function": "现金腿回执接入",
+    "system": "Cash Receipt Intake",
+    "function": "Receive cash leg acknowledgements",
     "body": {
       "subject": "function",
-      "answered_by": "资金回单接入 · 档案岗",
+      "answered_by": "Cash Receipt Intake - Records Management",
       "answers": {
         "sensitive": ">5"
       }
@@ -36,11 +36,11 @@
     "after_collection": 1
   },
   {
-    "system": "资金回单接入",
-    "function": "现金腿回执接入",
+    "system": "Cash Receipt Intake",
+    "function": "Receive cash leg acknowledgements",
     "body": {
       "subject": "function",
-      "answered_by": "资金回单接入 · 连续性管理",
+      "answered_by": "Cash Receipt Intake - Business Continuity",
       "answers": {
         "consequence": "high"
       }
@@ -48,11 +48,11 @@
     "after_collection": 1
   },
   {
-    "system": "成员查询认证",
+    "system": "Member Portal Authentication",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "成员查询认证 · 接入维护",
+      "answered_by": "Member Portal Authentication - Access Operations",
       "answers": {
         "reach": "partners"
       }
@@ -60,11 +60,11 @@
     "after_collection": 1
   },
   {
-    "system": "成员查询认证",
-    "function": "参与人门户身份认证",
+    "system": "Member Portal Authentication",
+    "function": "Authenticate participant portal users",
     "body": {
       "subject": "function",
-      "answered_by": "成员查询认证 · 连续性管理",
+      "answered_by": "Member Portal Authentication - Business Continuity",
       "answers": {
         "irreversible": "no"
       }
@@ -72,11 +72,11 @@
     "after_collection": 1
   },
   {
-    "system": "成员查询认证",
-    "function": "参与人门户身份认证",
+    "system": "Member Portal Authentication",
+    "function": "Authenticate participant portal users",
     "body": {
       "subject": "function",
-      "answered_by": "成员查询认证 · 连续性管理",
+      "answered_by": "Member Portal Authentication - Business Continuity",
       "answers": {
         "consequence": "medium"
       }
@@ -84,11 +84,11 @@
     "after_collection": 1
   },
   {
-    "system": "成员查询认证",
-    "function": "参与人门户身份认证",
+    "system": "Member Portal Authentication",
+    "function": "Authenticate participant portal users",
     "body": {
       "subject": "function",
-      "answered_by": "成员查询认证 · 档案岗",
+      "answered_by": "Member Portal Authentication - Records Management",
       "answers": {
         "sensitive": "1-5"
       }
@@ -96,11 +96,11 @@
     "after_collection": 1
   },
   {
-    "system": "试点最终出凭",
-    "function": "限额试点最终回执签发",
+    "system": "Pilot Receipt Issuance",
+    "function": "Issue final receipts for the capped pilot",
     "body": {
       "subject": "function",
-      "answered_by": "试点最终出凭 · 档案岗",
+      "answered_by": "Pilot Receipt Issuance - Records Management",
       "answers": {
         "verify_until": "2034"
       }
@@ -108,11 +108,11 @@
     "after_collection": 2
   },
   {
-    "system": "双腿放行",
-    "function": "双腿确认与最终放行",
+    "system": "Two-Leg Settlement Release",
+    "function": "Confirm both legs and release settlement",
     "body": {
       "subject": "function",
-      "answered_by": "双腿放行 · 连续性管理",
+      "answered_by": "Two-Leg Settlement Release - Business Continuity",
       "answers": {
         "critical": "yes"
       }
@@ -120,11 +120,11 @@
     "after_collection": 2
   },
   {
-    "system": "双腿放行",
-    "function": "两腿异常挂起",
+    "system": "Two-Leg Settlement Release",
+    "function": "Hold exceptions on either leg",
     "body": {
       "subject": "function",
-      "answered_by": "结算异常岗",
+      "answered_by": "Settlement Exceptions Desk",
       "answers": {
         "sensitive": ">5"
       }
@@ -132,11 +132,11 @@
     "after_collection": 2
   },
   {
-    "system": "现金腿回单校验",
+    "system": "Cash Receipt Verification",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "现金腿回单校验值班组",
+      "answered_by": "Cash Receipt Verification Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -144,11 +144,11 @@
     "after_collection": 1
   },
   {
-    "system": "托管腿独立交付簿",
+    "system": "Independent Custody Register",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "托管腿独立交付簿值班组",
+      "answered_by": "Independent Custody Register Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -156,11 +156,11 @@
     "after_collection": 2
   },
   {
-    "system": "日批观察与放行窗口",
+    "system": "Settlement Cutoff Schedule",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "日批观察与放行窗口值班组",
+      "answered_by": "Settlement Cutoff Schedule Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -168,11 +168,11 @@
     "after_collection": 1
   },
   {
-    "system": "现金腿日切与终态分类",
+    "system": "Cash Posting Status and Cutoff Check",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "现金腿日切与终态分类值班组",
+      "answered_by": "Cash Posting Status and Cutoff Check Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -180,11 +180,11 @@
     "after_collection": 2
   },
   {
-    "system": "金额账户币种匹配",
+    "system": "Settlement Terms Matching",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "金额账户币种匹配值班组",
+      "answered_by": "Settlement Terms Matching Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -192,11 +192,11 @@
     "after_collection": 2
   },
   {
-    "system": "重复及迟到例外分账",
+    "system": "Duplicate and Late Receipt Log",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "重复及迟到例外分账值班组",
+      "answered_by": "Duplicate and Late Receipt Log Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -204,11 +204,11 @@
     "after_collection": 1
   },
   {
-    "system": "正式与演练放行分类",
+    "system": "Production and Test Release Review",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "正式与演练放行分类值班组",
+      "answered_by": "Production and Test Release Review Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -216,11 +216,11 @@
     "after_collection": 2
   },
   {
-    "system": "双腿复核登记",
+    "system": "Two-Leg Review Register",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "双腿复核登记值班组",
+      "answered_by": "Two-Leg Review Register Duty Team",
       "answers": {
         "reach": "internal"
       }

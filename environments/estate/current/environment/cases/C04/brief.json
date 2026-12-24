@@ -2,26 +2,26 @@
   "systems": [
     {
       "id": "s01",
-      "name": "岸区接入"
+      "name": "Coastal Report Gateway"
     },
     {
       "id": "s02",
-      "name": "岸区投递桥"
+      "name": "Coastal Delivery Bridge"
     },
     {
       "id": "s03",
-      "name": "租户接收面"
+      "name": "Tenant Report Intake"
     },
     {
       "id": "s04",
-      "name": "岛区接入"
+      "name": "Island Access Gateway"
     }
   ],
-  "context": "岸区小范围试用与岛区日常作业有重叠编号。请核查入口、投递和客户确认的证据范围。",
+  "context": "The coastal pilot and routine operations in Island use some of the same numbers. Review the evidence for intake, dispatch and customer acknowledgement.",
   "functions": {
-    "s01": "岸区监管件提交",
-    "s02": "岸区待投递件处理",
-    "s03": "岸区监管件入库签收",
-    "s04": "岛区连接受理"
+    "s01": "Submit regulatory reports in the coastal region",
+    "s02": "Process queued coastal reports",
+    "s03": "Acknowledge coastal reports on deposit",
+    "s04": "Accept connections in the island region"
   }
 }

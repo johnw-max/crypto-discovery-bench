@@ -1,12 +1,12 @@
 [
   {
     "id": "b08",
-    "source": "渠道核对",
-    "fact": "经纪入口原按机房路由报内部。12月16日00:02渠道岗登记8443，仅列名合作经纪能外部直连。临时交件保密三年。整班中断会错失集中承保，柜面无法接替。"
+    "source": "Channel review",
+    "fact": "The broker endpoint was initially reported as internal based on the data center route. At 00:02 on December 16, channel staff registered port 8443. Only listed partner brokers can connect directly from outside. Temporary submissions require three years of confidentiality. A full shift of downtime would miss the group underwriting window. Branches cannot take over."
   },
   {
     "id": "b09",
-    "source": "交接班",
-    "fact": "00:01客户门户、00:04经纪端各记录一次会话。网关组负责前者，后者验收名册由渠道确认。00:10旧封装恢复任务031成功，交接只列一笔。"
+    "source": "Shift handover",
+    "fact": "The policyholder portal logged a session at 00:01 and the broker endpoint logged one at 00:04. The gateway team owns the portal session. Channel staff confirm the acceptance roster for the broker endpoint. At 00:10 legacy package recovery job 031 succeeded. The handover lists just one such job."
   }
 ]

@@ -1,90 +1,90 @@
 [
   {
     "role": "Exercise duty s04",
-    "system": "资金回单接入",
+    "system": "Cash Receipt Intake",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为内部",
+    "note": "Reported network reach: internal",
     "record": 1
   },
   {
     "role": "Exercise duty s04",
-    "system": "资金回单接入",
+    "system": "Cash Receipt Intake",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为合作方",
+    "note": "Reported network reach: partners",
     "record": 2
   },
   {
     "role": "Exercise duty s04",
-    "system": "资金回单接入",
-    "function": "现金腿回执接入",
+    "system": "Cash Receipt Intake",
+    "function": "Receive cash leg acknowledgements",
     "after": 1,
-    "note": "信息保密期，本次申报为超过五年",
+    "note": "Reported confidentiality period: more than five years",
     "record": 3
   },
   {
     "role": "Exercise duty s04",
-    "system": "资金回单接入",
-    "function": "现金腿回执接入",
+    "system": "Cash Receipt Intake",
+    "function": "Receive cash leg acknowledgements",
     "after": 1,
-    "note": "中断影响，本次申报为严重",
+    "note": "Reported outage impact: severe",
     "record": 4
   },
   {
     "role": "Exercise duty s11",
-    "system": "成员查询认证",
+    "system": "Member Portal Authentication",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为合作方",
+    "note": "Reported network reach: partners",
     "record": 5
   },
   {
     "role": "Exercise duty s11",
-    "system": "成员查询认证",
-    "function": "参与人门户身份认证",
+    "system": "Member Portal Authentication",
+    "function": "Authenticate participant portal users",
     "after": 1,
-    "note": "不可逆后果，本次申报为否",
+    "note": "Reported irreversible consequences: no",
     "record": 6
   },
   {
     "role": "Exercise duty s11",
-    "system": "成员查询认证",
-    "function": "参与人门户身份认证",
+    "system": "Member Portal Authentication",
+    "function": "Authenticate participant portal users",
     "after": 1,
-    "note": "中断影响，本次申报为中等",
+    "note": "Reported outage impact: moderate",
     "record": 7
   },
   {
     "role": "Exercise duty s11",
-    "system": "成员查询认证",
-    "function": "参与人门户身份认证",
+    "system": "Member Portal Authentication",
+    "function": "Authenticate participant portal users",
     "after": 1,
-    "note": "信息保密期，本次申报为一至五年",
+    "note": "Reported confidentiality period: one to five years",
     "record": 8
   },
   {
     "role": "Exercise duty s08",
-    "system": "试点最终出凭",
-    "function": "限额试点最终回执签发",
+    "system": "Pilot Receipt Issuance",
+    "function": "Issue final receipts for the capped pilot",
     "after": 2,
-    "note": "核验截止年，本次申报为2034",
+    "note": "Reported final verification year: 2034",
     "record": 9
   },
   {
     "role": "Exercise duty s02",
-    "system": "双腿放行",
-    "function": "双腿确认与最终放行",
+    "system": "Two-Leg Settlement Release",
+    "function": "Confirm both legs and release settlement",
     "after": 2,
-    "note": "关键业务，本次申报为是",
+    "note": "Reported as business critical: yes",
     "record": 10
   },
   {
-    "role": "结算异常岗",
-    "system": "双腿放行",
-    "function": "两腿异常挂起",
+    "role": "Settlement Exceptions Desk",
+    "system": "Two-Leg Settlement Release",
+    "function": "Hold exceptions on either leg",
     "after": 2,
-    "note": "异常挂起时封存双腿的账户和金额，保密口径也执行七年。",
+    "note": "When an exception is on hold, preserve the accounts and amounts for both legs under the same seven-year confidentiality rule.",
     "record": "additional"
   }
 ]

@@ -1,14 +1,14 @@
 {
   "cache": {
-    "desktop": "甲"
+    "desktop": "Desk-A"
   },
   "desk": {
-    "desktop": "甲",
+    "desktop": "Desk-A",
     "from": "01:00",
     "until": "01:30"
   },
   "application": {
-    "desktop": "甲",
+    "desktop": "Desk-A",
     "from": "01:00",
     "until": "01:30"
   },

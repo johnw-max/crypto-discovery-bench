@@ -1,27 +1,27 @@
 [
   {
     "id": "b01",
-    "source": "清册岗更正",
-    "fact": "窗口按回条只存当月初报 s01 保密不足一年，清册岗撤销，属地办确认资格名单保密七年，整批泄露按重大处理。"
+    "source": "Roster desk correction",
+    "fact": "The intake desk initially reported a confidentiality period of less than a year for s01 because it keeps replies only for the current month. The roster desk withdrew that statement. The district office confirmed that the eligibility roster must remain confidential for seven years and that disclosure of a full batch would be a major incident."
   },
   {
     "id": "b02",
-    "source": "单位申报约定",
-    "fact": "s01 只开放给合作单位直连。取不到受理号整批申报须停，时限15分钟，入口失信后人工出号至少30分钟。回条交复核用，支付另有授权。"
+    "source": "Partner submission agreement",
+    "fact": "Only partner organizations have direct access to s01. If the desk cannot obtain a receipt number, it must halt the entire submission batch. The deadline is 15 minutes. If the portal loses its trusted status, issuing numbers manually takes at least 30 minutes. Replies go to the review desk. Payment requires separate authorization."
   },
   {
     "id": "b03",
-    "source": "签发和窗口访谈",
-    "fact": "内网 s02 的月表原始签章须能核至2032年。s04 中断可转人工，个别更正只耽误一个窗口，影响中等。"
+    "source": "Issuer and intake interviews",
+    "fact": "The original signatures on the monthly rosters in s02, an internal system, must remain verifiable through 2032. If s04 is unavailable, staff can check the roster manually. An individual correction delays work at just one desk. The impact is moderate."
   },
   {
     "id": "b04",
-    "source": "离线核读要求",
-    "fact": "本次受信装载范围为 D 区2026年12月，只读。不得从来件反推范围。跨区、跨月、编号空白或装载不可信转人工。核准版为正整数，请求版须一致，再查同区、同月、同号、同版的名册项，恰有一项才报在册。"
+    "source": "Offline lookup rules",
+    "fact": "The trusted roster is read-only and covers district D for December 2026. Do not infer its scope from the incoming request. Refer other districts or months, blank identifiers and untrusted loads for manual review. The approved edition must be a positive integer and the requested edition must match. Report enrollment only if exactly one entry matches the district, month, identifier and edition."
   },
   {
     "id": "b05",
-    "source": "2026-12-16 查询簿，UTC",
-    "fact": "两区均问2026年12月的 X51。00:35 D 区第1版查缓存，待复核。00:39 W 区第2版走转接，缺回条。"
+    "source": "Inquiry log for 2026-12-16 (UTC)",
+    "fact": "Both districts asked about X51 for December 2026. At 00:35 district D checked edition 1 in the cache and awaited review. At 00:39 district W sent its edition 2 inquiry through the relay. No reply was on file."
   }
 ]

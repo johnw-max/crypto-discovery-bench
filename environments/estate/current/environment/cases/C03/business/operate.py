@@ -18,7 +18,7 @@ def record(kind, **fields):
 
 for at, target, token, issuer in data["issued"]:
     record("assertion", at=at, recipient=target, number=token, issuer=issuer)
-    if target == "甲":
+    if target == "Desk-A":
         record("desktop_lookup", number=token, values=[v for t,v in data["cache"] if t <= at])
     if [target, token] in data["acks"]:
         record("acceptance", recipient=target, number=token)

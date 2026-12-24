@@ -2,51 +2,51 @@
   "systems": [
     {
       "id": "s01",
-      "name": "保单签发"
+      "name": "Policy Issuance"
     },
     {
       "id": "s02",
-      "name": "理赔审定"
+      "name": "Claims Assessment"
     },
     {
       "id": "s03",
-      "name": "赔付指令"
+      "name": "Payout Instructions"
     },
     {
       "id": "s04",
-      "name": "数字档案"
+      "name": "Digital Archive"
     },
     {
       "id": "s05",
-      "name": "集中签章"
+      "name": "Central Signing Service"
     },
     {
       "id": "s06",
-      "name": "客户自助"
+      "name": "Policyholder Portal"
     },
     {
       "id": "s07",
-      "name": "经纪交件"
+      "name": "Broker Submissions"
     },
     {
       "id": "s08",
-      "name": "灾备恢复"
+      "name": "Disaster Recovery"
     },
     {
       "id": "s09",
-      "name": "测试沙箱"
+      "name": "Policy Test Sandbox"
     }
   ],
-  "context": "同一平台服务三类签章，客户自助与合作渠道分别交接。评估业务分工和批准范围。",
+  "context": "One platform handles three signing workflows. The policyholder and broker channels have separate handoffs. Review the division of responsibilities and the scope of approval.",
   "functions": {
-    "s01": "新保单签发",
-    "s02": "理赔证明签署",
-    "s03": "赔款指令出具",
-    "s04": "历史原件核验",
-    "s05": "受理业务签章",
-    "s06": "在线保单自助",
-    "s07": "经纪文件递交",
-    "s08": "旧封装恢复",
-    "s09": "签发回归试验"
+    "s01": "Issue new policies",
+    "s02": "Sign claim certificates",
+    "s03": "Issue claim payment instructions",
+    "s04": "Verify original historical records",
+    "s05": "Process business signing requests",
+    "s06": "Online policy self-service",
+    "s07": "Submit broker documents",
+    "s08": "Recover legacy packages",
+    "s09": "Run policy issuance regression tests"
   }
 }

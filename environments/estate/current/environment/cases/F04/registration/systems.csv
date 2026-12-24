@@ -1,10 +1,10 @@
 Name,Business functions,Hosts,Endpoints,Repositories,Critical,Internet-facing,HSM devices
-保单签发,新保单签发,n281,,,,No,
-理赔审定,理赔证明签署;证明补发核对,n156,,,,No,
-赔付指令,赔款指令出具,n379,,,,No,
-数字档案,历史原件核验,n381,,,,No,
-集中签章,受理业务签章,n239,,,,No,unit223
-客户自助,在线保单自助,n509,a721.test:443,,,Yes,
-经纪交件,经纪文件递交,n839,,,,No,
-灾备恢复,旧封装恢复,n535,,,,No,
-测试沙箱,签发回归试验,n750,,,,No,
+Policy Issuance,Issue new policies,n281,,,,No,
+Claims Assessment,Sign claim certificates;Check requests to reissue claim certificates,n156,,,,No,
+Payout Instructions,Issue claim payment instructions,n379,,,,No,
+Digital Archive,Verify original historical records,n381,,,,No,
+Central Signing Service,Process business signing requests,n239,,,,No,unit223
+Policyholder Portal,Online policy self-service,n509,a721.test:443,,,Yes,
+Broker Submissions,Submit broker documents,n839,,,,No,
+Disaster Recovery,Recover legacy packages,n535,,,,No,
+Policy Test Sandbox,Run policy issuance regression tests,n750,,,,No,

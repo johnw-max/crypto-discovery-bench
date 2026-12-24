@@ -2,41 +2,41 @@
   "systems": [
     {
       "id": "s01",
-      "name": "北库回传"
+      "name": "North Warehouse Logger Upload"
     },
     {
       "id": "s02",
-      "name": "南库回传"
+      "name": "South Warehouse Telemetry"
     },
     {
       "id": "s03",
-      "name": "收件验核"
+      "name": "Shipment Intake Verification"
     },
     {
       "id": "s04",
-      "name": "门店签收"
+      "name": "Store Delivery Receipts"
     },
     {
       "id": "s05",
-      "name": "争议查档"
+      "name": "Delivery Records Archive"
     },
     {
       "id": "s06",
-      "name": "临时补传"
+      "name": "Late Reading Intake"
     },
     {
       "id": "s07",
-      "name": "日结导出"
+      "name": "Store Ledger Export"
     }
   ],
-  "context": "南北两库都使用箱号 X3。记录器离线补交数据，门店另签回单。",
+  "context": "Both the North and South warehouses use box number X3. The logger uploads readings after a period offline. The store signs a separate receipt.",
   "functions": {
-    "s01": "暂存离线记录",
-    "s02": "接收直报记录",
-    "s03": "核准交接数据",
-    "s04": "受理门店回签",
-    "s05": "核对原始签收",
-    "s06": "补录延误序号",
-    "s07": "生成门店账页"
+    "s01": "Buffer offline logger readings",
+    "s02": "Receive readings directly from loggers",
+    "s03": "Verify shipment handover records",
+    "s04": "Accept signed store receipts",
+    "s05": "Check original delivery receipts",
+    "s06": "Record late readings by sequence number",
+    "s07": "Generate end-of-day store ledger pages"
   }
 }

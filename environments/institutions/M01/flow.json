@@ -1,9 +1,9 @@
 {
   "sender": "n201",
   "receiver": "n850",
-  "from": "一线尺寸采集",
-  "to": "一线首件复核",
-  "relation": "一线采集台转交量具重连与首件记录，质量岗核对本线许可和签认台账",
+  "from": "Line 1 Dimensional Data Capture",
+  "to": "Line 1 First Article Review",
+  "relation": "The Line 1 station submits the gauge reconnection and first article records. Quality checks the permit for that line and its sign-off register.",
   "origin": [
     "business/inputs.json",
     "notes-1.json"
@@ -24,7 +24,7 @@
           "line": "MA-27",
           "permittedPackage": "TB-12",
           "required": [
-            "质量岗"
+            "Quality"
           ]
         },
         "qualityRegister": {}
@@ -45,13 +45,13 @@
           "line": "MA-27",
           "permittedPackage": "TB-12",
           "required": [
-            "质量岗"
+            "Quality"
           ],
           "lot": "LOT-881"
         },
         "qualityRegister": {
           "FP-881": [
-            "质量岗"
+            "Quality"
           ]
         }
       }

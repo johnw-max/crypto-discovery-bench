@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "reader",
-      "title": "固定和流动核票读头",
+      "title": "Ticket Reader Intake Service",
       "parents": [],
       "mode": "tls",
       "inputs": [
@@ -11,7 +11,7 @@
     },
     {
       "id": "roster",
-      "title": "当班院区排班票版",
+      "title": "Clinic Session Roster",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -20,7 +20,7 @@
     },
     {
       "id": "signin",
-      "title": "现场签到单",
+      "title": "Check-in Register",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -29,7 +29,7 @@
     },
     {
       "id": "frame",
-      "title": "核票帧校验",
+      "title": "Reader Message Validation Service",
       "parents": [
         "reader"
       ],
@@ -40,7 +40,7 @@
     },
     {
       "id": "revision-check",
-      "title": "核当日班次及票版",
+      "title": "Ticket Revision Verification Service",
       "parents": [
         "reader",
         "roster"
@@ -50,7 +50,7 @@
     },
     {
       "id": "check-in",
-      "title": "同院区同班次重复登记",
+      "title": "Duplicate Check-in Detection Service",
       "parents": [
         "reader",
         "signin"
@@ -60,7 +60,7 @@
     },
     {
       "id": "trust-desk",
-      "title": "区别信任材料和诊断帧",
+      "title": "Reader Trust Status Service",
       "parents": [
         "reader",
         "frame"
@@ -70,7 +70,7 @@
     },
     {
       "id": "capacity-intake",
-      "title": "容量岗占位前分流",
+      "title": "Appointment Capacity Intake Service",
       "parents": [
         "revision-check",
         "check-in",

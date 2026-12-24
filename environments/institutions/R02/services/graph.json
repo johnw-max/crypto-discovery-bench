@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "shop-export",
-      "title": "山店离线柜台外送",
+      "title": "Hill Store Till Export",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -11,7 +11,7 @@
     },
     {
       "id": "center-arrival",
-      "title": "中心收件时间及码头到件",
+      "title": "Voucher Intake Journal",
       "parents": [],
       "mode": "tls",
       "inputs": [
@@ -20,7 +20,7 @@
     },
     {
       "id": "open-book",
-      "title": "此前已入账券号",
+      "title": "Opening Redemption Ledger",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -29,7 +29,7 @@
     },
     {
       "id": "store-index",
-      "title": "分店券号去重和外送检验",
+      "title": "Store Voucher Validation",
       "parents": [
         "shop-export"
       ],
@@ -40,7 +40,7 @@
     },
     {
       "id": "collate",
-      "title": "不同柜台到件时序",
+      "title": "Receipt Sequencer",
       "parents": [
         "store-index",
         "center-arrival"
@@ -50,7 +50,7 @@
     },
     {
       "id": "first-sale",
-      "title": "复网合并首批券号",
+      "title": "Redemption Posting",
       "parents": [
         "collate",
         "open-book"
@@ -60,7 +60,7 @@
     },
     {
       "id": "review-counter",
-      "title": "额外券号分类复核",
+      "title": "Voucher Exception Review",
       "parents": [
         "first-sale"
       ],
@@ -69,7 +69,7 @@
     },
     {
       "id": "recon-book",
-      "title": "中心合并回执",
+      "title": "Reconciliation Receipts",
       "parents": [
         "review-counter",
         "first-sale"

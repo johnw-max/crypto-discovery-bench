@@ -1,66 +1,66 @@
 [
   {
     "role": "Exercise duty s03",
-    "system": "甲仓库存签收",
+    "system": "Warehouse A Inventory Access Log",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为合作方",
+    "note": "Reported network reach: partners",
     "record": 1
   },
   {
     "role": "Exercise duty s03",
-    "system": "甲仓库存签收",
-    "function": "库存使用签收",
+    "system": "Warehouse A Inventory Access Log",
+    "function": "Acknowledge inventory access",
     "after": 1,
-    "note": "关键业务，本次申报为是",
+    "note": "Reported as business critical",
     "record": 2
   },
   {
     "role": "Exercise duty s03",
-    "system": "甲仓库存签收",
-    "function": "库存使用签收",
+    "system": "Warehouse A Inventory Access Log",
+    "function": "Acknowledge inventory access",
     "after": 1,
-    "note": "中断影响，本次申报为严重",
+    "note": "Reported outage impact: severe",
     "record": 3
   },
   {
     "role": "Exercise duty s04",
-    "system": "设备用量报送",
+    "system": "Device Usage Reporting",
     "function": null,
     "after": 2,
-    "note": "网络可达范围，本次申报为内部",
+    "note": "Reported network reach: internal",
     "record": 4
   },
   {
     "role": "Exercise duty s04",
-    "system": "设备用量报送",
-    "function": "用量报送",
+    "system": "Device Usage Reporting",
+    "function": "Report device usage",
     "after": 2,
-    "note": "中断影响，本次申报为中等",
+    "note": "Reported outage impact: moderate",
     "record": 5
   },
   {
     "role": "Exercise duty s04",
-    "system": "设备用量报送",
-    "function": "用量报送",
+    "system": "Device Usage Reporting",
+    "function": "Report device usage",
     "after": 2,
-    "note": "信息保密期，本次申报为一至五年",
+    "note": "Reported confidentiality period: one to five years",
     "record": 6
   },
   {
     "role": "Exercise duty s03",
-    "system": "甲仓库存签收",
-    "function": "库存使用签收",
+    "system": "Warehouse A Inventory Access Log",
+    "function": "Acknowledge inventory access",
     "after": 2,
-    "note": "不可逆后果，本次申报为是",
+    "note": "Irreversible consequences reported",
     "record": 7
   },
   {
     "role": "Exercise duty s04",
-    "system": "设备用量报送",
-    "function": "用量报送",
+    "system": "Device Usage Reporting",
+    "function": "Report device usage",
     "after": 2,
-    "note": "不可逆后果，本次申报为否",
+    "note": "No irreversible consequences reported",
     "record": 8
   }
 ]

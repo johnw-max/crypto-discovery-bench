@@ -1,7 +1,7 @@
 [
   {
-    "system": "理赔审定",
-    "function": "理赔证明签署",
+    "system": "Claims Assessment",
+    "function": "Sign claim certificates",
     "field": "critical",
     "received": false
   }

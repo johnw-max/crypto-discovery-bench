@@ -1,58 +1,58 @@
 [
   {
     "role": "Initial report s01",
-    "system": "商户工作台",
+    "system": "Merchant Statement Portal",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为是",
+    "note": "Network reach reported as yes",
     "record": 1
   },
   {
     "role": "Exercise duty s03",
-    "system": "批次签批",
+    "system": "Settlement Batch Approval System",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为内部",
+    "note": "Network reach reported as internal",
     "record": 2
   },
   {
     "role": "Exercise duty s03",
-    "system": "批次签批",
+    "system": "Settlement Batch Approval System",
     "function": "release payout batch",
     "after": 1,
-    "note": "中断影响，本次申报为严重",
+    "note": "Disruption impact reported as high",
     "record": 3
   },
   {
     "role": "Exercise duty s03",
-    "system": "批次签批",
+    "system": "Settlement Batch Approval System",
     "function": "release payout batch",
     "after": 1,
-    "note": "关键业务，本次申报为是",
+    "note": "Critical business function reported as yes",
     "record": 4
   },
   {
     "role": "Exercise duty s01",
-    "system": "商户工作台",
+    "system": "Merchant Statement Portal",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为合作方",
+    "note": "Network reach reported as partners",
     "record": 5
   },
   {
     "role": "Exercise duty s03",
-    "system": "批次签批",
+    "system": "Settlement Batch Approval System",
     "function": "release payout batch",
     "after": 1,
-    "note": "不可逆后果，本次申报为是",
+    "note": "Irreversible impact reported as yes",
     "record": 6
   },
   {
     "role": "Exercise duty s02",
-    "system": "分成日账",
+    "system": "Merchant Allocation System",
     "function": "book merchant shares",
     "after": 1,
-    "note": "信息保密期，本次申报为一至五年",
+    "note": "Confidentiality period reported as one to five years",
     "record": 7
   }
 ]

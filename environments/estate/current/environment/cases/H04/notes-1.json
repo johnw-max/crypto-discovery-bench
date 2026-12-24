@@ -1,32 +1,32 @@
 [
   {
     "id": "b01",
-    "source": "联络席更正",
-    "fact": "值班员因公众可查状态而把 s01 报为公开，主管撤回。线路岗确认成员专线才能投递。s06 可从公网打开，查状态还要另发验证码。s05 在内网。"
+    "source": "Liaison desk correction",
+    "fact": "A duty officer reported s01 as public because people could look up their status online. A supervisor withdrew that statement. The network team confirmed that submissions require a dedicated member connection. Anyone can open s06 online, but a separate verification code is required to view a status. Staff use s05 on the internal network."
   },
   {
     "id": "b02",
-    "source": "服务约定",
-    "fact": "转介单里的身份信息保护九年，批量泄露为重大事件。全线停收超过一小时会误当天预约，双人独立登记20分钟即可续收。一份签收不能单独造成不可撤销变更。"
+    "source": "Service agreement",
+    "fact": "Protect identity details on referral forms for nine years. A bulk disclosure is a major incident. An intake outage across the network lasting more than one hour would disrupt same-day appointments. Intake can resume within 20 minutes if two staff members register each referral independently. A single acknowledgement cannot cause an irreversible change on its own."
   },
   {
     "id": "b03",
-    "source": "档案与通知访谈",
-    "fact": "西区电子签收单须保留原签验证能力至2031年，未列签发责任系统。单件预约状态误显涉及受限信息，能纠正，影响中等。"
+    "source": "Records and notifications interview",
+    "fact": "The office must retain the ability to verify the original signatures on West District electronic receipts through 2031. The issuing system is unspecified. An incorrect status display for one appointment involves restricted information. It can be corrected and has a moderate impact."
   },
   {
     "id": "b04",
-    "source": "发件分区表",
-    "fact": "s01 的东区收件目标为 s03 的9443，西区目标为 s04 的9443，各用本区验件材料。通知渠道不记正式签收。"
+    "source": "Referral routing table",
+    "fact": "For submissions from s01, use port 9443 on s03 for the East District and port 9443 on s04 for the West District. Each district uses its own verification material. The notification channel does not record official acknowledgements."
   },
   {
     "id": "b05",
-    "source": "回单整理约定",
-    "fact": "按地区、编号和修订版分组，在验证通过的正式回单中取最大序号。两份签章样本的正文均列地区、编号、版次与动作，流水序号由登记簿另列。"
+    "source": "Receipt reconciliation procedure",
+    "fact": "Group receipts by district, referral number and revision. Use the highest register sequence among verified official receipts in each group. In both signed samples the body contains the district, referral number, revision and action. The journal lists the sequence separately."
   },
   {
     "id": "b06",
-    "source": "2026-12-16 回单簿，UTC",
-    "fact": "东区 N17 第1版，08:03 序号4接受，08:08 序号5撤回，两笔均验过。"
+    "source": "Receipt journal for 16 December 2026, UTC",
+    "fact": "The East District journal for N17 revision 1 records acceptance at 08:03 under sequence 4 and withdrawal at 08:08 under sequence 5. Both entries are marked as verified."
   }
 ]

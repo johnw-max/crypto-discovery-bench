@@ -1,22 +1,22 @@
 [
   {
     "id": "b07",
-    "source": "补录流水",
-    "fact": "06时32分和39分，北库 N6 序号11到件，均为5度。06时44分到 N6 回单。"
+    "source": "Late reading log",
+    "fact": "Reading 11 for North warehouse seal N6 arrived at 06:32 and again at 06:39. Both entries recorded 5 degrees Celsius. The receipt for N6 arrived at 06:44."
   },
   {
     "id": "b08",
-    "source": "日结交班",
-    "fact": "07时05分转待复核，未附结算凭证。旧回单另存，时间仅表到件。"
+    "source": "End-of-day handover",
+    "fact": "The shipment moved to pending review at 07:05 without an attached settlement voucher. Earlier receipts are filed separately. The timestamps record arrivals only."
   },
   {
     "id": "b09",
-    "source": "临时窗口",
-    "fact": "06时30分至07时10分只准北库补录，南库无授权。旧档读取范围尚未清点。"
+    "source": "Temporary submission window",
+    "fact": "Only the North warehouse may submit late readings from 06:30 to 07:10. The South warehouse has no such authorization. The scope of access to older records has yet to be inventoried."
   },
   {
     "id": "b10",
-    "source": "异常处理",
-    "fact": "同序冲突冻结该箱，对原纸联，复核封条、门店回签和连续序列。库长与审核岗共同签回再续开。"
+    "source": "Exception handling",
+    "fact": "If values for a sequence number conflict, hold the box. Compare the original paper copy and recheck the seal, signed store receipt and unbroken sequence. Resume processing only after the warehouse manager and reviewer have both signed."
   }
 ]

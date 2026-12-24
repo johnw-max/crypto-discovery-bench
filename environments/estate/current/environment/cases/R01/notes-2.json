@@ -1,22 +1,22 @@
 [
   {
     "id": "b06",
-    "source": "日切摘录",
-    "fact": "15日03时05分，B72仍等第二人，03时07分暂停签发。"
+    "source": "Day-end log",
+    "fact": "At 03:05 on day 15, B72 was still awaiting a second reviewer. Signing was suspended at 03:07."
   },
   {
     "id": "b08",
-    "source": "验收摘录",
-    "fact": "16日02时10分，联调件 L72 由 Juniper 签署。"
+    "source": "Acceptance log",
+    "fact": "At 02:10 on day 16, Juniper signed integration test item L72."
   },
   {
     "id": "b09",
-    "source": "变更单47复核",
-    "fact": "仅验格式，额度回执未测。若试件解析失败撤回 Juniper，恢复原验签目录。"
+    "source": "Review of change order 47",
+    "fact": "The test covered format only. No limit acknowledgement was tested. If parsing the test item fails, withdraw Juniper and restore the previous verification directory."
   },
   {
     "id": "b10",
-    "source": "报表验收单",
-    "fact": "15日报表读取端独立换证验收，入口到报表的配置关系沿用。"
+    "source": "Reporting acceptance record",
+    "fact": "On day 15, the statement reader completed its own certificate change check. The portal retained its existing connection settings for the reader."
   }
 ]

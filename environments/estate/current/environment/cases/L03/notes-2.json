@@ -1,22 +1,22 @@
 [
   {
     "id": "b09",
-    "source": "乘次续簿",
-    "fact": "岛站 R7 二版正式乘次 I88 分别于10时04分、11分收到，记录标识相同。"
+    "source": "Supplementary boarding ledger",
+    "fact": "The island station submitted the official boarding for R7 edition 2 twice. The entries arrived at 10:04 and 10:11 with the same record identifier, I88."
   },
   {
     "id": "b10",
-    "source": "结账复核",
-    "fact": "10时22分核账，岛站齐至09时40分，岸站齐至10时18分。相同乘次只记一次，F-19 不随 R7 移交，未附付款回执。"
+    "source": "Reconciliation review",
+    "fact": "At the 10:22 review, the island station had reported through 09:40 and the shore station through 10:18. Count each boarding once. F-19 does not travel with the R7 handoff. No payment receipt was attached."
   },
   {
     "id": "b11",
-    "source": "授权单",
-    "fact": "岛站与清分准10时至10时30分重送离线账至账簿，未授权岸站与网站切换出票身份。"
+    "source": "Resubmission authorisation",
+    "fact": "The island station and the clearing office may resubmit offline returns to the ledger from 10:00 to 10:30. This authorisation does not permit the shore station or the website to switch issuing identities."
   },
   {
     "id": "b12",
-    "source": "异常处置",
-    "fact": "版本或乘次不合就锁退票单，留原票与重送卷，从上次齐账点重建，经两站核总数后交复核。"
+    "source": "Exception procedure",
+    "fact": "If the edition or boarding record does not match, place the refund request on hold. Retain the original ticket and the resubmission batch. Rebuild from the last complete reporting cutoff and have both stations check the totals before sending the case for review."
   }
 ]

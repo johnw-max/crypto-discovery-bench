@@ -2,30 +2,30 @@
   "systems": [
     {
       "id": "s01",
-      "name": "客诉登记"
+      "name": "Customer Complaint Intake"
     },
     {
       "id": "s02",
-      "name": "鉴定收件"
+      "name": "Appraisal Intake"
     },
     {
       "id": "s03",
-      "name": "保全库"
+      "name": "Evidence Repository"
     },
     {
       "id": "s04",
-      "name": "争议裁决"
+      "name": "Dispute Adjudication"
     },
     {
       "id": "s05",
-      "name": "退款挂账"
+      "name": "Refund Holds"
     },
     {
       "id": "s06",
-      "name": "案卷复制"
+      "name": "Appeal File Copying"
     }
   ],
-  "context": "售后和鉴定机构各自递交材料，平台负责封存、裁决和上诉包制作。",
+  "context": "The returns team and independent appraisers submit their own materials. The platform seals the evidence, adjudicates disputes and prepares appeal packets.",
   "functions": {
     "s01": "submit returns",
     "s02": "receive appraisals",

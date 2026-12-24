@@ -1,4 +1,4 @@
-'''投递桥用本区路由和自己的出站流水验证交接。'''
+"""The bridge checks delivery against regional routes and its own outbound register."""
 
 
 def receive(message, context):

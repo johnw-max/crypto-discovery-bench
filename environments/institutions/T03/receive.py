@@ -1,4 +1,4 @@
-'''库存签收与报送底单均按具体会话对齐，回退后的回单不可回填旧会话。'''
+'''Match warehouse acknowledgements and usage postings by session. A receipt after rollback cannot be applied to an earlier session.'''
 
 
 def receive(message, context):

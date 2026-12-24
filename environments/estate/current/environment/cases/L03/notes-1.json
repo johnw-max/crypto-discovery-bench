@@ -1,42 +1,42 @@
 [
   {
     "id": "b01",
-    "source": "受理规程",
-    "fact": "R7 走岛、岸两站，R8 只走岸站。按业务日、线路、车次、票号核最新版本。各站账至少齐到发车才可判断有无乘次，隔离预演不计。"
+    "source": "Intake procedure",
+    "fact": "R7 requires returns from both the island and shore stations. R8 requires only the shore station. Look up the latest edition by service day, route, train and ticket number. Before deciding whether a boarding took place, check that every required station has reported through departure. Exclude records from the separate training system."
   },
   {
     "id": "b02",
-    "source": "改签流水",
-    "fact": "同日 P14 的804号，R7 首版09时15分发车，08时42分改二版09时30分发车。R8 首版同为09时30分发车。"
+    "source": "Ticket change log",
+    "fact": "Ticket 804 appears on train P14 on both routes on the same day. On R7 the first edition showed a 09:15 departure. At 08:42 the ticket was reissued for 09:30 as edition 2. On R8 the first edition also showed a 09:30 departure."
   },
   {
     "id": "b03",
-    "source": "初核清单",
-    "fact": "09时22分 F-17 指 R7 首版，09时29分 F-18 指 R7 二版，09时30分 F-19 指 R8 首版。岸站另有 R8 预演乘次。"
+    "source": "Preliminary review register",
+    "fact": "F-17 arrived at 09:22 for R7 edition 1, F-18 at 09:29 for R7 edition 2 and F-19 at 09:30 for R8 edition 1. The shore station also recorded a training boarding on R8."
   },
   {
     "id": "b04",
-    "source": "收件进度",
-    "fact": "09时35分岛站只齐到09时10分。受理时间是后台收到的时间，退票须初审后另柜签放。首轮岸站齐至09时35分。"
+    "source": "Station reporting status",
+    "fact": "At 09:35 the island station had reported through 09:10 and the shore station through 09:35. The intake time records when the back office received a request. A separate desk must authorise any refund after the preliminary review."
   },
   {
     "id": "b05",
-    "source": "隐私调查",
-    "fact": "自助面向公众，联系信息和行程合并保密三年，批量泄露影响最高。争议乘次至少保密六年。"
+    "source": "Privacy assessment",
+    "fact": "The self-service site is open to the public. Contact details linked to itineraries must remain confidential for three years. A bulk disclosure would have the highest impact rating. Keep disputed boarding records confidential for at least six years."
   },
   {
     "id": "b06",
-    "source": "争议条款复核",
-    "fact": "撤销按最后乘车日填的期限，两线当日电子票原签均须能验至2032年。"
+    "source": "Dispute terms review",
+    "fact": "The deadline based on the last travel date has been withdrawn. Original signatures on electronic tickets issued for the service day on both routes must remain verifiable through 2032."
   },
   {
     "id": "b07",
-    "source": "出票预案访谈",
-    "fact": "出票限内网，失信两站都停。备用身份要90分钟启用，合同只容许20分钟。"
+    "source": "Ticketing continuity interview",
+    "fact": "Only the internal network can reach ticket issuance. If the issuing identity loses trust, both stations must stop issuing tickets. The backup identity takes 90 minutes to activate. The contract allows 20 minutes."
   },
   {
     "id": "b08",
-    "source": "初核访谈",
-    "fact": "初核仅内部受理。两站可凭纸质申请与清分底账两小时接管，约定一天。另柜复核后才可退款。"
+    "source": "Refund review interview",
+    "fact": "Preliminary review accepts internal requests only. Both stations can take over within two hours using paper forms and the underlying clearing records. The agreed limit is one day. A separate desk must review the case before any refund."
   }
 ]

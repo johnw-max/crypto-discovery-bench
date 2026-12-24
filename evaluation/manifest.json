@@ -129,7 +129,7 @@
     },
     {
       "path": "answers/software01.json",
-      "sha256": "46bcfcede06935689243a4173c053429db9690658f9b3b78e0004013fe02cfa2",
+      "sha256": "4960f43aa79db2858a1b313236419f46188400f63bcd4c06a7ce63739f995b18",
       "origin": "Original public grading guide for this case",
       "license": "CC-BY-4.0"
     },
@@ -249,7 +249,7 @@
     },
     {
       "path": "cases/finance04.json",
-      "sha256": "e3fdc027bcb3a94121a4eb3aa47b945e73d97ec919b96f20e70fd39bb09fc5a3",
+      "sha256": "e22a1814b84ff8df9f88610dd1fafc9f5d5f228f232a92dc5ceb68d5bad01116",
       "origin": "Original synthetic institution and neutral observation records",
       "license": "CC-BY-4.0"
     },
@@ -327,7 +327,7 @@
     },
     {
       "path": "cases/software01.json",
-      "sha256": "691b7c063f894bf3fa2457a3585bb49653a24108b63e5f9eba4ee7b05dd86556",
+      "sha256": "68fa1736900a536f7abf98691101105d5691f6ea3cb3199b6368f707517a8c49",
       "origin": "Original synthetic institution and neutral observation records",
       "license": "CC-BY-4.0"
     },

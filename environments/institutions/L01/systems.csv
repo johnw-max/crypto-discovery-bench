@@ -1,7 +1,7 @@
 Name,Business functions,Hosts,Endpoints,Repositories,Critical,Internet-facing,HSM devices
-委托出单,签发修订提单;复核旧版吊销状态,n572,a800.test:7443,,,,
-承运收件,核收交接凭单,n172,,,,,
-单据核对,核实承运接管,n355,a679.test:9443,repo640,,,
-旧版调阅,调取争议提单,n675,,,,,
-伙伴联调,试验接件,n485,a667.test:8443,,,,
-代理受理,受理运输委托,n572,a937.test:8443,,,,
+Intermodal Bill of Lading Issuance System,Issue amended bills of lading;Review the revocation status of earlier editions,n572,a800.test:7443,,,,
+Carrier Document Intake System,Check incoming handover receipts,n172,,,,,
+Bill of Lading Reconciliation System,Verify carrier custody,n355,a679.test:9443,repo640,,,
+Bill of Lading Archive Service,Retrieve disputed bills of lading,n675,,,,,
+Carrier Integration Test Service,Test document intake,n485,a667.test:8443,,,,
+Freight Forwarding Mandate System,Accept transport mandates,n572,a937.test:8443,,,,

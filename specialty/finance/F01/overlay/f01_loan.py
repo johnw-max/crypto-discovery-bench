@@ -17,8 +17,8 @@ def register(pool, bank):
         for row in rows[1:]:
             row.append("")
     for name, host, owner in [
-        ("信贷作业", VHOST, "Lending Operations"),
-        ("契据保管", AHOST, "Records Custody"),
+        ("Lending Operations", VHOST, "Lending Operations"),
+        ("Loan Document Custody", AHOST, "Records Custody"),
     ]:
         idx=header.index("Name")
         matches=[row for row in rows[1:] if row[idx]==name]

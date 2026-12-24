@@ -1,6 +1,6 @@
 Name,Business functions,Hosts,Endpoints,Repositories,Critical,Internet-facing,HSM devices
-制券台,issue weekend vouchers,n963,,,,,
-门店柜台,honour coupons without uplink,n793;n355,,repo884,,,
-中心合并,merge redeemed serials;Resolve duplicate serials,n205,a192.test:7443,,,,
-客服查询,coupon enquiry,n171,a409.test:443,,,,
-培训台,train new cashiers,n258,,,,,
+Voucher Issuance,issue weekend vouchers,n963,,,,,
+Store Checkout,honour coupons without uplink,n793;n355,,repo884,,,
+Central Voucher Reconciliation,merge redeemed serials;Resolve duplicate serials,n205,a192.test:7443,,,,
+Customer Voucher Enquiries,coupon enquiry,n171,a409.test:443,,,,
+Cashier Training,train new cashiers,n258,,,,,

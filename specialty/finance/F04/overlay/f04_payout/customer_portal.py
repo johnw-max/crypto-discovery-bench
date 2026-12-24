@@ -27,7 +27,7 @@ class CustomerPortal:
             reader=csv.DictReader(stream)
             fields=reader.fieldnames
             rows=list(reader)
-        found=[x for x in rows if x["Name"]=="客户自助"]
+        found=[x for x in rows if x["Name"]=="Policyholder Portal"]
         require(len(found)==1 and found[0]["Hosts"]=="n509" and not found[0]["Repositories"],"original portal role registration")
         found[0]["Repositories"]="n509:/apps/policy-portal"
         with table.open("w",encoding="utf-8",newline="") as stream:

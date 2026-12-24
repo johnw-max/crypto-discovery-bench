@@ -2,46 +2,46 @@
   "systems": [
     {
       "id": "s01",
-      "name": "构建与清单"
+      "name": "Software Build System"
     },
     {
       "id": "s02",
-      "name": "在线制品签发"
+      "name": "Release Signing Service"
     },
     {
       "id": "s03",
-      "name": "旧版存档"
+      "name": "Software Release Archive"
     },
     {
       "id": "s04",
-      "name": "制品分发"
+      "name": "Artifact Distribution Service"
     },
     {
       "id": "s05",
-      "name": "推广审批"
+      "name": "Release Approval System"
     },
     {
       "id": "s06",
-      "name": "托管更新"
+      "name": "Managed Application Update Service"
     },
     {
       "id": "s07",
-      "name": "企业交付"
+      "name": "Enterprise Software Update Service"
     },
     {
       "id": "s08",
-      "name": "离线交付"
+      "name": "Offline Package Delivery System"
     },
     {
       "id": "s09",
-      "name": "冷备安装与回退"
+      "name": "Disaster Recovery Installation System"
     },
     {
       "id": "s10",
-      "name": "时间见证保管"
+      "name": "Signing Time Evidence Repository"
     }
   ],
-  "context": "同一构建代理面向托管、企业与离线客户。审查一次版本推广和两处冷备演练。",
+  "context": "One build agent serves the managed, enterprise and offline channels. Review a release promotion and recovery exercises at two standby sites.",
   "functions": {
     "s01": "build and produce manifest",
     "s02": "online release signing",

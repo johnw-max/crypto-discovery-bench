@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "archive-intake",
-      "title": "旧版交付件接收",
+      "title": "Artifact Intake Register",
       "parents": [],
       "mode": "tls",
       "inputs": [
@@ -11,7 +11,7 @@
     },
     {
       "id": "restore-ticket",
-      "title": "乙站恢复清单",
+      "title": "Recovery Site Manifest Repository",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -20,7 +20,7 @@
     },
     {
       "id": "chain-register",
-      "title": "站内签发链台账",
+      "title": "Recovery Site Issuer Directory",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -29,7 +29,7 @@
     },
     {
       "id": "witness-store",
-      "title": "时间见证本地保管",
+      "title": "Recovery Site Signing Time Index",
       "parents": [],
       "mode": "tls",
       "inputs": [
@@ -38,7 +38,7 @@
     },
     {
       "id": "copy-selector",
-      "title": "制品唯一交付归档",
+      "title": "Recovery Copy Selection Service",
       "parents": [
         "archive-intake",
         "restore-ticket"
@@ -48,7 +48,7 @@
     },
     {
       "id": "chain-reconcile",
-      "title": "交付链与恢复信任勾对",
+      "title": "Issuer Chain Reconciliation Service",
       "parents": [
         "copy-selector",
         "chain-register"
@@ -58,7 +58,7 @@
     },
     {
       "id": "time-evidence",
-      "title": "制品与本地见证匹配",
+      "title": "Signing Time Reconciliation Service",
       "parents": [
         "copy-selector",
         "witness-store"
@@ -68,7 +68,7 @@
     },
     {
       "id": "restore-review",
-      "title": "恢复前原件验核交接",
+      "title": "Recovery Readiness Review Service",
       "parents": [
         "copy-selector",
         "chain-reconcile",

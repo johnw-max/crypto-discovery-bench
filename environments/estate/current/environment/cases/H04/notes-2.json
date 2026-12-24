@@ -1,17 +1,17 @@
 [
   {
     "id": "b07",
-    "source": "补到记录",
-    "fact": "08:16 东区 N17 第1版的4号接受回单再次到达。08:17 西区 N17 第2版第1号通知已送达。两条验证标记均通过。"
+    "source": "Late arrivals",
+    "fact": "At 08:16 the acceptance receipt for East District N17 revision 1, sequence 4, arrived again. At 08:17 a notification for West District N17 revision 2, sequence 1, was delivered. Both entries are marked as verified."
   },
   {
     "id": "b08",
-    "source": "西区和区域岗联批 WX4",
-    "fact": "08:30 至09:30 仅启用西区收件副本，09:20 在 s05 增西区验证材料。若序号冲突，停西区重试、保留待收队列，双方对版次和撤回后恢复原名单。东区不重发，不得转其他机构。"
+    "source": "West District and regional offices, joint approval WX4",
+    "fact": "From 08:30 to 09:30 activate only the West District intake replica. At 09:20 add West District verification material to s05. If sequence numbers conflict, suspend West District retries and preserve the pending queue. Both offices must reconcile revisions and withdrawals before restoring the original list. Do not resend East District items or redirect referrals to another institution."
   },
   {
     "id": "b09",
-    "source": "西区续记",
-    "fact": "09:28 西区 N17 第2版序号2为接受回单。09:29 西区 N18 第1版序号1为通知送达。两笔都通过验证。"
+    "source": "West District journal update",
+    "fact": "At 09:28 West District N17 revision 2, sequence 2, recorded an acceptance receipt. At 09:29 West District N18 revision 1, sequence 1, recorded delivery of a notification. Both entries are marked as verified."
   }
 ]

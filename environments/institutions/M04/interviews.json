@@ -1,10 +1,10 @@
 [
   {
-    "system": "供应凭单验收",
+    "system": "Supplier Capacity Voucher System",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "供应凭单验收 · 接入维护",
+      "answered_by": "Supplier Capacity Voucher System - Access Operations",
       "answers": {
         "reach": "internal"
       }
@@ -12,11 +12,11 @@
     "after_collection": 1
   },
   {
-    "system": "供应凭单验收",
+    "system": "Supplier Capacity Voucher System",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "供应凭单验收 · 接入维护",
+      "answered_by": "Supplier Capacity Voucher System - Access Operations",
       "answers": {
         "reach": "partners"
       }
@@ -24,11 +24,11 @@
     "after_collection": 1
   },
   {
-    "system": "供应凭单验收",
-    "function": "供应容量凭单核验",
+    "system": "Supplier Capacity Voucher System",
+    "function": "Verify supplier capacity vouchers",
     "body": {
       "subject": "function",
-      "answered_by": "供应凭单验收 · 档案岗",
+      "answered_by": "Supplier Capacity Voucher System - Records Management",
       "answers": {
         "sensitive": "<1"
       }
@@ -36,11 +36,11 @@
     "after_collection": 1
   },
   {
-    "system": "供应凭单验收",
-    "function": "供应容量凭单核验",
+    "system": "Supplier Capacity Voucher System",
+    "function": "Verify supplier capacity vouchers",
     "body": {
       "subject": "function",
-      "answered_by": "供应凭单验收 · 档案岗",
+      "answered_by": "Supplier Capacity Voucher System - Records Management",
       "answers": {
         "sensitive": "1-5"
       }
@@ -48,11 +48,11 @@
     "after_collection": 2
   },
   {
-    "system": "分时申报与中标登记",
-    "function": "时段申报与中标签回",
+    "system": "Interval Capacity Trading System",
+    "function": "Submit interval offers and record award confirmations",
     "body": {
       "subject": "function",
-      "answered_by": "分时申报与中标登记 · 连续性管理",
+      "answered_by": "Interval Capacity Trading System - Continuity Management",
       "answers": {
         "critical": "yes"
       }
@@ -60,11 +60,11 @@
     "after_collection": 2
   },
   {
-    "system": "分时申报与中标登记",
-    "function": "时段申报与中标签回",
+    "system": "Interval Capacity Trading System",
+    "function": "Submit interval offers and record award confirmations",
     "body": {
       "subject": "function",
-      "answered_by": "分时申报与中标登记 · 连续性管理",
+      "answered_by": "Interval Capacity Trading System - Continuity Management",
       "answers": {
         "consequence": "medium"
       }
@@ -72,11 +72,11 @@
     "after_collection": 2
   },
   {
-    "system": "分时申报与中标登记",
-    "function": "时段申报与中标签回",
+    "system": "Interval Capacity Trading System",
+    "function": "Submit interval offers and record award confirmations",
     "body": {
       "subject": "function",
-      "answered_by": "分时申报与中标登记 · 档案岗",
+      "answered_by": "Interval Capacity Trading System - Records Management",
       "answers": {
         "verify_until": "2033"
       }
@@ -84,11 +84,11 @@
     "after_collection": 2
   },
   {
-    "system": "中标账及索引恢复",
+    "system": "Award Recovery Verification System",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "中标账及索引恢复 · 接入维护",
+      "answered_by": "Award Recovery Verification System - Access Operations",
       "answers": {
         "reach": "internal"
       }
@@ -96,11 +96,11 @@
     "after_collection": 2
   },
   {
-    "system": "中标账及索引恢复",
-    "function": "中标与去重簿恢复",
+    "system": "Award Recovery Verification System",
+    "function": "Recover the award register and duplicate index",
     "body": {
       "subject": "function",
-      "answered_by": "中标账及索引恢复 · 连续性管理",
+      "answered_by": "Award Recovery Verification System - Continuity Management",
       "answers": {
         "critical": "yes"
       }
@@ -108,11 +108,11 @@
     "after_collection": 2
   },
   {
-    "system": "小时容量估算",
-    "function": "小时容量估计",
+    "system": "Hourly Capacity Forecast Service",
+    "function": "Estimate hourly capacity",
     "body": {
       "subject": "function",
-      "answered_by": "小时容量估算 · 连续性管理",
+      "answered_by": "Hourly Capacity Forecast Service - Continuity Management",
       "answers": {
         "critical": "no"
       }
@@ -120,11 +120,11 @@
     "after_collection": 2
   },
   {
-    "system": "小时容量估算",
-    "function": "小时容量估计",
+    "system": "Hourly Capacity Forecast Service",
+    "function": "Estimate hourly capacity",
     "body": {
       "subject": "function",
-      "answered_by": "小时容量估算 · 连续性管理",
+      "answered_by": "Hourly Capacity Forecast Service - Continuity Management",
       "answers": {
         "consequence": "minor"
       }
@@ -132,11 +132,11 @@
     "after_collection": 2
   },
   {
-    "system": "分时申报与中标登记",
-    "function": "时段申报与中标签回",
+    "system": "Interval Capacity Trading System",
+    "function": "Submit interval offers and record award confirmations",
     "body": {
       "subject": "function",
-      "answered_by": "分时申报与中标登记 · 连续性管理",
+      "answered_by": "Interval Capacity Trading System - Continuity Management",
       "answers": {
         "irreversible": "yes"
       }
@@ -144,11 +144,11 @@
     "after_collection": 2
   },
   {
-    "system": "分时申报与中标登记",
-    "function": "核对中标重复申报",
+    "system": "Interval Capacity Trading System",
+    "function": "Review duplicate submissions for awarded offers",
     "body": {
       "subject": "function",
-      "answered_by": "交易复核岗",
+      "answered_by": "Trade Review Desk",
       "answers": {
         "irreversible": "yes"
       }
@@ -156,11 +156,11 @@
     "after_collection": 2
   },
   {
-    "system": "供应凭单入档",
+    "system": "Capacity Voucher Intake Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "供应凭单入档值班组",
+      "answered_by": "Supplier Integration",
       "answers": {
         "reach": "internal"
       }
@@ -168,11 +168,11 @@
     "after_collection": 1
   },
   {
-    "system": "外部报价登记",
+    "system": "Capacity Offer Register",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "外部报价登记值班组",
+      "answered_by": "Offer Management",
       "answers": {
         "reach": "internal"
       }
@@ -180,11 +180,11 @@
     "after_collection": 2
   },
   {
-    "system": "中标回单原册",
+    "system": "Award Receipt Register",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "中标回单原册值班组",
+      "answered_by": "Trade Settlement",
       "answers": {
         "reach": "internal"
       }
@@ -192,11 +192,11 @@
     "after_collection": 1
   },
   {
-    "system": "正式时段放行",
+    "system": "Offer Interval Validation Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "正式时段放行值班组",
+      "answered_by": "Capacity Trading",
       "answers": {
         "reach": "internal"
       }
@@ -204,11 +204,11 @@
     "after_collection": 2
   },
   {
-    "system": "供应重复量折叠",
+    "system": "Supplier Capacity Aggregation Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "供应重复量折叠值班组",
+      "answered_by": "Aggregation Operations",
       "answers": {
         "reach": "internal"
       }
@@ -216,11 +216,11 @@
     "after_collection": 2
   },
   {
-    "system": "采购合同凭据勾对",
+    "system": "Capacity Contract Reconciliation Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "采购合同凭据勾对值班组",
+      "answered_by": "Contract Management",
       "answers": {
         "reach": "internal"
       }
@@ -228,11 +228,11 @@
     "after_collection": 2
   },
   {
-    "system": "容量与外部回单复核",
+    "system": "Trade Exception Review System",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "容量与外部回单复核值班组",
+      "answered_by": "Trade Audit",
       "answers": {
         "reach": "internal"
       }
@@ -240,11 +240,11 @@
     "after_collection": 2
   },
   {
-    "system": "离线时段封存",
+    "system": "Interval Trading Archive",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "离线时段封存值班组",
+      "answered_by": "Trade Records",
       "answers": {
         "reach": "internal"
       }

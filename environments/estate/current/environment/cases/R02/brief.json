@@ -2,26 +2,26 @@
   "systems": [
     {
       "id": "s01",
-      "name": "制券台"
+      "name": "Voucher Issuance"
     },
     {
       "id": "s02",
-      "name": "门店柜台"
+      "name": "Store Checkout"
     },
     {
       "id": "s03",
-      "name": "中心合并"
+      "name": "Central Voucher Reconciliation"
     },
     {
       "id": "s04",
-      "name": "客服查询"
+      "name": "Customer Voucher Enquiries"
     },
     {
       "id": "s05",
-      "name": "培训台"
+      "name": "Cashier Training"
     }
   ],
-  "context": "两家门店和一个培训点共用一批活动券。店内断网验券，复网后中心才接收明细。",
+  "context": "Two stores and one training till share a voucher campaign. Stores validate vouchers offline and send transaction details to the central office when connectivity returns.",
   "functions": {
     "s01": "issue weekend vouchers",
     "s02": "honour coupons without uplink",

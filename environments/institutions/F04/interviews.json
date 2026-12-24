@@ -1,10 +1,10 @@
 [
   {
-    "system": "客户自助",
-    "function": "在线保单自助",
+    "system": "Policyholder Portal",
+    "function": "Online policy self-service",
     "body": {
       "subject": "function",
-      "answered_by": "客户自助 · 连续性管理",
+      "answered_by": "Policyholder Portal / Business Continuity",
       "answers": {
         "critical": "no"
       }
@@ -12,11 +12,11 @@
     "after_collection": 1
   },
   {
-    "system": "客户自助",
-    "function": "在线保单自助",
+    "system": "Policyholder Portal",
+    "function": "Online policy self-service",
     "body": {
       "subject": "function",
-      "answered_by": "客户自助 · 档案岗",
+      "answered_by": "Policyholder Portal / Records Management",
       "answers": {
         "sensitive": ">5"
       }
@@ -24,11 +24,11 @@
     "after_collection": 1
   },
   {
-    "system": "客户自助",
-    "function": "在线保单自助",
+    "system": "Policyholder Portal",
+    "function": "Online policy self-service",
     "body": {
       "subject": "function",
-      "answered_by": "客户自助 · 连续性管理",
+      "answered_by": "Policyholder Portal / Business Continuity",
       "answers": {
         "irreversible": "no"
       }
@@ -36,11 +36,11 @@
     "after_collection": 1
   },
   {
-    "system": "客户自助",
-    "function": "在线保单自助",
+    "system": "Policyholder Portal",
+    "function": "Online policy self-service",
     "body": {
       "subject": "function",
-      "answered_by": "客户自助 · 连续性管理",
+      "answered_by": "Policyholder Portal / Business Continuity",
       "answers": {
         "consequence": "high"
       }
@@ -48,11 +48,11 @@
     "after_collection": 1
   },
   {
-    "system": "经纪交件",
+    "system": "Broker Submissions",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "经纪交件 · 接入维护",
+      "answered_by": "Broker Submissions / Access Operations",
       "answers": {
         "reach": "internal"
       }
@@ -60,11 +60,11 @@
     "after_collection": 2
   },
   {
-    "system": "经纪交件",
+    "system": "Broker Submissions",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "经纪交件 · 接入维护",
+      "answered_by": "Broker Submissions / Access Operations",
       "answers": {
         "reach": "partners"
       }
@@ -72,11 +72,11 @@
     "after_collection": 2
   },
   {
-    "system": "经纪交件",
-    "function": "经纪文件递交",
+    "system": "Broker Submissions",
+    "function": "Submit broker documents",
     "body": {
       "subject": "function",
-      "answered_by": "经纪交件 · 连续性管理",
+      "answered_by": "Broker Submissions / Business Continuity",
       "answers": {
         "critical": "yes"
       }
@@ -84,11 +84,11 @@
     "after_collection": 2
   },
   {
-    "system": "经纪交件",
-    "function": "经纪文件递交",
+    "system": "Broker Submissions",
+    "function": "Submit broker documents",
     "body": {
       "subject": "function",
-      "answered_by": "经纪交件 · 档案岗",
+      "answered_by": "Broker Submissions / Records Management",
       "answers": {
         "sensitive": "1-5"
       }
@@ -96,11 +96,11 @@
     "after_collection": 2
   },
   {
-    "system": "保单签发",
-    "function": "新保单签发",
+    "system": "Policy Issuance",
+    "function": "Issue new policies",
     "body": {
       "subject": "function",
-      "answered_by": "保单签发 · 连续性管理",
+      "answered_by": "Policy Issuance / Business Continuity",
       "answers": {
         "irreversible": "no"
       }
@@ -108,11 +108,11 @@
     "after_collection": 2
   },
   {
-    "system": "赔付指令",
-    "function": "赔款指令出具",
+    "system": "Payout Instructions",
+    "function": "Issue claim payment instructions",
     "body": {
       "subject": "function",
-      "answered_by": "赔付指令 · 连续性管理",
+      "answered_by": "Payout Instructions / Business Continuity",
       "answers": {
         "consequence": "medium"
       }
@@ -120,11 +120,11 @@
     "after_collection": 2
   },
   {
-    "system": "赔付指令",
-    "function": "赔款指令出具",
+    "system": "Payout Instructions",
+    "function": "Issue claim payment instructions",
     "body": {
       "subject": "function",
-      "answered_by": "赔付指令 · 连续性管理",
+      "answered_by": "Payout Instructions / Business Continuity",
       "answers": {
         "irreversible": "no"
       }
@@ -132,11 +132,11 @@
     "after_collection": 2
   },
   {
-    "system": "签章完成带核验",
+    "system": "Signing Activity Check",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "签章完成带核验值班组",
+      "answered_by": "Signing Activity Check Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -144,11 +144,11 @@
     "after_collection": 1
   },
   {
-    "system": "理赔岗待结证明请求",
+    "system": "Pending Claim Certificate Requests",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "理赔岗待结证明请求值班组",
+      "answered_by": "Pending Claim Certificate Requests Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -156,11 +156,11 @@
     "after_collection": 2
   },
   {
-    "system": "理赔与其他业务隔离",
+    "system": "Signing Caller Classification",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "理赔与其他业务隔离值班组",
+      "answered_by": "Signing Caller Classification Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -168,11 +168,11 @@
     "after_collection": 2
   },
   {
-    "system": "理赔试算证明索引",
+    "system": "Claim Certificate Index",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "理赔试算证明索引值班组",
+      "answered_by": "Claim Certificate Index Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -180,11 +180,11 @@
     "after_collection": 1
   },
   {
-    "system": "待结与完成唯一匹配",
+    "system": "Claim Certificate Matching",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "待结与完成唯一匹配值班组",
+      "answered_by": "Claim Certificate Matching Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -192,11 +192,11 @@
     "after_collection": 2
   },
   {
-    "system": "缺件或多件案件篮",
+    "system": "Claim Certificate Exceptions",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "缺件或多件案件篮值班组",
+      "answered_by": "Claim Certificate Exceptions Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -204,11 +204,11 @@
     "after_collection": 1
   },
   {
-    "system": "完成证明类型登记",
+    "system": "Matched Certificate Register",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "完成证明类型登记值班组",
+      "answered_by": "Matched Certificate Register Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -216,11 +216,11 @@
     "after_collection": 2
   },
   {
-    "system": "理赔证明流转回读",
+    "system": "Claim Receipt Reconciliation",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "理赔证明流转回读值班组",
+      "answered_by": "Claim Receipt Reconciliation Duty Team",
       "answers": {
         "reach": "internal"
       }

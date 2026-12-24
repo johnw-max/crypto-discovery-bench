@@ -303,11 +303,11 @@
     }
   },
   {
-    "system": "渠道回调原样登记",
+    "system": "Callback Receipt Register",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "渠道回调原样登记值班组",
+      "answered_by": "Callback Receipt Register Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -315,11 +315,11 @@
     "after_collection": 1
   },
   {
-    "system": "本批待回单工作队列",
+    "system": "Clearing Receipt Queue",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "本批待回单工作队列值班组",
+      "answered_by": "Clearing Receipt Queue Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -327,11 +327,11 @@
     "after_collection": 2
   },
   {
-    "system": "渠道保留政策版本",
+    "system": "Queue Retention Policy Registry",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "渠道保留政策版本值班组",
+      "answered_by": "Queue Retention Policy Registry Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -339,11 +339,11 @@
     "after_collection": 1
   },
   {
-    "system": "同渠道同列重投收敛",
+    "system": "Callback Deduplication Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "同渠道同列重投收敛值班组",
+      "answered_by": "Callback Deduplication Service Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -351,11 +351,11 @@
     "after_collection": 2
   },
   {
-    "system": "验真延迟及留存窗口",
+    "system": "Receipt Verification Timing Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "验真延迟及留存窗口值班组",
+      "answered_by": "Receipt Verification Timing Service Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -363,11 +363,11 @@
     "after_collection": 2
   },
   {
-    "system": "清算待项覆盖",
+    "system": "Clearing Receipt Matching",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "清算待项覆盖值班组",
+      "answered_by": "Clearing Receipt Matching Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -375,11 +375,11 @@
     "after_collection": 2
   },
   {
-    "system": "回调旁路与数据质检",
+    "system": "Callback Quality Control",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "回调旁路与数据质检值班组",
+      "answered_by": "Callback Quality Control Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -387,11 +387,11 @@
     "after_collection": 1
   },
   {
-    "system": "清算值班本批交接",
+    "system": "Clearing Shift Handover",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "清算值班本批交接值班组",
+      "answered_by": "Clearing Shift Handover Duty Team",
       "answers": {
         "reach": "internal"
       }

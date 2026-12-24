@@ -1,32 +1,32 @@
 [
   {
     "id": "b01",
-    "source": "协作台更正",
-    "fact": "登记员把 s04 的专线填作馆内，协作台确认已签约成员馆能直连。s02 只接受开通线路的馆。只有 s01 面向公众，短时缓存不含预约人，故障两小时仍可查纸本。"
+    "source": "Consortium service desk correction",
+    "fact": "The registrar listed the dedicated link for s04 as internal. The service desk confirmed that member libraries with agreements can connect directly. Only libraries with an enabled link can use s02. Only s01 is public. Its short-lived cache contains no patron details for holds. Staff can still consult the paper catalogue during a two-hour outage."
   },
   {
     "id": "b02",
-    "source": "隐私及互认约定",
-    "fact": "s03 的实名和书目组合须保密七年，一同外泄属最高等级且无法补救。成员馆应能互验调拨原票到2032年末。实训馆只用教学票。"
+    "source": "Privacy and mutual recognition agreement",
+    "fact": "At s03 the combination of a real name and bibliographic details must remain confidential for seven years. Disclosure of both together has the highest severity and is irreversible. Member libraries must be able to verify original transfer passes issued by other members through the end of 2032. The training library uses practice passes only."
   },
   {
     "id": "b03",
-    "source": "服务承诺",
-    "fact": "停签影响所有成员馆。改用纸票并由送出、接收两馆电话核号，全区40分钟可办，最长可等两小时。签票本身不放书。占位错误可由成员馆在当班复核冲回。"
+    "source": "Service commitment",
+    "fact": "An interruption to pass issuance affects every member library. The sending and receiving libraries can switch to paper passes and check pass numbers by phone. The whole network can make the switch in 40 minutes. The maximum wait is two hours. Issuing a pass does not release a book. A member library can review and reverse an incorrect hold during the same shift."
   },
   {
     "id": "b04",
-    "source": "占位规则",
-    "fact": "按册号最多一笔占位。先核签名、指定馆和有效期，到期瞬间不受理。无旧位从序号1起，有旧位须同票号、序号加一且取得原位正式撤销回执。未附存储层唯一约束证明。"
+    "source": "Hold rules",
+    "fact": "Allow at most one active hold per copy. Check the signature, designated library and expiry first. A pass is no longer valid at the exact moment of expiry. Start at serial 1 when there is no prior hold. Replacing a hold requires the same pass number, the next consecutive serial and an official cancellation receipt for the prior hold. No evidence of a uniqueness constraint in storage was provided."
   },
   {
     "id": "b05",
-    "source": "票面摘录",
-    "fact": "时间均为2026年12月 UTC。T7 册、J17 票，第1号指定甲馆，到12日13:00失效。第2号指定乙馆，到13日13:00失效。"
+    "source": "Pass details",
+    "fact": "All times are UTC in December 2026. Pass J17 covers copy T7. Serial 1 names Library A and expires on 12 December at 13:00. Serial 2 names Library B and expires on 13 December at 13:00."
   },
   {
     "id": "b06",
-    "source": "正式预约簿",
-    "fact": "11日00:41 甲馆 J17 第1号为 T7 占位，00:45提出撤销。"
+    "source": "Official holds register",
+    "fact": "On 11 December at 00:41 Library A placed a hold on T7 under J17 serial 1. A cancellation was requested at 00:45."
   }
 ]

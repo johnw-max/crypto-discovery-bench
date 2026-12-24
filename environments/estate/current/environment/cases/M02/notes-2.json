@@ -1,27 +1,27 @@
 [
   {
     "id": "b04",
-    "source": "当期查验",
-    "fact": "15 日周期的 BT-101 在 02:08 按 A2 接受 120 台，BT-102 在 02:09 按 B1 接受 480 台。02:15 由 B2 验过合成批 BT-103。"
+    "source": "Cycle checks",
+    "fact": "For cycle 15, BT-101 was accepted at 02:08 under A2 for 120 meters. BT-102 was accepted at 02:09 under B1 for 480 meters. B2 was used to verify synthetic batch BT-103 at 02:15."
   },
   {
     "id": "b07",
-    "source": "账务记录",
-    "fact": "02:18 收到 A 组 14 日周期 BT-090，A1 原签有效，转调整。02:32 和 02:34 依次公布 BT-101、BT-102。02:38 BT-090 继续扣留。06:00 生产补传队列仍有 17 笔待调。"
+    "source": "Billing record",
+    "fact": "At 02:18 group A batch BT-090 for cycle 14 arrived with a valid original A1 signature and went to adjustment. BT-101 and BT-102 were published at 02:32 and 02:34 respectively. BT-090 remained on hold at 02:38. At 06:00 the production resubmission queue still had 17 items awaiting adjustment."
   },
   {
     "id": "b08",
-    "source": "历史保全",
-    "fact": "02:33 用 A1 验过 2019 年 7 月的争议原单。03:10 隔离恢复 BK-40 一件，94 秒，无重漏。03:20 不批准撤销 A1。法务撤回 s04 保密年限，未查到该项条款。"
+    "source": "Historical preservation",
+    "fact": "At 02:33 A1 verified the original record of a July 2019 dispute. At 03:10 an isolated restore of one BK-40 item took 94 seconds with no duplicates or omissions. At 03:20 the request to revoke A1 was declined. Legal withdrew the confidentiality period for s04 because it could not locate the relevant clause."
   },
   {
     "id": "b09",
-    "source": "客户信息岗",
-    "fact": "s06 面向公众，独立的到期及客户端验收变更仍是草案。04:40 记有一次通知服务连接。"
+    "source": "Customer Information Office",
+    "fact": "s06 is public. A separate change for expiry and client acceptance remains in draft. One connection to the notice service was recorded at 04:40."
   },
   {
     "id": "b10",
-    "source": "隔离重放",
-    "fact": "05:14 A1 补传格式用时 171 秒，多两行、缺零行。演练顺序为甲、甲、乙、甲。甲为 A 组 7 号、14 日、原序号 29、值 41，乙为 B 组 3 号、15 日、原序号 1、值 9。"
+    "source": "Isolated replay",
+    "fact": "At 05:14 the A1 resubmission format took 171 seconds. It produced two extra rows and missed none. Replay order was X, X, Y, X. X represents group A meter 7, cycle 14, original sequence 29, value 41. Y represents group B meter 3, cycle 15, original sequence 1, value 9."
   }
 ]

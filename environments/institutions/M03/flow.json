@@ -1,9 +1,9 @@
 {
   "sender": "n858",
   "receiver": "n412",
-  "from": "报告签发",
-  "to": "批次交货登记",
-  "relation": "报告签发岗分批送交签件索引，交货岗按登记域与版本复核时间登记和签收状态。",
+  "from": "Report Issuance",
+  "to": "Batch Delivery Register",
+  "relation": "Report Issuance sends the index of signed reports in batches. The delivery desk checks the time record and acknowledgement against the registered environment and version.",
   "origin": [
     "reports.csv",
     "stamps.csv",

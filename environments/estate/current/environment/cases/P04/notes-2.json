@@ -1,32 +1,32 @@
 [
   {
     "id": "b06",
-    "source": "公告和交件摘记",
-    "fact": "镜像03:19更新。以下均属 W12、T8，登记的时间标记均有效。正式域05:35:10 收到第2版序号180、回单 A1、内容 C4，已封。"
+    "source": "Notice and submission log",
+    "fact": "The mirror updated at 03:19. The following entries refer to W12 and T8. The journal lists their time markers as valid. At 05:35:10 the live domain received revision 2, sequence 180, receipt A1, content C4. Sealing is complete."
   },
   {
     "id": "b07",
-    "source": "回单传递簿",
-    "fact": "正式域05:59:59 第3版序号187、回单 A7、内容 C7，已封。又收到一次完全相同的 A7 记录。"
+    "source": "Receipt transfer register",
+    "fact": "In the live domain, revision 3 at 05:59:59 has sequence 187, receipt A7 and content C7. Sealing is complete. An identical A7 entry arrived again."
   },
   {
     "id": "b08",
-    "source": "交接簿",
-    "fact": "第3版另有正式域06:00:00 序号190、回单 A9、内容 C9，已封。正式域05:59:59 序号189、回单 A8、内容 C8，待封。演习域同秒同版同序号、同 A8 和 C8，已封。"
+    "source": "Handover register",
+    "fact": "In the live domain, revision 3 at 06:00:00 has sequence 190, receipt A9 and content C9, sealed. The 05:59:59 entry for revision 3, sequence 189, receipt A8 and content C8 awaits sealing. The training domain has a sealed entry for the same second, revision, sequence, A8 and C8."
   },
   {
     "id": "b09",
-    "source": "独立验签摘要",
-    "fact": "唯一附独立核签结论的是 s03 的第187号。完整签名正文依次为窗口 W12、标段 T8、修订3、序号187、收件时间2026-12-14 05:59:59 UTC，整段通过。其余只列登记状态。"
+    "source": "Independent signature review",
+    "fact": "Only sequence 187 from s03 has an independent verification result. The entire signed message was verified. Its fields in order were window W12, lot T8, revision 3, sequence 187 and receipt time 2026-12-14 05:59:59 UTC. Other entries show only the status in the register."
   },
   {
     "id": "b10",
-    "source": "试行批件 ROT-18",
-    "fact": "08:15到09:30仅允许 s02 更新接入叶证书，s03 不改。08:40启用新叶。拒签累计超过三次时恢复前叶，并按收件编号补查。"
+    "source": "Certificate change approval",
+    "fact": "ROT-18 permits s02 alone to replace its access leaf certificate between 08:15 and 09:30. s03 remains unchanged. The new leaf went into service at 08:40. If the cumulative number of signing refusals exceeds three, restore the previous leaf and recheck by receipt number."
   },
   {
     "id": "b11",
-    "source": "值班复点",
-    "fact": "08:55累计拒签两次。交接时仍未收到资格组签认。"
+    "source": "Shift review",
+    "fact": "Two signing refusals had accumulated by 08:55. No sign-off from the eligibility team had been received by handover."
   }
 ]

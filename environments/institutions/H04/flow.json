@@ -1,9 +1,9 @@
 {
   "sender": "n929",
   "receiver": "n351",
-  "from": "东区电子收件",
-  "to": "回单比对",
-  "relation": "东区签收岗送交正式回单原文和登记序号，比对岗从本地同区域同版回单账核对状态",
+  "from": "East District Referral Intake",
+  "to": "Referral Receipt Reconciliation",
+  "relation": "The East District intake desk sends the official receipt body and its register sequence. The reconciliation desk checks its local journal for the same district, referral number and revision.",
   "origin": [
     "business/input.json",
     "notes-1.json",

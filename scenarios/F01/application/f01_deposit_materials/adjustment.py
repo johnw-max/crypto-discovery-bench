@@ -9,7 +9,7 @@ def submit(batch,slip):
     if not isinstance(rows,list) or len(rows)!=1 or not isinstance(rows[0],list) or len(rows[0])!=2:
         raise ValueError("missing-or-ambiguous-branch-row")
     source,number=rows[0]
-    if source!="网点" or type(number) is not int or number<=0:
+    if source!="Branch" or type(number) is not int or number<=0:
         raise ValueError("wrong-source-or-event")
     return dict(role="branch-funding-adjustment",event=number,batch=batch,state="submitted")
 

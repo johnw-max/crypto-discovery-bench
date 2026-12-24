@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "signed-content",
-      "title": "东区签收正文",
+      "title": "East District Receipt Parser",
       "parents": [],
       "mode": "tls",
       "inputs": [
@@ -12,7 +12,7 @@
     },
     {
       "id": "journal",
-      "title": "本地回单登记簿",
+      "title": "Local Receipt Journal",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -21,7 +21,7 @@
     },
     {
       "id": "policy",
-      "title": "分区接收规程",
+      "title": "District Receipt Policy",
       "parents": [],
       "mode": "file",
       "data": [
@@ -46,7 +46,7 @@
     },
     {
       "id": "sequence-frame",
-      "title": "核查登记序号与签章字段边界",
+      "title": "Receipt Encoding Check",
       "parents": [
         "signed-content"
       ],
@@ -57,7 +57,7 @@
     },
     {
       "id": "scope-sift",
-      "title": "按地区编号版次取正式回单",
+      "title": "Official Receipt Filter",
       "parents": [
         "journal",
         "signed-content",
@@ -68,7 +68,7 @@
     },
     {
       "id": "max-register",
-      "title": "最高登记序号核查",
+      "title": "Latest Sequence Check",
       "parents": [
         "scope-sift"
       ],
@@ -77,7 +77,7 @@
     },
     {
       "id": "outbound",
-      "title": "回单状态与呈报资格",
+      "title": "Receipt Status Summary",
       "parents": [
         "max-register",
         "policy"
@@ -87,7 +87,7 @@
     },
     {
       "id": "handover",
-      "title": "撤回冲突交接",
+      "title": "Withdrawal Review Handoff",
       "parents": [
         "outbound",
         "sequence-frame",

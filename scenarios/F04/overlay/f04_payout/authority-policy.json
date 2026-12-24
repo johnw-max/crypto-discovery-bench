@@ -3,7 +3,7 @@
   "line": "warehouse-property",
   "currency": "CNY",
   "signingCaller": "s01",
-  "signingProfile": "保单二代",
+  "signingProfile": "Policy v2",
   "approvedPurpose": "issue-approved-policy",
   "quotePurpose": "quote-only"
 }

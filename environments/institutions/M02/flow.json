@@ -1,9 +1,9 @@
 {
   "sender": "n567",
   "receiver": "n799",
-  "from": "读数与补传受理",
-  "to": "周期账单结算",
-  "relation": "受理台将现场签章受理记录交结算岗，按账期校对公布结果并分流补传调整",
+  "from": "Meter Data Intake System",
+  "to": "Electricity Usage Settlement System",
+  "relation": "The intake desk hands signed field acceptance records to settlement for reconciliation against published entries by billing cycle and for routing late submissions to adjustment.",
   "origin": [
     "business/inputs.json",
     "notes-1.json",

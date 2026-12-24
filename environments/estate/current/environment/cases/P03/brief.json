@@ -2,41 +2,41 @@
   "systems": [
     {
       "id": "s01",
-      "name": "公共书目检索"
+      "name": "Public Library Catalogue"
     },
     {
       "id": "s02",
-      "name": "馆际单据接入"
+      "name": "Interlibrary Waybill Intake"
     },
     {
       "id": "s03",
-      "name": "调拨凭条签发"
+      "name": "Transfer Pass Issuance"
     },
     {
       "id": "s04",
-      "name": "预约占位"
+      "name": "Library Holds"
     },
     {
       "id": "s05",
-      "name": "到馆分拣"
+      "name": "Inbound Sorting"
     },
     {
       "id": "s06",
-      "name": "争议留档"
+      "name": "Transfer Receipt Archive"
     },
     {
       "id": "s07",
-      "name": "目录实训"
+      "name": "Catalogue Training"
     }
   ],
-  "context": "成员馆申请将同一册书改拨到另一馆。签发、占位、运输和争议留档分别记账。",
+  "context": "A member library asks to reroute the same copy to another library. Pass issuance, holds, transport and dispute records have separate ledgers.",
   "functions": {
-    "s01": "查询可借馆藏",
-    "s02": "领取跨馆运输单",
-    "s03": "签发指定馆借调凭条",
-    "s04": "预约占位与到期释放",
-    "s05": "按联号确认到馆",
-    "s06": "归档调拨签收条",
-    "s07": "志愿者上机练习"
+    "s01": "Find copies available for loan",
+    "s02": "Retrieve waybills for transfers between libraries",
+    "s03": "Issue a transfer pass for a designated library",
+    "s04": "Place holds and release them at expiry",
+    "s05": "Match slip numbers to confirm arrival",
+    "s06": "Archive receipts for interlibrary transfers",
+    "s07": "Provide hands-on catalogue practice for volunteers"
   }
 }

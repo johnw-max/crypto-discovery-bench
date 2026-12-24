@@ -1,17 +1,17 @@
 [
   {
     "id": "b07",
-    "source": "两域流水",
-    "fact": "11日01:01乙馆第2号因缺撤销回执被拒。03:10 实训馆记录甲馆同册同票第1号已撤销，回条 TR1。"
+    "source": "Official and training logs",
+    "fact": "On 11 December at 01:01 Library B could not place a hold under serial 2 because the cancellation receipt was missing. At 03:10 the training library recorded the cancellation of serial 1 at Library A for the same copy and pass, with receipt TR1."
   },
   {
     "id": "b08",
-    "source": "正式续记",
-    "fact": "12日05:00甲馆第1号收到正式撤销回条 V1。05:02乙馆第2号占位，05:05 装入91号袋在途。13日04:10甲馆第1号重到被忽略，未见目的馆签收。"
+    "source": "Official register update",
+    "fact": "At 05:00 on 12 December official cancellation receipt V1 arrived for serial 1 at Library A. Library B placed the hold under serial 2 at 05:02. The book was in transit in bag 91 at 05:05. On 13 December at 04:10 a further submission of serial 1 for Library A was ignored. No destination receipt was observed."
   },
   {
     "id": "b09",
-    "source": "换签批准",
-    "fact": "本次只准乙馆换签。若同册重复占位，停止新签、冻结预约队列，按册逐笔核对后还原原签发器。两个版本都要保留验证能力。"
+    "source": "Signing change approval",
+    "fact": "This change authorises only Library B to switch to the new signing version. If a copy has duplicate holds, stop issuing passes and freeze the holds queue. Reconcile each hold by copy before restoring the original issuer. Both versions must remain verifiable."
   }
 ]

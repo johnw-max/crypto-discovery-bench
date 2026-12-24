@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "stage-notice",
-      "title": "托管包装暂存变更",
+      "title": "Managed Wrapping Change Notice",
       "parents": [],
       "mode": "tls",
       "inputs": [
@@ -12,7 +12,7 @@
     },
     {
       "id": "access-window",
-      "title": "租户生产授权窗口",
+      "title": "Tenant Production Grant Window",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -21,7 +21,7 @@
     },
     {
       "id": "isolation-read",
-      "title": "隔离存储读回记录",
+      "title": "Isolated Storage Readback",
       "parents": [],
       "mode": "tls",
       "inputs": [
@@ -30,7 +30,7 @@
     },
     {
       "id": "tenant-receipts",
-      "title": "租户端确认记录",
+      "title": "Tenant Acknowledgments",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -39,7 +39,7 @@
     },
     {
       "id": "pointer-lease",
-      "title": "原指针与租户授权校验",
+      "title": "Pointer and Grant Check",
       "parents": [
         "stage-notice",
         "access-window"
@@ -49,7 +49,7 @@
     },
     {
       "id": "readback-match",
-      "title": "暂存目标版本读回勾对",
+      "title": "Staged Version Readback Check",
       "parents": [
         "stage-notice",
         "isolation-read",
@@ -60,7 +60,7 @@
     },
     {
       "id": "accept-timeline",
-      "title": "读回到签收的因果次序",
+      "title": "Readback and Receipt Sequence",
       "parents": [
         "readback-match",
         "tenant-receipts"
@@ -70,7 +70,7 @@
     },
     {
       "id": "commit-docket",
-      "title": "正文指针提交待办",
+      "title": "Document Pointer Commit Queue",
       "parents": [
         "pointer-lease",
         "accept-timeline"

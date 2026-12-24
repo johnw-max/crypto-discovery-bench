@@ -1,27 +1,27 @@
 [
   {
     "id": "b01",
-    "source": "接口登记",
-    "fact": "内部业务登记将抄表、受理、结算、保全和分发的业务影响列高，恢复及通知列中，实验列低。s02 从 s01 接收签章读数，按组向 s07 取验证材料，s03 从 s02 接收同一周期对平的批次。s04 保留 s03 的原封，s05 从中抽取恢复样本。s06 向 s07 另取网站身份。"
+    "source": "Interface register",
+    "fact": "The business register assigns high impact to reading, intake, settlement, preservation and distribution, medium impact to recovery and notices, and low impact to laboratory tests. s02 receives signed readings from s01 and obtains verification material from s07 by group. s03 receives reconciled batches for the same cycle from s02. s04 preserves the original envelopes from s03. s05 draws recovery samples from s04. s06 obtains a separate website identity from s07."
   },
   {
     "id": "b02",
-    "source": "授权记录",
-    "fact": "15 日 20:00 计量、营收双签，16 日 02:00 至 02:45 仅准 A 组 BT-101 名单内 120 台使用 A2。同窗 B 组 B2 只准实验，15 日 20:30 由测试和现场岗签署。"
+    "source": "Approval record",
+    "fact": "Metering and Revenue signed at 20:00 on the 15th. Only the 120 listed group A meters in BT-101 may use A2 between 02:00 and 02:45 on the 16th. For the same window, B2 is limited to laboratory use for group B. Testing and Field Operations signed at 20:30 on the 15th."
   },
   {
     "id": "b03",
-    "source": "受理设置",
-    "fact": "02:06 A2 为 ML-DSA-65，限 BT-101。A1 为 RSA-PSS-SHA256，保留原单及补传。B 当期用 B1 的 ECDSA-P256，B2 的 ML-DSA-65 只在 s08。网站身份另为 RSA-2048。c802 和 c296 分别用于 A1 和 B1 的合成比对，未声称是历史密钥。"
+    "source": "Intake configuration",
+    "fact": "At 02:06 A2 uses ML-DSA-65 for BT-101 only. A1 uses RSA-PSS-SHA256 and remains available for original records and resubmissions. Group B uses B1 with ECDSA-P256 for the current cycle. B2 with ML-DSA-65 is restricted to s08. The website uses a separate RSA-2048 identity. c802 and c296 are synthetic comparators for A1 and B1 respectively. Their provenance as historical keys has not been established."
   },
   {
     "id": "b05",
-    "source": "入口分级",
-    "fact": "s02 仅对具名跨区接入方开放，整日无法验收会拖住全区日账。逐户时序高度敏感，保密三年。单户误读有独立对账拦截，停一班补传仍在容忍范围，签章不能自行改动已发账单。"
+    "source": "Intake classification",
+    "fact": "Only named interregional partners can reach s02. A full day without intake delays the daily account for the entire region. Individual customer time series are highly sensitive and remain confidential for three years. An independent reconciliation catches isolated misreadings. A one-shift pause in resubmissions is tolerable. Signing alone cannot alter bills already issued."
   },
   {
     "id": "b06",
-    "source": "保全初报",
-    "fact": "争议原件须保存七年，争议更长则延至解除。保管员初报争议库的保密期也按七年以上填。"
+    "source": "Initial preservation report",
+    "fact": "Keep original dispute records for seven years and extend retention until resolution if a dispute lasts longer. The custodian initially also reported a confidentiality period of at least seven years for the dispute archive."
   }
 ]

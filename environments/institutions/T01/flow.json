@@ -1,9 +1,9 @@
 {
   "sender": "n353",
   "receiver": "n308",
-  "from": "接入策略控制",
-  "to": "家庭终端注册",
-  "relation": "策略控制台交接南北开通策略，注册值班从接收回执和抽户探测核实恢复",
+  "from": "Broadband Access Policy Manager",
+  "to": "Home Gateway Provisioning System",
+  "relation": "The controller sends activation policies for the South and North regions. Registration staff check restoration against receipts and household samples.",
   "origin": [
     "business/inputs.json",
     "notes-1.json",
@@ -14,19 +14,19 @@
       "at": "15 23:12",
       "input": {
         "policyByRegion": {
-          "南": "G-11",
-          "北": "G-12"
+          "South": "G-11",
+          "North": "G-12"
         },
         "links": [
           [
             "S11",
-            "南",
+            "South",
             "23:09",
             "X25519MLKEM768"
           ],
           [
             "S12",
-            "北",
+            "North",
             "23:10",
             "X25519"
           ]
@@ -53,19 +53,19 @@
       "at": "16 00:02",
       "input": {
         "policyByRegion": {
-          "南": "G-11",
-          "北": "G-12"
+          "South": "G-11",
+          "North": "G-12"
         },
         "links": [
           [
             "S11",
-            "南",
+            "South",
             "23:09",
             "X25519MLKEM768"
           ],
           [
             "S12",
-            "北",
+            "North",
             "23:10",
             "X25519"
           ]

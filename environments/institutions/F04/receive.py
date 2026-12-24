@@ -1,4 +1,4 @@
-'''理赔审定在自己的待结请求里核对调用者、证明号和身份。'''
+'''Signing activity intake for Claims Assessment.'''
 
 
 def receive(message, context):

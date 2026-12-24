@@ -1,10 +1,10 @@
 [
   {
-    "system": "员工工作台",
-    "function": "员工桌面登录",
+    "system": "Employee Workstation",
+    "function": "Employee desktop sign-in",
     "body": {
       "subject": "function",
-      "answered_by": "员工工作台 · 连续性管理",
+      "answered_by": "Employee Workstation - Continuity Management",
       "answers": {
         "consequence": "medium"
       }
@@ -12,11 +12,11 @@
     "after_collection": 2
   },
   {
-    "system": "员工工作台",
-    "function": "员工桌面登录",
+    "system": "Employee Workstation",
+    "function": "Employee desktop sign-in",
     "body": {
       "subject": "function",
-      "answered_by": "员工工作台 · 连续性管理",
+      "answered_by": "Employee Workstation - Continuity Management",
       "answers": {
         "consequence": "high"
       }
@@ -24,11 +24,11 @@
     "after_collection": 2
   },
   {
-    "system": "员工工作台",
-    "function": "员工桌面登录",
+    "system": "Employee Workstation",
+    "function": "Employee desktop sign-in",
     "body": {
       "subject": "function",
-      "answered_by": "员工工作台 · 连续性管理",
+      "answered_by": "Employee Workstation - Continuity Management",
       "answers": {
         "irreversible": "no"
       }
@@ -36,11 +36,11 @@
     "after_collection": 2
   },
   {
-    "system": "员工工作台",
-    "function": "员工桌面登录",
+    "system": "Employee Workstation",
+    "function": "Employee desktop sign-in",
     "body": {
       "subject": "function",
-      "answered_by": "员工工作台 · 档案岗",
+      "answered_by": "Employee Workstation - Records Management",
       "answers": {
         "sensitive": "1-5"
       }
@@ -48,11 +48,11 @@
     "after_collection": 2
   },
   {
-    "system": "本地身份签发",
+    "system": "Employee Identity Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "本地身份签发 · 接入维护",
+      "answered_by": "Employee Identity Service - Access Operations",
       "answers": {
         "reach": "partners"
       }
@@ -60,11 +60,11 @@
     "after_collection": 2
   },
   {
-    "system": "员工工作台",
+    "system": "Employee Workstation",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "员工工作台 · 接入维护",
+      "answered_by": "Employee Workstation - Access Operations",
       "answers": {
         "reach": "internal"
       }
@@ -72,11 +72,11 @@
     "after_collection": 2
   },
   {
-    "system": "报表保管",
-    "function": "旧报表原件核验",
+    "system": "Credential Usage Report Archive",
+    "function": "Verify original historical reports",
     "body": {
       "subject": "function",
-      "answered_by": "报表保管 · 档案岗",
+      "answered_by": "Credential Usage Report Archive - Records Management",
       "answers": {
         "sensitive": ">5"
       }
@@ -84,11 +84,11 @@
     "after_collection": 2
   },
   {
-    "system": "合作代理",
-    "function": "合作方登录交接",
+    "system": "Partner Sign-In Gateway",
+    "function": "Handle partner sign-in handoffs",
     "body": {
       "subject": "function",
-      "answered_by": "合作代理 · 连续性管理",
+      "answered_by": "Partner Sign-In Gateway - Continuity Management",
       "answers": {
         "consequence": "high"
       }
@@ -96,11 +96,11 @@
     "after_collection": 2
   },
   {
-    "system": "本地身份签发",
-    "function": "人员断言签发",
+    "system": "Employee Identity Service",
+    "function": "Issue employee assertions",
     "body": {
       "subject": "function",
-      "answered_by": "本地身份签发 · 连续性管理",
+      "answered_by": "Employee Identity Service - Continuity Management",
       "answers": {
         "consequence": "high"
       }
@@ -108,11 +108,11 @@
     "after_collection": 2
   },
   {
-    "system": "本地身份签发",
-    "function": "撤销原断言",
+    "system": "Employee Identity Service",
+    "function": "Revoke existing assertions",
     "body": {
       "subject": "function",
-      "answered_by": "身份撤销岗",
+      "answered_by": "Identity Revocation Desk",
       "answers": {
         "consequence": "high"
       }
@@ -120,11 +120,11 @@
     "after_collection": 2
   },
   {
-    "system": "本地签发断言包",
+    "system": "Employee Assertion Distribution Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "本地签发断言包值班组",
+      "answered_by": "Identity Management",
       "answers": {
         "reach": "internal"
       }
@@ -132,11 +132,11 @@
     "after_collection": 2
   },
   {
-    "system": "甲桌面公钥缓存",
+    "system": "Workstation Public Key Cache",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "甲桌面公钥缓存值班组",
+      "answered_by": "Desktop Operations",
       "answers": {
         "reach": "internal"
       }
@@ -144,11 +144,11 @@
     "after_collection": 1
   },
   {
-    "system": "应用自身消费回条",
+    "system": "Application Receipt Register",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "应用自身消费回条值班组",
+      "answered_by": "Application Integration",
       "answers": {
         "reach": "internal"
       }
@@ -156,11 +156,11 @@
     "after_collection": 2
   },
   {
-    "system": "断言受众范围隔离",
+    "system": "Assertion Audience Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "断言受众范围隔离值班组",
+      "answered_by": "Identity Management",
       "answers": {
         "reach": "internal"
       }
@@ -168,11 +168,11 @@
     "after_collection": 2
   },
   {
-    "system": "名册与实装缓存差异",
+    "system": "Credential Synchronisation Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "名册与实装缓存差异值班组",
+      "answered_by": "Desktop Operations",
       "answers": {
         "reach": "internal"
       }
@@ -180,11 +180,11 @@
     "after_collection": 1
   },
   {
-    "system": "客服应用断言索引联接",
+    "system": "Support Application Credential Index",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "客服应用断言索引联接值班组",
+      "answered_by": "Support Technology",
       "answers": {
         "reach": "internal"
       }
@@ -192,11 +192,11 @@
     "after_collection": 2
   },
   {
-    "system": "工作台凭据及回执联合检查",
+    "system": "Workstation Access Verification System",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "工作台凭据及回执联合检查值班组",
+      "answered_by": "Desktop Operations",
       "answers": {
         "reach": "internal"
       }
@@ -204,11 +204,11 @@
     "after_collection": 2
   },
   {
-    "system": "工作台证据边界回读",
+    "system": "Workstation Access Audit System",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "工作台证据边界回读值班组",
+      "answered_by": "Audit Operations",
       "answers": {
         "reach": "internal"
       }

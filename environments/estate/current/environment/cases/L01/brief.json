@@ -2,36 +2,36 @@
   "systems": [
     {
       "id": "s01",
-      "name": "委托出单"
+      "name": "Intermodal Bill of Lading Issuance System"
     },
     {
       "id": "s02",
-      "name": "承运收件"
+      "name": "Carrier Document Intake System"
     },
     {
       "id": "s03",
-      "name": "单据核对"
+      "name": "Bill of Lading Reconciliation System"
     },
     {
       "id": "s04",
-      "name": "旧版调阅"
+      "name": "Bill of Lading Archive Service"
     },
     {
       "id": "s05",
-      "name": "伙伴联调"
+      "name": "Carrier Integration Test Service"
     },
     {
       "id": "s06",
-      "name": "代理受理"
+      "name": "Freight Forwarding Mandate System"
     }
   ],
-  "context": "同号提单由两家承运人分别签收。交接班要对照改版、接件和代理受理记录。",
+  "context": "Two carriers sign separately for bills with the same number. At shift handover, compare amendments and receipts with the forwarding agent’s intake records.",
   "functions": {
-    "s01": "签发修订提单",
-    "s02": "核收交接凭单",
-    "s03": "核实承运接管",
-    "s04": "调取争议提单",
-    "s05": "试验接件",
-    "s06": "受理运输委托"
+    "s01": "Issue amended bills of lading",
+    "s02": "Check incoming handover receipts",
+    "s03": "Verify carrier custody",
+    "s04": "Retrieve disputed bills of lading",
+    "s05": "Test document intake",
+    "s06": "Accept transport mandates"
   }
 }

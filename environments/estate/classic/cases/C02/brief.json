@@ -1,68 +1,68 @@
 {
   "case": "software02",
-  "title": "分区协作文档平台",
-  "context": "审查多租户文档包装变更，区分正文、索引、恢复和账单链路。",
+  "title": "Regional Document Collaboration Platform",
+  "context": "Review a wrapping change on a multi-tenant document platform. Trace document content, indexing, recovery and billing separately.",
   "mechanism": "documents",
   "statements": [
     {
       "id": "b01",
       "round": 1,
-      "source": "租户清册",
-      "fact": "北区学校31默认托管包装N2，留2019备份。北区医疗42自持C7，留2023备份。南区企业53托管S1，留2022备份。实验64用L9。北区学校有独立灾备授权，医疗不在其中。"
+      "source": "Tenant register",
+      "fact": "In the north region, school tenant 31 uses managed wrapping under N2 by default and keeps a 2019 backup. Healthcare tenant 42 holds its own C7 key and keeps a 2023 backup. In the south region, corporate tenant 53 uses managed wrapping under S1 and keeps a 2022 backup. Sandbox tenant 64 uses L9. The school has a separate disaster recovery grant that excludes the healthcare tenant."
     },
     {
       "id": "b02",
       "round": 1,
-      "source": "变更授权",
-      "fact": "06:00至06:30允许学校单件31由N2改N3，先暂存、验证读回并签收才可提交。医疗只读取证申请仍是草案。南区只批S2元数据预览。实验64只准无客户数据演练。"
+      "source": "Change authorization",
+      "fact": "From 06:00 to 06:30, the school may change the wrapping for a single item under tenant 31 from N2 to N3. The change requires staging, verified readback and acknowledgment before commit. The request to inspect the healthcare records in read-only mode is still a draft. The south region has approval only for an S2 metadata preview. Tenant 64 may run a rehearsal without customer data."
     },
     {
       "id": "b03",
       "round": 1,
-      "source": "操作审计",
-      "fact": "05:06实验改至N3获准，05:10读回通过。06:05学校暂存新包装。06:06医疗转N3遭外部权限拒绝。06:08南区预览未写入。"
+      "source": "Operations audit",
+      "fact": "The sandbox change to N3 was authorized at 05:06 and passed readback at 05:10. The school staged the new wrapping at 06:05. An external authority denied the healthcare change to N3 at 06:06. The south region preview at 06:08 made no writes."
     },
     {
       "id": "b04",
       "round": 1,
-      "source": "对象流水",
-      "fact": "06:09学校隔离读回10通过，同分钟医疗保留旧包装。06:10教务代表签收10，06:11学校单件提交，版本指针从N2第70版改至N3第71版，旧版保留。南区06:12只记预览，06:23完成审阅。"
+      "source": "Object journal",
+      "fact": "At 06:09, the school verified object 10 in isolated storage. The healthcare tenant retained the old wrapping that same minute. At 06:10, an academic affairs representative acknowledged object 10. The school committed the single item at 06:11. The pointer moved from version 70 under N2 to version 71 under N3, retaining the previous version. The south region recorded a preview only at 06:12 and completed its review at 06:23."
     },
     {
       "id": "b05",
       "round": 1,
-      "source": "访谈初报",
-      "fact": "06:07门户只对签约客户开放。北区正文按租户分别送本区托管与客户边界，连接器证书归本方。06:08值班员按普通草稿销毁期填写正文保密半年。"
+      "source": "Initial interview",
+      "fact": "At 06:07, staff reported that the portal was open only to customers under contract. The north region routes document content by tenant to its managed service or to the customer boundary. The platform owns the connector certificate. At 06:08, the duty officer used the disposal interval for ordinary drafts to report a six-month confidentiality period for document content."
     },
     {
       "id": "b06",
       "round": 2,
-      "source": "恢复与索引",
-      "fact": "06:50学校隔离槽用N2读2019备份，06:55恢复抽样成功。07:10医疗检索索引显示最新，07:12检索岗确认。技术快照截止07:14。"
+      "source": "Recovery and indexing",
+      "fact": "The school read its 2019 backup with N2 in an isolated recovery slot at 06:50. The recovery sample passed at 06:55. The healthcare search index showed that it was current at 07:10. Search staff confirmed this at 07:12. The technical snapshot closed at 07:14."
     },
     {
       "id": "b07",
       "round": 3,
-      "source": "合同复查",
-      "fact": "07:20教务核准学生正文保密八年，医疗方只确认持钥。07:22教务说明正文外泄须逐户报告，影响重大。单次包装写入失败可停批维持旧读，整体失效恢复时间未测。"
+      "source": "Contract review",
+      "fact": "At 07:20, academic affairs confirmed an eight-year confidentiality period for student document content. The healthcare tenant confirmed only that it holds the key. At 07:22, academic affairs reported that a disclosure would require notification for each affected household and would have a major impact. If one wrapping write fails, staff can pause the batch and keep the previous version readable. Recovery time for a complete outage has not been measured."
     },
     {
       "id": "b08",
       "round": 3,
-      "source": "检索班",
-      "fact": "07:23确认标题摘要保密两年，失效可循直链读正文，人工找回会拖慢录入，影响中等。重建至多两小时，可等一天。索引无审批与永久写权限。"
+      "source": "Search operations",
+      "fact": "At 07:23, staff confirmed a two-year confidentiality period for title summaries. If search fails, users can follow direct links to read documents. Manual retrieval would slow data entry, with a moderate impact. Rebuilding takes up to two hours and can wait one day. The index has neither approval authority nor permission to make permanent writes."
     },
     {
       "id": "b09",
       "round": 3,
-      "source": "恢复交接",
-      "fact": "07:24确认隔离恢复网仅对内，误回指导致新稿丢失须正式报告。07:35交班要求提交前不符即丢暂存，提交后读失败先隔离停批，恢复岗与租户查最新写入后联签回指，再验正文和历史附件。下一批须覆盖其他年份和恢复槽。控制机只留客户恢复连接，学校隔离槽只读旧件。"
+      "source": "Recovery handover",
+      "fact": "At 07:24, staff confirmed that the isolated recovery network is internal. Loss of new drafts after restoring the wrong pointer requires a formal report. The 07:35 handover requires staff to discard a mismatched staged copy before commit. If a read fails after commit, isolate the affected item and pause the batch. Recovery staff and the tenant must check the latest write and jointly sign the pointer change back, then verify the document content and historical attachments. The next batch must cover other years and recovery slots. The control host retains only the customer recovery connection. The school uses its isolated slot only to read earlier copies."
     },
     {
       "id": "b10",
       "round": 3,
-      "source": "权限核实",
-      "fact": "账单由财务独立签发。07:00服务说明仅列N2、N3及预备S2的AES-256-KWP，客户C7未披露算法版本。07:30未获客户写入同意，索引监测未观察到正文解包。"
+      "source": "Authority review",
+      "fact": "Finance issues and signs bills independently. At 07:00, the service description listed AES-256-KWP only for N2, N3 and the planned S2. The customer did not disclose the algorithm version for C7. At 07:30, customer consent to write was still outstanding. Index monitoring had not observed document content being unwrapped."
     }
   ]
 }

@@ -1,7 +1,7 @@
 Name,Business functions,Hosts,Endpoints,Repositories,Critical,Internet-facing,HSM devices
-机构申报入口,合作单位资格查询,n149,a469.test:443,repo994,,,
-本地参保月表,按月发布参保快照;月末名单更正,n352,a542.test:7443,,,,
-异地查询转接,转送外区查询,n143,,,,,
-离线查册,离线名册比对,n809,,repo270,,,
-回条复核,人工复核回条,n362,,,,,
-隔日去重,重复申请合并,n809,,,,,
+Partner Submission Portal,Check eligibility for partner organizations,n149,a469.test:443,repo994,,,
+Monthly Enrollment Roster,Publish monthly enrollment snapshots;Correct the roster at month end,n352,a542.test:7443,,,,
+Cross-District Inquiry Relay,Forward inquiries to other districts,n143,,,,,
+Offline Roster Lookup,Check the roster offline,n809,,repo270,,,
+Eligibility Reply Review,Review eligibility replies manually,n362,,,,,
+Next-Day Deduplication,Merge duplicate applications,n809,,,,,

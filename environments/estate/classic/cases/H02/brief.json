@@ -1,62 +1,62 @@
 {
   "case": "health02",
-  "title": "医疗数字档案保管机构",
-  "context": "馆际交接、分卷签发、双库重读和调阅分属不同岗位。当天既有旧卷复核，也有新清册入索引。",
+  "title": "Medical Records Archive",
+  "context": "Separate teams handle transfers between archives, issue manifests, reread media at two sites and manage access requests. Staff review older volumes and index new manifests on the same day.",
   "mechanism": "volumes",
   "statements": [
     {
       "id": "b01",
       "round": 1,
-      "source": "接件问询",
-      "fact": "新人见过外部目录，初报 s01 对公众开放。主管撤销后线路组确认只有签约馆交换网能交包，公众能查看的是 s06 的卷次目录。"
+      "source": "Intake interview",
+      "fact": "A new colleague saw the public directory and initially marked s01 as public. The supervisor withdrew that answer. Network Operations confirmed that only contracted archives can send deposits over the partner exchange. The public listing belongs to s06."
     },
     {
       "id": "b02",
       "round": 1,
-      "source": "资料交接规定",
-      "fact": "包内对应表十二年不得披露，错发按重大事件处理。接收中断上限一天，改用独立封袋半天可完成。调阅须另行批准。"
+      "source": "Transfer rules",
+      "fact": "Keep the cross-reference table confidential for twelve years. Treat a misdirected copy as a major incident. Intake can be interrupted for up to a day. A separate sealed delivery takes half a day. Access to the records requires separate approval."
     },
     {
       "id": "b03",
       "round": 1,
-      "source": "保管约定",
-      "fact": "s02 的新清册要能核验原始签名至2039年。s04 仅在隔离网使用，一卷读取失败可另约时间，常规接件照办。未给整库失效的影响评估。"
+      "source": "Custody agreement",
+      "fact": "The original signatures on new s02 manifests must remain verifiable through 2039. Staff use s04 only on an isolated network. A failed read of one volume can be rescheduled while routine intake continues. There is no assessment of the impact of losing a whole repository."
     },
     {
       "id": "b04",
       "round": 1,
-      "source": "保管及馆务联合批件",
-      "fact": "2026-12-16 以下均为 UTC。03:00 至09:10 只准离线复读北库 V19 第2版，不许改写或自行切到南库。摘要或卷次异常时沿用当前目录，暂存内容隔离，改用另一读头。"
+      "source": "Joint approval by Custody and Archive Operations",
+      "fact": "All times are UTC on 16 December 2026. From 03:00 to 09:10, only an offline reread of V19 revision 2 at the North repository is authorised. Do not overwrite the volume or switch to the South repository. If the digest or volume identifier is inconsistent, retain the current catalogue, isolate the staged material and use a different reader."
     },
     {
       "id": "b05",
       "round": 1,
-      "source": "清册摘记",
-      "fact": "历史 V19 北库第2版列 A、B 两片。新封 V26 南库第1版列 C 一片。签发侧不允许改写原卷。"
+      "source": "Manifest extract",
+      "fact": "Historical volume V19 revision 2 at North lists pieces A and B. Newly sealed V26 revision 1 at South lists piece C. The issuer may not rewrite the original volume."
     },
     {
       "id": "b06",
       "round": 1,
-      "source": "核读规范",
-      "fact": "清册须先核签，片名非空且不得重复。按截止时刻筛选读取事件，卷、副本、正整数修订号均须一致，片名与数量逐一对齐，摘要只能接受明确真值。集齐后送交人工审核。"
+      "source": "Media reading procedure",
+      "fact": "Verify the manifest signature first. Piece names must be nonempty and unique. Filter read events by the cutoff. Match the volume, copy and positive integer revision. Reconcile each piece name and the total count. Accept a digest check only when explicitly true. Submit complete volumes for manual review."
     },
     {
       "id": "b07",
       "round": 2,
-      "source": "介质读取簿",
-      "fact": "03:02 北库 V19 第2版 A，03:04 北库 V19 第1版 B，03:08 南库 V19 第2版 B，三笔摘要均通过。"
+      "source": "Media read log",
+      "fact": "At 03:02 North read A from V19 revision 2. At 03:04 North read B from V19 revision 1. At 03:08 South read B from V19 revision 2. All three digest checks passed."
     },
     {
       "id": "b08",
       "round": 2,
-      "source": "介质及签发登记",
-      "fact": "08:55 北库 V19 第2版 B 读取且摘要通过。09:02 北库该版人工核对通过。09:05 南库 V26 第1版 C 完成封卷。"
+      "source": "Media and issue register",
+      "fact": "At 08:55 North read B from V19 revision 2 and the digest check passed. At 09:02 a reviewer at North confirmed this revision. At 09:05 South sealed V26 revision 1, containing piece C."
     },
     {
       "id": "b09",
       "round": 2,
-      "source": "索引变更单",
-      "fact": "09:10 起准 s03 加入 V26 验件材料，V19 继续留用。若新索引读取出错，封存新写入部分并恢复上一版索引。s03 与 s06 合用设备。"
+      "source": "Index change request",
+      "fact": "From 09:10 s03 may add the verification records for V26. Retain V19. If the new index cannot be read, isolate the newly written portion and restore the previous index. Systems s03 and s06 share a host."
     }
   ]
 }

@@ -1,10 +1,10 @@
 [
   {
-    "system": "客诉登记",
+    "system": "Customer Complaint Intake",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "客诉登记 · 接入维护",
+      "answered_by": "Customer Complaint Intake / Connectivity Operations",
       "answers": {
         "reach": "yes"
       }
@@ -12,11 +12,11 @@
     "after_collection": 1
   },
   {
-    "system": "鉴定收件",
+    "system": "Appraisal Intake",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "鉴定收件 · 接入维护",
+      "answered_by": "Appraisal Intake / Connectivity Operations",
       "answers": {
         "reach": "partners"
       }
@@ -24,11 +24,11 @@
     "after_collection": 1
   },
   {
-    "system": "争议裁决",
+    "system": "Dispute Adjudication",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "争议裁决 · 接入维护",
+      "answered_by": "Dispute Adjudication / Connectivity Operations",
       "answers": {
         "reach": "internal"
       }
@@ -36,11 +36,11 @@
     "after_collection": 1
   },
   {
-    "system": "争议裁决",
+    "system": "Dispute Adjudication",
     "function": "adjudicate item condition",
     "body": {
       "subject": "function",
-      "answered_by": "争议裁决 · 连续性管理",
+      "answered_by": "Dispute Adjudication / Business Continuity",
       "answers": {
         "critical": "no"
       }
@@ -48,11 +48,11 @@
     "after_collection": 1
   },
   {
-    "system": "争议裁决",
+    "system": "Dispute Adjudication",
     "function": "adjudicate item condition",
     "body": {
       "subject": "function",
-      "answered_by": "争议裁决 · 连续性管理",
+      "answered_by": "Dispute Adjudication / Business Continuity",
       "answers": {
         "consequence": "high"
       }
@@ -60,11 +60,11 @@
     "after_collection": 1
   },
   {
-    "system": "保全库",
+    "system": "Evidence Repository",
     "function": "seal return photographs",
     "body": {
       "subject": "function",
-      "answered_by": "保全库 · 档案岗",
+      "answered_by": "Evidence Repository / Records Management",
       "answers": {
         "sensitive": ">5"
       }
@@ -72,11 +72,11 @@
     "after_collection": 1
   },
   {
-    "system": "争议裁决",
+    "system": "Dispute Adjudication",
     "function": "adjudicate item condition",
     "body": {
       "subject": "function",
-      "answered_by": "争议裁决 · 连续性管理",
+      "answered_by": "Dispute Adjudication / Business Continuity",
       "answers": {
         "irreversible": "no"
       }
@@ -84,11 +84,11 @@
     "after_collection": 1
   },
   {
-    "system": "鉴定机构收件",
+    "system": "Appraiser Report Intake",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "鉴定机构收件值班组",
+      "answered_by": "Appraiser Report Intake Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -96,11 +96,11 @@
     "after_collection": 2
   },
   {
-    "system": "原件与照片封存",
+    "system": "Original Record and Photo Preservation",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "原件与照片封存值班组",
+      "answered_by": "Original Record and Photo Preservation Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -108,11 +108,11 @@
     "after_collection": 1
   },
   {
-    "system": "争议款复核台账",
+    "system": "Disputed Refund Review Register",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "争议款复核台账值班组",
+      "answered_by": "Disputed Refund Review Register Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -120,11 +120,11 @@
     "after_collection": 1
   },
   {
-    "system": "鉴定回单导出核验",
+    "system": "Appraisal Receipt Export Check",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "鉴定回单导出核验值班组",
+      "answered_by": "Appraisal Receipt Export Check Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -132,11 +132,11 @@
     "after_collection": 2
   },
   {
-    "system": "实物与原案照片比对",
+    "system": "Item and Case Photo Matching",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "实物与原案照片比对值班组",
+      "answered_by": "Item and Case Photo Matching Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -144,11 +144,11 @@
     "after_collection": 2
   },
   {
-    "system": "仓库及账房分别确认",
+    "system": "Warehouse and Accounts Confirmations",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "仓库及账房分别确认值班组",
+      "answered_by": "Warehouse and Accounts Confirmations Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -156,11 +156,11 @@
     "after_collection": 2
   },
   {
-    "system": "档案副本与纸审连续性",
+    "system": "Archive Copies and Paper Review",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "档案副本与纸审连续性值班组",
+      "answered_by": "Archive Copies and Paper Review Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -168,11 +168,11 @@
     "after_collection": 1
   },
   {
-    "system": "争议裁决交班",
+    "system": "Adjudication Handover",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "争议裁决交班值班组",
+      "answered_by": "Adjudication Handover Duty Team",
       "answers": {
         "reach": "internal"
       }

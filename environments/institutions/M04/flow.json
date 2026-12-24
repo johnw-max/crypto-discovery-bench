@@ -1,9 +1,9 @@
 {
   "sender": "n514",
   "receiver": "n262",
-  "from": "供应凭单验收",
-  "to": "分时申报与中标登记",
-  "relation": "供应凭单按时段封装，登记台按凭单号折叠重复送达，另与外部回单匹配。",
+  "from": "Supplier Capacity Voucher System",
+  "to": "Interval Capacity Trading System",
+  "relation": "Supplier vouchers are grouped by interval. The registration desk deduplicates arrivals by voucher ID and matches them against external receipts.",
   "origin": [
     "business/inputs.json",
     "notes-1.json"

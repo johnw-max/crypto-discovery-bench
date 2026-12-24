@@ -1,114 +1,114 @@
 [
   {
     "role": "Exercise duty s02",
-    "system": "承运收件",
+    "system": "Carrier Document Intake System",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为内部",
+    "note": "The intake service is reachable within the organisation.",
     "record": 1
   },
   {
     "role": "Exercise duty s02",
-    "system": "承运收件",
+    "system": "Carrier Document Intake System",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为合作方",
+    "note": "Partners can reach the intake service directly.",
     "record": 2
   },
   {
     "role": "Exercise duty s02",
-    "system": "承运收件",
-    "function": "核收交接凭单",
+    "system": "Carrier Document Intake System",
+    "function": "Check incoming handover receipts",
     "after": 1,
-    "note": "关键业务，本次申报为是",
+    "note": "This function is business critical.",
     "record": 3
   },
   {
     "role": "Exercise duty s02",
-    "system": "承运收件",
-    "function": "核收交接凭单",
+    "system": "Carrier Document Intake System",
+    "function": "Check incoming handover receipts",
     "after": 1,
-    "note": "不可逆后果，本次申报为否",
+    "note": "An interruption would have no irreversible consequences.",
     "record": 4
   },
   {
     "role": "Exercise duty s02",
-    "system": "承运收件",
-    "function": "核收交接凭单",
+    "system": "Carrier Document Intake System",
+    "function": "Check incoming handover receipts",
     "after": 1,
-    "note": "中断影响，本次申报为中等",
+    "note": "The impact of an interruption would be moderate.",
     "record": 5
   },
   {
     "role": "Exercise duty s01",
-    "system": "委托出单",
-    "function": "签发修订提单",
+    "system": "Intermodal Bill of Lading Issuance System",
+    "function": "Issue amended bills of lading",
     "after": 1,
-    "note": "信息保密期，本次申报为不足一年",
+    "note": "The confidentiality period is less than one year.",
     "record": 6
   },
   {
     "role": "Exercise duty s01",
-    "system": "委托出单",
-    "function": "签发修订提单",
+    "system": "Intermodal Bill of Lading Issuance System",
+    "function": "Issue amended bills of lading",
     "after": 1,
-    "note": "撤回上次关于信息保密期的申报",
+    "note": "I withdraw my previous statement about the confidentiality period.",
     "record": 7
   },
   {
     "role": "Exercise duty s01",
-    "system": "委托出单",
-    "function": "签发修订提单",
+    "system": "Intermodal Bill of Lading Issuance System",
+    "function": "Issue amended bills of lading",
     "after": 1,
-    "note": "信息保密期，本次申报为超过五年",
+    "note": "The confidentiality period exceeds five years.",
     "record": 8
   },
   {
     "role": "Exercise duty s01",
-    "system": "委托出单",
-    "function": "签发修订提单",
+    "system": "Intermodal Bill of Lading Issuance System",
+    "function": "Issue amended bills of lading",
     "after": 1,
-    "note": "核验截止年，本次申报为2036",
+    "note": "The signatures must remain verifiable through 2036.",
     "record": 9
   },
   {
     "role": "Initial report s01",
-    "system": "委托出单",
+    "system": "Intermodal Bill of Lading Issuance System",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为内部",
+    "note": "The issuance system is reachable within the organisation.",
     "record": 10
   },
   {
     "role": "Exercise duty s03",
-    "system": "单据核对",
+    "system": "Bill of Lading Reconciliation System",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为内部",
+    "note": "The reconciliation service is reachable within the organisation.",
     "record": 11
   },
   {
     "role": "Exercise duty s03",
-    "system": "单据核对",
-    "function": "核实承运接管",
+    "system": "Bill of Lading Reconciliation System",
+    "function": "Verify carrier custody",
     "after": 1,
-    "note": "关键业务，本次申报为是",
+    "note": "This function is business critical.",
     "record": 12
   },
   {
     "role": "Exercise duty s05",
-    "system": "伙伴联调",
-    "function": "试验接件",
+    "system": "Carrier Integration Test Service",
+    "function": "Test document intake",
     "after": 1,
-    "note": "关键业务，本次申报为否",
+    "note": "This function is not business critical.",
     "record": 13
   },
   {
-    "role": "修订提单复核员",
-    "system": "委托出单",
-    "function": "复核旧版吊销状态",
+    "role": "Amended Bill Reviewer",
+    "system": "Intermodal Bill of Lading Issuance System",
+    "function": "Review the revocation status of earlier editions",
     "after": 2,
-    "note": "旧版撤销登记要能回验到2032年，限旧版吊销这一路，不代签发岗位答复。",
+    "note": "Revocation records for earlier editions must remain verifiable through 2032. This statement covers revocation review only. The issuing desk answers separately.",
     "record": "additional"
   }
 ]

@@ -1,4 +1,4 @@
-'''冷备恢复台拼清单、制品交付与站内缓存；安装验证另有日志。'''
+'''Compare the recovery manifest with delivered artifacts and the local cache. Installation checks are logged separately.'''
 
 
 def receive(message, context):

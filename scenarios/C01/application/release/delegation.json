@@ -3,14 +3,14 @@
     {
       "channel": "enterprise-lab",
       "action": "verify",
-      "product": "18乙",
+      "product": "18B",
       "start": "14 15:00",
       "end": "14 15:21"
     },
     {
       "channel": "early",
       "action": "activate",
-      "product": "18丙",
+      "product": "18C",
       "start": "15 04:00",
       "end": "15 05:00"
     }

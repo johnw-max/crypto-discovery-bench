@@ -2,56 +2,56 @@
   "systems": [
     {
       "id": "s01",
-      "name": "本地身份签发"
+      "name": "Employee Identity Service"
     },
     {
       "id": "s02",
-      "name": "员工工作台"
+      "name": "Employee Workstation"
     },
     {
       "id": "s03",
-      "name": "合作代理"
+      "name": "Partner Sign-In Gateway"
     },
     {
       "id": "s04",
-      "name": "实验身份签发"
+      "name": "Integration Test Identity Issuer"
     },
     {
       "id": "s05",
-      "name": "实验接收"
+      "name": "Integration Test Access Service"
     },
     {
       "id": "s06",
-      "name": "报表保管"
+      "name": "Credential Usage Report Archive"
     },
     {
       "id": "s07",
-      "name": "历史签发"
+      "name": "Historical Verification Key Repository"
     },
     {
       "id": "s08",
-      "name": "作业身份签发"
+      "name": "Batch Identity Issuer"
     },
     {
       "id": "s09",
-      "name": "自动作业接收"
+      "name": "Batch Access Service"
     },
     {
       "id": "s10",
-      "name": "移动登录"
+      "name": "Mobile Sign-In Gateway"
     }
   ],
-  "context": "企业工作台、合作代理、作业入口和历史报表有不同信任关系。核查变更窗口前后能够证实的接纳范围。",
+  "context": "Employee workstations, the partner broker, batch access and historical reports use different trust arrangements. Establish what each recipient can be shown to have accepted before and after the change window.",
   "functions": {
-    "s01": "人员断言签发",
-    "s02": "员工桌面登录",
-    "s03": "合作方登录交接",
-    "s04": "测试断言签发",
-    "s05": "生成数据联调",
-    "s06": "旧报表原件核验",
-    "s07": "历史公钥保管",
-    "s08": "独立任务签发",
-    "s09": "作业准入",
-    "s10": "移动备用登录"
+    "s01": "Issue employee assertions",
+    "s02": "Employee desktop sign-in",
+    "s03": "Handle partner sign-in handoffs",
+    "s04": "Issue test assertions",
+    "s05": "Test integration using synthetic data",
+    "s06": "Verify original historical reports",
+    "s07": "Retain historical public keys",
+    "s08": "Issue identities for independent jobs",
+    "s09": "Admit batch jobs",
+    "s10": "Provide backup mobile sign-in"
   }
 }

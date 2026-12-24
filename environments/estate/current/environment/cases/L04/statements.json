@@ -1,106 +1,106 @@
 [
   {
     "role": "Exercise duty s04",
-    "system": "回执登记",
+    "system": "Hub Receipt Register",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为合作方",
+    "note": "Network reach reported as partners",
     "record": 1
   },
   {
     "role": "Exercise duty s04",
-    "system": "回执登记",
-    "function": "分拨中心回单核对",
+    "system": "Hub Receipt Register",
+    "function": "Reconcile sorting hub receipts",
     "after": 1,
-    "note": "关键业务，本次申报为是",
+    "note": "Reported as a critical function",
     "record": 2
   },
   {
     "role": "Exercise duty s04",
-    "system": "回执登记",
-    "function": "分拨中心回单核对",
+    "system": "Hub Receipt Register",
+    "function": "Reconcile sorting hub receipts",
     "after": 1,
-    "note": "不可逆后果，本次申报为否",
+    "note": "No irreversible consequences reported",
     "record": 3
   },
   {
     "role": "Exercise duty s04",
-    "system": "回执登记",
-    "function": "分拨中心回单核对",
+    "system": "Hub Receipt Register",
+    "function": "Reconcile sorting hub receipts",
     "after": 1,
-    "note": "信息保密期，本次申报为一至五年",
+    "note": "Confidentiality period reported as one to five years",
     "record": 4
   },
   {
     "role": "Initial report s03",
-    "system": "分件合票",
+    "system": "Parcel Consolidation System",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为合作方",
+    "note": "Network reach reported as partners",
     "record": 5
   },
   {
     "role": "Exercise duty s03",
-    "system": "分件合票",
+    "system": "Parcel Consolidation System",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为内部",
+    "note": "Network reach reported as internal",
     "record": 6
   },
   {
     "role": "Exercise duty s03",
-    "system": "分件合票",
-    "function": "合并分区交单",
+    "system": "Parcel Consolidation System",
+    "function": "Consolidate zone submissions",
     "after": 1,
-    "note": "关键业务，本次申报为是",
+    "note": "Reported as a critical function",
     "record": 7
   },
   {
     "role": "Exercise duty s03",
-    "system": "分件合票",
-    "function": "合并分区交单",
+    "system": "Parcel Consolidation System",
+    "function": "Consolidate zone submissions",
     "after": 1,
-    "note": "不可逆后果，本次申报为否",
+    "note": "No irreversible consequences reported",
     "record": 8
   },
   {
     "role": "Exercise duty s03",
-    "system": "分件合票",
-    "function": "合并分区交单",
+    "system": "Parcel Consolidation System",
+    "function": "Consolidate zone submissions",
     "after": 1,
-    "note": "中断影响，本次申报为中等",
+    "note": "Interruption impact reported as moderate",
     "record": 9
   },
   {
     "role": "Exercise duty s05",
-    "system": "原件柜",
-    "function": "保留原版件数凭据",
+    "system": "Parcel Evidence Archive",
+    "function": "Retain original parcel count records",
     "after": 1,
-    "note": "信息保密期，本次申报为超过五年",
+    "note": "Confidentiality period reported as more than five years",
     "record": 10
   },
   {
     "role": "Exercise duty s05",
-    "system": "原件柜",
-    "function": "保留原版件数凭据",
+    "system": "Parcel Evidence Archive",
+    "function": "Retain original parcel count records",
     "after": 1,
-    "note": "撤回上次关于信息保密期的申报",
+    "note": "Withdraw the previous statement about the confidentiality period",
     "record": 11
   },
   {
     "role": "Exercise duty s05",
-    "system": "原件柜",
-    "function": "保留原版件数凭据",
+    "system": "Parcel Evidence Archive",
+    "function": "Retain original parcel count records",
     "after": 1,
-    "note": "信息保密期，本次申报为一至五年",
+    "note": "Confidentiality period reported as one to five years",
     "record": 12
   },
   {
     "role": "Exercise duty s05",
-    "system": "原件柜",
+    "system": "Parcel Evidence Archive",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为内部",
+    "note": "Network reach reported as internal",
     "record": 13
   }
 ]

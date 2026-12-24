@@ -4,12 +4,12 @@
     "issuer": "K-OLD",
     "event": "10-26 10:15"
   },
-  "18乙": {
+  "18B": {
     "version": "9.18-rc",
     "issuer": "K-NEW",
     "event": "12-14 12:15"
   },
-  "18丙": {
+  "18C": {
     "version": "9.18",
     "issuer": "K-NEW",
     "event": "12-15 03:10"

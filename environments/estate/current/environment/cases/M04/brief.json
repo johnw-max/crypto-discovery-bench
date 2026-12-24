@@ -2,26 +2,26 @@
   "systems": [
     {
       "id": "s01",
-      "name": "供应凭单验收"
+      "name": "Supplier Capacity Voucher System"
     },
     {
       "id": "s02",
-      "name": "分时申报与中标登记"
+      "name": "Interval Capacity Trading System"
     },
     {
       "id": "s03",
-      "name": "中标账及索引恢复"
+      "name": "Award Recovery Verification System"
     },
     {
       "id": "s04",
-      "name": "小时容量估算"
+      "name": "Hourly Capacity Forecast Service"
     }
   ],
-  "context": "12 月 16 日 09:00 UTC 结班复核光伏和储能两类容量凭单、市场回函及连续性记录。申报台不下发设备指令。",
+  "context": "At the end of the shift at 09:00 UTC on 16 December, review solar and storage capacity vouchers, market responses and continuity records. The offer desk issues no equipment commands.",
   "functions": {
-    "s01": "供应容量凭单核验",
-    "s02": "时段申报与中标签回",
-    "s03": "中标与去重簿恢复",
-    "s04": "小时容量估计"
+    "s01": "Verify supplier capacity vouchers",
+    "s02": "Submit interval offers and record award confirmations",
+    "s03": "Recover the award register and duplicate index",
+    "s04": "Estimate hourly capacity"
   }
 }

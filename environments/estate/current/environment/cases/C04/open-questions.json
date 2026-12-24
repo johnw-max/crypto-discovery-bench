@@ -1,25 +1,25 @@
 [
   {
-    "system": "岸区接入",
-    "function": "岸区监管件提交",
+    "system": "Coastal Report Gateway",
+    "function": "Submit regulatory reports in the coastal region",
     "field": "consequence",
     "received": false
   },
   {
-    "system": "岸区接入",
-    "function": "岸区监管件提交",
+    "system": "Coastal Report Gateway",
+    "function": "Submit regulatory reports in the coastal region",
     "field": "irreversible",
     "received": false
   },
   {
-    "system": "岸区投递桥",
-    "function": "岸区待投递件处理",
+    "system": "Coastal Delivery Bridge",
+    "function": "Process queued coastal reports",
     "field": "consequence",
     "received": false
   },
   {
-    "system": "岸区投递桥",
-    "function": "岸区待投递件处理",
+    "system": "Coastal Delivery Bridge",
+    "function": "Process queued coastal reports",
     "field": "irreversible",
     "received": false
   }

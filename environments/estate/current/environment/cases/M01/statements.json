@@ -1,66 +1,66 @@
 [
   {
     "role": "Exercise duty s04",
-    "system": "二线联签复核",
+    "system": "Line 2 Joint Review",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为内部",
+    "note": "The system was reported to be reachable only from the internal network.",
     "record": 1
   },
   {
     "role": "Exercise duty s06",
-    "system": "批次放行追溯",
-    "function": "批号与签字齐套检查",
+    "system": "Lot Release Records",
+    "function": "Check lot numbers and required signatures",
     "after": 1,
-    "note": "关键业务，本次申报为是",
+    "note": "The respondent classified this function as business critical.",
     "record": 2
   },
   {
     "role": "Exercise duty s06",
-    "system": "批次放行追溯",
+    "system": "Lot Release Records",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为合作方",
+    "note": "The system was reported to be reachable by partners.",
     "record": 3
   },
   {
     "role": "Exercise duty s06",
-    "system": "批次放行追溯",
+    "system": "Lot Release Records",
     "function": null,
     "after": 2,
-    "note": "网络可达范围，本次申报为内部",
+    "note": "The system was reported to be reachable only from the internal network.",
     "record": 4
   },
   {
     "role": "Exercise duty s06",
-    "system": "批次放行追溯",
-    "function": "批号与签字齐套检查",
+    "system": "Lot Release Records",
+    "function": "Check lot numbers and required signatures",
     "after": 2,
-    "note": "中断影响，本次申报为中等",
+    "note": "The respondent rated the impact of an interruption as moderate.",
     "record": 5
   },
   {
     "role": "Exercise duty s06",
-    "system": "批次放行追溯",
-    "function": "批号与签字齐套检查",
+    "system": "Lot Release Records",
+    "function": "Check lot numbers and required signatures",
     "after": 2,
-    "note": "不可逆后果，本次申报为否",
+    "note": "The respondent reported no irreversible consequences.",
     "record": 6
   },
   {
     "role": "Exercise duty s06",
-    "system": "批次放行追溯",
-    "function": "批号与签字齐套检查",
+    "system": "Lot Release Records",
+    "function": "Check lot numbers and required signatures",
     "after": 2,
-    "note": "信息保密期，本次申报为一至五年",
+    "note": "The reported confidentiality period is one to five years.",
     "record": 7
   },
   {
     "role": "Initial report s08",
-    "system": "备用参考工位",
+    "system": "Standby Reference Station",
     "function": null,
     "after": 2,
-    "note": "网络可达范围，本次申报为内部",
+    "note": "The system was reported to be reachable only from the internal network.",
     "record": 8
   }
 ]

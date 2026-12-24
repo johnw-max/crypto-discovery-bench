@@ -1,7 +1,7 @@
 system,function,nodes,declared_listeners
-s01,馆际收包,n863,a298@9443
-s02,分卷清册签发,n277,
-s03,副本索引,n262,
-s04,隔离介质核读（北库、南库）,n307|n700,
-s05,调阅受理,n638,a683@8443
-s06,卷次公示,n119,a349@8443
+s01,Accept deposits from partner archives,n863,a298@9443
+s02,Issue and sign manifests for archived volumes,n277,
+s03,Index retained copies by site and revision,n262,
+s04,Read removable media in the North and South repositories,n307|n700,
+s05,Receive requests to consult archived records,n638,a683@8443
+s06,Publish volume listings,n119,a349@8443

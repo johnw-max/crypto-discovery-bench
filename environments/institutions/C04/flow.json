@@ -1,9 +1,9 @@
 {
   "sender": "n975",
   "receiver": "n371",
-  "from": "岸区接入",
-  "to": "岸区投递桥",
-  "relation": "岸区前门按连接交接文件版本，投递桥按本区终端路由并核对出站流水",
+  "from": "Coastal Report Gateway",
+  "to": "Coastal Delivery Bridge",
+  "relation": "Coastal Report Gateway supplies a file version for each connection. Coastal Delivery Bridge routes each file by terminal within the region and checks its outbound register.",
   "origin": [
     "business/inputs.json",
     "notes-1.json"
@@ -14,7 +14,7 @@
       "input": {
         "links": [
           [
-            "岸",
+            "Coast",
             11,
             "17",
             "08:06",
@@ -23,7 +23,7 @@
         ],
         "uploads": [
           [
-            "岸",
+            "Coast",
             11,
             "08",
             5
@@ -31,31 +31,31 @@
         ]
       },
       "context": {
-        "region": "岸",
+        "region": "Coast",
         "format": 5,
         "routes": [
           [
-            "岸",
+            "Coast",
             "17",
-            "甲",
+            "A",
             7
           ],
           [
-            "岸",
+            "Coast",
             "04",
-            "乙",
+            "B",
             8
           ],
           [
-            "岛",
+            "Island",
             "17",
-            "丙",
+            "C",
             7
           ]
         ],
         "localDispatch": [
           [
-            "岸",
+            "Coast",
             7,
             11,
             "08",
@@ -70,21 +70,21 @@
       "input": {
         "links": [
           [
-            "岸",
+            "Coast",
             11,
             "17",
             "08:06",
             "hybrid"
           ],
           [
-            "岸",
+            "Coast",
             12,
             "04",
             "08:08",
             "X25519"
           ],
           [
-            "岸",
+            "Coast",
             13,
             "04",
             "08:13",
@@ -93,19 +93,19 @@
         ],
         "uploads": [
           [
-            "岸",
+            "Coast",
             11,
             "08",
             5
           ],
           [
-            "岸",
+            "Coast",
             12,
             "09",
             6
           ],
           [
-            "岸",
+            "Coast",
             13,
             "10",
             5
@@ -113,31 +113,31 @@
         ]
       },
       "context": {
-        "region": "岸",
+        "region": "Coast",
         "format": 5,
         "routes": [
           [
-            "岸",
+            "Coast",
             "17",
-            "甲",
+            "A",
             7
           ],
           [
-            "岸",
+            "Coast",
             "04",
-            "乙",
+            "B",
             8
           ],
           [
-            "岛",
+            "Island",
             "17",
-            "丙",
+            "C",
             7
           ]
         ],
         "localDispatch": [
           [
-            "岸",
+            "Coast",
             7,
             11,
             "08",
@@ -145,7 +145,7 @@
             "X25519"
           ],
           [
-            "岸",
+            "Coast",
             8,
             13,
             "10",

@@ -1,4 +1,4 @@
-'''本期公布、迟到补传与实验封套是三条不同账务路径。'''
+'''Current-cycle postings, late adjustments and laboratory envelopes follow different billing paths.'''
 
 
 def receive(message, context):

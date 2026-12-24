@@ -1,4 +1,4 @@
-'''报送岗在本地控制表中按批次、应答号核销清算应答。'''
+'''Reporting desk intake for a settlement batch.'''
 
 
 def receive(message, context):

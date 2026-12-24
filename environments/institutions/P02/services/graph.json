@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "decisions",
-      "title": "开放审核原次记录",
+      "title": "Access Decision Log",
       "parents": [],
       "mode": "tls",
       "inputs": [
@@ -11,7 +11,7 @@
     },
     {
       "id": "registrations",
-      "title": "衍生件登记簿",
+      "title": "Derivative Copy Register",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -20,7 +20,7 @@
     },
     {
       "id": "certificate-rule",
-      "title": "复制证明和馆内阅读规则",
+      "title": "Reading and Certification Policy",
       "parents": [],
       "mode": "file",
       "data": [
@@ -39,7 +39,7 @@
     },
     {
       "id": "parse-history",
-      "title": "开闭决定的重到折叠",
+      "title": "Decision History Index",
       "parents": [
         "decisions"
       ],
@@ -50,7 +50,7 @@
     },
     {
       "id": "decision-scope",
-      "title": "时点内本版最高决定",
+      "title": "Edition Status Review",
       "parents": [
         "parse-history",
         "registrations"
@@ -60,7 +60,7 @@
     },
     {
       "id": "authorizers",
-      "title": "单双签和开放复制分账",
+      "title": "Reading and Copy Permissions",
       "parents": [
         "decision-scope",
         "certificate-rule"
@@ -70,7 +70,7 @@
     },
     {
       "id": "copy-registry",
-      "title": "本版副本登记匹配",
+      "title": "Copy Registration Check",
       "parents": [
         "registrations"
       ],
@@ -79,7 +79,7 @@
     },
     {
       "id": "copy-desk",
-      "title": "开放证明交班",
+      "title": "Copy Request Handover",
       "parents": [
         "authorizers",
         "copy-registry"

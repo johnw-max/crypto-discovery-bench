@@ -1,9 +1,9 @@
 {
   "sender": "n793",
   "receiver": "n205",
-  "from": "门店柜台",
-  "to": "中心合并",
-  "relation": "山店在复网后外送本地已放行券号，柜台不监听入站；中心再与另一门店的到件记录合并。",
+  "from": "Store Checkout",
+  "to": "Central Voucher Reconciliation",
+  "relation": "The Hill store exports locally accepted voucher serials after reconnecting. The central office merges these submissions with receipts from the Pier store.",
   "origin": [
     "business/terminal.csv",
     "business/merge.csv",
@@ -15,7 +15,7 @@
   ],
   "steps": [
     {
-      "at": "14日07:02 中心收到两店账",
+      "at": "Day 14, 07:02 - both store reports have arrived",
       "input": {
         "store": "H",
         "vouchers": [
@@ -41,7 +41,7 @@
       }
     },
     {
-      "at": "16日山店离线成交后的补报演练",
+      "at": "Day 16 - simulated catch-up after an offline sale at the Hill store",
       "input": {
         "store": "H",
         "vouchers": [
@@ -56,7 +56,7 @@
         "book": {
           "S18": "H1"
         },
-        "received_at": "16 模拟补报",
+        "received_at": "16 simulated catch-up",
         "other_intake": []
       }
     }

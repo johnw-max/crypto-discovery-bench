@@ -1,10 +1,10 @@
 [
   {
-    "system": "标题查询",
+    "system": "Public Title Search",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "标题查询 · 接入维护",
+      "answered_by": "Public Title Search / Network Operations",
       "answers": {
         "reach": "yes"
       }
@@ -12,11 +12,11 @@
     "after_collection": 1
   },
   {
-    "system": "标题查询",
-    "function": "公开索引查询",
+    "system": "Public Title Search",
+    "function": "Search the public index",
     "body": {
       "subject": "function",
-      "answered_by": "标题查询 · 连续性管理",
+      "answered_by": "Public Title Search / Business Continuity",
       "answers": {
         "consequence": "minor"
       }
@@ -24,11 +24,11 @@
     "after_collection": 1
   },
   {
-    "system": "原档保管",
+    "system": "Original Records Custody",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "原档保管 · 接入维护",
+      "answered_by": "Original Records Custody / Network Operations",
       "answers": {
         "reach": "yes"
       }
@@ -36,11 +36,11 @@
     "after_collection": 1
   },
   {
-    "system": "原档保管",
+    "system": "Original Records Custody",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "原档保管 · 接入维护",
+      "answered_by": "Original Records Custody / Network Operations",
       "answers": {
         "reach": ""
       }
@@ -48,11 +48,11 @@
     "after_collection": 1
   },
   {
-    "system": "原档保管",
+    "system": "Original Records Custody",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "原档保管 · 接入维护",
+      "answered_by": "Original Records Custody / Network Operations",
       "answers": {
         "reach": "internal"
       }
@@ -60,11 +60,11 @@
     "after_collection": 1
   },
   {
-    "system": "原档保管",
-    "function": "原件封存与查验",
+    "system": "Original Records Custody",
+    "function": "Seal and verify original records",
     "body": {
       "subject": "function",
-      "answered_by": "原档保管 · 档案岗",
+      "answered_by": "Original Records Custody / Records Management",
       "answers": {
         "sensitive": ">5"
       }
@@ -72,11 +72,11 @@
     "after_collection": 1
   },
   {
-    "system": "原档保管",
-    "function": "原件封存与查验",
+    "system": "Original Records Custody",
+    "function": "Seal and verify original records",
     "body": {
       "subject": "function",
-      "answered_by": "原档保管 · 连续性管理",
+      "answered_by": "Original Records Custody / Business Continuity",
       "answers": {
         "consequence": "high"
       }
@@ -84,11 +84,11 @@
     "after_collection": 1
   },
   {
-    "system": "复制件证明",
-    "function": "签发查档复制证明",
+    "system": "Copy Certification",
+    "function": "Issue certificates for archival copies",
     "body": {
       "subject": "function",
-      "answered_by": "复制件证明 · 档案岗",
+      "answered_by": "Copy Certification / Records Management",
       "answers": {
         "verify_until": "2036"
       }
@@ -96,11 +96,11 @@
     "after_collection": 1
   },
   {
-    "system": "复制件证明",
-    "function": "签发查档复制证明",
+    "system": "Copy Certification",
+    "function": "Issue certificates for archival copies",
     "body": {
       "subject": "function",
-      "answered_by": "复制件证明 · 连续性管理",
+      "answered_by": "Copy Certification / Business Continuity",
       "answers": {
         "irreversible": "no"
       }
@@ -108,11 +108,11 @@
     "after_collection": 1
   },
   {
-    "system": "复制件证明",
-    "function": "签发查档复制证明",
+    "system": "Copy Certification",
+    "function": "Issue certificates for archival copies",
     "body": {
       "subject": "function",
-      "answered_by": "复制件证明 · 连续性管理",
+      "answered_by": "Copy Certification / Business Continuity",
       "answers": {
         "consequence": "medium"
       }
@@ -120,11 +120,11 @@
     "after_collection": 1
   },
   {
-    "system": "馆内阅览（主席位、研究席）",
+    "system": "Reading Room Access (Main and Research Desks)",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "馆内阅览（主席位、研究席） · 接入维护",
+      "answered_by": "Reading Room Access (Main and Research Desks) / Network Operations",
       "answers": {
         "reach": "internal"
       }
@@ -132,11 +132,11 @@
     "after_collection": 1
   },
   {
-    "system": "开放审核原次记录",
+    "system": "Access Decision Log",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "开放审核原次记录值班组",
+      "answered_by": "Access Decision Log Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -144,11 +144,11 @@
     "after_collection": 2
   },
   {
-    "system": "衍生件登记簿",
+    "system": "Derivative Copy Register",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "衍生件登记簿值班组",
+      "answered_by": "Derivative Copy Register Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -156,11 +156,11 @@
     "after_collection": 1
   },
   {
-    "system": "复制证明和馆内阅读规则",
+    "system": "Reading and Certification Policy",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "复制证明和馆内阅读规则值班组",
+      "answered_by": "Reading and Certification Policy Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -168,11 +168,11 @@
     "after_collection": 1
   },
   {
-    "system": "开闭决定的重到折叠",
+    "system": "Decision History Index",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "开闭决定的重到折叠值班组",
+      "answered_by": "Decision History Index Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -180,11 +180,11 @@
     "after_collection": 2
   },
   {
-    "system": "时点内本版最高决定",
+    "system": "Edition Status Review",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "时点内本版最高决定值班组",
+      "answered_by": "Edition Status Review Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -192,11 +192,11 @@
     "after_collection": 2
   },
   {
-    "system": "单双签和开放复制分账",
+    "system": "Reading and Copy Permissions",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "单双签和开放复制分账值班组",
+      "answered_by": "Reading and Copy Permissions Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -204,11 +204,11 @@
     "after_collection": 2
   },
   {
-    "system": "本版副本登记匹配",
+    "system": "Copy Registration Check",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "本版副本登记匹配值班组",
+      "answered_by": "Copy Registration Check Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -216,11 +216,11 @@
     "after_collection": 2
   },
   {
-    "system": "开放证明交班",
+    "system": "Copy Request Handover",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "开放证明交班值班组",
+      "answered_by": "Copy Request Handover Duty Team",
       "answers": {
         "reach": "internal"
       }

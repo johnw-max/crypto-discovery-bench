@@ -1,74 +1,74 @@
 [
   {
     "role": "Exercise duty s02",
-    "system": "门店柜台",
+    "system": "Store Checkout",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为内部",
+    "note": "Reported network reach: internal",
     "record": 1
   },
   {
     "role": "Exercise duty s02",
-    "system": "门店柜台",
+    "system": "Store Checkout",
     "function": "honour coupons without uplink",
     "after": 1,
-    "note": "中断影响，本次申报为中等",
+    "note": "Reported outage impact: moderate",
     "record": 2
   },
   {
     "role": "Exercise duty s04",
-    "system": "客服查询",
+    "system": "Customer Voucher Enquiries",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为是",
+    "note": "Reported public network access: yes",
     "record": 3
   },
   {
     "role": "Exercise duty s03",
-    "system": "中心合并",
+    "system": "Central Voucher Reconciliation",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为内部",
+    "note": "Reported network reach: internal",
     "record": 4
   },
   {
     "role": "Exercise duty s03",
-    "system": "中心合并",
+    "system": "Central Voucher Reconciliation",
     "function": "merge redeemed serials",
     "after": 1,
-    "note": "关键业务，本次申报为否",
+    "note": "Reported as noncritical",
     "record": 5
   },
   {
     "role": "Exercise duty s03",
-    "system": "中心合并",
+    "system": "Central Voucher Reconciliation",
     "function": "merge redeemed serials",
     "after": 1,
-    "note": "信息保密期，本次申报为不足一年",
+    "note": "Reported confidentiality period: less than one year",
     "record": 6
   },
   {
     "role": "Exercise duty s01",
-    "system": "制券台",
+    "system": "Voucher Issuance",
     "function": "issue weekend vouchers",
     "after": 1,
-    "note": "核验截止年，本次申报为2028",
+    "note": "Reported verification deadline: 2028",
     "record": 7
   },
   {
     "role": "Exercise duty s03",
-    "system": "中心合并",
+    "system": "Central Voucher Reconciliation",
     "function": "merge redeemed serials",
     "after": 1,
-    "note": "不可逆后果，本次申报为否",
+    "note": "No irreversible consequences reported",
     "record": 8
   },
   {
-    "role": "门店差额会计",
-    "system": "中心合并",
+    "role": "Store Reconciliation Accountant",
+    "system": "Central Voucher Reconciliation",
     "function": "Resolve duplicate serials",
     "after": 2,
-    "note": "跨店差额表只见券号，和对账明细一样保护半年。",
+    "note": "The cross-store discrepancy report contains only voucher serials. Protect it for six months, as for reconciliation records.",
     "record": "additional"
   }
 ]

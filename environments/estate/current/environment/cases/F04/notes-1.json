@@ -1,37 +1,37 @@
 [
   {
     "id": "b01",
-    "source": "12月15日变更记录",
-    "fact": "18:48保单与平台两岗批准23:00至次日零点仅由s01按第二代身份签新保单。19:40外部签发准备尚为草案。20:00财务与清算方限定第二代赔款签章在测试环境联调，正式授权待签。"
+    "source": "December 15 change log",
+    "fact": "At 18:48, policy and platform staff approved use of the second-generation identity solely by s01 to sign new policies from 23:00 to midnight. At 19:40, arrangements for external issuance were still in draft. At 20:00, Finance and the clearing partner restricted the second-generation payout signing profile to integration testing in the test environment. Formal authorization was still awaiting signature."
   },
   {
     "id": "b02",
-    "source": "业务签章流水",
-    "fact": "正式环境23:20保单418用第二代保单身份，23:30理赔112用第一代理赔证明身份，23:35赔款097用第二代支付身份，三笔均为签名请求。"
+    "source": "Business signing log",
+    "fact": "The production log records three signing requests: policy 418 at 23:20 with the second-generation policy identity, claim 112 at 23:30 with the first-generation claim certificate identity, and payout 097 at 23:35 with the second-generation payment identity."
   },
   {
     "id": "b03",
-    "source": "平台审计",
-    "fact": "同一平台记录正式签名完成。23:35调用者s03，支付二代，097，ECDSA-P256。23:20调用者s01，保单二代，418，RSA-PSS-SHA256。23:30调用者s02，理赔一代，112，RSA-PSS-SHA256。"
+    "source": "Signing service audit",
+    "fact": "The same platform logged completed production signatures. At 23:35 caller s03 used Payment v2 for 097 with ECDSA-P256. At 23:20 caller s01 used Policy v2 for 418 with RSA-PSS-SHA256. At 23:30 caller s02 used Claims v1 for 112 with RSA-PSS-SHA256."
   },
   {
     "id": "b04",
-    "source": "档案作业",
-    "fact": "23:45档案岗核验一代保单旧件，23:50核验一代支付旧件。同时测试台以一代保单身份签测试记录000。档案岗要求旧保单与付款回执继续可验。"
+    "source": "Archive operations",
+    "fact": "The archive desk verified a legacy Policy v1 record at 23:45 and a legacy Payment v1 record at 23:50. During the same period the test bench signed test record 000 with Policy v1. The archive desk requires continued verification of old policies and payment receipts."
   },
   {
     "id": "b05",
-    "source": "保单与理赔",
-    "fact": "新发保单的原签名验证须维持至2046年，旧件未定统一期限。保单签章异常转人工能在当班处理。理赔证明全面停发将耽误申报，22:00评审仍未定级。"
+    "source": "Policy and claims operations",
+    "fact": "Original signatures on newly issued policies must remain verifiable through 2046. No uniform period has been set for older records. Staff can resolve policy signing exceptions manually within the shift. A complete halt to claim certificate issuance would delay filings. The 22:00 review left the classification open."
   },
   {
     "id": "b06",
-    "source": "财务",
-    "fact": "错误的指令可逐笔撤回重制，付款前还有足够时间向银行逐项对账。内部签章无法直接调拨资金。"
+    "source": "Finance",
+    "fact": "Staff can withdraw and reissue incorrect instructions one at a time. There is enough time to reconcile each item with the bank before payment. An internal signature alone cannot move funds."
   },
   {
     "id": "b07",
-    "source": "客户运营",
-    "fact": "客户下载保单的传输副本保密十年，受益人连同健康信息披露按最高级处理。页面无权修改保单。停半天的申请量可由柜面和热线接手，转人工复核不误期。"
+    "source": "Policyholder services",
+    "fact": "Downloaded policy copies require ten years of confidentiality. Disclosure of beneficiary details together with health information carries the highest severity rating. The portal cannot amend a policy. Branches and the hotline can handle half a day of incoming requests, with no missed deadlines for manual review."
   }
 ]

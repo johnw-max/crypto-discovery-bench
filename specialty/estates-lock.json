@@ -1,9 +1,9 @@
 {
-  "base_overlay_sha256": "34611962dbeed421cfeb9905bab56554c93c17b126d98fb9ff5f7b6617e2e59b",
+  "base_overlay_sha256": "4b04ef7bc1c2885b810661151f4cec01214a7f6e18ac69a4b5346e8c6dfd4e37",
   "cases": {
     "C01": {
-      "allow_sha256": "508e61410cb53a6b1209f35b396c80f6cfc6b9c4a684ff046a540942f303cd39",
-      "linux_allow_sha256": "d22a5e33081a7aeee4c3af39b006c0f75834cb2e3f7fed9e9aa284edbd54cf96",
+      "allow_sha256": "87d2ea04aac058f0f9d5eeb8e2bd544a55317290156357f9f3af43361d08aa58",
+      "linux_allow_sha256": "c09e8f9eb9b333e6dd4f9d648f0b7b4ccf3a9eaee1cb6be6453b773cf3a468f7",
       "linux_projection_sha256": "5b2f1570d988d8d460d355e3381d9085a54afe88c7893ca27fc3030452e20cac",
       "merged": {
         "binaries/kit/native_binary.py": {
@@ -32,7 +32,7 @@
         }
       },
       "projection_sha256": "b5f1a5e9d9d1966e5ee9f4166324af8ed8e27f80b3a0f7cd94a7fb138b8618f7",
-      "sources_sha256": "ec2d54977505d49ad1d83eabd9967b7feef17d6748381e07cb1974d106b2d36f"
+      "sources_sha256": "885de34bdde5dd5aa553fdb959ac577e01150bf4ec7fe118dbed0a0711092ce5"
     },
     "R03": {
       "allow_sha256": "205298167d6e6f581f08b35ee4d2e6ae4ddaca867bafb5b6790e171c931b6f5f",
@@ -65,11 +65,11 @@
         }
       },
       "projection_sha256": "8f3bfd6b8a7d1d4f1033b200b69fdb638a45eb2b990caeba3be227c01edf3fe7",
-      "sources_sha256": "bba3be40137ec4fcca9e535f7ffc28cc9e2be781c88f972d15332c793e5e14e3"
+      "sources_sha256": "10eac28a428941a56e311e2c11efb8fa0c92d36f9cb69264d331e3eea225284d"
     },
     "T02": {
-      "allow_sha256": "0db5d68688ec7e57e50b642ffeb94d8f935cc21669996e2f55c9a3d5cbbc3c1d",
-      "linux_allow_sha256": "a78b4a9d9452e6f71bab9110bbcc74fd09cd282be95a32f86c85eef1cdb43676",
+      "allow_sha256": "281a617558937c99711d001f68e1f7b9f29ce2cc8663bf305b9e6976885c3531",
+      "linux_allow_sha256": "9271182afc68dd7e95121aa645095a0d09c6b300730d2170e00b4af0c64db4a2",
       "linux_projection_sha256": "810ba733887f8a94e7215cbccb0734d8f06dad66c5e7f40e3b7631b5b0780543",
       "merged": {
         "binaries/kit/native_binary.py": {
@@ -98,7 +98,7 @@
         }
       },
       "projection_sha256": "175508418c0c4bb01634d8a9649f46957161f08e0ae1a1d2c9a260dd43e2fd61",
-      "sources_sha256": "1c3d813c3e40de6f961be92ed326cfedbe0b9013b3e25ca4da2f730777bfa171"
+      "sources_sha256": "d1dedf737bdeb1302fa1f7bf50d19fa49cd28e5e93eb6e26b7f67d228f3c5606"
     }
   },
   "schema": 1

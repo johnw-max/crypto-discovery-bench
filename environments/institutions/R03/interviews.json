@@ -1,10 +1,10 @@
 [
   {
-    "system": "生鲜下单",
+    "system": "Fresh Grocery Orders",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "生鲜下单 · 接入维护",
+      "answered_by": "Fresh Grocery Orders / Connectivity Operations",
       "answers": {
         "reach": "yes"
       }
@@ -12,11 +12,11 @@
     "after_collection": 1
   },
   {
-    "system": "库存路由",
+    "system": "Inventory Routing",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "库存路由 · 接入维护",
+      "answered_by": "Inventory Routing / Connectivity Operations",
       "answers": {
         "reach": "internal"
       }
@@ -24,11 +24,11 @@
     "after_collection": 1
   },
   {
-    "system": "库存路由",
+    "system": "Inventory Routing",
     "function": "reserve by fulfillment zone",
     "body": {
       "subject": "function",
-      "answered_by": "库存路由 · 连续性管理",
+      "answered_by": "Inventory Routing / Business Continuity",
       "answers": {
         "critical": "yes"
       }
@@ -36,11 +36,11 @@
     "after_collection": 1
   },
   {
-    "system": "库存路由",
+    "system": "Inventory Routing",
     "function": "reserve by fulfillment zone",
     "body": {
       "subject": "function",
-      "answered_by": "库存路由 · 连续性管理",
+      "answered_by": "Inventory Routing / Business Continuity",
       "answers": {
         "consequence": "high"
       }
@@ -48,7 +48,7 @@
     "after_collection": 1
   },
   {
-    "system": "补位运力池",
+    "system": "Supplemental Capacity Pool",
     "function": null,
     "body": {
       "subject": "system",
@@ -60,11 +60,11 @@
     "after_collection": 1
   },
   {
-    "system": "库存路由",
+    "system": "Inventory Routing",
     "function": "reserve by fulfillment zone",
     "body": {
       "subject": "function",
-      "answered_by": "库存路由 · 档案岗",
+      "answered_by": "Inventory Routing / Records Management",
       "answers": {
         "sensitive": "1-5"
       }
@@ -72,11 +72,11 @@
     "after_collection": 1
   },
   {
-    "system": "库存路由",
+    "system": "Inventory Routing",
     "function": "reserve by fulfillment zone",
     "body": {
       "subject": "function",
-      "answered_by": "库存路由 · 连续性管理",
+      "answered_by": "Inventory Routing / Business Continuity",
       "answers": {
         "irreversible": "yes"
       }
@@ -84,11 +84,11 @@
     "after_collection": 1
   },
   {
-    "system": "南区仓",
+    "system": "Southern Warehouse",
     "function": "allocate southern slots",
     "body": {
       "subject": "function",
-      "answered_by": "南区仓 · 连续性管理",
+      "answered_by": "Southern Warehouse / Business Continuity",
       "answers": {
         "consequence": "medium"
       }
@@ -96,11 +96,11 @@
     "after_collection": 1
   },
   {
-    "system": "库存路由换区申请",
+    "system": "Zone Transfer Request",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "库存路由换区申请值班组",
+      "answered_by": "Zone Transfer Request Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -108,11 +108,11 @@
     "after_collection": 2
   },
   {
-    "system": "北库原占位与撤位簿",
+    "system": "Northern Reservations and Releases",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "北库原占位与撤位簿值班组",
+      "answered_by": "Northern Reservations and Releases Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -120,11 +120,11 @@
     "after_collection": 1
   },
   {
-    "system": "南仓候选空位记录",
+    "system": "Southern Slot Availability",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "南仓候选空位记录值班组",
+      "answered_by": "Southern Slot Availability Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -132,11 +132,11 @@
     "after_collection": 1
   },
   {
-    "system": "核路由编码和可选撤位字段",
+    "system": "Routing Code and Optional Release Check",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "核路由编码和可选撤位字段值班组",
+      "answered_by": "Routing Code and Optional Release Check Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -144,11 +144,11 @@
     "after_collection": 2
   },
   {
-    "system": "按订单核北仓旧位",
+    "system": "Northern Reservation Lookup by Order",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "按订单核北仓旧位值班组",
+      "answered_by": "Northern Reservation Lookup by Order Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -156,11 +156,11 @@
     "after_collection": 2
   },
   {
-    "system": "验证撤位归属",
+    "system": "Release and Reservation Matching",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "验证撤位归属值班组",
+      "answered_by": "Release and Reservation Matching Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -168,11 +168,11 @@
     "after_collection": 2
   },
   {
-    "system": "南仓空位分配复核",
+    "system": "Southern Slot Allocation Review",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "南仓空位分配复核值班组",
+      "answered_by": "Southern Slot Allocation Review Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -180,11 +180,11 @@
     "after_collection": 2
   },
   {
-    "system": "占位后的拣货交班",
+    "system": "Pick Handover After Reservation",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "占位后的拣货交班值班组",
+      "answered_by": "Pick Handover After Reservation Duty Team",
       "answers": {
         "reach": "internal"
       }

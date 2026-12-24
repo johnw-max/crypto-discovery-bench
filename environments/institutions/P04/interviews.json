@@ -1,10 +1,10 @@
 [
   {
-    "system": "只读离线复查",
-    "function": "按批次恢复只读副本",
+    "system": "Offline Evidence Review",
+    "function": "Restore a read-only copy of a batch",
     "body": {
       "subject": "function",
-      "answered_by": "只读离线复查 · 档案岗",
+      "answered_by": "Offline Evidence Review - Records Office",
       "answers": {
         "sensitive": ">5"
       }
@@ -12,11 +12,11 @@
     "after_collection": 1
   },
   {
-    "system": "递件窗口",
+    "system": "Bid Submission Portal",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "递件窗口 · 接入维护",
+      "answered_by": "Bid Submission Portal - Access Operations",
       "answers": {
         "reach": "yes"
       }
@@ -24,11 +24,11 @@
     "after_collection": 1
   },
   {
-    "system": "递件窗口",
-    "function": "出具投递时间凭据",
+    "system": "Bid Submission Portal",
+    "function": "Issue proof of submission time",
     "body": {
       "subject": "function",
-      "answered_by": "递件窗口 · 连续性管理",
+      "answered_by": "Bid Submission Portal - Continuity Planning",
       "answers": {
         "critical": "yes"
       }
@@ -36,11 +36,11 @@
     "after_collection": 1
   },
   {
-    "system": "递件窗口",
-    "function": "出具投递时间凭据",
+    "system": "Bid Submission Portal",
+    "function": "Issue proof of submission time",
     "body": {
       "subject": "function",
-      "answered_by": "递件窗口 · 档案岗",
+      "answered_by": "Bid Submission Portal - Records Office",
       "answers": {
         "sensitive": "<1"
       }
@@ -48,11 +48,11 @@
     "after_collection": 1
   },
   {
-    "system": "递件窗口",
-    "function": "出具投递时间凭据",
+    "system": "Bid Submission Portal",
+    "function": "Issue proof of submission time",
     "body": {
       "subject": "function",
-      "answered_by": "递件窗口 · 连续性管理",
+      "answered_by": "Bid Submission Portal - Continuity Planning",
       "answers": {
         "consequence": "high"
       }
@@ -60,11 +60,11 @@
     "after_collection": 1
   },
   {
-    "system": "时间回单登记",
-    "function": "按轮次固化签收顺序",
+    "system": "Bid Receipt Journal",
+    "function": "Record the order of receipt for each round",
     "body": {
       "subject": "function",
-      "answered_by": "时间回单登记 · 档案岗",
+      "answered_by": "Bid Receipt Journal - Records Office",
       "answers": {
         "verify_until": "2036"
       }
@@ -72,11 +72,11 @@
     "after_collection": 1
   },
   {
-    "system": "只读离线复查",
-    "function": "按批次恢复只读副本",
+    "system": "Offline Evidence Review",
+    "function": "Restore a read-only copy of a batch",
     "body": {
       "subject": "function",
-      "answered_by": "只读离线复查 · 档案岗",
+      "answered_by": "Offline Evidence Review - Records Office",
       "answers": {
         "sensitive": ""
       }
@@ -84,11 +84,11 @@
     "after_collection": 1
   },
   {
-    "system": "资格名单复核",
+    "system": "Bidder Eligibility Review",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "资格名单复核 · 接入维护",
+      "answered_by": "Bidder Eligibility Review - Access Operations",
       "answers": {
         "reach": "internal"
       }
@@ -96,11 +96,11 @@
     "after_collection": 1
   },
   {
-    "system": "资格名单复核",
-    "function": "按截止版本对名单",
+    "system": "Bidder Eligibility Review",
+    "function": "Check the bidder list against the revision in effect at the deadline",
     "body": {
       "subject": "function",
-      "answered_by": "资格名单复核 · 连续性管理",
+      "answered_by": "Bidder Eligibility Review - Continuity Planning",
       "answers": {
         "consequence": "medium"
       }
@@ -108,11 +108,11 @@
     "after_collection": 1
   },
   {
-    "system": "资格名单复核",
-    "function": "按截止版本对名单",
+    "system": "Bidder Eligibility Review",
+    "function": "Check the bidder list against the revision in effect at the deadline",
     "body": {
       "subject": "function",
-      "answered_by": "资格名单复核 · 连续性管理",
+      "answered_by": "Bidder Eligibility Review - Continuity Planning",
       "answers": {
         "irreversible": "no"
       }
@@ -120,11 +120,11 @@
     "after_collection": 1
   },
   {
-    "system": "递件窗口",
-    "function": "出具投递时间凭据",
+    "system": "Bid Submission Portal",
+    "function": "Issue proof of submission time",
     "body": {
       "subject": "function",
-      "answered_by": "递件窗口 · 连续性管理",
+      "answered_by": "Bid Submission Portal - Continuity Planning",
       "answers": {
         "irreversible": "yes"
       }
@@ -132,11 +132,11 @@
     "after_collection": 1
   },
   {
-    "system": "公告排版",
-    "function": "编辑预览",
+    "system": "Notice Editor",
+    "function": "Preview public notices",
     "body": {
       "subject": "function",
-      "answered_by": "公告排版 · 连续性管理",
+      "answered_by": "Notice Editor - Continuity Planning",
       "answers": {
         "critical": "no"
       }
@@ -144,11 +144,11 @@
     "after_collection": 1
   },
   {
-    "system": "时间回单登记",
-    "function": "版本截止校核",
+    "system": "Bid Receipt Journal",
+    "function": "Check revision deadlines",
     "body": {
       "subject": "function",
-      "answered_by": "截止规则复核人",
+      "answered_by": "Deadline Review Officer",
       "answers": {
         "critical": "yes"
       }
@@ -156,11 +156,11 @@
     "after_collection": 2
   },
   {
-    "system": "时间回单原始流水",
+    "system": "Receipt Event Log",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "时间回单原始流水值班组",
+      "answered_by": "Receipt Event Log Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -168,11 +168,11 @@
     "after_collection": 2
   },
   {
-    "system": "正式标段公告窗口",
+    "system": "Lot Notice Schedule",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "正式标段公告窗口值班组",
+      "answered_by": "Lot Notice Schedule Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -180,11 +180,11 @@
     "after_collection": 1
   },
   {
-    "system": "正式域封存和独立验签",
+    "system": "Bid Custody and Verification",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "正式域封存和独立验签值班组",
+      "answered_by": "Bid Custody and Verification Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -192,11 +192,11 @@
     "after_collection": 1
   },
   {
-    "system": "时间流水幂等核查",
+    "system": "Duplicate Receipt Check",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "时间流水幂等核查值班组",
+      "answered_by": "Duplicate Receipt Check Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -204,11 +204,11 @@
     "after_collection": 2
   },
   {
-    "system": "修订和截止边界对单",
+    "system": "Submission Window Check",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "修订和截止边界对单值班组",
+      "answered_by": "Submission Window Check Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -216,11 +216,11 @@
     "after_collection": 2
   },
   {
-    "system": "同域回单和内容联合封存",
+    "system": "Sealed File Matching",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "同域回单和内容联合封存值班组",
+      "answered_by": "Sealed File Matching Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -228,11 +228,11 @@
     "after_collection": 2
   },
   {
-    "system": "核签正文含接收时间",
+    "system": "Signed Field Review",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "核签正文含接收时间值班组",
+      "answered_by": "Signed Field Review Duty Team",
       "answers": {
         "reach": "internal"
       }
@@ -240,11 +240,11 @@
     "after_collection": 2
   },
   {
-    "system": "封存交付资格岗",
+    "system": "Eligibility Review Handover",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "封存交付资格岗值班组",
+      "answered_by": "Eligibility Review Handover Duty Team",
       "answers": {
         "reach": "internal"
       }

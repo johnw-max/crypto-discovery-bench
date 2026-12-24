@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "share-book",
-      "title": "分成日账原始流水",
+      "title": "Allocation Intake Service",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -11,7 +11,7 @@
     },
     {
       "id": "approval-desk",
-      "title": "签批台当班登记",
+      "title": "Settlement Approval Register",
       "parents": [],
       "mode": "tls",
       "inputs": [
@@ -20,7 +20,7 @@
     },
     {
       "id": "channel-policy",
-      "title": "银行回执范围记录",
+      "title": "Channel Receipt Policy Library",
       "parents": [],
       "mode": "file",
       "data": [
@@ -39,7 +39,7 @@
     },
     {
       "id": "merchant-net",
-      "title": "按商户逐户抵扣",
+      "title": "Merchant Netting Service",
       "parents": [
         "share-book"
       ],
@@ -48,7 +48,7 @@
     },
     {
       "id": "binary-ledger",
-      "title": "原始借贷诊断复算",
+      "title": "Allocation Reconciliation Service",
       "parents": [
         "merchant-net"
       ],
@@ -59,7 +59,7 @@
     },
     {
       "id": "payable",
-      "title": "只汇总正分成",
+      "title": "Merchant Payables Service",
       "parents": [
         "merchant-net"
       ],
@@ -68,7 +68,7 @@
     },
     {
       "id": "signature-queue",
-      "title": "双岗签批和生产格式",
+      "title": "Batch Approval Queue",
       "parents": [
         "payable",
         "approval-desk",
@@ -79,7 +79,7 @@
     },
     {
       "id": "bank-transfer",
-      "title": "渠道交班与独立银行条件",
+      "title": "Channel Submission Status Service",
       "parents": [
         "signature-queue",
         "channel-policy"

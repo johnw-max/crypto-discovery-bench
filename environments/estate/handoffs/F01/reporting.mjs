@@ -13,7 +13,7 @@ if (!Array.isArray(rows) || !rows.length) throw Error("Empty journal");
 const journalSha256 = createHash("sha256").update(bytes).digest("hex");
 
 // The closing desk's daily control sheet is separate from clearing verification.
-const control = {batch:"11-30", origins:["甲行","网点","乙社"], format:"RSA-PSS-SHA256", reply:411};
+const control = {batch:"11-30", origins:["Bank A","Branch","Credit Union B"], format:"RSA-PSS-SHA256", reply:411};
 const closing = rows.filter(e => e.kind === "close" && e.batch === control.batch);
 const entry = closing[0];
 const assembled = closing.length === 1 && entry.format === control.format

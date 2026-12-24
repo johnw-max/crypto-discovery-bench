@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "dispatch-pass",
-      "title": "调拨签发凭条",
+      "title": "Transfer Pass Register",
       "parents": [],
       "mode": "tls",
       "inputs": [
@@ -11,7 +11,7 @@
     },
     {
       "id": "shelf-book",
-      "title": "目的馆现有占位",
+      "title": "Destination Holds Register",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -20,7 +20,7 @@
     },
     {
       "id": "cancellation",
-      "title": "原占位正式撤销回条",
+      "title": "Cancellation Receipt Intake",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -29,7 +29,7 @@
     },
     {
       "id": "expiry-partition",
-      "title": "核凭条时区和索引帧",
+      "title": "Pass Expiry Index",
       "parents": [
         "dispatch-pass"
       ],
@@ -40,7 +40,7 @@
     },
     {
       "id": "pass-scope",
-      "title": "目的馆和有效期审批核对",
+      "title": "Destination and Validity Check",
       "parents": [
         "dispatch-pass",
         "shelf-book",
@@ -51,7 +51,7 @@
     },
     {
       "id": "old-seat",
-      "title": "同册原占位和序号对单",
+      "title": "Hold Sequence Check",
       "parents": [
         "dispatch-pass",
         "shelf-book"
@@ -61,7 +61,7 @@
     },
     {
       "id": "release-merge",
-      "title": "撤销来源与原位合并",
+      "title": "Cancellation Matching",
       "parents": [
         "cancellation",
         "old-seat"
@@ -71,7 +71,7 @@
     },
     {
       "id": "hold-desk",
-      "title": "馆际占位台",
+      "title": "Interlibrary Hold Processing",
       "parents": [
         "pass-scope",
         "old-seat",

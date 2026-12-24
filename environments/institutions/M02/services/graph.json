@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "sensor-intake",
-      "title": "读数与补传封套核验",
+      "title": "Meter Message Verification Service",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -11,7 +11,7 @@
     },
     {
       "id": "cycle-control",
-      "title": "结算账期基准",
+      "title": "Meter Reading Cycle Management System",
       "parents": [],
       "mode": "tls",
       "inputs": [
@@ -20,7 +20,7 @@
     },
     {
       "id": "posting-ledger",
-      "title": "公布账簿状态快照",
+      "title": "Published Usage Register",
       "parents": [],
       "mode": "file",
       "inputs": [
@@ -29,7 +29,7 @@
     },
     {
       "id": "intake-queues",
-      "title": "现场样本与账期切分",
+      "title": "Meter Reading Routing Service",
       "parents": [
         "sensor-intake",
         "cycle-control"
@@ -39,7 +39,7 @@
     },
     {
       "id": "adjustment-path",
-      "title": "迟到批补传调整",
+      "title": "Late Reading Adjustment System",
       "parents": [
         "intake-queues",
         "posting-ledger"
@@ -49,7 +49,7 @@
     },
     {
       "id": "cycle-post",
-      "title": "当前批公布金额基础计数",
+      "title": "Current Cycle Posting Service",
       "parents": [
         "intake-queues",
         "posting-ledger"
@@ -59,7 +59,7 @@
     },
     {
       "id": "billing-hold",
-      "title": "非本期与未知数量隔离",
+      "title": "Meter Reading Exception Review System",
       "parents": [
         "intake-queues",
         "adjustment-path"
@@ -69,7 +69,7 @@
     },
     {
       "id": "settlement-out",
-      "title": "周期结算与调整队列归档",
+      "title": "Settlement Evidence Archive Service",
       "parents": [
         "cycle-post",
         "adjustment-path",

@@ -1,50 +1,50 @@
 [
   {
     "role": "Exercise duty s02",
-    "system": "家庭终端注册",
+    "system": "Home Gateway Provisioning System",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为内部",
+    "note": "Reported reachability is internal only.",
     "record": 1
   },
   {
     "role": "Exercise duty s02",
-    "system": "家庭终端注册",
-    "function": "ONU开通",
+    "system": "Home Gateway Provisioning System",
+    "function": "Provision optical network units",
     "after": 1,
-    "note": "关键业务，本次申报为是",
+    "note": "The respondent classifies this function as critical.",
     "record": 2
   },
   {
     "role": "Exercise duty s02",
-    "system": "家庭终端注册",
-    "function": "ONU开通",
+    "system": "Home Gateway Provisioning System",
+    "function": "Provision optical network units",
     "after": 1,
-    "note": "信息保密期，本次申报为一至五年",
+    "note": "The reported confidentiality period is one to five years.",
     "record": 3
   },
   {
     "role": "Exercise duty s02",
-    "system": "家庭终端注册",
-    "function": "ONU开通",
+    "system": "Home Gateway Provisioning System",
+    "function": "Provision optical network units",
     "after": 1,
-    "note": "中断影响，本次申报为严重",
+    "note": "The respondent reports severe consequences in an outage.",
     "record": 4
   },
   {
     "role": "Exercise duty s03",
-    "system": "批发授权交接",
+    "system": "Wholesale Broadband Authorisation Gateway",
     "function": null,
     "after": 1,
-    "note": "网络可达范围，本次申报为合作方",
+    "note": "The respondent reports partner access.",
     "record": 5
   },
   {
     "role": "Exercise duty s05",
-    "system": "配置快照恢复",
-    "function": "快照读取",
+    "system": "Access Network Configuration Archive",
+    "function": "Read configuration snapshots",
     "after": 1,
-    "note": "中断影响，本次申报为中等",
+    "note": "The respondent reports moderate consequences in an outage.",
     "record": 6
   }
 ]

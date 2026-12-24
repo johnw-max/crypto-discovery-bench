@@ -1,9 +1,9 @@
 {
   "sender": "n206",
   "receiver": "n983",
-  "from": "两站终端入网",
-  "to": "设备用量报送",
-  "relation": "甲站交接逐会话绑定和现场准入记录，报送岗对照库存侧签收和全站月结底单",
+  "from": "Terminal Admission Service",
+  "to": "Device Usage Reporting",
+  "relation": "Site A sends the binding and admission record for each session. The reporting desk reconciles warehouse acknowledgements with the site-wide month-end ledger.",
   "origin": [
     "business/inputs.json",
     "notes-1.json",

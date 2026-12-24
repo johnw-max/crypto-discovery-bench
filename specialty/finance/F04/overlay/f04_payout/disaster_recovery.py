@@ -32,7 +32,7 @@ class DisasterRecovery:
             reader=csv.DictReader(stream)
             header=reader.fieldnames
             rows=list(reader)
-        targets={"数字档案":("n381","legacy-custody"),"灾备恢复":("n535","legacy-recovery")}
+        targets={"Digital Archive":("n381","legacy-custody"),"Disaster Recovery":("n535","legacy-recovery")}
         for name,(node,app) in targets.items():
             record=[r for r in rows if r["Name"]==name]
             require(len(record)==1 and record[0]["Hosts"]==node,"legacy role registration changed")

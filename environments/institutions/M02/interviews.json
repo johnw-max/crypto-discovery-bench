@@ -1,10 +1,10 @@
 [
   {
-    "system": "读数与补传受理",
+    "system": "Meter Data Intake System",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "读数与补传受理 · 接入维护",
+      "answered_by": "Meter Data Intake System - Access Operations",
       "answers": {
         "reach": "partners"
       }
@@ -12,11 +12,11 @@
     "after_collection": 1
   },
   {
-    "system": "读数与补传受理",
-    "function": "按周期与凭据验收补传",
+    "system": "Meter Data Intake System",
+    "function": "Validate resubmitted readings against billing cycles and supporting records",
     "body": {
       "subject": "function",
-      "answered_by": "读数与补传受理 · 连续性管理",
+      "answered_by": "Meter Data Intake System - Business Continuity Manager",
       "answers": {
         "critical": "yes"
       }
@@ -24,11 +24,11 @@
     "after_collection": 1
   },
   {
-    "system": "争议原件保全",
-    "function": "客户争议凭据回查",
+    "system": "Metering Evidence Archive",
+    "function": "Retrieve original records for customer disputes",
     "body": {
       "subject": "function",
-      "answered_by": "争议原件保全 · 档案岗",
+      "answered_by": "Metering Evidence Archive - Records Custodian",
       "answers": {
         "sensitive": ">5"
       }
@@ -36,11 +36,11 @@
     "after_collection": 1
   },
   {
-    "system": "读数与补传受理",
-    "function": "按周期与凭据验收补传",
+    "system": "Meter Data Intake System",
+    "function": "Validate resubmitted readings against billing cycles and supporting records",
     "body": {
       "subject": "function",
-      "answered_by": "读数与补传受理 · 连续性管理",
+      "answered_by": "Meter Data Intake System - Business Continuity Manager",
       "answers": {
         "irreversible": "no"
       }
@@ -48,11 +48,11 @@
     "after_collection": 1
   },
   {
-    "system": "读数与补传受理",
-    "function": "按周期与凭据验收补传",
+    "system": "Meter Data Intake System",
+    "function": "Validate resubmitted readings against billing cycles and supporting records",
     "body": {
       "subject": "function",
-      "answered_by": "读数与补传受理 · 连续性管理",
+      "answered_by": "Meter Data Intake System - Business Continuity Manager",
       "answers": {
         "consequence": "high"
       }
@@ -60,11 +60,11 @@
     "after_collection": 1
   },
   {
-    "system": "争议原件保全",
-    "function": "客户争议凭据回查",
+    "system": "Metering Evidence Archive",
+    "function": "Retrieve original records for customer disputes",
     "body": {
       "subject": "function",
-      "answered_by": "争议原件保全 · 档案岗",
+      "answered_by": "Metering Evidence Archive - Records Custodian",
       "answers": {
         "sensitive": ""
       }
@@ -72,11 +72,11 @@
     "after_collection": 2
   },
   {
-    "system": "读数与补传受理",
-    "function": "按周期与凭据验收补传",
+    "system": "Meter Data Intake System",
+    "function": "Validate resubmitted readings against billing cycles and supporting records",
     "body": {
       "subject": "function",
-      "answered_by": "读数与补传受理 · 档案岗",
+      "answered_by": "Meter Data Intake System - Records Custodian",
       "answers": {
         "sensitive": "1-5"
       }
@@ -84,11 +84,11 @@
     "after_collection": 2
   },
   {
-    "system": "停供消息网站",
+    "system": "Service Interruption Notice Portal",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "停供消息网站 · 接入维护",
+      "answered_by": "Service Interruption Notice Portal - Access Operations",
       "answers": {
         "reach": "yes"
       }
@@ -96,11 +96,11 @@
     "after_collection": 2
   },
   {
-    "system": "读数与补传封套核验",
+    "system": "Meter Message Verification Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "读数与补传封套核验值班组",
+      "answered_by": "Meter Data Intake Team",
       "answers": {
         "reach": "internal"
       }
@@ -108,11 +108,11 @@
     "after_collection": 1
   },
   {
-    "system": "结算账期基准",
+    "system": "Meter Reading Cycle Management System",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "结算账期基准值班组",
+      "answered_by": "Metering Planning Team",
       "answers": {
         "reach": "internal"
       }
@@ -120,11 +120,11 @@
     "after_collection": 2
   },
   {
-    "system": "公布账簿状态快照",
+    "system": "Published Usage Register",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "公布账簿状态快照值班组",
+      "answered_by": "Billing Publication Team",
       "answers": {
         "reach": "internal"
       }
@@ -132,11 +132,11 @@
     "after_collection": 1
   },
   {
-    "system": "现场样本与账期切分",
+    "system": "Meter Reading Routing Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "现场样本与账期切分值班组",
+      "answered_by": "Meter Data Intake Team",
       "answers": {
         "reach": "internal"
       }
@@ -144,11 +144,11 @@
     "after_collection": 2
   },
   {
-    "system": "迟到批补传调整",
+    "system": "Late Reading Adjustment System",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "迟到批补传调整值班组",
+      "answered_by": "Metering Adjustments Team",
       "answers": {
         "reach": "internal"
       }
@@ -156,11 +156,11 @@
     "after_collection": 2
   },
   {
-    "system": "当前批公布金额基础计数",
+    "system": "Current Cycle Posting Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "当前批公布金额基础计数值班组",
+      "answered_by": "Usage Settlement Team",
       "answers": {
         "reach": "internal"
       }
@@ -168,11 +168,11 @@
     "after_collection": 2
   },
   {
-    "system": "非本期与未知数量隔离",
+    "system": "Meter Reading Exception Review System",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "非本期与未知数量隔离值班组",
+      "answered_by": "Metering Audit Team",
       "answers": {
         "reach": "internal"
       }
@@ -180,11 +180,11 @@
     "after_collection": 1
   },
   {
-    "system": "周期结算与调整队列归档",
+    "system": "Settlement Evidence Archive Service",
     "function": null,
     "body": {
       "subject": "system",
-      "answered_by": "周期结算与调整队列归档值班组",
+      "answered_by": "Settlement Records Team",
       "answers": {
         "reach": "internal"
       }

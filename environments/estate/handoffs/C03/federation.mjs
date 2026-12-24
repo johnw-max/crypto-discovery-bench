@@ -21,7 +21,7 @@ for (const assertion of assertions) {
   const matches = e => e.recipient === recipient && e.number === number;
   const cache = rows.filter(e => e.kind === "desktop_lookup" && e.number === number);
   const ackCount = acks.filter(matches).length;
-  const cacheMatch = recipient === "甲" ?
+  const cacheMatch = recipient === "Desk-A" ?
     cache.length === 1 && cache[0].values.includes(issuer) : null;
   const destination = assertions.filter(matches).length === 1 && ackCount === 1 && cacheMatch !== false
     ? reconciled : pending;

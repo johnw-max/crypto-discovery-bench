@@ -1,32 +1,32 @@
 [
   {
     "id": "b01",
-    "source": "履约合同",
-    "fact": "按站点、箱号、本次封条核逐条签名，3到8度含边界。重号同值算一次，冲突或缺号转人工。回签和序列齐全才送复核。"
+    "source": "Fulfillment contract",
+    "fact": "Verify each reading signature against the site, box number and current seal. The permitted range is 3 to 8 degrees Celsius, inclusive. Count identical readings at the same sequence number once. Refer gaps and conflicting readings for manual handling. Send the shipment for review only when the sequence is complete and the signed store receipt is on file."
   },
   {
     "id": "b02",
-    "source": "到件明细",
-    "fact": "北库 X3 封条 N6 应收10至12，先见10为5度、12为6度。06时01分所收回单写的是 N5。"
+    "source": "Arrival register",
+    "fact": "The North warehouse expects readings 10 through 12 for box X3 under seal N6. The first readings received were 10 at 5 degrees Celsius and 12 at 6 degrees Celsius. The receipt that arrived at 06:01 lists seal N5."
   },
   {
     "id": "b03",
-    "source": "南库摘要",
-    "fact": "南库 X3 封条 S7 应收1和2，分别5度、10度。06时10分收本次回单。"
+    "source": "South warehouse summary",
+    "fact": "The South warehouse expects readings 1 and 2 for box X3 under seal S7. The readings were 5 and 10 degrees Celsius, respectively. The receipt for this seal arrived at 06:10."
   },
   {
     "id": "b04",
-    "source": "收件访谈",
-    "fact": "仅签约门店可直达签收端，地址与进量保密两年。线上全停可用双联纸件40分钟内续签，容忍两小时。材料标签 sensor 表示记录器，store 表示门店。"
+    "source": "Store receipt interview",
+    "fact": "Only stores under contract can access the receipt endpoint directly. Store addresses and incoming volumes remain confidential for two years. If the online service stops completely, staff can resume signing within 40 minutes using paper forms in duplicate. The maximum tolerable outage is two hours. The label sensor denotes the logger and store denotes the store."
   },
   {
     "id": "b05",
-    "source": "补录访问复核",
-    "fact": "值守撤回承运人可直传的初报。实际由本库员工在内网补传。可延一班，未齐的箱留待核区。"
+    "source": "Late submission access review",
+    "fact": "The duty team withdrew its initial report that carriers could upload readings directly. Local warehouse staff submit late readings over the internal network. Submission can wait one shift. Boxes with incomplete records stay in the holding area for review."
   },
   {
     "id": "b06",
-    "source": "验核预案访谈",
-    "fact": "验核室只接内网。整体失信后纸联也须等，恢复需两小时，最多能停40分钟，两库均受影响。"
+    "source": "Verification continuity interview",
+    "fact": "The verification desk accepts internal network connections only. If staff can no longer trust any verification records, even paper copies must wait. Recovery takes two hours. Both warehouses are affected and can tolerate no more than 40 minutes of downtime."
   }
 ]
