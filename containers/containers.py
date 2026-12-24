@@ -14,6 +14,7 @@ import estate
 import handoff
 import lab
 import services
+import profile_source
 from lifecycle import FixedEngine, configure_images, remove_owned
 
 VALID = [f"{group}{slot:02d}" for group in "FCTMHPRL" for slot in range(1, 5)]
@@ -95,6 +96,7 @@ def prepare(args):
         temp = Path(scratch)
         installed = temp / "prepared"
         installed.mkdir()
+        deployed_pins = profile_source.for_cases(root, observed, cases, source_pins_map, temp)
         role = lab.build(go, lab.KIT / "role.go", temp / "lab", args.arch, temp)
         node = lab.build(go, lab.KIT / "estate.go", temp / "estate", args.arch, temp)
         shared = {"lab": role, "estate": node, "etc/passwd": b"fixture:x:65532:65532:Synthetic fixture:/work:/nonexistent\n",
@@ -124,7 +126,7 @@ def prepare(args):
                 (here / f"round-{number}.json").write_bytes(document)
             lab.record(here / "plan.json", plan)
             archive_plan = channels.plan_source(root, observed, here) if sites else None
-            node_plan = estate.inputs(observed / tag, plan, set(source_pins_map.values()), graph)
+            node_plan = estate.inputs(observed / tag, plan, deployed_pins[tag], graph)
             node_plan["nodes"] = align_nodes(node_plan, archive_plan)
             services.bind_roles(graph, node_plan["nodes"])
             if graph is not None:

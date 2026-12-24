@@ -56,7 +56,7 @@
     },
     {
       "path": "containers/containers.py",
-      "sha256": "fd6d8fbb3cae4f0410be7230e43b78a27509943be788a684e585fdca34c8c486",
+      "sha256": "241c441c3ee14c4a69ff57ba6ede4a42c94a5c31e67e49adfed0bd61c44bf747",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
@@ -93,6 +93,12 @@
     {
       "path": "containers/lifecycle.py",
       "sha256": "4eee3f465b4413227c83aa62e4ede65661c7e33bb45184f7a2af9206cd08a898",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
+    },
+    {
+      "path": "containers/profile_source.py",
+      "sha256": "025daa03dc539b261e709c13dd22d4f82ff04cbe9b8e30916c59bbb195f15df0",
       "license": "MIT",
       "origin": "Original simulation or validation code"
     },
@@ -179,6 +185,12 @@
       "license": "MIT",
       "origin": "Original simulation or validation code",
       "sha256": "dac657d09feb81a503adf3f5f244748cdd3b7eef72e7a0ada3e516286a592ac0"
+    },
+    {
+      "path": "containers/test_profile_source.py",
+      "sha256": "ca26602b93460e57de0a6e2264d9aa0d9daf425336e59144ce78b992f3192b54",
+      "license": "MIT",
+      "origin": "Original simulation or validation code"
     },
     {
       "path": "containers/test_remote_reference_client.py",
