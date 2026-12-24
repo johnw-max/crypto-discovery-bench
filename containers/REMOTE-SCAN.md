@@ -4,6 +4,61 @@ The existing Linux runner remains the default. Native observations, preparation,
 
 现有 Linux runner 默认流程不变。增加的可选访问层只在当前机构、当前轮次的独占内部 Docker 网络内提供扫描目标。它不是某个产品的专属接口，外部扫描工具需要独立采集、保留原始证据。
 
+## Remote collection quick start
+
+Use the remote session launcher to select an institution, prepare it with the common Linux toolchain and hold its two collection checkpoints open. The launcher does not require native Go, GCC or OpenSSL on the host, and does not require a product-specific adapter. It needs Python 3.11+ on the host and a trusted local Docker Linux engine. The common preparation runtime is Linux amd64. Windows x64 hosting Linux amd64 is the established base-environment profile; the launcher supports a corresponding local amd64 engine on Linux or Docker Desktop. Apple Silicon requires explicit amd64 preparation emulation, and remains a separate compatibility validation. Native Windows-specific runtime observations are not replaced by this profile.
+
+### 1. Build the local tool images once
+
+From the release checkout, build the common preparation image using the documented pinned toolchain. For the standard SSH profile, build the access layer from a locally available, reviewed Ubuntu 24.04 image (or supply a compatible reviewed local access image with the CLI). These build commands fetch the documented pinned or signed upstream packages only when explicitly invoked. The session launcher never pulls images or installs packages.
+
+    docker build --platform linux/amd64 -f portable/Dockerfile -t crypto-bench-linux:local .
+    docker build --pull=false --build-arg BASE=ubuntu:24.04 -f containers/remote-access-base.Dockerfile -t fixture-access-base:local containers
+
+If using a named Docker context, use it consistently for these commands and the following launcher. The launcher resolves and records each exact local image ID before use; optionally supply an expected ID with --prep-image-id or --access-base-id. The network-only profile uses the standard scratch runtime and does not require an access-layer image or SSH key.
+
+### 2. Start the selected institution
+
+Supply only the scanner's disposable OpenSSH **public** authorization key. Use the public half of the key that the independently managed collector will present. The private half never belongs to the benchmark. Replace C02 and the external output directory as needed. Run the same command without --execute for read-only preflight.
+
+    python containers/remote_start.py start --case C02 --out ../C02-remote --public-key ../scanner.pub --execute
+
+Use --context to specify your local Docker engine if not using its default context. For a network-only session, replace --public-key with --profile network. Docker assigns a dedicated isolated bridge by default; a checked dedicated private subnet can be supplied with --subnet when network policy requires it. If Docker cannot allocate a bridge because its default address pools are exhausted, select a private subnet with enough addresses that does not overlap existing Docker networks or host routes, and add --subnet with that CIDR. Do not prune unrelated networks to make room. To restrict SSH to particular materialized roles, repeat --access-role. For the explicitly unverified amd64 preparation emulation path on an ARM64 Linux engine, use --allow-amd64-emulation only after confirming engine compatibility.
+
+The launcher validates release bytes, derives and verifies same-release observations in the common preparation runtime, exports the bound prepared bundle, and calls the standard fixture runner. It retains preparation evidence in a separately labeled named volume; the output folder contains session.json, prepared files and the runtime evidence directory. The preparation volume and exact preparation/export container ownership names and labels are recorded in session.json so complete native preparation records can be retained separately and interrupted owned resources can be identified. An optional --prep-memory-mib limit is available for resource-constrained hosts; no additional preparation memory cap is imposed by default.
+
+The session pauses at each READY checkpoint. Give the independent product collector runtime/target-round-1.json and subsequently runtime/target-round-2.json. These connection manifests provide the dedicated network name, observed private role addresses, named protocol listeners and ports/SNI, permitted SSH user/port and pinned host keys, current authorized read roots/repositories and exclusions, without expected file inventories, material digests or certificate identities. Retain runtime/scope-round-1.json and scope-round-2.json separately for the benchmark operator and independent reference verifier. Each target commits to the corresponding detailed reference scope digest; the runner records ready and closed snapshots for both. Keep the detailed reference scope and expected evidence out of independent discovery input. The target is a fixture receipt; it is not an external scan claim.
+
+### 3. Collect with your own tool
+
+Connect an independently managed scanner to the exact current isolated bridge. Configure the normal collector's standard file/code/protocol mechanisms with the connection target addresses, ports, SSH authorization and host-key information, and limit collection to the authorized paths and endpoints. The scanner runs in its own environment; it is not required to adopt a particular UID or output schema. In Docker Desktop the Linux VM's bridge is normally not directly routable from the macOS or Windows host; use a compatible isolated scanner container or another expressly authorized network route, not arbitrary host port forwarding.
+
+No manual mock systems or business materials are needed. The benchmark constructs the released synthetic fixture. A product-specific result normalizer is optional for automated comparison or scoring, not for ordinary authorized access.
+
+### 4. Optional independent reference observation
+
+If you want a product-neutral comparison point, build the reusable reference client from the same reviewed local access base. It creates a named non-root identity inside its own client image; the identity does not impose any constraint on other collectors. No packages or credentials are copied into this image.
+
+    docker build --network none --pull=false --build-arg BASE=fixture-access-base:local -f containers/remote-reference-client.Dockerfile -t fixture-reference-client:local containers
+
+While the first checkpoint remains open, use a separate terminal:
+
+    python containers/remote_start.py reference --scope ../C02-remote/runtime/scope-round-1.json --ssh-key ../scanner --out ../C02-reference-round-1.json
+
+Omit --ssh-key for TLS-only reference observations. Use the same local context as the running fixture. The launcher verifies the exact current dedicated bridge and scoped role addresses, records the scope digest, and passes the disposable private key only through local standard input to the isolated reference client, which protects it in a temporary file and never includes it in the receipt. Only the current read-only scope is mounted. The reference client reads declared file hashes and measures actual TLS fingerprints using the existing independent verifier. Its session sidecar records the exact client container ownership identity, image and scope digest, and output digests. It does not run any discovery product or perform application changes.
+
+Retain the product collector's separate receipts and reference output before entering next in the fixture session. At the second checkpoint, repeat using scope-round-2.json, then enter finish. Failed or interrupted scope validation must not be reported as a passing external scan.
+
+### 5. Review and clean up
+
+Compare current-round actual material paths/digests and address/port/SNI/certificate identity against the ready scope and reference results. For runtime changes and business handoffs use the separate native and business receipts. Distinguish unavailable or unsupported material and ordinary negative controls from failed observations; do not count access-layer components as institutional findings. A full institution assessment requires the applicable material/role categories and both rounds; a narrow access smoke or successful fixture READY is insufficient.
+
+The standard fixture runner marks both current target and reference scope closed or interrupted and cleans its own exact resources at completion and preserves its runtime receipts. If the fixture session was interrupted and is no longer running, use the existing containers.py stop command on the recorded runtime directory and original context (see the container guide). The named preparation volume is retained deliberately. Remove it only when the full preparation observations are no longer needed. The following command validates the exact recorded volume and ownership label, checks that it is unused and defaults to a read-only preflight. Add --execute to explicitly delete the retained preparation evidence. Keep the public source checkout and other workloads untouched.
+
+    python containers/remote_start.py cleanup-preparation --session ../C02-remote/session.json
+
+The following detailed profiles and manual commands remain available for operators who already have a prepared bundle, use a native Linux toolchain or need a different access or collection profile.
+
 ## 1. Prepare and obtain the scope
 
 Use the existing preparation and verification commands in README.md. A completed Linux native portable observation uses the same sealed source layout as an existing Windows observation; its platform capability boundaries still apply. Do not mix source revisions or evidence across runs. Preparation must succeed before generating a bound scope.
@@ -42,9 +97,9 @@ Example commands (replace named paths, local context, image ID and checked dedic
 
     python3 -B containers/containers.py run --case C02 --prepared /path/to/prepared --out /path/to/new-run --context desktop-linux --pause --scope --access-base fixture-access-base:local --access-base-id sha256:<exact-id> --access-public-key /path/to/scanner.pub --access-subnet 10.255.240.0/26
 
-The optional private subnet must not overlap any existing Docker networks or host routing. The runner starts access only after the business round is ready and closes it when advancing. At each READY, scope-round-1.json or scope-round-2.json describes actual current addresses, scoped files and SSH public host-key fingerprints. The operator should verify the external scanner host-key pin. Only a public authorization key is accepted; no private key is copied, no passwords, forwarding, root login, host port publishing or bind mounting are enabled. The root filesystem is read-only; a small executable tmpfs allows standard scanners to upload and remove a helper. The authorized account shares the disposable fixture UID, so scope is an explicit authorization boundary rather than a hardened untrusted-client sandbox. Use only trusted scanners and no state-changing commands; the runner validates the current sealed files again after closing access.
+The optional private subnet must not overlap any existing Docker networks or host routing. The runner starts access only after the business round is ready and closes it when advancing. At each READY, target-round-1.json or target-round-2.json gives collectors actual current addresses, authorized read roots, named listeners and SSH public host-key fingerprints without expected findings. The separate scope-round-N.json retains the detailed reference file and endpoint evidence for the operator. The operator should verify the external scanner host-key pin. Only a public authorization key is accepted; no private key is copied, no passwords, forwarding, root login, host port publishing or bind mounting are enabled. The root filesystem is read-only; a small executable tmpfs allows standard scanners to upload and remove a helper. The authorized account shares the disposable fixture UID, so scope is an explicit authorization boundary rather than a hardened untrusted-client sandbox. Use only trusted scanners and no state-changing commands; the runner validates the current sealed files again after closing access.
 
-The augmented runner also performs independent TLS handshakes to each exact SNI/IP/port without doing business HTTP requests or sweeping ranges; it measures actual cert fingerprints and TLS metadata, not trust-store validation. The receipt confirms that this benchmark observed these targets, not that a third-party product scanned them. Captured status becomes closed when the checkpoint is released. The immutable scope-round-N.ready.json is a historical snapshot, while scope-round-N.json reports current/closed status. Their SHA-256 digests are linked from the runtime receipt; retain independent external scan evidence from the ready window before sending next/finish.
+The augmented runner also performs independent TLS handshakes to each exact SNI/IP/port without doing business HTTP requests or sweeping ranges; it measures actual cert fingerprints and TLS metadata, not trust-store validation. The receipt confirms that this benchmark observed these targets, not that a third-party product scanned them. Current connection targets and reference scopes become closed or interrupted when the checkpoint is released (including explicit cleanup of an interrupted session). The immutable target-round-N.ready.json and scope-round-N.ready.json are historical snapshots. Their SHA-256 digests are linked from the runtime receipt; retain independent external scan evidence from the ready window before sending next/finish. Access closure records summarize matched OpenSSH authentication log events and the log digest by role. Authentication events do not prove material collection, an external tool identity, or product quality.
 
 Only the dedicated bridge can reach these roles. An already isolated local scanner container may be connected to this exact bridge for the test window; never join a production service or untrusted container. Detach or remove only the scanner's own test container before the fixture runner cleans up. The runner's pre-existing stop command remains available to clean its exact recorded resources after interruption. It does not remove the operator-supplied base image.
 

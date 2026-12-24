@@ -115,6 +115,65 @@ def observed(plan, nodes, sites, graph, evidence, engine, state, stage, access=N
                 "SSH is an optional access mechanism, not a business crypto asset.",
                 "This runner readback is not an external scanner result."]}
 
+def target_manifest(scope, reference_sha):
+    """Connection/scope contract for external collectors, without expected findings.
+
+    The detailed reference scope remains available separately for benchmark operators.
+    Do not feed it to a product when evaluating independent discovery.
+    """
+    lab.require(scope["schema"]==1 and scope["stage"] in (1,2) and lab.DIGEST.fullmatch(reference_sha),
+                "invalid runtime scope commitment")
+    stage=scope["stage"];root=f"/work/estate/{stage}/files"
+    active=scope["status"]=="ready-local-checkpoint"
+    lab.require(re.fullmatch(r"fixture-[0-9a-f]{16}",scope["networkName"]),"wrong dedicated target network")
+    def address(value):
+        ip=ipaddress.ip_address(value)
+        lab.require(ip.version==4 and ip.is_private and not ip.is_loopback,"non-private target address")
+    hosts=[]
+    authorized=set(scope["authorization"]["authorizedHostRoles"]) if active else set()
+    for n in scope["nodes"]:
+        host={k:n[k] for k in ("role","sourceNode","address")}
+        lab.require(ROLE.fullmatch(host["role"]), "invalid target role");address(host["address"])
+        s=n.get("ssh")
+        if s and n["role"] in authorized:
+            lab.require(n.get("fileRoot")==root, "authorized file root differs")
+            host["ssh"]={k:s[k] for k in ("account","port","hostKeyPublic","hostKeyFingerprint","status")}
+            host["readRoots"]=[root]
+            host["repositories"]=n.get("repositories",[])
+            lab.require(all(x.startswith(root+"/") and all(re.fullmatch(r"[A-Za-z0-9_.-]+",v) and v not in (".","..") for v in x[len(root)+1:].split("/")) for x in host["repositories"]), "repository outside current scope")
+        else:
+            host["ssh"]=None
+            host["readRoots"]=[]
+            host["repositories"]=[]
+        hosts.append(host)
+    endpoints=[]
+    for e in scope["network"]:
+        lab.require(ROLE.fullmatch(e["role"]) and type(e["port"]) is int and 1<=e["port"]<=65535 and e["port"]!=ACCESS_PORT and re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9.-]{0,252}",e["sni"]), "invalid target endpoint");address(e["address"])
+        target={k:e[k] for k in ("role","address","port","sni")}
+        if e.get("sourceNode") is not None:target["sourceNode"]=e["sourceNode"]
+        endpoints.append(target)
+    return dict(schema=1,profile="collector-connection-targets",case=scope["case"],stage=stage,
+                status=scope["status"],networkName=scope["networkName"],nodes=hosts,network=endpoints,
+                authorization=dict(active=active,authorizedHostRoles=sorted(authorized),policy="current declared read roots and named endpoints only"),
+                harnessExclusions=scope["harnessExclusions"],referenceScopeSHA256=reference_sha,
+                limitation="Connection and authorized scope only; no expected file inventory, material digests or certificate identities. The separate reference scope is for independent comparison, not collector input.")
+
+def publish_target(path, stage, evidence):
+    scope=lab.read_json(path);target=path.with_name(f"target-round-{stage}.json")
+    value=target_manifest(scope,lab.sha(path.read_bytes()))
+    lab.record(target,value)
+    if scope["status"]=="ready-local-checkpoint":
+        ready=path.with_name(f"target-round-{stage}.ready.json")
+        lab.record(ready,value)
+        for row in evidence["scopeManifests"]:
+            if row["stage"]==stage:
+                row.update(targetReadySnapshot=ready.name,targetReadySHA256=lab.sha(ready.read_bytes()),
+                           targetManifest=target.name,targetManifestSHA256=lab.sha(target.read_bytes()))
+    else:
+        for row in evidence.get("scopeManifests",[]):
+            if row["stage"]==stage:
+                row.update(targetManifest=target.name,targetFinalSHA256=lab.sha(target.read_bytes()))
+
 def close_checkpoint(path, evidence, stage, errors=None):
     """Never leave a current manifest advertised READY after closure failure."""
     if not path.is_file(): return
@@ -130,6 +189,8 @@ def close_checkpoint(path, evidence, stage, errors=None):
         if record["stage"]==stage:
             record.update({"finalManifest":path.name,"finalSHA256":lab.sha(path.read_bytes()),
                            "status":"interrupted" if errors else "closed"})
+    if path.with_name(f"target-round-{stage}.json").is_file():
+        publish_target(path,stage,evidence)
 
 def main():
     import argparse, containers

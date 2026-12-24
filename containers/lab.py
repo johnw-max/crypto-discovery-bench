@@ -143,7 +143,9 @@ def go_build(go, source, out, scratch, target=None):
         env.update(GOOS="linux", GOARCH=target)
     result = subprocess.run(
         [go, "build", "-trimpath", "-buildvcs=false", "-p=2", "-ldflags=-s -w", "-o", out, source],
-        input=b"", env=env, capture_output=True, timeout=120, check=False,
+        # Cold offline compilation time varies substantially by host; allow cancellation
+        # rather than treating a fixed wall-clock budget as a build failure.
+        input=b"", env=env, capture_output=True, check=False,
     )
     require(result.returncode == 0, f"local build failed for {source.name}: {result.stderr.decode(errors='replace')}")
     return out.read_bytes()

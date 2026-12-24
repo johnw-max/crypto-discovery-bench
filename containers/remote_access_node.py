@@ -47,7 +47,7 @@ UsePAM no
 Subsystem sftp internal-sftp
 """)
     subprocess.run(["/usr/sbin/sshd","-t","-f",str(cfg)],check=True)
-    log=(ROOT/"sshd.log").open("ab")
+    log=(ROOT/"sshd.log").open("wb")
     p=subprocess.Popen(["/usr/sbin/sshd","-D","-e","-f",str(cfg)],stdin=subprocess.DEVNULL,
                       stdout=log,stderr=log,start_new_session=True)
     for _ in range(30):
@@ -60,6 +60,14 @@ Subsystem sftp internal-sftp
         "hostKeyFingerprint":"SHA256:"+base64.b64encode(hashlib.sha256(base64.b64decode(pub[1])).digest()).decode().rstrip("="),
         "authorizedKeyFingerprint":"SHA256:"+base64.b64encode(hashlib.sha256(base64.b64decode(match[2])).digest()).decode().rstrip("="),
         "status":"listener-ready-not-authenticated-by-external-scanner"}))
+def access_log_summary(raw):
+    # Authentication log events are independent operational evidence, not an
+    # assertion that any accepted client scanned materials or was a particular product.
+    lines=raw.decode("utf8",errors="replace").splitlines()
+    return {"logSHA256":hashlib.sha256(raw).hexdigest(),"logBytes":len(raw),
+            "acceptedPublicKeyEvents":sum(bool(re.search(r"Accepted publickey for fixture from ",line)) for line in lines),
+            "failedPublicKeyEvents":sum(bool(re.search(r"Failed publickey for fixture from ",line)) for line in lines),
+            "classification":"OpenSSH matched authentication log events; not a material-read receipt or a unique collector identity"}
 def stop():
     ps=ssh_processes()
     for p in ps:
@@ -70,7 +78,9 @@ def stop():
         time.sleep(.1)
     require(not listening() and not ssh_processes(),"access daemon or session remained")
     (ROOT/"authorized_keys").unlink(missing_ok=True)
-    print(json.dumps({"closed":True,"terminated":len(ps)}))
+    log=ROOT/"sshd.log"
+    summary=access_log_summary(log.read_bytes()) if log.is_file() else None
+    print(json.dumps({"closed":True,"terminated":len(ps),"authenticationLog":summary}))
 if __name__=="__main__":
     require(len(sys.argv)==2 and sys.argv[1] in ("open","close"),"invalid access action")
     {"open":start,"close":stop}[sys.argv[1]]()

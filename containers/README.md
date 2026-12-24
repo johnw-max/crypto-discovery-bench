@@ -34,6 +34,8 @@ For platform-specific native observations, use their matching [native source and
 
 如需原生平台专项观察记录，请使用对应的[原生工具链指南](../environments/README.md)及其匹配源码环境，源文件与观察记录的清单必须匹配。
 
+Cold offline Go compilation may take several minutes on smaller hosts. Preparation has no fixed compilation deadline; interrupt the command if you need to cancel it.
+
 | Command / 命令 | Purpose / 用途 |
 | --- | --- |
 | `prepare` | Build and bind a Linux bundle from a completed local run, without Docker. 根据完整本地运行构建并绑定 Linux 运行包，不调用 Docker。 |

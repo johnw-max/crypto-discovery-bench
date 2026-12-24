@@ -254,6 +254,7 @@ def run_case(engine, folder, dest, pause=False, access_scope=False):
                         evidence["checkpoint"]["scopeManifestSHA256"] = lab.sha(scope_path.read_bytes())
                         evidence.setdefault("scopeManifests",[]).append({"stage":stage,"readySnapshot":historical_scope.name,
                             "readySHA256":lab.sha(historical_scope.read_bytes()),"status":"open"})
+                        remote_scope.publish_target(scope_path,stage,evidence)
                     lab.record(receipt, evidence)
                     command = "next" if stage == 1 else "finish"
                     print(f'READY {plan["case"]} {stage} (type {command})', flush=True)
@@ -264,14 +265,16 @@ def run_case(engine, folder, dest, pause=False, access_scope=False):
                     lab.require(signal == command, "checkpoint cancelled")
                     evidence.setdefault("acknowledgements", []).append(stage)
                 finally:
-                    closure_errors={}
+                    closure_errors={};access_closures={}
                     for role in opened:
                         try:
-                            engine.access(role, "close")
+                            access_closures[role]=engine.access(role, "close")
                         except (ValueError, OSError, KeyError, subprocess.TimeoutExpired) as error:
                             closure_errors[role]=str(error)
                     if scope_path.is_file():
                         import remote_scope
+                        for record in evidence.get("scopeManifests",[]):
+                            if record["stage"]==stage:record["accessClosureReceipts"]=access_closures
                         remote_scope.close_checkpoint(scope_path,evidence,stage,closure_errors)
                     lab.require(not closure_errors, "authorized access closure could not be verified; cleanup follows")
                 # Check approved material was not altered by an authorized scanner.
@@ -368,6 +371,13 @@ def stop(args):
         state = lab.read_json(location / "state.json")
         lab.require(state["context"] == args.context, "cleanup context differs from original")
         receipt = lab.read_json(location / "receipt.json")
+        import remote_scope
+        for stage in (1,2):
+            current=location/f"scope-round-{stage}.json"
+            if current.is_file() and lab.read_json(current).get("status")=="ready-local-checkpoint":
+                remote_scope.close_checkpoint(current,receipt,stage,{"checkpoint":"manual cleanup after interruption"})
+        # Record that the checkpoint is no longer valid before removing resources.
+        lab.record(location/"receipt.json",receipt)
         receipt["manualCleanup"] = remove_owned(engine, state)
         lab.record(location / "receipt.json", receipt)
         print(f'{receipt["case"]}: owned containers, network and exact images removed')
