@@ -7,6 +7,7 @@ import ipaddress
 import re
 from pathlib import Path
 import lab
+import tls_profiles
 
 ACCESS_PORT=2222
 EXCLUDED = {
@@ -18,7 +19,35 @@ EXCLUDED = {
 }
 ROLE = re.compile(r"(?:publisher|receiver|relay|edge|origin-[12]|node-[0-9]{2}|service-[0-9]{2})")
 
-def expected(plan, nodes, sites=None, graph=None):
+def source_fields(record, field="sourceEndpoint", *, node=None, dns=None):
+    if field not in record:
+        return {}
+    identity = lab.validate_endpoint_identity(record[field])
+    lab.require((node is None or identity["node"] == node) and (dns is None or identity["dns"] == dns),
+                "source endpoint belongs to a different business node or service")
+    return {"sourceNode": identity["node"], "sourceEndpoint": identity}
+
+
+def validate_listener_topology(endpoints):
+    """The source socket partition must equal the runtime socket partition.
+
+    DNS names are distinct observations, not distinct listening sockets.
+    Never flatten a shared SNI listener or conflate two source ports.
+    """
+    by_source, by_runtime = {}, {}
+    for endpoint in endpoints:
+        source = endpoint.get("sourceEndpoint")
+        if source is None:
+            continue
+        source_socket = source["node"], source["port"]
+        runtime_socket = endpoint["role"], endpoint["port"]
+        lab.require(by_source.setdefault(source_socket, runtime_socket) == runtime_socket,
+                    "one source listener was split into multiple runtime sockets")
+        lab.require(by_runtime.setdefault(runtime_socket, source_socket) == source_socket,
+                    "distinct source listeners were collapsed into one runtime socket")
+
+
+def expected(plan, nodes, sites=None, graph=None, *, require_source=False):
     result={"schema":1,"case":plan["case"],"architecture":plan["arch"],"status":"planned-not-observed",
             "profiles":{"static-artifacts":{"input":"prepared/estate.json","selection":"current round artifactRef and sha256"},"network-observation":{"selection":"exact address/name, SNI and port; no CIDR sweep"},"optional-authorized-host":{"transport":"ssh","authorizedPublicKeyRequired":True,"account":"fixture","port":ACCESS_PORT,"selection":"current listed roots, repositories and files"}},
             "harnessExclusions":EXCLUDED,"omittedNodes":nodes["omittedNodes"],
@@ -36,25 +65,43 @@ def expected(plan, nodes, sites=None, graph=None):
                                   "fileRoot":root if files else None,"repositories":repos})
             for endpoint in phase["endpoints"]:
                 item["network"].append({"kind":"estate-tls","role":role,"sourceNode":desc["sourceNode"],
-                    "sni":endpoint["dns"],"port":endpoint["port"],"sourceLeafSHA256":endpoint["sourceLeaf"]})
+                    "sni":endpoint["dns"],"port":endpoint["port"],"sourceLeafSHA256":endpoint["sourceLeaf"], **source_fields(endpoint,node=desc["sourceNode"],dns=endpoint["dns"]),
+                    **({"sourceCryptoProfile":tls_profiles.summary(endpoint["sourceCryptoProfile"])} if endpoint.get("sourceCryptoProfile") else {})})
         for profile in plan["rounds"][stage-1]["profiles"]:
             role=profile["role"]
+            participant = "publisher" if role=="publisher" else "receiver"
+            identity = source_fields(profile,node=plan.get("participants",{}).get(participant,{}).get("sourceRole"))
             item["network"].append({"kind":"signed-handoff-tls","role":role,"port":8440+stage,
-                "sni":role,"sourceLeafSHA256":profile.get("sourceLeaf")})
+                "sni":identity["sourceEndpoint"]["dns"] if identity else role,
+                "sourceLeafSHA256":profile.get("sourceLeaf"), **identity})
         if sites:
             for route in sites["rounds"][stage-1]["routes"]:
                 item["network"].append({"kind":"archive-front-tls","role":"edge","sourceNode":route["sourceNode"],
-                    "port":8601,"sni":route["dns"],"sourceLeafSHA256":route["sourceFrontLeaf"]})
+                    "port":8601,"sni":route["dns"],"sourceLeafSHA256":route["sourceFrontLeaf"], **source_fields(route,node=route["sourceNode"],dns=route["dns"]),
+                    **({"sourceTransportProfile":route["frontTransport"]} if "frontTransport" in route else {})})
                 item["network"].append({"kind":"archive-origin-tls","role":route["originRole"],"sourceNode":route["originNode"],
-                    "port":8601,"sni":route["originDNS"],"sourceLeafSHA256":route["sourceOriginLeaf"]})
+                    "port":8601,"sni":route["originDNS"],"sourceLeafSHA256":route["sourceOriginLeaf"], **source_fields(route,"originSourceEndpoint",node=route["originNode"],dns=route["originDNS"]),
+                    **({"sourceTransportProfile":route["originTransport"]} if "originTransport" in route else {})})
         if graph:
             for node in graph["nodes"]:
                 if node["mode"]=="tls":
                     item["network"].append({"kind":"service-graph-tls","role":node["role"],"sourceNode":node["host"],
-                        "port":8700+stage,"sni":node["dns"],"sourceLeafSHA256":graph["rounds"][stage-1]["records"][node["id"]]["observedLeafSHA256"]})
+                        "port":8700+stage,"sni":node["dns"],"sourceLeafSHA256":graph["rounds"][stage-1]["records"][node["id"]]["observedLeafSHA256"], **source_fields(graph["rounds"][stage-1]["records"][node["id"]],node=node["host"],dns=node["dns"])})
         lab.require(all(x["port"]!=ACCESS_PORT and ROLE.fullmatch(x["role"]) for x in item["network"]),"harness leaked into network scope")
         lab.require(len({(x["role"],x["port"],x["sni"]) for x in item["network"]})==len(item["network"]),"ambiguous scoped endpoint")
+        identities = [e["sourceEndpoint"] for e in item["network"] if "sourceEndpoint" in e]
+        lab.require(len({(e["node"], e["dns"], e["port"]) for e in identities}) == len(identities),
+                    "ambiguous source endpoint identity")
+        lab.require(all(e["sni"] == e["sourceEndpoint"]["dns"] and e["sourceNode"] == e["sourceEndpoint"]["node"]
+                        for e in item["network"] if "sourceEndpoint" in e),
+                    "runtime business name differs from sealed source")
+        lab.require(not identities or len(identities) == len(item["network"]), "incomplete source identity coverage")
+        validate_listener_topology(item["network"])
         result["rounds"].append(item)
+    routes=[endpoint for cycle in result["rounds"] for endpoint in cycle["network"]]
+    counts=sum("sourceEndpoint" in endpoint for endpoint in routes)
+    lab.require(counts==len(routes) if require_source or counts else True,
+                "remote scope requires complete source identities across both rounds; prepare from verified source")
     return result
 
 def observed(plan, nodes, sites, graph, evidence, engine, state, stage, access=None):
@@ -74,25 +121,27 @@ def observed(plan, nodes, sites, graph, evidence, engine, state, stage, access=N
     for n in cycle["nodes"]:
         for v in n["verifiedServices"]:
             actual.append({"kind":"estate-tls","role":n["role"],"port":int(v["port"]),
-                           "leafSHA256":v["leafSHA256"],"receipt":v})
+                           "sni":v["sni"],"leafSHA256":v["leafSHA256"],"receipt":v})
     hand=evidence["handoff"]["rounds"][stage-1]
     for role,cert in hand.get("certificates",{}).items():
         actual.append({"kind":"signed-handoff-tls","role":role,"port":8440+stage,
                        "leafSHA256":cert["leafSHA256"],"receipt":cert})
     if sites:
         ch=evidence["channels"]["rounds"][stage-1]
-        # Front endpoints are independently probed. Origin listener is live but individual
-        # direct observation may be absent; publish config scope separately, not as observed.
         for row in ch["channels"]:
             a=row["actual"]
             actual.append({"kind":"archive-front-tls","role":"edge","port":8601,"sni":row["dns"],
                            "leafSHA256":a["leafSHA256"],"receipt":a})
+            if "originTLS" in row:
+                origin=row["originTLS"]
+                actual.append({"kind":"archive-origin-tls","role":origin["role"],"port":8601,"sni":origin["server"],
+                               "leafSHA256":origin["leafSHA256"],"receipt":origin})
     if graph:
         for n in evidence["serviceGraph"]["rounds"][stage-1]["nodes"]:
             if "listener" in n:
-                l=n["listener"]
+                l=n["tlsObservation"]
                 actual.append({"kind":"service-graph-tls","role":n["runtimeRole"],"port":int(l["port"]),
-                               "leafSHA256":l.get("leafSHA256"),"receipt":l})
+                               "sni":l["sni"],"leafSHA256":l["leafSHA256"],"receipt":l})
     def address(role):
         info=engine.info("container",lab.resource(state,role))
         lab.require(info["Config"]["Labels"].get(lab.LABEL)==state["prefix"],"scope includes unrelated container")
@@ -105,8 +154,17 @@ def observed(plan, nodes, sites, graph, evidence, engine, state, stage, access=N
         hits=[a for a in actual if (a["kind"],a["role"],a["port"])==(ep["kind"],ep["role"],ep["port"]) and
               (not a.get("sni") or a["sni"]==ep["sni"])]
         lab.require(len(hits)<=1,"ambiguous actual endpoint")
+        if ep["kind"] == "estate-tls":
+            lab.require(len(hits)==1,"ordinary listener lacks exact runtime SNI observation")
         network.append({**ep,"address":address(ep["role"]),"observation":("verified-runtime" if hits and hits[0]["leafSHA256"] else "listener-confirmed-leaf-unmeasured" if hits else "planned-live-not-independently-probed"),
-                        "runtimeLeafSHA256":hits[0]["leafSHA256"] if hits else None})
+                        "runtimeLeafSHA256":hits[0]["leafSHA256"] if hits else None,
+                        **({"runtimeTransport":hits[0]["receipt"]["runtimeTransport"]} if hits and "runtimeTransport" in hits[0]["receipt"] else {}),
+                        **({"runtimeCrypto":hits[0]["receipt"]["runtimeCrypto"],
+                            "sourceObservedSPKISHA256":hits[0]["receipt"].get("sourceObservedSPKISHA256"),
+                            "sourceObservedSignatureAlgorithm":hits[0]["receipt"].get("sourceObservedSignatureAlgorithm"),
+                            "sourcePublicDERVerified":hits[0]["receipt"].get("sourcePublicDERVerified",False),
+                            "sourceIssuerDERVerified":hits[0]["receipt"].get("sourceIssuerDERVerified",False)}
+                           if hits and "runtimeCrypto" in hits[0]["receipt"] else {})})
     return {"schema":1,"case":plan["case"],"stage":stage,"status":"ready-local-checkpoint",
             "networkName":state["prefix"],"nodes":live,"network":network,
             "preparedBindingsSHA256":evidence["preparedBindingsSHA256"],"harnessExclusions":EXCLUDED,
@@ -147,10 +205,15 @@ def target_manifest(scope, reference_sha):
             host["repositories"]=[]
         hosts.append(host)
     endpoints=[]
-    for e in scope["network"]:
+    for e in scope["network"] if active else []:
         lab.require(ROLE.fullmatch(e["role"]) and type(e["port"]) is int and 1<=e["port"]<=65535 and e["port"]!=ACCESS_PORT and re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9.-]{0,252}",e["sni"]), "invalid target endpoint");address(e["address"])
         target={k:e[k] for k in ("role","address","port","sni")}
         if e.get("sourceNode") is not None:target["sourceNode"]=e["sourceNode"]
+        if "sourceEndpoint" in e:
+            identity = lab.validate_endpoint_identity(e["sourceEndpoint"])
+            lab.require(identity["node"] == e.get("sourceNode") and identity["dns"] == e["sni"],
+                        "inconsistent source endpoint identity")
+            target["sourceEndpoint"] = identity
         endpoints.append(target)
     return dict(schema=1,profile="collector-connection-targets",case=scope["case"],stage=stage,
                 status=scope["status"],networkName=scope["networkName"],nodes=hosts,network=endpoints,

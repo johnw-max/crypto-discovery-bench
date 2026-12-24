@@ -36,17 +36,54 @@ def bind_business_leaves(core, observed, tag):
     for step in core["rounds"]:
         stage = step["stage"]
         original = json.loads(lab.checked_file(path, f"round-{stage}/scope.json", pins, 1 << 20))
+        lab.require(original["phase"] == stage, "wrong source endpoint round")
         identities = {}
         for target in original["targets"]:
-            if target["alias"] == "dispatch" and target["node"] == core["participants"]["publisher"]["sourceRole"]:
-                identities["publisher"] = target["der"]
-            elif target["alias"] == "handoff" and target["node"] == core["participants"]["receiver"]["sourceRole"]:
-                identities["relay"] = target["der"]
+            if target["alias"] not in ("dispatch", "handoff"):
+                continue
+            role, participant = ("publisher", "publisher") if target["alias"] == "dispatch" else ("relay", "receiver")
+            lab.require(role not in identities and target["node"] == core["participants"][participant]["sourceRole"],
+                        "ambiguous or mismatched source handoff endpoint")
+            lab.require(lab.DIGEST.fullmatch(target["der"]), "invalid source business leaf")
+            identities[role] = {"sourceLeaf": target["der"],
+                                "sourceEndpoint": lab.endpoint_identity(target["node"], target["dns"], target["port"])}
+        lab.require(set(identities) == {item["role"] for item in step["profiles"]},
+                    "sealed source listeners differ from handoff plan")
         for item in step["profiles"]:
-            leaf = identities.get(item["role"])
-            if leaf is not None:
-                lab.require(lab.DIGEST.fullmatch(leaf), "invalid source business leaf")
-                item["sourceLeaf"] = leaf
+            item.update(identities[item["role"]])
+
+
+def verify_source_endpoints(case_path, plan, nodes, sites, graph):
+    """Compare prepared routes against sealed source observations, not the generated target list."""
+    import remote_scope
+    manifest = lab.read_json(case_path / "files.json")
+    def key(node, dns, port):
+        v = lab.endpoint_identity(node, dns, port)
+        return v["node"], v["dns"], v["port"]
+    for round_scope in remote_scope.expected(plan, nodes, sites, graph)["rounds"]:
+        stage = round_scope["stage"]
+        source = json.loads(lab.checked_file(case_path, f"round-{stage}/scope.json", manifest, 1 << 20))
+        lab.require(source["phase"] == stage, "source endpoint round changed")
+        sampled = [key(t["node"], t["dns"], t["port"]) for t in source["targets"]]
+        lab.require(len(sampled) == len(set(sampled)), "duplicate sealed source endpoint")
+        expected = set(sampled)
+        if sites:
+            # A live archive front route can be independently read back even when not sampled.
+            # Bind the original readback coordinates, separately from the collection window.
+            readback = json.loads(lab.checked_file(case_path, f"round-{stage}/technical/readback.json", manifest, 2 << 20))
+            lab.require(readback["stage"] == stage, "archive source round changed")
+            routes = sites["rounds"][stage-1]["routes"]
+            lab.require(len(routes) == len(readback["routes"]), "archive source route count changed")
+            for route, observed in zip(routes, readback["routes"]):
+                for side, node in (("peer", route["sourceNode"]), ("upstream", route["originNode"])):
+                    endpoint = observed[side]
+                    expected.add(key(node, endpoint["dns"], endpoint["port"]))
+        actual = []
+        for endpoint in round_scope["network"]:
+            identity = lab.validate_endpoint_identity(endpoint.get("sourceEndpoint"))
+            actual.append(key(identity["node"], identity["dns"], identity["port"]))
+        lab.require(len(actual) == len(set(actual)) and set(actual) == expected,
+                    f"source endpoint closure differs in round {stage}: missing {sorted(expected-set(actual))}, unexpected {sorted(set(actual)-expected)}")
 
 
 def align_nodes(roles, channels_plan):
@@ -126,8 +163,9 @@ def prepare(args):
                 (here / f"round-{number}.json").write_bytes(document)
             lab.record(here / "plan.json", plan)
             archive_plan = channels.plan_source(root, observed, here) if sites else None
-            node_plan = estate.inputs(observed / tag, plan, deployed_pins[tag], graph)
+            node_plan = estate.inputs(observed / tag, plan, deployed_pins[tag], graph, source_root=root, source_manifest=source_pins_map)
             node_plan["nodes"] = align_nodes(node_plan, archive_plan)
+            estate.validate_profiles(node_plan["nodes"])
             services.bind_roles(graph, node_plan["nodes"])
             if graph is not None:
                 graph["corePlanSHA256"] = lab.sha((here / "plan.json").read_bytes())
@@ -136,6 +174,7 @@ def prepare(args):
             if archive_plan is not None:
                 lab.record(here / "channels.json", archive_plan)
             lab.record(here / "estate.json", node_plan)
+            verify_source_endpoints(observed / tag, plan, node_plan, archive_plan, graph)
             lab.record(here / "bindings.json", {
                 name: lab.sha((here / name).read_bytes())
                 for name in ("plan.json", "estate.json", "channels.json", "service-graph.json") if (here / name).is_file()
@@ -154,6 +193,7 @@ def check_here(path):
         lab.require(lab.sha((path / name).read_bytes()) == digest, f"prepared metadata changed: {name}")
     plan, docs = lab.prepared(path)
     nodes = lab.read_json(path / "estate.json")
+    estate.validate_profiles(nodes["nodes"])
     sites = lab.read_json(path / "channels.json") if "channels.json" in bindings else None
     lab.require(nodes["case"] == plan["case"] and (("site" in plan["runnerBins"]) == (sites is not None)),
                 "role plan differs from prepared case")
@@ -166,6 +206,7 @@ def check_here(path):
         lab.require(graph["case"] == plan["case"] and graph["corePlanSHA256"] == bindings["plan.json"],
                     "signed service graph is not bound to the core")
         services.bind_roles(graph, nodes["nodes"])
+        services.validate_tls_profiles(graph)
     return plan, docs, nodes, sites, graph
 
 
@@ -181,6 +222,9 @@ def select(path, case):
 
 def run_case(engine, folder, dest, pause=False, access_scope=False):
     plan, docs, nodes, sites, graph = check_here(folder)
+    if access_scope:
+        import remote_scope
+        remote_scope.expected(plan, nodes, sites, graph, require_source=True)
     descriptors = nodes["nodes"]
     if hasattr(engine,"access") and engine.roles:
         eligible={r for r,d in descriptors.items() if any(x and x["files"] for x in d["rounds"])}
@@ -217,14 +261,16 @@ def run_case(engine, folder, dest, pause=False, access_scope=False):
         image = evidence["handoff"]["images"]["role"]
         virtual = channels.start(engine, state, sites, image, evidence["channels"]) if sites else None
         estate.start(engine, state, descriptors, image, active, evidence["estate"])
+        graph_credentials = None
         if graph is not None:
             evidence["serviceGraph"]["observer"] = services.observer_start(engine, state, image)
+            graph_credentials = services.issue_tls(engine, state, graph, evidence["serviceGraph"])
         for stage in (1, 2):
             closures = estate.advance(engine, state, descriptors, stage, evidence["estate"])
             if virtual is not None:
                 channels.advance(engine, state, sites, evidence["channels"], virtual, stage)
             if graph is not None:
-                graph_closures = services.advance(engine, state, graph, stage, evidence["serviceGraph"])
+                graph_closures = services.advance(engine, state, graph, stage, evidence["serviceGraph"], graph_credentials)
             handoff.advance(engine, state, plan, docs, evidence["handoff"], original, stage)
             if pause:
                 evidence["checkpoint"] = {"stage": stage, "status": "ready"}
@@ -290,6 +336,7 @@ def run_case(engine, folder, dest, pause=False, access_scope=False):
             if graph is not None:
                 services.finish_round(engine, state, graph, stage, graph_closures)
             estate.finish_round(engine, stage, closures)
+            handoff.finish_round(engine, state, plan, stage, evidence["handoff"])
             lab.record(receipt, evidence)
         if virtual is not None:
             channels.finish(engine, state, sites, evidence["channels"], virtual)

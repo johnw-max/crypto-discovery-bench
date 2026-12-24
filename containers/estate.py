@@ -22,6 +22,8 @@ import time
 import lab
 import trustfiles
 
+import tls_profiles
+
 NODE = re.compile(r"[A-Za-z0-9_.-]{1,64}")
 
 ALIAS = re.compile(r"[A-Za-z0-9_.:-]{1,96}")
@@ -65,13 +67,79 @@ def public_only(raw):
     return True
 
 
-def inputs(case_root, source_plan, source_pins, service_graph=None):
+def socket_groups(node, endpoints):
+    """A source socket is node + actual native port, never alias or SNI."""
+    groups = defaultdict(list)
+    for endpoint in endpoints:
+        identity = endpoint.get("sourceEndpoint", {})
+        lab.require(identity.get("node") == node and identity.get("dns") == endpoint["dns"] and
+                    type(identity.get("port")) is int and 1 <= identity["port"] <= 65535,
+                    "source socket identity absent or changed")
+        groups[identity["port"]].append(endpoint)
+    for group in groups.values():
+        lab.require(len({item["dns"] for item in group}) == len(group), "ambiguous source SNI on one socket")
+    return groups
+
+
+def allocate_socket_ports(node, cells):
+    """Stable group membership across rounds, with deterministic disambiguation
+    for multiple physical sockets carrying identical alias/DNS memberships."""
+    staged = {stage: socket_groups(node, cell["endpoints"]) if cell is not None else {}
+              for stage, cell in cells.items()}
+    membership = lambda endpoints: tuple(sorted((item["alias"], item["dns"]) for item in endpoints))
+    per_stage = {stage: defaultdict(list) for stage in staged}
+    for stage, groups in staged.items():
+        for native_port, endpoints in sorted(groups.items()):
+            per_stage[stage][membership(endpoints)].append(native_port)
+    signatures = sorted(set().union(*(set(groups) for groups in per_stage.values())))
+    next_port = PORT_START
+    assigned = {}
+    for signature in signatures:
+        first = per_stage[1][signature]
+        second = per_stage[2][signature]
+        count = max(len(first), len(second))
+        # Prefer preserving an exact source port on duplicated signatures;
+        # otherwise a stable logical membership is enough across rounds.
+        first_slots = {native: i for i, native in enumerate(first)}
+        second_slots = {native: first_slots[native] for native in second if native in first_slots}
+        free = iter(sorted(set(range(count)) - set(second_slots.values())))
+        for native in second:
+            if native not in second_slots:
+                second_slots[native] = next(free)
+        for stage, slots in ((1, first_slots), (2, second_slots)):
+            for native, slot in slots.items():
+                for endpoint in staged[stage][native]:
+                    endpoint["port"] = next_port + slot
+        for slot in range(count):
+            assigned[(signature, slot)] = next_port + slot
+        next_port += count
+    lab.require(next_port <= PORT_LIMIT + 1, "too many scoped node sockets")
+    for cell in cells.values():
+        if cell is not None:
+            cell["endpoints"].sort(key=lambda item: (item["port"], item["dns"], item["alias"]))
+    return sorted(assigned.values())
+
+
+def validate_socket_partition(node, endpoints):
+    groups = socket_groups(node, endpoints)
+    runtime = {}
+    for source, group in groups.items():
+        ports = {item.get("port") for item in group}
+        lab.require(len(ports) == 1, "one native socket split across runtime ports")
+        port = next(iter(ports))
+        lab.require(type(port) is int and PORT_START <= port <= PORT_LIMIT and port not in runtime,
+                    "distinct native sockets collapsed or invalid runtime port")
+        runtime[port] = source
+    return set(runtime)
+
+
+def inputs(case_root, source_plan, source_pins, service_graph=None, *, source_root, source_manifest):
     case_root = case_root.resolve(strict=True)
     manifest = lab.read_json(case_root / "files.json")
+    profiles = tls_profiles.bind(source_root, source_manifest, case_root, source_plan["case"])
     phases = {}
     graph_repos = {(node["host"], node["id"]) for node in service_graph["nodes"]} if service_graph else set()
     material = defaultdict(dict)
-    ports = defaultdict(set)
     for stage in (1, 2):
         scope = json.loads(lab.checked_file(case_root, f"round-{stage}/scope.json", manifest, 1 << 20))
         lab.require(scope["phase"] == stage, "sealed scope phase changed")
@@ -80,6 +148,7 @@ def inputs(case_root, source_plan, source_pins, service_graph=None):
         entries = {}
         for node in host_names:
             entries[node] = {"files": [], "endpoints": []}
+        matched_profiles = set()
         for target in scope["targets"]:
             node, alias, dns, fingerprint = [target[field] for field in ("node", "alias", "dns", "der")]
             if alias in ("dispatch", "handoff"):
@@ -89,8 +158,20 @@ def inputs(case_root, source_plan, source_pins, service_graph=None):
                 continue
             lab.require(node in entries and ALIAS.fullmatch(alias) and DNS.fullmatch(dns) and
                         lab.DIGEST.fullmatch(fingerprint), "unrecognized source endpoint")
-            ports[node].add((alias, dns))
-            entries[node]["endpoints"].append({"alias": alias, "dns": dns, "sourceLeaf": fingerprint})
+            key = (node, dns, target["port"])
+            profile = profiles[stage].get(key)
+            if profile is not None:
+                lab.require(key not in matched_profiles, "ordinary TLS profile mapped twice")
+                matched_profiles.add(key)
+            else:
+                # These archive listeners are removed by align_nodes and are
+                # served by their own evidence-bound runner. No generic
+                # certificate profile is invented for them.
+                lab.require(alias in ("virtual", "report"), "ordinary TLS listener lacks source profile")
+            entries[node]["endpoints"].append({"alias": alias, "dns": dns, "sourceLeaf": fingerprint,
+                                                 "sourceEndpoint": lab.endpoint_identity(node, dns, target["port"]),
+                                                 **({"sourceCryptoProfile": profile} if profile is not None else {})})
+        lab.require(matched_profiles == set(profiles[stage]), "ordinary TLS profiles not all carried to estate")
         repositories = trustfiles.deploy(entries, case_root, manifest, source_pins, graph_repos)
         for host, name in sorted(repositories):
             entries[host].setdefault("repositories", []).append(name)
@@ -139,16 +220,8 @@ def inputs(case_root, source_plan, source_pins, service_graph=None):
     omitted = []
     counter = 0
     for name in names:
-        allocation = {pair: PORT_START + index for index, pair in enumerate(sorted(ports[name]))}
-        lab.require(all(port <= PORT_LIMIT for port in allocation.values()), "too many scoped node endpoints")
-        cells = {}
-        for stage in (1, 2):
-            here = phases[stage].get(name)
-            if here is not None:
-                for service in here["endpoints"]:
-                    service["port"] = allocation[service["alias"], service["dns"]]
-                here["endpoints"].sort(key=lambda item: item["port"])
-            cells[stage] = here
+        cells = {stage: phases[stage].get(name) for stage in (1, 2)}
+        allocation = allocate_socket_ports(name, cells)
         active = any(cell and (cell["files"] or cell["endpoints"]) for cell in cells.values())
         role = participants.get(name)
         if not active and role is None:
@@ -164,7 +237,7 @@ def inputs(case_root, source_plan, source_pins, service_graph=None):
         descriptors[role or f"node-{counter:02d}"] = {
             "sourceNode": name,
             "lan": bool(network),
-            "ports": sorted(allocation.values()),
+            "ports": allocation,
             "rounds": [cells[1], cells[2]],
             **alts,
         }
@@ -173,6 +246,21 @@ def inputs(case_root, source_plan, source_pins, service_graph=None):
                 {"node": node, "round": stage, "path": relative, "reason": reason}
                 for node, files in sorted(material.items()) for (stage, relative), reason in sorted(files.items())
             ]}
+
+
+def validate_profiles(descriptors):
+    """After dedicated archive/graph routes are assigned, every remaining
+    ordinary estate endpoint must have an evidence-bound TLS profile."""
+    for role, descriptor in descriptors.items():
+        planned_ports = set()
+        for stage in descriptor["rounds"]:
+            if stage is None:
+                continue
+            planned_ports.update(validate_socket_partition(descriptor["sourceNode"], stage["endpoints"]))
+            for endpoint in stage["endpoints"]:
+                lab.require(endpoint.get("sourceCryptoProfile", {}).get("schema") == 1,
+                            f"{role}: unbound ordinary TLS profile after specialized listener assignment")
+        lab.require(planned_ports == set(descriptor["ports"]), f"{role}: prepared socket inventory changed")
 
 
 def command(engine, container, *args, data=None, detached=False, optional=False):
@@ -218,6 +306,22 @@ def advance(engine, state, descriptors, number, report):
     observer = lab.resource(state, "observer")
     closes = []
     valid = []
+    # A case-local ephemeral registry in the already isolated observer
+    # generates fresh credentials and preserves source equality/rotation
+    # across listener roles and rounds. No original private material is read.
+    # Fresh synthetic private fields flow only over local exec pipes into the
+    # assigned nodes; the prepared plan and published receipts stay public.
+    requested = [endpoint for descriptor in descriptors.values()
+                 for stage in [descriptor["rounds"][number - 1]] if stage is not None
+                 for endpoint in stage["endpoints"]]
+    credentials = json.loads(command(engine, observer, "credentials", data=requested)) if requested else {}
+    lab.require(set(credentials) == {x["sourceLeaf"] for x in requested}, "synthetic TLS registry coverage mismatch")
+    public_fields = {"certificate", "authority", "leafSHA256", "runtimeSPKISHA256", "runtimeIssuerSHA256",
+                     "runtimeSignatureAlgorithm", "sourceObservedSPKISHA256", "sourceObservedSignatureAlgorithm",
+                     "sourcePublicDERVerified", "sourceIssuerDERVerified"}
+    lab.require(all(set(c) == (public_fields | {"syntheticPrivateKey"}) and
+                    c["syntheticPrivateKey"].startswith("-----BEGIN PRIVATE KEY-----") for c in credentials.values()),
+                "synthetic TLS registry receipt differs")
     for role, descriptor in descriptors.items():
         name = lab.resource(state, role)
         stage = descriptor["rounds"][number - 1]
@@ -229,8 +333,13 @@ def advance(engine, state, descriptors, number, report):
             valid.append(item)
             continue
         phase = {"node": descriptor["sourceNode"], "stage": number,
-                 "files": stage["files"], "endpoints": stage["endpoints"]}
+                 "files": stage["files"],
+                 "endpoints": [{**endpoint, **credentials[endpoint["sourceLeaf"]]} for endpoint in stage["endpoints"]]}
         seeded = json.loads(command(engine, name, "seed", number, data=phase))
+        # Seed output and retained state intentionally strip private fields.
+        phase = None
+        lab.require(all("syntheticPrivateKey" not in endpoint for endpoint in seeded["endpoints"]),
+                    "synthetic TLS private field leaked from seed")
         read_back = json.loads(command(engine, name, "file-check", number))
         expected = sorted([{"path": file["path"], "sha256": file["sha256"]} for file in stage["files"]],
                           key=lambda entry: entry["path"])
@@ -253,16 +362,19 @@ def advance(engine, state, descriptors, number, report):
             command(engine, name, "serve", number, detached=True)
             for service in seeded["endpoints"]:
                 request = request_for(role, descriptor, number, service, fingerprint)
-                for _ in range(12):
-                    actual = command(engine, observer, "probe", data=request, optional=True)
-                    if actual is not None:
+                for attempt in range(12):
+                    try:
+                        actual = command(engine, observer, "probe", data=request)
+                    except ValueError as error:
+                        if attempt == 11:
+                            raise ValueError(f"{role} / {service['alias']}: scoped endpoint did not respond: {error}") from error
+                        time.sleep(0.2)
+                    else:
                         item["verifiedServices"].append(json.loads(actual))
                         break
-                    time.sleep(0.2)
-                else:
-                    raise ValueError(f"{role} / {service['alias']}: scoped endpoint did not respond")
             closes.append((name, role, descriptor, item, seeded["endpoints"]))
         valid.append(item)
+    credentials.clear()
     report["rounds"].append({"stage": number, "nodes": valid, "trust": trustfiles.compare(valid)})
     return closes
 
@@ -272,8 +384,9 @@ def finish_round(engine, stage, closures):
         result = json.loads(command(engine, name, "close", stage))
         lab.require(result["closed"] is True, "expected node listener was not closed")
         item["closedPorts"] = []
-        for service in endpoints:
-            request = request_for(role, descriptor, stage, service)
+        unique = {service["port"]: service for service in endpoints}
+        for port in sorted(unique):
+            request = request_for(role, descriptor, stage, unique[port])
             closed = json.loads(command(engine, name, "absent-local", data=request))
             item["closedPorts"].append(closed["port"])
 

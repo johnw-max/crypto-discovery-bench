@@ -4,12 +4,13 @@ package main
 import (
 	"bufio"
 	"bytes"
+	"crypto/ecdsa"
 	"crypto/ed25519"
+	"crypto/elliptic"
 	"crypto/rand"
 	"crypto/sha256"
 	"crypto/tls"
 	"crypto/x509"
-	"crypto/x509/pkix"
 	"encoding/json"
 	"encoding/pem"
 	"errors"
@@ -22,6 +23,7 @@ import (
 	"os/signal"
 	"path/filepath"
 	"regexp"
+	"sort"
 	"strconv"
 	"strings"
 	"sync"
@@ -57,6 +59,33 @@ type source struct {
 	TLS               *credentials
 }
 
+type sourceTLSMaterial struct {
+	LeafPEM string `json:"leafPEM"`
+	IssuerPEM string `json:"issuerPEM"`
+	Names []string `json:"names"`
+}
+
+type tlsProfile struct {
+	Leaf string `json:"sourceLeafSHA256"`
+	SPKI string `json:"sourceSPKISHA256"`
+	Issuer string `json:"sourceIssuerSHA256"`
+	IssuerSPKI string `json:"sourceIssuerSPKISHA256"`
+	Algorithm string `json:"algorithm"`
+	Names []string `json:"names"`
+}
+
+type runtimeTLS struct {
+	Certificate string `json:"certificate"`
+	Key string `json:"key"`
+	Root string `json:"root"`
+	Leaf string `json:"leafSHA256"`
+	SPKI string `json:"spkiSHA256"`
+	Issuer string `json:"issuerSHA256"`
+	IssuerSPKI string `json:"issuerSPKISHA256"`
+	Algorithm string `json:"algorithm"`
+	Names []string `json:"names"`
+}
+
 type config struct {
 	ID                string
 	Stage             int
@@ -67,6 +96,7 @@ type config struct {
 	PayloadSHA256     string
 	TransactionSHA256 string
 	Parents           []source
+	TLS               *runtimeTLS `json:"tls,omitempty"`
 }
 
 type signed struct {
@@ -181,37 +211,143 @@ func serial() *big.Int {
 	return value.Add(value, big.NewInt(1))
 }
 
-func key() (ed25519.PublicKey, ed25519.PrivateKey) {
-	pub, priv, err := ed25519.GenerateKey(rand.Reader)
-	check(err)
-	return pub, priv
-}
-
 func certificatePEM(der []byte) []byte {
 	return pem.EncodeToMemory(&pem.Block{Type: "CERTIFICATE", Bytes: der})
 }
 
-func certificate(dns string, stage int) credentials {
+func readCertificate(raw string) *x509.Certificate {
+	block, rest := pem.Decode([]byte(raw))
+	require(block != nil && block.Type == "CERTIFICATE" && len(bytes.TrimSpace(rest)) == 0,
+		"graph TLS material must be a single public certificate")
+	cert, err := x509.ParseCertificate(block.Bytes)
+	check(err)
+	return cert
+}
+
+func p256(cert *x509.Certificate) bool {
+	pub, ok := cert.PublicKey.(*ecdsa.PublicKey)
+	return ok && pub.Curve.Params().Name == elliptic.P256().Params().Name
+}
+
+func p256Key() *ecdsa.PrivateKey {
+	value, err := ecdsa.GenerateKey(elliptic.P256(), rand.Reader)
+	check(err)
+	return value
+}
+
+func parseProfiles(material map[string]sourceTLSMaterial) map[string]tlsProfile {
+	require(len(material) > 0 && len(material) <= 16, "invalid graph TLS profile set")
+	profiles := make(map[string]tlsProfile, len(material))
+	for id, row := range material {
+		leaf := readCertificate(row.LeafPEM)
+		issuer := readCertificate(row.IssuerPEM)
+		require(digestPattern.MatchString(id) && digest(leaf.Raw) == id &&
+			!leaf.IsCA && issuer.IsCA && p256(leaf) && p256(issuer),
+			"graph TLS source identity or key algorithm unsupported")
+		check(issuer.CheckSignatureFrom(issuer))
+		check(leaf.CheckSignatureFrom(issuer))
+		names := append([]string(nil), row.Names...)
+		actual := append([]string(nil), leaf.DNSNames...)
+		sort.Strings(names)
+		sort.Strings(actual)
+		require(len(names) > 0 && len(names) <= 8 && len(names) == len(actual),
+			"graph TLS source SAN coverage differs")
+		for i, name := range names {
+			require(dnsPattern.MatchString(name) && actual[i] == name &&
+				(i == 0 || names[i-1] != name), "graph TLS source SAN differs")
+			check(leaf.VerifyHostname(name))
+		}
+		profiles[id] = tlsProfile{id, digest(leaf.RawSubjectPublicKeyInfo), digest(issuer.Raw),
+			digest(issuer.RawSubjectPublicKeyInfo), "ECDSA-P256", names}
+	}
+	return profiles
+}
+
+func tlsProfiles() {
+	var material map[string]sourceTLSMaterial
+	input(&material)
+	emit(parseProfiles(material))
+}
+
+func issueTLS() {
+	var material map[string]sourceTLSMaterial
+	input(&material)
+	profiles := parseProfiles(material)
+	type authority struct {
+		cert *x509.Certificate
+		key *ecdsa.PrivateKey
+	}
+	issuers := map[string]authority{}
+	issuerKeys := map[string]*ecdsa.PrivateKey{}
+	keys := map[string]*ecdsa.PrivateKey{}
+	issued := map[string]runtimeTLS{}
 	now := time.Now()
-	caPub, caKey := key()
-	ca := &x509.Certificate{SerialNumber: serial(), Subject: pkix.Name{CommonName: "Fixture workload authority " + dns},
-		NotBefore: now.Add(-time.Minute), NotAfter: now.Add(8 * time.Hour), BasicConstraintsValid: true,
-		IsCA: true, MaxPathLenZero: true, KeyUsage: x509.KeyUsageCertSign}
-	rootDER, err := x509.CreateCertificate(rand.Reader, ca, ca, caPub, caKey)
+	for id, profile := range profiles {
+		originalLeaf := readCertificate(material[id].LeafPEM)
+		originalIssuer := readCertificate(material[id].IssuerPEM)
+		ca, ok := issuers[profile.Issuer]
+		if !ok {
+			caKey := issuerKeys[profile.IssuerSPKI]
+			if caKey == nil {
+				caKey = p256Key()
+				issuerKeys[profile.IssuerSPKI] = caKey
+			}
+			spec := &x509.Certificate{SerialNumber: serial(), Subject: originalIssuer.Subject, RawSubject: originalIssuer.RawSubject,
+				NotBefore: now.Add(-time.Minute), NotAfter: now.Add(8*time.Hour), BasicConstraintsValid: true,
+				IsCA: true, MaxPathLenZero: true, KeyUsage: x509.KeyUsageCertSign | x509.KeyUsageCRLSign}
+			raw, err := x509.CreateCertificate(rand.Reader, spec, spec, &caKey.PublicKey, caKey)
+			check(err)
+			cert, err := x509.ParseCertificate(raw)
+			check(err)
+			ca = authority{cert, caKey}
+			issuers[profile.Issuer] = ca
+		}
+		key := keys[profile.SPKI]
+		if key == nil {
+			key = p256Key()
+			keys[profile.SPKI] = key
+		}
+		spec := &x509.Certificate{SerialNumber: serial(), Subject: originalLeaf.Subject, RawSubject: originalLeaf.RawSubject,
+			DNSNames: profile.Names, NotBefore: now.Add(-time.Minute), NotAfter: now.Add(4*time.Hour),
+			BasicConstraintsValid: true, KeyUsage: x509.KeyUsageDigitalSignature,
+			ExtKeyUsage: []x509.ExtKeyUsage{x509.ExtKeyUsageServerAuth}}
+		der, err := x509.CreateCertificate(rand.Reader, spec, ca.cert, &key.PublicKey, ca.key)
+		check(err)
+		cert, err := x509.ParseCertificate(der)
+		check(err)
+		encoded, err := x509.MarshalPKCS8PrivateKey(key)
+		check(err)
+		issued[id] = runtimeTLS{string(certificatePEM(der)),
+			string(pem.EncodeToMemory(&pem.Block{Type: "PRIVATE KEY", Bytes: encoded})),
+			string(certificatePEM(ca.cert.Raw)), digest(der), digest(cert.RawSubjectPublicKeyInfo),
+			digest(ca.cert.Raw), digest(ca.cert.RawSubjectPublicKeyInfo), profile.Algorithm, profile.Names}
+	}
+	emit(map[string]any{"sourceProfiles": profiles, "issued": issued})
+}
+
+func installTLS(dns string, stage int, material *runtimeTLS) credentials {
+	require(material != nil && material.Algorithm == "ECDSA-P256", "graph TLS credential profile is unavailable")
+	pair, err := tls.X509KeyPair([]byte(material.Certificate), []byte(material.Key))
 	check(err)
-	ca, err = x509.ParseCertificate(rootDER)
+	require(len(pair.Certificate) == 1, "unexpected graph TLS certificate chain")
+	leaf, err := x509.ParseCertificate(pair.Certificate[0])
 	check(err)
-	pub, priv := key()
-	leaf := &x509.Certificate{SerialNumber: serial(), Subject: pkix.Name{CommonName: dns}, DNSNames: []string{dns},
-		NotBefore: now.Add(-time.Minute), NotAfter: now.Add(4 * time.Hour), KeyUsage: x509.KeyUsageDigitalSignature,
-		ExtKeyUsage: []x509.ExtKeyUsage{x509.ExtKeyUsageServerAuth}}
-	der, err := x509.CreateCertificate(rand.Reader, leaf, ca, pub, caKey)
-	check(err)
-	pkcs, err := x509.MarshalPKCS8PrivateKey(priv)
-	check(err)
-	save(filepath.Join(directory(stage), "leaf.pem"), certificatePEM(der))
-	save(filepath.Join(directory(stage), "key.pem"), pem.EncodeToMemory(&pem.Block{Type: "PRIVATE KEY", Bytes: pkcs}))
-	return credentials{string(certificatePEM(rootDER)), digest(der)}
+	rootCA := readCertificate(material.Root)
+	require(p256(leaf) && p256(rootCA) && digest(leaf.Raw) == material.Leaf &&
+		digest(leaf.RawSubjectPublicKeyInfo) == material.SPKI && digest(rootCA.Raw) == material.Issuer &&
+		digest(rootCA.RawSubjectPublicKeyInfo) == material.IssuerSPKI,
+		"graph TLS credential identity differs")
+	check(rootCA.CheckSignatureFrom(rootCA))
+	check(leaf.CheckSignatureFrom(rootCA))
+	check(leaf.VerifyHostname(dns))
+	require(len(material.Names) == len(leaf.DNSNames), "graph TLS credential SAN differs")
+	for i, name := range material.Names {
+		require(name == leaf.DNSNames[i], "graph TLS credential SAN differs")
+	}
+	save(filepath.Join(directory(stage), "leaf.pem"), []byte(material.Certificate))
+	save(filepath.Join(directory(stage), "key.pem"), []byte(material.Key))
+	save(filepath.Join(directory(stage), "root.pem"), []byte(material.Root))
+	return credentials{material.Root, material.Leaf}
 }
 
 func validSource(item source) bool {
@@ -237,11 +373,15 @@ func seed(stage int) {
 	}
 	check(os.MkdirAll(root, 0700))
 	check(os.Mkdir(directory(stage), 0700))
-	save(filepath.Join(directory(stage), "config.json"), encode(cfg))
 	response := map[string]any{"payloadSHA256": cfg.PayloadSHA256}
 	if cfg.Mode == "tls" {
-		response["tls"] = certificate(cfg.DNS, stage)
+		response["tls"] = installTLS(cfg.DNS, stage, cfg.TLS)
+	} else {
+		require(cfg.TLS == nil, "file node unexpectedly received TLS material")
 	}
+	// Do not persist the private credential twice in the graph config.
+	cfg.TLS = nil
+	save(filepath.Join(directory(stage), "config.json"), encode(cfg))
 	emit(response)
 }
 
@@ -251,14 +391,13 @@ func state(stage int) config {
 	return cfg
 }
 
-func doTLS(peer source, stage int) ([]byte, proof, error) {
-	var receipt proof
+func dialTLS(peer source, stage int) (*tls.Conn, error) {
 	if !validSource(peer) || peer.Mode != "tls" {
-		return nil, receipt, errors.New("invalid local service peer")
+		return nil, errors.New("invalid local service peer")
 	}
 	pool := x509.NewCertPool()
 	if !pool.AppendCertsFromPEM([]byte(peer.TLS.Root)) {
-		return nil, receipt, errors.New("invalid service CA")
+		return nil, errors.New("invalid service CA")
 	}
 	cfg := &tls.Config{ServerName: peer.DNS, RootCAs: pool, MinVersion: tls.VersionTLS12,
 		VerifyConnection: func(state tls.ConnectionState) error {
@@ -267,7 +406,56 @@ func doTLS(peer source, stage int) ([]byte, proof, error) {
 			}
 			return nil
 		}}
-	wire, err := tls.DialWithDialer(&net.Dialer{Timeout: 4 * time.Second}, "tcp", net.JoinHostPort(peer.Peer, port(stage)), cfg)
+	return tls.DialWithDialer(&net.Dialer{Timeout: 4 * time.Second}, "tcp", net.JoinHostPort(peer.Peer, port(stage)), cfg)
+}
+
+// Independently observe the actual listener without an HTTP/business request.
+func probeTLS(stage int) {
+	var request struct {
+		Peer source
+		PreviousRoot string
+	}
+	input(&request)
+	wire, err := dialTLS(request.Peer, stage)
+	check(err)
+	defer wire.Close()
+	state := wire.ConnectionState()
+	require(len(state.PeerCertificates)==1 && len(state.VerifiedChains)==1 && len(state.VerifiedChains[0])==2,
+		"unexpected graph TLS chain")
+	leaf, issuer := state.PeerCertificates[0], state.VerifiedChains[0][1]
+	require(p256(leaf) && p256(issuer), "graph observed TLS key algorithm differs")
+	names := append([]string(nil), leaf.DNSNames...)
+	sort.Strings(names)
+	receipt := map[string]any{"address":wire.RemoteAddr().String(), "port":port(stage), "sni":request.Peer.DNS,
+		"leafSHA256":digest(leaf.Raw), "spkiSHA256":digest(leaf.RawSubjectPublicKeyInfo),
+		"issuerSHA256":digest(issuer.Raw), "issuerSPKISHA256":digest(issuer.RawSubjectPublicKeyInfo),
+		"algorithm":"ECDSA-P256", "names":names, "version":tls.VersionName(state.Version),
+		"cipher":tls.CipherSuiteName(state.CipherSuite)}
+	if request.PreviousRoot != "" {
+		previous := readCertificate(request.PreviousRoot)
+		require(stage == 2 && previous.IsCA && p256(previous) && digest(previous.Raw) != digest(issuer.Raw),
+			"invalid previous graph issuer control")
+		check(previous.CheckSignatureFrom(previous))
+		// Reconnect to the same present listener and expected leaf, changing
+		// only the trust root; an arbitrary transport error cannot be a pass.
+		priorPeer := request.Peer
+		priorPeer.TLS = &credentials{request.PreviousRoot, request.Peer.TLS.Leaf}
+		prior, err := dialTLS(priorPeer, stage)
+		if prior != nil {
+			prior.Close()
+		}
+		var unknown x509.UnknownAuthorityError
+		require(err != nil && errors.As(err, &unknown), "previous graph issuer was not rejected as an unknown authority")
+		receipt["previousIssuerRejected"] = true
+		receipt["previousIssuerSHA256"] = digest(previous.Raw)
+		receipt["previousIssuerError"] = "unknown-authority"
+	}
+	emit(receipt)
+}
+
+func doTLS(peer source, stage int) ([]byte, proof, error) {
+	var receipt proof
+	wire, err := dialTLS(peer, stage)
 	if err != nil {
 		return nil, receipt, err
 	}
@@ -390,6 +578,12 @@ func serve(stage int) {
 	raw := published(cfg)
 	leaf, err := tls.LoadX509KeyPair(filepath.Join(directory(stage), "leaf.pem"), filepath.Join(directory(stage), "key.pem"))
 	check(err)
+	cert, err := x509.ParseCertificate(leaf.Certificate[0])
+	check(err)
+	require(p256(cert), "graph runtime TLS key algorithm differs")
+	rootCA := readCertificate(string(load(filepath.Join(directory(stage), "root.pem"))))
+	check(cert.CheckSignatureFrom(rootCA))
+	check(cert.VerifyHostname(cfg.DNS))
 	mux := http.NewServeMux()
 	var lock sync.Mutex
 	mux.HandleFunc("GET "+deliverPath(cfg.ID, stage), func(out http.ResponseWriter, request *http.Request) {
@@ -420,9 +614,13 @@ func serve(stage int) {
 	defer listener.Close()
 	server := &http.Server{Handler: mux, ReadHeaderTimeout: 3 * time.Second, ReadTimeout: 5 * time.Second,
 		WriteTimeout: 5 * time.Second, MaxHeaderBytes: 4096,
-		TLSConfig: &tls.Config{MinVersion: tls.VersionTLS12, Certificates: []tls.Certificate{leaf}}}
+		TLSConfig: &tls.Config{MinVersion: tls.VersionTLS12, Certificates: []tls.Certificate{leaf}, NextProtos: []string{"http/1.1"}},
+		TLSNextProto: map[string]func(*http.Server, *tls.Conn, http.Handler){}}
 	save(filepath.Join(directory(stage), "listener.json"), encode(map[string]any{
 		"id": cfg.ID, "stage": stage, "pid": os.Getpid(), "port": port(stage),
+		"leafSHA256": digest(cert.Raw), "spkiSHA256": digest(cert.RawSubjectPublicKeyInfo),
+		"issuerSHA256": digest(rootCA.Raw), "issuerSPKISHA256": digest(rootCA.RawSubjectPublicKeyInfo),
+		"algorithm": "ECDSA-P256", "names": cert.DNSNames,
 	}))
 	check(server.ServeTLS(listener, "", ""))
 }
@@ -500,6 +698,15 @@ func main() {
 		<-signal
 		return
 	}
+	if os.Args[1] == "tls-profiles" || os.Args[1] == "issue-tls" {
+		require(len(os.Args) == 2, "graph TLS profile action does not accept a round")
+		if os.Args[1] == "tls-profiles" {
+			tlsProfiles()
+		} else {
+			issueTLS()
+		}
+		return
+	}
 	require(len(os.Args) == 3, "round is required")
 	stage, err := strconv.Atoi(os.Args[2])
 	check(err)
@@ -513,6 +720,8 @@ func main() {
 		activate(stage)
 	case "observe":
 		observe(stage)
+	case "probe-tls":
+		probeTLS(stage)
 	case "export":
 		cfg := state(stage)
 		require(cfg.Mode == "file", "only file transport is eligible for file export")

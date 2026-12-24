@@ -45,9 +45,17 @@ type credential struct {
 	CA          string `json:"ca"`
 	LeafSHA     string `json:"leafSHA256"`
 	IssuerSHA   string `json:"issuerSHA256"`
+	AnchorSHA   string `json:"anchorSHA256,omitempty"`
 	SPKISHA     string `json:"spkiSHA256"`
+	ServerName  string `json:"serverName,omitempty"`
+}
+type sourceEndpoint struct {
+	Node string `json:"node"`
+	DNS string `json:"dns"`
+	Port int `json:"port"`
 }
 type profile struct {
+	SourceEndpoint sourceEndpoint `json:"sourceEndpoint"`
 	SourceLeaf string `json:"sourceLeaf"`
 	Role       string
 	Issuer     string
@@ -67,6 +75,7 @@ type caseConfig struct {
 	Payload       []byte     `json:"payload"`
 	TLS           credential `json:"tls"`
 	Upstream      credential `json:"upstream"`
+	RelayDisabled bool `json:"relayDisabled,omitempty"`
 }
 
 type peerReceipt struct {
@@ -78,6 +87,7 @@ type peerReceipt struct {
 	Bytes     int    `json:"bytes"`
 	BodySHA   string `json:"bodySHA256"`
 	Signature []byte `json:"signature,omitempty"`
+	ChainDepth int `json:"chainDepth"`
 }
 
 func sha(data []byte) string { return fmt.Sprintf("%x", sha256.Sum256(data)) }
@@ -159,15 +169,21 @@ func certPEM(raw []byte) string {
 	return string(pem.EncodeToMemory(&pem.Block{Type: "CERTIFICATE", Bytes: raw}))
 }
 
-func caCert(issuer string) (*x509.Certificate, crypto.Signer) {
+func caCert(name string, parent *x509.Certificate, parentKey crypto.Signer) (*x509.Certificate, crypto.Signer) {
 	key, err := ecdsa.GenerateKey(elliptic.P256(), rand.Reader)
 	check(err)
 	template := &x509.Certificate{
-		SerialNumber: serial(), Subject: pkix.Name{CommonName: "Synthetic fixture issuer " + issuer},
+		SerialNumber: serial(), Subject: pkix.Name{CommonName: name},
 		NotBefore: time.Now().Add(-time.Minute), NotAfter: time.Now().Add(8 * time.Hour),
-		BasicConstraintsValid: true, IsCA: true, MaxPathLenZero: true, KeyUsage: x509.KeyUsageCertSign,
+		BasicConstraintsValid: true, IsCA: true, KeyUsage: x509.KeyUsageCertSign,
 	}
-	raw, err := x509.CreateCertificate(rand.Reader, template, template, key.Public(), key)
+	if parent == nil {
+		template.MaxPathLen = 1
+		parent,parentKey=template,key
+	} else {
+		template.MaxPathLen,template.MaxPathLenZero=0,true
+	}
+	raw, err := x509.CreateCertificate(rand.Reader, template, parent, key.Public(), parentKey)
 	check(err)
 	cert, err := x509.ParseCertificate(raw)
 	check(err)
@@ -192,29 +208,45 @@ func serviceKey(algorithm string) crypto.Signer {
 	return key
 }
 
+func businessName(item profile) string {
+	if item.SourceEndpoint.DNS == "" {
+		failIf(item.SourceEndpoint.Node != "" || item.SourceEndpoint.Port != 0, "incomplete source endpoint")
+		return item.Role
+	}
+	failIf(!regexp.MustCompile(`^[a-z0-9][a-z0-9.-]{0,90}\.test$`).MatchString(item.SourceEndpoint.DNS) ||
+		item.SourceEndpoint.Node == "" || item.SourceEndpoint.Port < 1 || item.SourceEndpoint.Port > 65535,
+		"invalid source endpoint")
+	return item.SourceEndpoint.DNS
+}
+
 func certificates(profiles []profile) []credential {
 	failIf(len(profiles) > 4, "too many TLS profiles")
 	type ca struct {
+		root *x509.Certificate
 		cert *x509.Certificate
 		key  crypto.Signer
 	}
 	issuers := make(map[string]ca)
-	keys := make(map[[3]string]crypto.Signer)
+	keys := make(map[[2]string]crypto.Signer)
 	leaves := make(map[profile]credential)
 	shared := make(map[string]credential)
 	names := make(map[string][]string)
+	sourceCredentials := make(map[string][3]string)
 	leafID := regexp.MustCompile("^[a-f0-9]{64}$")
 	for _, item := range profiles {
 		if item.SourceLeaf == "" {
 			continue
 		}
 		failIf(!leafID.MatchString(item.SourceLeaf) || !knownPeer(item.Role), "invalid source certificate identity")
+		identity := [3]string{item.Issuer,item.Kid,item.Alg}
+		if old,ok := sourceCredentials[item.SourceLeaf]; ok { failIf(old!=identity,"inconsistent sealed source leaf credential") }
+		sourceCredentials[item.SourceLeaf]=identity
 		present := false
 		for _, name := range names[item.SourceLeaf] {
-			present = present || name == item.Role
+			present = present || name == businessName(item)
 		}
 		if !present {
-			names[item.SourceLeaf] = append(names[item.SourceLeaf], item.Role)
+			names[item.SourceLeaf] = append(names[item.SourceLeaf], businessName(item))
 		}
 	}
 	result := make([]credential, 0, len(profiles))
@@ -223,6 +255,7 @@ func certificates(profiles []profile) []credential {
 			!label.MatchString(item.Leaf) || (item.Alg != "RSA" && item.Alg != "EC"), "invalid certificate profile")
 		if item.SourceLeaf != "" {
 			if cached, ok := shared[item.SourceLeaf]; ok {
+				cached.ServerName = businessName(item)
 				result = append(result, cached)
 				continue
 			}
@@ -232,21 +265,23 @@ func certificates(profiles []profile) []credential {
 		}
 		parent, seen := issuers[item.Issuer]
 		if !seen {
-			parent.cert, parent.key = caCert(item.Issuer)
+			root, rootKey := caCert("Synthetic fixture root "+item.Issuer,nil,nil)
+			parent.root=root
+			parent.cert, parent.key = caCert("Synthetic fixture issuing CA",root,rootKey)
 			issuers[item.Issuer] = parent
 		}
-		keyID := [3]string{item.Role, item.Kid, item.Alg}
+		keyID := [2]string{item.Kid, item.Alg}
 		key, seen := keys[keyID]
 		if !seen {
 			key = serviceKey(item.Alg)
 			keys[keyID] = key
 		}
-		dns := []string{item.Role}
+		dns := []string{businessName(item)}
 		if item.SourceLeaf != "" {
 			dns = names[item.SourceLeaf]
 		}
 		template := &x509.Certificate{
-			SerialNumber: serial(), Subject: pkix.Name{CommonName: item.Role},
+			SerialNumber: serial(), Subject: pkix.Name{CommonName: businessName(item)},
 			DNSNames: dns, NotBefore: time.Now().Add(-time.Minute),
 			NotAfter: time.Now().Add(4 * time.Hour), KeyUsage: x509.KeyUsageDigitalSignature,
 			ExtKeyUsage: []x509.ExtKeyUsage{x509.ExtKeyUsageServerAuth},
@@ -258,9 +293,9 @@ func certificates(profiles []profile) []credential {
 		spki, err := x509.MarshalPKIXPublicKey(key.Public())
 		check(err)
 		entry := credential{
-			Certificate: certPEM(der), CA: certPEM(parent.cert.Raw),
+			Certificate: certPEM(der)+certPEM(parent.cert.Raw), CA: certPEM(parent.root.Raw),
 			Key:     string(pem.EncodeToMemory(&pem.Block{Type: "PRIVATE KEY", Bytes: pkcs8})),
-			LeafSHA: sha(der), IssuerSHA: sha(parent.cert.Raw), SPKISHA: sha(spki),
+			LeafSHA: sha(der), IssuerSHA: sha(parent.cert.Raw), AnchorSHA: sha(parent.root.Raw), SPKISHA: sha(spki), ServerName: businessName(item),
 		}
 		if item.SourceLeaf == "" {
 			leaves[item] = entry
@@ -278,9 +313,9 @@ func tlsConfig(tlsPeer credential, hostname string) (*tls.Config, error) {
 		return nil, errors.New("invalid fixture authority")
 	}
 	return &tls.Config{
-		RootCAs: pool, ServerName: hostname, MinVersion: tls.VersionTLS12,
+		RootCAs: pool, ServerName: hostname, MinVersion: tls.VersionTLS13, MaxVersion: tls.VersionTLS13, CurvePreferences: []tls.CurveID{tls.X25519},
 		VerifyConnection: func(state tls.ConnectionState) error {
-			if len(state.PeerCertificates) != 1 || sha(state.PeerCertificates[0].Raw) != tlsPeer.LeafSHA {
+			if len(state.PeerCertificates) != 2 || sha(state.PeerCertificates[0].Raw) != tlsPeer.LeafSHA {
 				return errWrongPin
 			}
 			return nil
@@ -326,7 +361,7 @@ func fetch(peer string, stage int, path string, tlsPeer credential, hostname str
 		}
 	}
 	return body, peerReceipt{peer, sha(state.PeerCertificates[0].Raw), tls.VersionName(state.Version),
-		tls.CipherSuiteName(state.CipherSuite), res.StatusCode, len(body), sha(body), signature}, nil
+		tls.CipherSuiteName(state.CipherSuite), res.StatusCode, len(body), sha(body), signature, len(state.PeerCertificates)}, nil
 }
 
 func serve(stage int) {
@@ -356,9 +391,15 @@ func serve(stage int) {
 				return
 			}
 		} else {
+			if cfg.RelayDisabled {
+				http.NotFound(writer, request)
+				return
+			}
 			var receipt peerReceipt
 			var err error
-			raw, receipt, err = fetch("publisher", stage, documentPath, cfg.Upstream, "publisher")
+			host := cfg.Upstream.ServerName
+			if host == "" { host = "publisher" }
+			raw, receipt, err = fetch("publisher", stage, documentPath, cfg.Upstream, host)
 			if err != nil || receipt.Status != 200 || envelope(raw, cfg) != nil {
 				http.Error(writer, "fixture publisher unavailable", 502)
 				return
@@ -378,8 +419,34 @@ func serve(stage int) {
 	})
 	server := &http.Server{Addr: ":" + port(stage), Handler: handler, ReadHeaderTimeout: 4 * time.Second,
 		ReadTimeout: 5 * time.Second, WriteTimeout: 10 * time.Second, IdleTimeout: 5 * time.Second,
-		MaxHeaderBytes: 4096, TLSConfig: &tls.Config{Certificates: []tls.Certificate{pair}, MinVersion: tls.VersionTLS12}}
-	check(server.ListenAndServeTLS("", ""))
+		MaxHeaderBytes: 4096, TLSConfig: &tls.Config{Certificates: []tls.Certificate{pair}, MinVersion: tls.VersionTLS13, MaxVersion: tls.VersionTLS13, CurvePreferences: []tls.CurveID{tls.X25519}, NextProtos: []string{"http/1.1"}},
+		TLSNextProto: map[string]func(*http.Server, *tls.Conn, http.Handler){}}
+	// Bind before publishing the PID; a readiness probe verifies the actual listener.
+	listener, err := net.Listen("tcp", server.Addr)
+	check(err)
+	write(filepath.Join(stageDir(stage), "listener.pid"), []byte(strconv.Itoa(os.Getpid())))
+	check(server.ServeTLS(listener, "", ""))
+}
+
+func closeListener(stage int) {
+	path := filepath.Join(stageDir(stage), "listener.pid")
+	pid, err := strconv.Atoi(string(read(path)))
+	check(err)
+	failIf(pid <= 1, "invalid service PID")
+	cmd := read(fmt.Sprintf("/proc/%d/cmdline", pid))
+	failIf(!bytes.Equal(cmd, []byte("/lab\x00serve\x00"+strconv.Itoa(stage)+"\x00")), "refusing unrelated process")
+	process, err := os.FindProcess(pid)
+	check(err)
+	check(process.Signal(syscall.SIGTERM))
+	for i := 0; i < 25; i++ {
+		if _, err := os.Stat(fmt.Sprintf("/proc/%d/cmdline", pid)); errors.Is(err, os.ErrNotExist) {
+			check(os.Remove(path))
+			printJSON(map[string]bool{"closed": true})
+			return
+		}
+		time.Sleep(40 * time.Millisecond)
+	}
+	failIf(true, "handoff listener remained active")
 }
 
 func invokeIndex(raw []byte) ([]byte, error) {
@@ -446,8 +513,9 @@ func intake(action string, stage int) {
 			check(err)
 			printJSON(result)
 		}
-	case "retrieve", "negative-name", "negative-pin", "negative-path", "probe":
+	case "retrieve", "negative-name", "negative-pin", "negative-path", "negative-route", "probe":
 		path, host := fmt.Sprintf("/document/%d", stage), cfg.Peer
+		if cfg.TLS.ServerName != "" { host = cfg.TLS.ServerName }
 		switch action {
 		case "negative-name":
 			host = "not-a-fixture-role.invalid"
@@ -472,7 +540,7 @@ func intake(action string, stage int) {
 		}
 		check(err)
 		switch action {
-		case "negative-path":
+		case "negative-path", "negative-route":
 			failIf(receipt.Status != 404, "unexpected path was routed")
 			printJSON(receipt)
 		case "probe":
@@ -552,10 +620,12 @@ func run(args []string) {
 			printJSON(map[string]int{"configured": stage})
 		case "serve":
 			serve(stage)
+		case "close":
+			closeListener(stage)
 		case "upstream":
 			_, err := os.Stdout.Write(read(filepath.Join(dir, "upstream.json")))
 			check(err)
-		case "file", "negative-stage", "negative-signature", "retrieve", "negative-name", "negative-pin", "negative-path", "probe":
+		case "file", "negative-stage", "negative-signature", "retrieve", "negative-name", "negative-pin", "negative-path", "negative-route", "probe":
 			intake(action, stage)
 		default:
 			failIf(true, "unknown fixture action")

@@ -5,6 +5,7 @@ import base64
 import json
 import subprocess
 import re
+import ssl
 import time
 
 import lab
@@ -27,6 +28,81 @@ def public_key(pem):
     der = base64.b64decode(b"".join(match[1].split()), validate=True)
     lab.require(der.startswith(SPKI) and len(der) == len(SPKI) + 32, "service signer is not Ed25519")
     return base64.b64encode(der[len(SPKI):]).decode(), lab.sha(der)
+
+
+def cert_der(pem):
+    """One public X.509 object, with exact DER identity."""
+    match = re.fullmatch(rb"\s*(-----BEGIN CERTIFICATE-----\s+[A-Za-z0-9+/=\s]+?\s*-----END CERTIFICATE-----)\s*", pem)
+    lab.require(match is not None, "graph TLS material is not a single public certificate")
+    return ssl.PEM_cert_to_DER_cert(match[1].decode("ascii"))
+
+
+def graph_tls_material(graph, read_public):
+    """Bind each live source leaf to sealed public cert bytes, including missing file cases.
+
+    read_public(stage, host, name, required) returns only verified public bytes or None.
+    The source exact DER digest, not a guessed host/profile, permits a prior public leaf.
+    """
+    leaves, issuers, expected = {}, {}, []
+    for cycle in graph["rounds"]:
+        stage = cycle["stage"]
+        for node in graph["nodes"]:
+            record = cycle["records"][node["id"]]
+            if node["mode"] != "tls":
+                continue
+            source_leaf = record["observedLeafSHA256"]
+            lab.require(isinstance(source_leaf, str) and lab.DIGEST.fullmatch(source_leaf),
+                        "graph TLS source leaf is unresolved")
+            host = node["host"]
+            issuer = read_public(stage, host, "issuer.pem", True)
+            issuer_sha = lab.sha(cert_der(issuer))
+            issuers[issuer_sha] = issuer.decode("ascii")
+            current = read_public(stage, host, "service.crt", False)
+            if current is not None:
+                current_sha = lab.sha(cert_der(current))
+                lab.require(current_sha == source_leaf, "graph live leaf differs from sealed public certificate")
+                leaves[current_sha] = current.decode("ascii")
+            previous = read_public(stage, host, "previous.crt", False)
+            if previous is not None:
+                previous_sha = lab.sha(cert_der(previous))
+                leaves[previous_sha] = previous.decode("ascii")
+            expected.append((stage, node["id"], node["dns"], source_leaf, issuer_sha))
+    profiles = {}
+    for stage, identifier, dns, source_leaf, issuer_sha in expected:
+        lab.require(source_leaf in leaves, f"graph TLS public leaf unavailable: {identifier} R{stage}; re-prepare with source evidence")
+        entry = profiles.setdefault(source_leaf, {"leafPEM": leaves[source_leaf], "issuerPEM": issuers[issuer_sha], "names": []})
+        lab.require(lab.sha(cert_der(entry["issuerPEM"].encode("ascii"))) == issuer_sha,
+                    "same source leaf refers to different source issuers")
+        if dns not in entry["names"]:
+            entry["names"].append(dns)
+    for entry in profiles.values():
+        entry["names"].sort()
+    lab.require(profiles, "graph contains no bound TLS profiles")
+    return profiles
+
+
+def validate_tls_profiles(graph):
+    source = graph.get("tlsSourceProfiles")
+    profiles = graph.get("tlsProfiles")
+    lab.require(isinstance(source, dict) and isinstance(profiles, dict) and source and set(source) == set(profiles),
+                "prepared graph lacks verified TLS profile evidence; re-prepare from matching observations")
+    expected = {}
+    for cycle in graph["rounds"]:
+        for node in graph["nodes"]:
+            record = cycle["records"][node["id"]]
+            if node["mode"] == "tls":
+                expected.setdefault(record["observedLeafSHA256"], set()).add(node["dns"])
+    lab.require(set(expected) == set(profiles), "incomplete graph TLS leaf coverage")
+    for digest, profile in profiles.items():
+        raw = source[digest]
+        lab.require(lab.sha(cert_der(raw["leafPEM"].encode("ascii"))) == digest and
+                    lab.sha(cert_der(raw["issuerPEM"].encode("ascii"))) == profile["sourceIssuerSHA256"] and
+                    profile["sourceLeafSHA256"] == digest and
+                    profile["algorithm"] == "ECDSA-P256" and
+                    all(lab.DIGEST.fullmatch(profile[k]) for k in ("sourceSPKISHA256", "sourceIssuerSPKISHA256")) and
+                    set(profile["names"]) == set(raw["names"]) == expected[digest],
+                    "prepared graph TLS profile identity differs")
+    return profiles
 
 
 def graph_source(root, observed, tag, source_manifest):
@@ -90,13 +166,23 @@ def graph_source(root, observed, tag, source_manifest):
                 "key": key, "signerSPKISHA256": key_sha, "transactionSHA256": lab.sha(transaction),
                 "transaction": base64.b64encode(transaction).decode(), "payloadSHA256": lab.sha(payload),
                 "parents": expected, "observedLeafSHA256": target["der"] if target is not None else None,
+                **({"sourceEndpoint": lab.endpoint_identity(host, target["dns"], target["port"])}
+                   if target is not None else {}),
             }
         stages.append({"stage": stage, "scopeSHA256": lab.sha(scope_raw), "records": records})
     upstream = {parent for node in topology.values() for parent in node["parents"]}
-    return {
+    result = {
         "schema": 1, "case": tag, "sourceGraphSHA256": lab.sha(raw), "nodes": list(topology.values()),
         "sinks": [name for name in topology if name not in upstream], "rounds": stages,
     }
+    def read_public(stage, host, name, required):
+        path = f"round-{stage}/nodes/{host}/unit/{name}"
+        if path not in manifest:
+            lab.require(not (case / path).exists() and not required, "required graph public TLS certificate is absent or unsealed")
+            return None
+        return lab.checked_file(case, path, manifest, 65536)
+    result["tlsSourceProfiles"] = graph_tls_material(result, read_public)
+    return result
 
 
 def verify_preparation(tool, graph):
@@ -115,6 +201,13 @@ def verify_preparation(tool, graph):
         witness = json.loads(result.stdout)
         lab.require(witness == {"stage": stage, "verified": len(rows)}, "offline verifier receipt mismatch")
         witnesses.append(witness)
+    # Existing host-native verifier additionally parses the exact sealed X.509
+    # public bytes and verifies leaf/SAN/SPKI/issuer without private key access.
+    result = subprocess.run([tool, "tls-profiles"], input=lab.dump(graph["tlsSourceProfiles"]),
+                            capture_output=True, check=False)
+    lab.require(result.returncode == 0, "offline graph TLS identity verification failed: " + result.stderr.decode(errors="replace")[:200])
+    graph["tlsProfiles"] = json.loads(result.stdout)
+    validate_tls_profiles(graph)
     return witnesses
 
 
@@ -170,7 +263,52 @@ def wait_started(engine, state, node, stage):
     raise ValueError(f"{node['id']}: declared local workload listener did not start")
 
 
-def advance(engine, state, graph, stage, report):
+def issue_tls(engine, state, graph, report):
+    """One isolated synthetic credential issuance for the entire two-round graph."""
+    profiles = validate_tls_profiles(graph)
+    result = command(engine, state, OBSERVER, "issue-tls", data=graph["tlsSourceProfiles"])
+    lab.require(result["sourceProfiles"] == profiles, "runtime independently parsed graph source profiles differ")
+    issued = result["issued"]
+    lab.require(set(issued) == set(profiles), "runtime graph TLS leaf coverage differs")
+    public = {key: {k: item[k] for k in ("leafSHA256", "spkiSHA256", "issuerSHA256", "issuerSPKISHA256", "algorithm", "names")}
+              for key, item in issued.items()}
+    for source_leaf, record in public.items():
+        lab.require(record["algorithm"] == profiles[source_leaf]["algorithm"] and
+                    record["names"] == profiles[source_leaf]["names"] and
+                    all(lab.DIGEST.fullmatch(record[k]) for k in ("leafSHA256", "spkiSHA256", "issuerSHA256", "issuerSPKISHA256")),
+                    "runtime graph TLS certificate characteristics differ from source")
+    for a, pa in profiles.items():
+        for b, pb in profiles.items():
+            for source_key, runtime_key in (("sourceLeafSHA256", "leafSHA256"),
+                                            ("sourceSPKISHA256", "spkiSHA256"),
+                                            ("sourceIssuerSHA256", "issuerSHA256"),
+                                            ("sourceIssuerSPKISHA256", "issuerSPKISHA256")):
+                lab.require((pa[source_key] == pb[source_key]) == (public[a][runtime_key] == public[b][runtime_key]),
+                            "runtime graph leaf/key/issuer relationship differs from source")
+    report["tlsProfiles"] = public
+    return issued
+
+
+def graph_tls_probe_request(graph, node, record, stage, seeded_tls, credentials):
+    """Request old-root rejection only for an exact source-observed issuer change."""
+    request = {"peer": upstream_for(node, record, seeded_tls)}
+    if stage != 2:
+        return request, None
+    prior = graph["rounds"][0]["records"][node["id"]]["observedLeafSHA256"]
+    current = record["observedLeafSHA256"]
+    profiles = graph["tlsProfiles"]
+    if profiles[prior]["sourceIssuerSHA256"] == profiles[current]["sourceIssuerSHA256"]:
+        return request, None
+    root = credentials[prior]["root"]
+    prior_sha = credentials[prior]["issuerSHA256"]
+    lab.require(lab.sha(cert_der(root.encode("ascii"))) == prior_sha and
+                credentials[current]["issuerSHA256"] != prior_sha,
+                "previous graph runtime root does not match source issuer change")
+    request["previousRoot"] = root
+    return request, prior_sha
+
+
+def advance(engine, state, graph, stage, report, credentials):
     nodes = {item["id"]: item for item in graph["nodes"]}
     cycle = graph["rounds"][stage - 1]
     records = cycle["records"]
@@ -193,6 +331,8 @@ def advance(engine, state, graph, stage, report):
             "key": record["key"], "packet": record["transaction"], "transactionSHA256": record["transactionSHA256"],
             "payloadSHA256": record["payloadSHA256"],
         }
+        if node["mode"] == "tls":
+            config["tls"] = credentials[record["observedLeafSHA256"]]
         seeded = command(engine, state, role, "seed", stage, data=config)
         lab.require(seeded["payloadSHA256"] == record["payloadSHA256"], "service seed readback changed")
         active = command(engine, state, role, "activate", stage, data={"files": supplied})
@@ -206,6 +346,26 @@ def advance(engine, state, graph, stage, report):
         if node["mode"] == "tls":
             command(engine, state, role, "serve", stage, detached=True)
             entry["listener"] = wait_started(engine, state, node, stage)
+            expected_tls = report["tlsProfiles"][record["observedLeafSHA256"]]
+            lab.require(all(entry["listener"].get(k) == expected_tls[k] for k in
+                            ("leafSHA256", "spkiSHA256", "issuerSHA256", "issuerSPKISHA256", "algorithm", "names")), "actual graph listener TLS identity differs")
+            lab.require(seeded["tls"]["leafSHA256"] == expected_tls["leafSHA256"],
+                        "graph TLS seed identity differs")
+            probe_request, prior_sha = graph_tls_probe_request(graph, node, record, stage, seeded["tls"], credentials)
+            entry["tlsObservation"] = command(engine, state, OBSERVER, "probe-tls", stage, data=probe_request)
+            if prior_sha:
+                lab.require(entry["tlsObservation"].get("previousIssuerRejected") is True and
+                            entry["tlsObservation"].get("previousIssuerSHA256") == prior_sha and
+                            entry["tlsObservation"].get("previousIssuerError") == "unknown-authority",
+                            "previous source graph issuer rejection is not verified")
+            else:
+                lab.require("previousIssuerRejected" not in entry["tlsObservation"],
+                            "unexpected previous graph issuer assertion")
+            lab.require(all(entry["tlsObservation"].get(k) == expected_tls[k] for k in
+                            ("leafSHA256", "spkiSHA256", "issuerSHA256", "issuerSPKISHA256", "algorithm", "names"))
+                        and entry["tlsObservation"]["sni"] == node["dns"] and
+                        int(entry["tlsObservation"]["port"]) == 8700 + stage,
+                        "independent graph TLS handshake identity differs")
             services.append((node, entry))
         else:
             absent = command(engine, state, role, "absent", stage)

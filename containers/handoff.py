@@ -82,15 +82,19 @@ def advance(engine, state, plan, docs, receipt, context, selected):
         direct = {**network_inputs, "peer": "publisher", "tls": public_tls(certs["publisher"])}
         evidence["publisherReady"] = wait_ready(engine, receiver, direct)
         wanted = planned["destination"]
-        if wanted == "relay":
+        final = direct
+        if "relay" in certs:
             cfg = dump({**network_inputs, "role": "relay", "tls": certs["relay"],
-                        "upstream": public_tls(certs["publisher"])})
+                        "upstream": public_tls(certs["publisher"]), "relayDisabled": wanted != "relay"})
             engine.role(relay, "configure", stage, raw=cfg)
             detached(engine, relay, stage)
-            final = {**network_inputs, "peer": "relay", "tls": public_tls(certs["relay"])}
-            evidence["relayReady"] = wait_ready(engine, receiver, final)
-        else:
-            final = direct
+            relay_target = {**network_inputs, "peer": "relay", "tls": public_tls(certs["relay"])}
+            evidence["relayReady"] = wait_ready(engine, receiver, relay_target)
+            if wanted == "relay":
+                final = relay_target
+            else:
+                evidence["negative"]["relayForwardingDisabled"] = json.loads(
+                    engine.role(receiver, "negative-route", stage, raw=dump(relay_target)))
         payload = dump(final)
         for control in ("negative-name", "negative-pin", "negative-path"):
             evidence["negative"][control] = json.loads(engine.role(receiver, control, stage, raw=payload))
@@ -115,3 +119,18 @@ def advance(engine, state, plan, docs, receipt, context, selected):
     receipt["rounds"].append(evidence)
     return evidence
 
+
+
+def finish_round(engine, state, plan, stage, receipt):
+    """Close the actual handoff listeners before exposing another collection round."""
+    profiles = plan["rounds"][stage-1]["profiles"]
+    # A previously sealed bundle can still be inspected without claiming new source identity.
+    if not profiles or not all("sourceEndpoint" in item for item in profiles):
+        return
+    closed = {}
+    for item in profiles:
+        role = item["role"]
+        result = json.loads(engine.role(resource(state, role), "close", stage))
+        require(result == {"closed": True}, "handoff listener closure failed")
+        closed[role] = result
+    receipt["rounds"][stage-1]["listenerClosures"] = closed

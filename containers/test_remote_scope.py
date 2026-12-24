@@ -40,7 +40,7 @@ class ScopeTests(unittest.TestCase):
         p,n=make(); runtime="b"*64; state={"prefix":"scope-test"}
         evidence={"preparedBindingsSHA256":D,"estate":{"rounds":[{"nodes":[{"role":"publisher","sourceNodeObserved":True,
             "files":[{"path":"apps/source/file.py","sha256":D}],"manifestSHA256":D,
-            "verifiedServices":[{"port":8501,"leafSHA256":runtime}]}]}]},
+            "verifiedServices":[{"port":8501,"sni":"publisher.test","leafSHA256":runtime}]}]}]},
             "handoff":{"rounds":[{"certificates":{"publisher":{"leafSHA256":runtime}}}]}}
         class InspectOnlyEngine:
             def info(self,kind,name):

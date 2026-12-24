@@ -77,12 +77,24 @@ class TestRemoteStart(unittest.TestCase):
         data.seek(0)
         with self.assertRaisesRegex(ValueError,'unsafe'):r.secure_prepared_copy(data,self.root/'a')
     def scope(self,status='ready-local-checkpoint',address='10.10.0.2'):
-        net='fixture-0123456789abcdef';p=self.root/'scope.json';s=dict(schema=1,case='C02',stage=1,status=status,networkName=net,nodes=[dict(role='publisher',address=address)],network=[])
-        p.write_text(json.dumps(s));v=dict(Name=net,Internal=True,Driver='bridge',Labels={'org.fixture.linux-run':net},Containers={'x':dict(Name=net+'-publisher',IPv4Address='10.10.0.2/24')})
+        net='fixture-0123456789abcdef';p=self.root/'scope-round-1.json';s=dict(schema=1,case='C02',stage=1,status=status,networkName=net,nodes=[dict(role='publisher',address=address)],network=[])
+        p.write_text(json.dumps(s));digest=r.sha(p.read_bytes())
+        target=self.root/'target-round-1.json'
+        target.write_text(json.dumps(dict(case='C02',stage=1,status=status,networkName=net,authorization={'active':status=='ready-local-checkpoint'},referenceScopeSHA256=digest)))
+        (self.root/'receipt.json').write_text(json.dumps(dict(case='C02',status='running',checkpoint={'stage':1,'status':'ready','scopeManifest':p.name,'scopeManifestSHA256':digest},scopeManifests=[{'stage':1,'status':'open','targetManifest':target.name,'targetManifestSHA256':r.sha(target.read_bytes())}])))
+        v=dict(Name=net,Internal=True,Driver='bridge',Labels={'org.fixture.linux-run':net},Containers={'x':dict(Name=net+'-publisher',IPv4Address='10.10.0.2/24')})
         return p,v
     def test_scope_live(self):
         p,v=self.scope()
         with patch.object(r,'inspect',return_value=v):self.assertEqual(r.current_scope(None,p)[0]['case'],'C02')
+    def test_historical_or_wrong_round_scope_is_not_authorized(self):
+        p,v=self.scope()
+        snapshot=self.root/'scope-round-1.ready.json';snapshot.write_bytes(p.read_bytes())
+        with patch.object(r,'inspect',return_value=v),self.assertRaisesRegex(ValueError,'canonical current'):
+            r.current_scope(None,snapshot)
+        receipt=self.root/'receipt.json';j=json.loads(receipt.read_bytes());j['checkpoint']['stage']=2;receipt.write_text(json.dumps(j))
+        with patch.object(r,'inspect',return_value=v),self.assertRaisesRegex(ValueError,'current ready checkpoint'):
+            r.current_scope(None,p)
     def test_scope_closed(self):
         p,v=self.scope('closed')
         with patch.object(r,'inspect',return_value=v),self.assertRaisesRegex(ValueError,'current ready'):r.current_scope(None,p)

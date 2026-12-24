@@ -27,6 +27,7 @@ import (
 	"os/signal"
 	"path/filepath"
 	"regexp"
+	"reflect"
 	"sort"
 	"strconv"
 	"strings"
@@ -63,6 +64,7 @@ type peer struct {
 	Credential credential `json:"credential"`
 }
 type channel struct {
+	Group      string     `json:"group,omitempty"`
 	DNS        string     `json:"dns"`
 	Policy     string     `json:"policy"`
 	Packet     []byte     `json:"packet,omitempty"`
@@ -102,7 +104,24 @@ type probeSpec struct {
 	Host        string      `json:"host,omitempty"`
 	Control     string      `json:"control,omitempty"`
 }
+type transportReceipt struct {
+	TLS    string `json:"tls"`
+	Cipher string `json:"cipher"`
+	ALPN   string `json:"alpn"`
+	Group  string `json:"negotiatedGroup,omitempty"`
+}
+
+func connectionTransport(state tls.ConnectionState) transportReceipt {
+	result := transportReceipt{TLS: tls.VersionName(state.Version), Cipher: tls.CipherSuiteName(state.CipherSuite), ALPN: state.NegotiatedProtocol}
+	// Older supported Go versions do not expose the negotiated key exchange group.
+	if v := reflect.ValueOf(state).FieldByName("CurveID"); v.IsValid() && v.CanUint() && v.Uint() != 0 {
+		result.Group = tls.CurveID(v.Uint()).String()
+	}
+	return result
+}
+
 type wireReceipt struct {
+	RuntimeTransport transportReceipt `json:"runtimeTransport"`
 	ArchiveWrongIssuerRejected bool   `json:"archiveWrongIssuerRejected,omitempty"`
 	ArchiveSignatureVerified   bool   `json:"archiveSignatureVerified,omitempty"`
 	ArchiveIssuerSPKI          string `json:"archiveIssuerSPKI,omitempty"`
@@ -225,7 +244,7 @@ func issue(specs []certificateSpec) map[string]credential {
 			hashPattern.MatchString(spec.SourceIssuer) && hashPattern.MatchString(spec.SourceAnchor) &&
 			len(spec.Names) > 0 && len(spec.Names) <= 4 && issued[spec.SourceLeaf].Leaf == "", "invalid certificate profile")
 		for _, name := range spec.Names {
-			require(scopeDNS.MatchString(name), "invalid synthetic certificate name")
+			require(scopeDNS.MatchString(name) || (strings.HasPrefix(name, "*.") && scopeDNS.MatchString(name[2:])), "invalid synthetic certificate name")
 		}
 		anchor, seen := anchors[spec.SourceAnchor]
 		if !seen {
@@ -283,7 +302,7 @@ func tlsForPeer(target peer, server string, negative bool) (*tls.Config, error) 
 	// SNI-negative controls substitute the certificate's intended DNS for client verification
 	// so an incorrectly offered fallback certificate could not appear to prove server rejection.
 	return &tls.Config{RootCAs: pool, ServerName: server, MinVersion: tls.VersionTLS12,
-		InsecureSkipVerify: negative, VerifyConnection: verify}, nil
+		InsecureSkipVerify: negative, VerifyConnection: verify, NextProtos: []string{"http/1.1"}}, nil
 }
 
 func readArchive(target peer, stage int, host string, control string) ([]byte, wireReceipt, error) {
@@ -303,6 +322,14 @@ func readArchive(target peer, stage int, host string, control string) ([]byte, w
 	if err != nil {
 		return nil, rec, err
 	}
+	if control == "tls-only-p256" || control == "tls-only-x25519" {
+		cfg.MinVersion, cfg.MaxVersion = tls.VersionTLS13, tls.VersionTLS13
+		group := tls.CurveP256
+		if control == "tls-only-x25519" {
+			group = tls.X25519
+		}
+		cfg.CurvePreferences = []tls.CurveID{group}
+	}
 	wire, err := tls.DialWithDialer(&net.Dialer{Timeout: 3 * time.Second}, "tcp", net.JoinHostPort(target.Role, port), cfg)
 	if err != nil {
 		return nil, rec, err
@@ -310,6 +337,12 @@ func readArchive(target peer, stage int, host string, control string) ([]byte, w
 	defer wire.Close()
 	if negative {
 		return nil, rec, errors.New("unexpected accepted SNI control")
+	}
+	if control == "tls-only" || control == "tls-only-p256" || control == "tls-only-x25519" {
+		s := wire.ConnectionState()
+		return nil, wireReceipt{Role: target.Role, Address: wire.RemoteAddr().String(), Server: name,
+			Leaf: sha(s.PeerCertificates[0].Raw), SPKI: sha(s.PeerCertificates[0].RawSubjectPublicKeyInfo),
+			TLS: tls.VersionName(s.Version), RuntimeTransport: connectionTransport(s)}, nil
 	}
 	if host == "" {
 		host = target.DNS
@@ -335,7 +368,7 @@ func readArchive(target peer, stage int, host string, control string) ([]byte, w
 	s := wire.ConnectionState()
 	return raw, wireReceipt{Role: target.Role, Address: wire.RemoteAddr().String(), Server: name,
 		Leaf: sha(s.PeerCertificates[0].Raw), SPKI: sha(s.PeerCertificates[0].RawSubjectPublicKeyInfo),
-		TLS: tls.VersionName(s.Version), Status: response.StatusCode, Bytes: len(raw), PacketSHA: sha(raw)}, nil
+		TLS: tls.VersionName(s.Version), RuntimeTransport: connectionTransport(s), Status: response.StatusCode, Bytes: len(raw), PacketSHA: sha(raw)}, nil
 }
 
 type route struct {
@@ -360,19 +393,27 @@ func active() int {
 	return n
 }
 
+func archiveTLSConfig(snapshot *round) *tls.Config {
+	return &tls.Config{MinVersion: tls.VersionTLS12, GetConfigForClient: func(hello *tls.ClientHelloInfo) (*tls.Config, error) {
+		target, ok := snapshot.routes[hello.ServerName]
+		if !ok {
+			return nil, tls.AlertError(112)
+		}
+		cfg := &tls.Config{MinVersion: tls.VersionTLS12, Certificates: []tls.Certificate{target.cert}, NextProtos: []string{"http/1.1"}}
+		if target.item.Group == "P-256" {
+			cfg.CurvePreferences = []tls.CurveID{tls.CurveP256}
+		}
+		return cfg, nil
+	}}
+}
+
 func (l *listener) Accept() (net.Conn, error) {
 	raw, err := l.Listener.Accept()
 	if err != nil {
 		return nil, err
 	}
 	snapshot := l.rounds[active()]
-	secured := tls.Server(raw, &tls.Config{MinVersion: tls.VersionTLS12, GetConfigForClient: func(hello *tls.ClientHelloInfo) (*tls.Config, error) {
-		target, ok := snapshot.routes[hello.ServerName]
-		if !ok {
-			return nil, tls.AlertError(112)
-		}
-		return &tls.Config{MinVersion: tls.VersionTLS12, Certificates: []tls.Certificate{target.cert}}, nil
-	}})
+	secured := tls.Server(raw, archiveTLSConfig(snapshot))
 	l.connections.Store(secured, snapshot)
 	return secured, nil
 }
@@ -441,6 +482,7 @@ func compile(config serverConfig) map[int]*round {
 		for _, item := range values {
 			require(scopeDNS.MatchString(item.DNS) && current.routes[item.DNS].item.DNS == "" &&
 				hashPattern.MatchString(item.PacketSHA), "invalid or duplicate archive channel")
+			require(item.Group == "" || (item.Group == "P-256" && config.Role != "edge" && len(values) == 1), "unsupported archive source group policy")
 			pair, err := tls.X509KeyPair([]byte(item.Credential.Chain), []byte(item.Credential.Key))
 			check(err)
 			require(pair.Leaf != nil && pair.Leaf.VerifyHostname(item.DNS) == nil &&
@@ -475,6 +517,7 @@ func serve() {
 	save("listener.json", jsonBytes(map[string]any{"role": config.Role, "pid": os.Getpid(), "socket": tag, "port": port}))
 	server := &http.Server{Handler: serverHandler(config.Role), ReadHeaderTimeout: 4 * time.Second,
 		ReadTimeout: 6 * time.Second, WriteTimeout: 10 * time.Second, MaxHeaderBytes: 4096,
+		TLSNextProto: map[string]func(*http.Server, *tls.Conn, http.Handler){},
 		ConnContext: func(ctx context.Context, conn net.Conn) context.Context {
 			snapshot, found := wrapped.connections.LoadAndDelete(conn)
 			require(found, "missing immutable archive epoch")
@@ -531,6 +574,11 @@ func probe() {
 	var target probeSpec
 	input(&target)
 	raw, receipt, err := readArchive(target.Destination, target.Stage, target.Host, target.Control)
+	if target.Control == "tls-only-x25519" {
+		require(err != nil && strings.Contains(err.Error(), "remote error: tls: handshake failure"), "X25519-only control did not receive a server handshake rejection")
+		printJSON(map[string]string{"rejected": target.Control, "serverError": err.Error()})
+		return
+	}
 	if target.Control == "missing-sni" || target.Control == "unknown-sni" {
 		require(err != nil && strings.Contains(err.Error(), "remote error: tls:"), "SNI control did not receive a server TLS rejection")
 		printJSON(map[string]string{"rejected": target.Control, "serverError": err.Error()})

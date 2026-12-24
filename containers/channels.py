@@ -35,7 +35,15 @@ def certificate(info, dns):
         ("sourceLeaf", "cert"), ("sourceSPKI", "spki"), ("sourceIssuer", "issuer"), ("sourceAnchor", "anchor")
     )}
     lab.require(all(lab.DIGEST.fullmatch(part) for part in value.values()), "invalid source certificate fingerprint")
-    return value
+    names = info.get("dns")
+    lab.require(isinstance(names,list) and bool(names) and len(set(names))==len(names)
+                and all(isinstance(name,str) and (DNS.fullmatch(name) or
+                         (name.startswith("*.") and DNS.fullmatch(name[2:]))) for name in names),
+                "invalid sealed source certificate DNS names")
+    lab.require(any(name==dns or (name.startswith("*.") and dns.endswith(name[1:]) and
+                                   dns.count(".")==name.count(".")) for name in names),
+                "source certificate does not cover observed service name")
+    return {**value, "names": sorted(names)}
 
 
 def route_key(point):
@@ -83,6 +91,70 @@ def settings(case, manifest, stage, edge, service, route_policy, dns, backend_dn
     return {"included": True, "sourceSHA256": lab.sha(raw.encode())}
 
 
+# Supported generic generator contracts. The portable profile is an explicitly
+# reviewed replacement of the native source; never infer policy from a case name.
+_ARCHIVE_GENERATOR_PINS = {
+    "routes.py": "8f480cd8d72f5da5351cf07b21fa69cfa4e544f5d1764277801496abcb9c59f3",
+    "sites.py": "4926ec8e87d3678501879f28873d1cfe7d22c876b0cec9bac1ccbdefd3117a00",
+    "plant.py": "b57519f6fe5d8808a7d7ff34724e53ae7c9c0998bfb52079d6c3e161109987ab",
+}
+_PORTABLE_ARCHIVE_PINS = {
+    "portable/overlay/routes.py": "52a19c251c96e94276de16adf6cde3a01d6bec90314bb6a36c450fc974c90176",
+    "portable/overlay/plant.py": "6b7f4305d7dfc3d3836cc1b73a530814f19a82b958f36629050375430fba97f5",
+    "portable/overlay-lock.json": "4b04ef7bc1c2885b810661151f4cec01214a7f6e18ac69a4b5346e8c6dfd4e37",
+}
+
+
+def archive_generators(source, scheme, case, manifest):
+    """Bind the reviewed generic source/portable generator, not source secrets."""
+    provenance = {}
+    for name, pin in _ARCHIVE_GENERATOR_PINS.items():
+        raw = lab.checked_file(source, name, scheme)
+        lab.require(lab.sha(raw) == pin, "unreviewed archive transport generator")
+        provenance[name] = pin
+    if "capability.json" in manifest:
+        capability = json.loads(lab.checked_file(case, "capability.json", manifest, 65536))
+        lab.require(capability.get("profile_id") == "linux-amd64-v1" and
+                    capability.get("overlay_lock_sha256") == _PORTABLE_ARCHIVE_PINS["portable/overlay-lock.json"],
+                    "unreviewed archive execution profile")
+        repo = source.parent
+        for name, pin in _PORTABLE_ARCHIVE_PINS.items():
+            lab.checked_file(repo, name, _PORTABLE_ARCHIVE_PINS)
+            provenance[name] = pin
+    else:
+        lab.require(not (case / "capability.json").exists(), "unsealed archive execution profile")
+    return provenance
+
+
+def archive_transport(provenance, *, origin, position, witness, leaf, readback_sha):
+    """Separate what the generator configured from an actual sealed handshake.
+
+    Both reviewed generators give the second origin a single-listener
+    prime256v1 restriction. The context switch does not discard that
+    restriction. Front and first-origin groups are not source-policy pins.
+    A source reply is an observation, not a configured cipher restriction.
+    """
+    lab.require(position in (1, 2), "unknown archive service position")
+    if witness is not None:
+        lab.require(witness.get("der") == leaf and witness.get("status") == 200 and
+                    witness.get("tls") in ("TLSv1.2", "TLSv1.3") and
+                    isinstance(witness.get("cipher"), str) and bool(witness["cipher"]),
+                    "invalid sealed archive transport observation")
+    return {
+        "sourceConfiguredMinTLS": "TLSv1.2",
+        "sourceConfiguredALPN": ["http/1.1"],
+        "sourceConfiguredGroup": "P-256" if origin and position == 2 else None,
+        "sourceObservedTLS": witness["tls"] if witness is not None else None,
+        "sourceObservedCipher": witness["cipher"] if witness is not None else None,
+        "sourceObservedGroup": None,
+        "sourceObservedALPN": None,
+        "sourceKeyAlgorithm": "EC",
+        "sourceKeyBits": 256,
+        "sourceKeyCurve": "P-256",
+        "provenance": {"generatorSHA256": provenance, "readbackSHA256": readback_sha},
+    }
+
+
 def plan_source(source, observed, prepared):
     core, docs = lab.prepared(prepared)
     tag = core["case"]
@@ -93,6 +165,7 @@ def plan_source(source, observed, prepared):
     manifest = lab.read_json(case / "files.json")
     raw_channels = lab.checked_file(source, f"institutions/{tag}/channels.json", scheme)
     channel_spec = json.loads(raw_channels)
+    generator_pins = archive_generators(source, scheme, case, manifest)
     edge = channel_spec["edge"]
     lab.require(SAFE_NAME.fullmatch(edge) and SAFE_NAME.fullmatch(channel_spec["domain"]) and
                 len(channel_spec["channels"]) == 2, "unsupported local two-site bundle")
@@ -156,13 +229,22 @@ def plan_source(source, observed, prepared):
             for meta, key in ((route["leaf"], front_key), (route["origin_leaf"], back_key)):
                 profile = certificate(meta, key[2])
                 lab.require(profile["sourceLeaf"] == key[3], "readback certificate does not bind to actual leaf")
-                entry = profiles.setdefault(key[3], {**profile, "names": []})
-                lab.require(all(entry[field] == value for field, value in profile.items()), "source leaf identity changed")
-                if key[2] not in entry["names"]:
-                    entry["names"].append(key[2])
+                entry = profiles.setdefault(key[3], profile)
+                lab.require(entry == profile, "source leaf identity or SAN set changed")
+            successful = [event for event in readback["requests"]
+                          if event.get("name") == node_dns and event.get("status") == 200]
+            lab.require(len(successful) == 1, "archive source reply does not identify one successful route")
+            front_policy = archive_transport(generator_pins, origin=False, position=position,
+                                             witness=route["reply"], leaf=front_key[3], readback_sha=lab.sha(readback_raw))
+            origin_policy = archive_transport(generator_pins, origin=True, position=position,
+                                              witness=successful[0].get("origin"), leaf=back_key[3], readback_sha=lab.sha(readback_raw))
             staged.append({
+                "frontTransport": front_policy, "originTransport": origin_policy,
                 "service": service, "dns": node_dns, "sourceNode": edge, "originDNS": origin_dns,
-                "originNode": origin, "originRole": f"origin-{position}", "sourceCollectorState": "not-collected" if collector is None else ("sampled" if sampled else "not-sampled"),
+                "originNode": origin, "originRole": f"origin-{position}",
+                "sourceEndpoint": lab.endpoint_identity(edge, node_dns, front_key[1]),
+                "originSourceEndpoint": lab.endpoint_identity(origin, origin_dns, back_key[1]),
+                "sourceCollectorState": "not-collected" if collector is None else ("sampled" if sampled else "not-sampled"),
                 "sourcePolicy": policy, "effectivePolicy": "cached" if policy == "cached" else "proxied",
                 "sourceFrontLeaf": front_key[3], "sourceOriginLeaf": back_key[3], "configuration": configuration,
                  "packet": base64.b64encode(packet).decode(), "packetSHA256": lab.sha(packet),
@@ -205,6 +287,7 @@ def boot_configs(plan, credentials):
             shared = {"packetSHA256": row["packetSHA256"]}
             configs[origin]["rounds"][stage].append({
                 **shared, "dns": row["originDNS"], "policy": "origin", "packet": row["packet"], "credential": backend,
+                "group": row["originTransport"]["sourceConfiguredGroup"] or "",
             })
             entry = {
                 **shared, "dns": row["dns"], "policy": row["effectivePolicy"], "credential": front,
@@ -292,11 +375,31 @@ def advance(engine, state, plan, report, context, selected):
                     stale["status"] == 404 and stale["bytes"] == 0, "archive boundary controls failed")
         result = {key: row[key] for key in (
             "service", "dns", "sourceNode", "originNode", "sourcePolicy", "sourceCollectorState",
-            "sourceFrontLeaf", "configuration",
+            "sourceFrontLeaf", "configuration", "frontTransport", "originTransport",
         )}
         lab.require(outcome["archiveWrongIssuerRejected"] is True, "non-pinned issuer was accepted")
+        lab.require(outcome["runtimeTransport"]["alpn"] == "http/1.1", "archive front ALPN differs from source policy")
         result.update({"actual": outcome, "controls": {"crossedHost": crossed["status"],
                                                         "otherRound": stale["status"], "issuer": "bad-issuer"}})
+        if "originSourceEndpoint" in row:
+            origin = {"role": row["originRole"], "dns": row["originDNS"],
+                      "credential": filtered(credentials[row["sourceOriginLeaf"]])}
+            measured = cli_call(engine, observer, "probe", data={"destination": origin, "stage": stage, "control": "tls-only"})
+            lab.require(measured["role"] == origin["role"] and measured["server"] == origin["dns"] and
+                        measured["leafSHA256"] == origin["credential"]["leafSHA256"] and measured["status"] == 0 and
+                        measured["bytes"] == 0, "archive origin TLS identity mismatch")
+            lab.require(measured["runtimeTransport"]["alpn"] == "http/1.1", "archive origin ALPN differs from source policy")
+            result["originTLS"] = measured
+            if row["originTransport"]["sourceConfiguredGroup"] == "P-256":
+                positive = cli_call(engine, observer, "probe", data={"destination": origin, "stage": stage, "control": "tls-only-p256"})
+                rejected = cli_call(engine, observer, "probe", data={"destination": origin, "stage": stage, "control": "tls-only-x25519"})
+                lab.require(positive["leafSHA256"] == measured["leafSHA256"] and positive["status"] == 0 and
+                            positive["bytes"] == 0 and positive["runtimeTransport"]["tls"] == "TLS 1.3" and
+                            positive["runtimeTransport"]["alpn"] == "http/1.1" and
+                            rejected["rejected"] == "tls-only-x25519",
+                            "archive configured P-256 restriction did not survive actual negotiation")
+                result["originGroupControl"] = {"p256Accepted": positive["runtimeTransport"],
+                                                "x25519Rejected": rejected["serverError"]}
         results.append(result)
     lab.require(results[0]["actual"]["address"] == results[1]["actual"]["address"], "two names did not reach the same actual socket")
     for control in ("missing-sni", "unknown-sni"):

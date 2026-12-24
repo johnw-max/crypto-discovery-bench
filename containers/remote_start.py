@@ -49,6 +49,24 @@ def local_image(a,ref,arch=None,expected=None):
 def current_scope(a,path):
     raw=path.read_bytes();s=json.loads(raw)
     need(s['schema']==1 and s['status']=='ready-local-checkpoint' and s['stage'] in (1,2) and CASE.fullmatch(s['case']),'reference requires current ready institution round')
+    stage=s["stage"]
+    need(path.name==f"scope-round-{stage}.json", "reference requires canonical current scope, not a historical snapshot")
+    receipt_path=path.parent/"receipt.json"
+    target_path=path.parent/f"target-round-{stage}.json"
+    need(receipt_path.is_file() and target_path.is_file(), "current checkpoint receipt or target unavailable")
+    receipt=json.loads(receipt_path.read_bytes());target_raw=target_path.read_bytes();target=json.loads(target_raw)
+    checkpoint=receipt.get("checkpoint",{});digest=sha(raw)
+    need(receipt.get("status")=="running" and receipt.get("case")==s["case"] and
+         checkpoint.get("stage")==stage and checkpoint.get("status")=="ready" and
+         checkpoint.get("scopeManifest")==path.name and checkpoint.get("scopeManifestSHA256")==digest,
+         "scope is not the owning runner's current ready checkpoint")
+    records=[row for row in receipt.get("scopeManifests",[]) if row.get("stage")==stage]
+    need(len(records)==1 and records[0].get("status")=="open" and
+         records[0].get("targetManifest")==target_path.name and records[0].get("targetManifestSHA256")==sha(target_raw),
+         "current target receipt does not match the open checkpoint")
+    need(target.get("authorization",{}).get("active") is True and target.get("status")==s["status"] and
+         target.get("stage")==stage and target.get("case")==s["case"] and target.get("networkName")==s["networkName"] and
+         target.get("referenceScopeSHA256")==digest, "current target authorization does not match the scope")
     net=s['networkName'];need(re.fullmatch(r'fixture-[0-9a-f]{16}',net),'invalid dedicated bridge name')
     v=inspect(a,'network',net)
     need(v['Name']==net and v['Internal'] is True and v['Driver']=='bridge' and v.get('Labels',{}).get('org.fixture.linux-run')==net,'wrong dedicated fixture network')
@@ -76,12 +94,11 @@ def prepare_inside(a):
     need(sys.platform=='linux' and CASE.fullmatch(a.case) and a.target_arch in ('amd64','arm64'),'unsupported preparation environment')
     need(manifest(REPO)==a.manifest_sha,'release differs inside preparation runtime')
     work=Path('/work/preparation');work.mkdir(exist_ok=False)
-    derived=work/'derived';observed=work/'observed';prepared=work/'prepared';cache=work/'cache';cache.mkdir()
-    execute(run_py(REPO/'portable/prepare.py','--repository',REPO,'--stage',derived))
+    observed=work/'observed';prepared=work/'prepared';cache=work/'cache';cache.mkdir()
     execute(run_py(REPO/'portable/launch.py','accept',a.case,'--repository',REPO,'--out',observed,'--workspace',cache))
     execute(run_py(REPO/'portable/launch.py','verify',a.case,'--repository',REPO,'--out',observed,'--workspace',cache))
     go=shutil.which('go');need(go,'common Linux toolchain has no Go')
-    execute(run_py(HERE/'containers.py','prepare','--case',a.case,'--root',derived,'--observed',observed,'--go',go,'--arch',a.target_arch,'--out',prepared))
+    execute(run_py(HERE/'containers.py','prepare','--case',a.case,'--root',REPO,'--observed',observed,'--go',go,'--arch',a.target_arch,'--out',prepared))
     execute(run_py(HERE/'containers.py','verify','--case',a.case,'--prepared',prepared))
     return 0
 def state_save(path,state):
@@ -168,6 +185,9 @@ def reference(a):
             fd=a.ssh_key.resolve(strict=True).open('rb');args[1:1]=['-i'];args+=['--ssh-key-stdin']
         need(not stderr.exists(),'fresh stderr evidence required')
         with out.open('xb') as f,stderr.open('xb') as err:r=subprocess.run(docker(a,*args),stdin=fd if fd else subprocess.DEVNULL,stdout=f,stderr=err)
+        if r.returncode==0:
+            _, ending_digest=current_scope(a,a.scope.resolve(strict=True))
+            need(ending_digest==digest, "fixture checkpoint changed during independent reference collection")
         metadata.update(status='COMPLETE' if r.returncode==0 else 'INCOMPLETE',exit=r.returncode,receipt_sha256=sha(out.read_bytes()),stderr_sha256=sha(stderr.read_bytes()));state_save(sidecar,metadata)
     except BaseException as exc:
         metadata.update(status='INCOMPLETE',error=type(exc).__name__);state_save(sidecar,metadata);raise

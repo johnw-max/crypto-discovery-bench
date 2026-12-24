@@ -80,6 +80,20 @@ def checked_file(base, name, manifest, limit=MAX_DOC):
     return raw
 
 
+def endpoint_identity(node, dns, port):
+    """Original sealed business locator, independent of current connect address and port."""
+    require(isinstance(node, str) and re.fullmatch(r"[A-Za-z0-9_.-]{1,64}", node)
+            and isinstance(dns, str) and re.fullmatch(r"[a-z0-9][a-z0-9.-]{0,90}\.test", dns)
+            and type(port) is int and 1 <= port <= 65535, "invalid source endpoint identity")
+    return {"node": node, "dns": dns, "port": port}
+
+
+def validate_endpoint_identity(value):
+    require(isinstance(value, dict) and set(value) == {"node", "dns", "port"},
+            "invalid source endpoint identity fields")
+    return endpoint_identity(value["node"], value["dns"], value["port"])
+
+
 def profile(description, role):
     values = {name: description[name] for name in ("issuer", "kid", "leaf", "alg")}
     require(values["alg"] in ("RSA", "EC") and all(
@@ -125,8 +139,10 @@ def source_case(estate, observed, tag):
         if mode == "tls":
             profiles.append(profile(state["credentials"]["dispatch"], "publisher"))
             route = "publisher"
-            if state["via"]:
+            # A TLS listener can be available even when business forwarding is disabled.
+            if demand_relay:
                 profiles.append(profile(state["credentials"]["handoff"], "relay"))
+            if state["via"]:
                 route = "relay"
         docs.append(raw)
         package["rounds"].append({"stage": stage, "sha256": sha(raw), "length": len(raw),
@@ -218,10 +234,16 @@ def prepared(path):
                 packet["name"] == participants["publisher"]["sourceRole"], "prepared document mismatch")
         roles = [item["role"] for item in round_plan["profiles"]]
         require((plan["transport"], route, roles) in (
-            ("file", "file", []), ("tls", "publisher", ["publisher"]), ("tls", "relay", ["publisher", "relay"])
-        ) and (route != "relay" or "relay" in participants), "prepared topology mismatch")
+            ("file", "file", []), ("tls", "publisher", ["publisher"]),
+            ("tls", "publisher", ["publisher", "relay"]), ("tls", "relay", ["publisher", "relay"])
+        ) and ("relay" not in roles or "relay" in participants), "prepared topology mismatch")
         for item in round_plan["profiles"]:
             profile(item, item["role"])
+            if "sourceEndpoint" in item:
+                identity = validate_endpoint_identity(item["sourceEndpoint"])
+                source_role = "publisher" if item["role"] == "publisher" else "receiver"
+                require(identity["node"] == participants[source_role]["sourceRole"],
+                        "handoff source identity differs from participant")
         docs.append(raw)
     extra = plan["runnerBins"]
     require(("estate" in extra and set(extra) <= {"estate", "site", "graph"}) and all(DIGEST.fullmatch(x) for x in extra.values()),
@@ -348,7 +370,7 @@ def wait_ready(engine, receiver, config):
 
 
 def public_tls(material):
-    return {key: material[key] for key in ("ca", "leafSHA256")}
+    return {key: material[key] for key in ("ca", "leafSHA256", "serverName") if key in material}
 
 
 def validate_result(data, stage, planned, elf):

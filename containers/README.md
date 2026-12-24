@@ -12,20 +12,18 @@ Preparation and offline verification require Python 3.11+ and a trusted local Go
 
 准备和离线核验需要 Python 3.11 或更高版本，准备过程还需可信的本地 Go 可执行文件。实际运行需要本地 Linux Docker 引擎。默认 scratch 运行器导入本机构建的文件系统，不下载依赖、不拉取镜像，也不发布宿主机端口。标准授权访问为可选配置。
 
-For the default Linux amd64 runtime, prepare a persistent derived source directory and generate fresh observations with the same pinned source and platform profile. Use a Linux amd64 environment with the tools documented in the [benchmark runtime guide](../portable/README.md), a trusted Go executable and access to a local Docker Linux engine. All output paths should be new and outside the source checkout. Do not use the original Windows-specific source folder with Linux-derived observations.
+For the default Linux amd64 runtime, generate fresh observations with the pinned source and platform profile. Use a Linux amd64 environment with the tools documented in the [benchmark runtime guide](../portable/README.md), a trusted Go executable and access to a local Docker Linux engine. All output paths should be new and outside the source checkout. Give preparation the complete benchmark repository; it verifies the observation profile against the canonical source and independently derives the matching portable inventory.
 
 对于默认 Linux amd64 运行方式，应生成一个独立的派生源码目录，并从相同锁定源码及平台配置生成新的机构观察记录。以下命令在具备[统一运行环境指南](../portable/README.md)所列工具、可信 Go 程序和本地 Docker Linux 引擎的 Linux amd64 环境中执行；输出路径均须为仓库外的新目录。Linux 派生的观察记录不能与 Windows 专项源码目录混用。
 
 ```sh
 Observed=../document-run
-Derived=../document-derived-environments
 Prepared=../document-build
 Evidence=../document-evidence
 LocalDockerContext=default
-python3 -I -B portable/prepare.py --stage "$Derived"
 python3 -I -B portable/launch.py accept C02 --out "$Observed"
 python3 -I -B portable/launch.py verify C02 --out "$Observed"
-python3 -B containers/containers.py prepare --case C02 --root "$Derived" --observed "$Observed" --go "$(command -v go)" --out "$Prepared"
+python3 -B containers/containers.py prepare --case C02 --root . --observed "$Observed" --go "$(command -v go)" --out "$Prepared"
 python3 -B containers/containers.py verify --case C02 --prepared "$Prepared"
 python3 -B containers/containers.py run --case C02 --prepared "$Prepared" --out "$Evidence" --context "$LocalDockerContext"
 ```
@@ -57,7 +55,7 @@ Add `--pause` to a single-institution `run` command to keep each round available
 
 单家运行时，可以在 `run` 命令末尾追加 `--pause`，使每轮交接结束后、当轮监听关闭前保留现场。首次看到 `READY` 时输入 `next`，第二次输入 `finish`。默认模式自动推进两轮；输入意外内容或关闭输入流将终止演练并触发清理。
 
-The checkpoint indicates that a service is available for inspection, not that an external collector has observed it. Add --scope to generate the current target scope; optional authorized SSH and independent reference observations are described in [remote scanning profiles](REMOTE-SCAN.md). Only inspect the current institution and round within the authorized local environment. A source hostname that would collide with another routing alias may receive a separate local hostname; the receipt preserves both `sourceHostname` and `hostname`.
+The checkpoint indicates that a service is available for inspection, not that an external collector has observed it. Named business endpoints preserve their original source DNS identity; read the current connection target for the actual address and port, and its sourceEndpoint locator for exact source reconciliation. Endpoint existence and business forwarding are separate; a disabled forwarding route can still be available for TLS inspection. Add --scope to generate the current target scope; optional authorized SSH and independent reference observations are described in [remote scanning profiles](REMOTE-SCAN.md). Only inspect the current institution and round within the authorized local environment. A source hostname that would collide with another routing alias may receive a separate local hostname; the receipt preserves both `sourceHostname` and `hostname`.
 
 观察窗口只表明服务可供核查，并不证明外部采集器已经完成采集。应在获准的本地环境中仅观察当前机构与轮次。源主机名与其他角色的路由别名冲突时，可能分配不同的本地主机名；回执同时保留 `sourceHostname` 和 `hostname`。 追加 --scope 生成当前目标范围；可选标准 SSH 授权及独立参考观测见[远程扫描配置](REMOTE-SCAN.md)。
 
